@@ -1,0 +1,17 @@
+# Large or regenerable outputs — don't version these
+results/raw/
+results/*.pdbqt
+results/*.dlg
+*.trr
+*.xtc
+*.tpr
+*.gro
+*.log
+docking_output/
+
+# Environment / OS cruft
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env

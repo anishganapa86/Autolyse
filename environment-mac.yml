@@ -1,0 +1,24 @@
+name: autolyse
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - rdkit                # cheminformatics, Lipinski/drug-likeness filters, GRAS library curation
+  - openbabel             # format conversion (PDB <-> PDBQT <-> SDF/MOL2), protonation
+  - biopython              # PDB parsing, sequence work
+  - biopandas              # PDB structure <-> pandas DataFrame
+  - mdanalysis            # trajectory/RMSD/RMSF analysis (once MD results come back from the desktop)
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - jupyterlab
+  - scikit-learn          # optional, useful for any ADMET/QSAR-style filtering later
+  - pip
+  - pip:
+      - meeko              # AutoDock/Vina/GNINA-compatible ligand & receptor preparation (PDBQT prep)
+
+# Everything in this file runs natively on Apple Silicon (arm64) via conda-forge — no
+# Rosetta/emulation needed. This environment is for structure prep, library curation,
+# and result analysis. It does NOT run GNINA docking or GROMACS MD — those run on the
+# desktop (see environment-desktop-wsl2.md) because GNINA needs Linux/CUDA to use the GPU.

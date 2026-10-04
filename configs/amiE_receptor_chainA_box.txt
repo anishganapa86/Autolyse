@@ -1,0 +1,10 @@
+# Docking box for AmiE, centred on the catalytic zinc (residue 215, chain A)
+# Source structure: 3LAT.pdb; extra zincs dropped: 216, 217, 218, 219, 220, 221
+# Box edge 26.0 A. The substrate groove is ~28 x 10 A, walled
+# by helices a2, a3, a5. Confirm visually that the box covers the groove.
+center_x = 9.082
+center_y = 62.821
+center_z = 95.887
+size_x = 26.0
+size_y = 26.0
+size_z = 26.0
