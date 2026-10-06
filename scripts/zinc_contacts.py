@@ -35,6 +35,17 @@ def nearest(mol, zn):
     return best
 
 
+def n_close(mol, zn, cutoff=2.8):
+    conf = mol.GetConformer()
+    count = 0
+    for a in mol.GetAtoms():
+        if a.GetSymbol() in ("O", "N", "S"):
+            p = conf.GetAtomPosition(a.GetIdx())
+            if math.dist((p.x, p.y, p.z), zn) <= cutoff:
+                count += 1
+    return count
+
+
 def prop(mol, name):
     return mol.GetProp(name)[:6] if mol.HasProp(name) else "NA"
 
@@ -46,7 +57,7 @@ args = ap.parse_args()
 
 zn = zinc_xyz(args.receptor)
 print("zinc at %.2f %.2f %.2f" % zn)
-header = "%-28s %-8s %5s %8s %8s %6s %5s" % ("ligand", "which", "pose", "CNNscore", "CNNaff", "dist", "atom")
+header = "%-28s %-8s %5s %8s %8s %6s %5s %5s" % ("ligand", "which", "pose", "CNNscore", "CNNaff", "dist", "atom", "n<2.8")
 print(header)
 
 files = sorted(f for f in glob.glob(os.path.join(args.poses, "*")) if ".sdf" in f)
@@ -68,4 +79,4 @@ for f in files:
     closest = min(rows, key=lambda r: r[2][0])
     for label, r in (("first", rows[0]), ("closest", closest)):
         i, m, n = r
-        print("%-28s %-8s %5d %8s %8s %6.2f %5s" % (name, label, i, prop(m, "CNNscore"), prop(m, "CNNaffinity"), n[0], n[1]))
+        print("%-28s %-8s %5d %8s %8s %6.2f %5s %5d" % (name, label, i, prop(m, "CNNscore"), prop(m, "CNNaffinity"), n[0], n[1], n_close(m, zn)))
