@@ -1,0 +1,9 @@
+name,smiles,role
+caffeine,Cn1cnc2c1c(=O)n(C)c(=O)n2C,gras_candidate
+vanillin,COc1cc(C=O)ccc1O,gras_candidate
+quercetin,O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12,gras_candidate
+curcumin,COc1cc(C=CC(=O)CC(=O)C=Cc2ccc(O)c(OC)c2)ccc1O,gras_candidate
+cinnamaldehyde,O=CC=Cc1ccccc1,e_coli_control_candidate
+acetohydroxamic_acid,CC(=O)NO,zinc_binder_check
+vorinostat,O=C(CCCCCCC(=O)NO)Nc1ccccc1,zinc_binder_check
+benzamide_unverified,COC1=C(C=CC(=C1)NC(=O)NC2=CC(=CC=C2)OC3=CC=CC=C3)C(=O)NCCCN4CCCCC4,glucosaminidase_domain_binder
