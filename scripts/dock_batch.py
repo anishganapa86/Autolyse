@@ -85,7 +85,7 @@ def summarize(poses):
     cnn_affinities = [v for v in (num(p, "CNNaffinity") for p in poses) if v is not None]
     vina_scores = [v for v in (num(p, "minimizedAffinity") for p in poses) if v is not None]
     return {
-        "n_poses": len(poses),
+        "n_poses": sum(1 for pose in poses if "minimizedAffinity" in pose),
         "top_cnn_score": num(top, "CNNscore"),
         "top_cnn_affinity": num(top, "CNNaffinity"),
         "top_vina": num(top, "minimizedAffinity"),
