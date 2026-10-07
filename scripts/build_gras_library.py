@@ -206,6 +206,22 @@ def clean_name(name):
     return cleaned if cleaned else str(name)
 
 
+def total_h(mol):
+    return sum(a.GetTotalNumHs() for a in mol.GetAtoms())
+
+
+def net_charge(mol):
+    return sum(a.GetFormalCharge() for a in mol.GetAtoms())
+
+
+def structure_problem(before, after):
+    if Chem.MolFromSmiles(Chem.MolToSmiles(after)) is None:
+        return 'structure does not round-trip through SMILES'
+    if net_charge(after) - net_charge(before) != total_h(after) - total_h(before):
+        return 'neutralization changed the hydrogen count'
+    return None
+
+
 def standardize(mol):
     frags = Chem.GetMolFrags(mol, asMols=True)
     organic = []
@@ -219,11 +235,14 @@ def standardize(mol):
     parents = {}
     for frag in organic:
         neutral = uncharger.uncharge(frag)
-        parents[Chem.MolToSmiles(neutral)] = neutral
-    big = [k for k, m in parents.items() if m.GetNumHeavyAtoms() >= MIN_PARENT_ATOMS]
+        parents[Chem.MolToSmiles(neutral)] = (neutral, frag)
+    big = [k for k, (m, _) in parents.items() if m.GetNumHeavyAtoms() >= MIN_PARENT_ATOMS]
     if len(big) > 1:
         return (None, 'multi-component organic mixture')
-    best = max(parents.values(), key=lambda m: m.GetNumHeavyAtoms())
+    best, source = max(parents.values(), key=lambda pair: pair[0].GetNumHeavyAtoms())
+    problem = structure_problem(source, best)
+    if problem:
+        return (None, problem)
     return (best, 'counterion removed' if len(frags) > 1 else '')
 
 
