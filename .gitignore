@@ -18,3 +18,4 @@ __pycache__/
 benchmark/*/*.sdf
 benchmark/*/*.sdf.gz
 structures/*.pqr
+figures/*.pse
