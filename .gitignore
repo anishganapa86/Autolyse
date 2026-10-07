@@ -17,3 +17,4 @@ __pycache__/
 .env
 benchmark/*/*.sdf
 benchmark/*/*.sdf.gz
+structures/*.pqr
