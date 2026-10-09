@@ -79,6 +79,8 @@ def main():
     ap.add_argument("--turny", type=float, default=0.0)
     ap.add_argument("--turnz", type=float, default=0.0)
     ap.add_argument("--no-labels", action="store_true")
+    ap.add_argument("--label-push", type=float, default=6.5)
+    ap.add_argument("--label-size", type=int, default=17)
     args = ap.parse_args()
 
     if not os.path.exists(args.receptor):
@@ -120,7 +122,7 @@ def main():
     cmd.set("stick_radius", 0.17)
     cmd.set("label_color", "black")
     cmd.set("label_outline_color", "white")
-    cmd.set("label_size", 17)
+    cmd.set("label_size", args.label_size)
     cmd.set("label_font_id", 7)
     cmd.set("surface_quality", 1)
 
@@ -173,6 +175,7 @@ def main():
         obstacles = []
         for atom in cmd.get_model("rec and (sidechain or resn ZN) and not hydro").atom:
             obstacles.append(screen_xy(atom.coord))
+        blob = [screen_xy(p) for p in pts]
         placed = []
         right = (rot[0], rot[3], rot[6])
         up = (rot[1], rot[4], rot[7])
@@ -187,19 +190,23 @@ def main():
             sx, sy = screen_xy(coord)
             norm = math.hypot(sx, sy) or 1.0
             base = math.atan2(sy, sx)
+            half_w = 0.62 * len(text) + 1.6
             best = None
-            for step in range(24):
-                ang = base + math.radians(15 * step)
-                for scale in (1.0, 1.4, 1.9, 2.5):
-                    px = sx + math.cos(ang) * 4.2 * scale
-                    py = sy + math.sin(ang) * 4.2 * scale
-                    cost = 0.30 * (scale - 1.0)
+            for step in range(36):
+                ang = base + math.radians(10 * step)
+                for scale in (1.0, 1.3, 1.7, 2.1, 2.6, 3.2):
+                    px = sx + math.cos(ang) * args.label_push * scale
+                    py = sy + math.sin(ang) * args.label_push * scale
+                    cost = 0.25 * (scale - 1.0)
                     for ox, oy in placed:
-                        if abs(px - ox) < 3.6 and abs(py - oy) < 2.6:
-                            cost += 3.0
+                        if abs(px - ox) < half_w + 2.0 and abs(py - oy) < 3.4:
+                            cost += 6.0
+                    for ox, oy in blob:
+                        if abs(px - ox) < half_w and abs(py - oy) < 2.4:
+                            cost += 2.5
                     for ox, oy in obstacles:
-                        if abs(px - ox) < 3.0 and abs(py - oy) < 1.5:
-                            cost += 0.6
+                        if abs(px - ox) < 3.0 and abs(py - oy) < 1.6:
+                            cost += 0.5
                     if best is None or cost < best[0]:
                         best = (cost, px, py)
             _, px, py = best
