@@ -1,0 +1,271 @@
+compound,group,status,has_donor,heavy_atoms,n_poses,n_clash,n_used,donor_min,donor_atom,donor_element,donor_median,in_window,below_ref_o,any_min,any_element,raw_any_min,raw_any_element,seconds,smiles
+control adamantane,hydrocarbon control,no poses,no,10,0,0,0,,,,,0,0,,,,,0.7,C1C2CC3CC1CC(C2)C3
+control anthracene,hydrocarbon control,no poses,no,14,0,0,0,,,,,0,0,,,,,1.8,c1ccc2cc3ccccc3cc2c1
+control benzene,hydrocarbon control,no poses,no,6,0,0,0,,,,,0,0,,,,,0.7,c1ccccc1
+control biphenyl,hydrocarbon control,no poses,no,12,0,0,0,,,,,0,0,,,,,1.6,c1ccc(-c2ccccc2)cc1
+control cyclohexane,hydrocarbon control,no poses,no,6,0,0,0,,,,,0,0,,,,,0.6,C1CCCCC1
+control cyclopentane,hydrocarbon control,no poses,no,5,0,0,0,,,,,0,0,,,,,0.7,C1CCCC1
+control decalin,hydrocarbon control,no poses,no,10,0,0,0,,,,,0,0,,,,,0.8,C1CCC2CCCCC2C1
+control decane,hydrocarbon control,no poses,no,10,0,0,0,,,,,0,0,,,,,2.2,CCCCCCCCCC
+control hexane,hydrocarbon control,no poses,no,6,0,0,0,,,,,0,0,,,,,1.1,CCCCCC
+control isooctane,hydrocarbon control,no poses,no,8,0,0,0,,,,,0,0,,,,,1.0,CC(C)CC(C)(C)C
+control mesitylene,hydrocarbon control,no poses,no,9,0,0,0,,,,,0,0,,,,,0.6,Cc1cc(C)cc(C)c1
+control naphthalene,hydrocarbon control,no poses,no,10,0,0,0,,,,,0,0,,,,,0.8,c1ccc2ccccc2c1
+control p-xylene,hydrocarbon control,no poses,no,8,0,0,0,,,,,0,0,,,,,0.9,Cc1ccc(C)cc1
+control styrene,hydrocarbon control,no poses,no,8,0,0,0,,,,,0,0,,,,,0.7,C=Cc1ccccc1
+control tert-butylbenzene,hydrocarbon control,no poses,no,10,0,0,0,,,,,0,0,,,,,1.0,CC(C)(C)c1ccccc1
+control toluene,hydrocarbon control,no poses,no,7,0,0,0,,,,,0,0,,,,,0.7,Cc1ccccc1
+3-ISOPROPENYLPENTANEDIOIC ACID,library control,ok,yes,12,30,12,18,2.001,O,O,2.062,18,0,2.001,O,2.001,O,37.3,C=C(C)C(CC(=O)O)CC(=O)O
+ETHYL VANILLIN BETA-D-GLUCOPYRANOSIDE,library control,ok,yes,23,15,2,13,2.001,O,O,2.035,12,0,2.001,O,2.001,O,257.1,CCOc1cc(C=O)ccc1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O
+L-PHENYLALANINE,library control,ok,yes,12,20,7,13,2.001,O,O,2.062,13,0,2.001,O,2.001,O,30.9,N[C@@H](Cc1ccccc1)C(=O)O
+PROPENYLGUAETHOL,library control,ok,yes,13,5,0,5,2.001,O,O,2.012,5,0,2.001,O,2.001,O,67.0,C/C=C/c1ccc(OCC)c(O)c1
+"2,6-DIMETHYL-10-METHYLENE-2,6,11-DODECATRIENAL",library control,ok,yes,16,6,1,5,2.007,O,O,2.04,5,0,2.007,O,2.007,O,52.8,C=CC(=C)CC/C=C(\C)CC/C=C(\C)C=O
+"4-(1,1-DIMETHYLETHYL)PHENOL",library control,ok,yes,11,6,0,6,2.007,O,O,2.032,6,0,2.007,O,2.007,O,98.7,CC(C)(C)c1ccc(O)cc1
+D-PIPERITONE,library control,ok,yes,11,1,0,1,2.007,O,O,2.007,1,0,2.007,O,2.007,O,24.1,CC1=CC(=O)[C@H](C(C)C)CC1
+DECANAL DIMETHYL ACETAL,library control,ok (heavy-atom retry),yes,14,16,11,5,2.007,O,O,2.04,5,0,2.007,O,1.386,C,184.0,CCCCCCCCCC(OC)OC
+L-Ascorbic acid,library control,ok,yes,12,37,7,30,2.007,O,O,2.048,28,0,2.007,O,2.007,O,68.0,O=C1O[C@H]([C@@H](O)CO)C(O)=C1O
+LINALOOL,library control,ok (heavy-atom retry),yes,11,12,1,11,2.007,O,O,2.051,11,0,2.007,O,2.007,O,39.8,C=CC(C)(O)CCC=C(C)C
+2-UNDECEN-1-OL,library control,ok,yes,12,11,1,10,2.012,O,O,2.062,10,0,2.012,O,2.012,O,79.5,CCCCCCCC/C=C/CO
+"4,8-DIMETHYL-3,7-NONADIEN-2-ONE",library control,ok,yes,12,4,1,3,2.012,O,O,2.062,3,0,2.012,O,2.012,O,31.3,CC(=O)/C=C(\C)CCC=C(C)C
+BETA-IONONE EPOXIDE,library control,ok (heavy-atom retry),yes,15,14,4,10,2.012,O,O,2.057,10,0,2.012,O,2.012,O,19.2,CC(=O)/C=C/C12OC1(C)CCCC2(C)C
+FURFURYL BUTYRATE,library control,ok (heavy-atom retry),yes,12,15,8,7,2.012,O,O,2.024,7,0,2.012,O,1.612,C,27.1,CCCC(=O)OCc1ccco1
+OMEGA-PENTADECALACTONE,library control,ok (heavy-atom retry),yes,17,17,8,9,2.012,O,O,2.078,9,0,2.012,O,1.519,C,213.8,O=C1CCCCCCCCCCCCCCO1
+NEROLIDOL OXIDE,library control,ok (heavy-atom retry),yes,17,14,0,14,2.018,O,O,2.062,14,0,2.018,O,2.018,O,256.7,CC(C)=CCCC(C)=CCCC(C)(O)C1CO1
+(+/-)-4-ETHYLOCTANAL,library control,ok,yes,11,5,3,2,2.035,O,O,2.048,2,0,2.035,O,1.902,C,49.9,CCCCC(CC)CCC=O
+(E)-4-UNDECENAL,library control,ok,yes,12,7,2,5,2.035,O,O,2.062,5,0,2.035,O,2.035,O,66.0,CCCCCC/C=C/CCC=O
+DL-CITRONELLOL,library control,ok,yes,11,5,0,5,2.035,O,O,2.04,5,0,2.035,O,2.035,O,81.5,CC(C)=CCCC(C)CCO
+2-DECANONE,library control,ok,yes,11,3,0,3,2.04,O,O,2.062,3,0,2.04,O,2.04,O,54.3,CCCCCCCCC(C)=O
+ISOAMYL PHENETHYL ETHER,library control,ok (heavy-atom retry),yes,14,7,4,3,2.04,O,O,2.068,3,0,2.04,O,1.903,C,46.7,CC(C)CCOCCc1ccccc1
+PROPYL 4-TERT-BUTYLPHENYLACETATE,library control,ok (heavy-atom retry),yes,17,4,2,2,2.04,O,O,2.051,2,0,2.04,O,1.35,C,90.7,CCCOC(=O)Cc1ccc(CC(C)C)cc1
+THYMOL,library control,ok,yes,11,1,0,1,2.04,O,O,2.04,1,0,2.04,O,2.04,O,20.2,Cc1ccc(C(C)C)c(O)c1
+VANILLIN ACETATE,library control,ok,yes,14,9,3,6,2.04,O,O,2.057,6,0,2.04,O,2.007,O,165.3,COc1cc(C=O)ccc1OC(C)=O
+ALLYL 2-FUROATE,library control,ok,yes,11,4,1,3,2.062,O,O,2.062,3,0,2.062,O,2.046,O,72.4,C=CCOC(=O)c1ccco1
+ETHYL CINNAMATE,library control,ok,yes,13,1,0,1,2.062,O,O,2.062,1,0,2.062,O,2.062,O,46.1,CCOC(=O)/C=C/c1ccccc1
+ETHYL TRANS-2-OCTENOATE,library control,ok,yes,12,2,0,2,2.062,O,O,2.062,2,0,2.062,O,2.062,O,77.8,CCCCC/C=C/C(=O)OCC
+ETHYL UNDECANOATE,library control,ok,yes,15,1,0,1,2.062,O,O,2.062,1,0,2.062,O,2.062,O,70.3,CCCCCCCCCCC(=O)OCC
+2-METHOXY-3-(1-METHYLPROPYL)PYRAZINE,library control,ok (heavy-atom retry),yes,12,13,12,1,2.078,N,N,2.078,1,0,2.078,N,1.046,C,154.6,CCC(C)c1nccnc1OC
+ETHYL OCTANOATE,library control,ok,yes,12,1,0,1,2.089,O,O,2.089,1,0,2.089,O,2.089,O,58.6,CCCCCCCC(=O)OCC
+2-THIENYL DISULFIDE,library control,ok (heavy-atom retry),yes,12,27,8,19,2.309,S,S,2.348,0,0,2.309,S,1.913,C,47.0,c1csc(SSc2cccs2)c1
+"4,5-DIMETHYL-2-ISOBUTYL-3-THIAZOLINE",library control,ok (heavy-atom retry),yes,11,7,1,6,2.329,S,S,2.357,0,0,2.329,S,2.158,C,60.8,CC1=NC(CC(C)C)SC1C
+"3,4-DIMETHOXY-1-VINYLBENZENE",library control,all poses clash,yes,12,4,4,0,,,,,0,0,,,1.357,C,23.2,C=Cc1ccc(OC)c(OC)c1
+2-PHENOXYETHYL ISOBUTYRATE,library control,no poses,yes,15,0,0,0,,,,,0,0,,,,,90.6,CC(C)C(=O)OCCOc1ccccc1
+ALLYL ANTHRANILATE,library control,no poses,yes,13,0,0,0,,,,,0,0,,,,,1.7,C=CCOC(=O)c1ccccc1N
+ACETALDEHYDE DI-ISOBUTYLACETAL,library control,no poses,yes,12,0,0,0,,,,,0,0,,,,,48.4,CC(C)COC(C)OCC(C)C
+BENZYL ISOBUTYRATE,library control,no poses,yes,13,0,0,0,,,,,0,0,,,,,51.0,CC(C)C(=O)OCc1ccccc1
+CITRONELLYL PROPIONATE,library control,no poses,yes,15,0,0,0,,,,,0,0,,,,,39.8,CCC(=O)OCCC(C)CCC=C(C)C
+"SACCHARIN, SALT",library control,no poses,yes,12,0,0,0,,,,,0,0,,,,,0.7,O=S1(=O)N=C(O)c2ccccc21
+TETRAHYDRO-4-METHYL-2-(2-METHYLPROPEN-1-YL)PYRAN,library control,no poses,yes,11,0,0,0,,,,,0,0,,,,,20.5,CC(C)=CC1CC(C)CCO1
+"1,3,5-UNDECATRIENE",no-donor control,no poses,no,11,0,0,0,,,,,0,0,,,,,3.0,C=CC=CC=CCCCCC
+4-METHYLBIPHENYL,no-donor control,no poses,no,13,0,0,0,,,,,0,0,,,,,1.7,Cc1ccc(-c2ccccc2)cc1
+ALPHA-IONENE,no-donor control,no poses,no,13,0,0,0,,,,,0,0,,,,,1.7,Cc1ccc2c(c1)CCCC2(C)C
+BETA-BOURBONENE,no-donor control,no poses,no,15,0,0,0,,,,,0,0,,,,,3.1,C=C1CC[C@@H]2[C@H]1[C@H]1[C@H](C(C)C)CC[C@]12C
+BETA-CARYOPHYLLENE,no-donor control,no poses,no,15,0,0,0,,,,,0,0,,,,,2.9,C=C1CC/C=C(\C)CC[C@@H]2[C@@H]1CC2(C)C
+BIPHENYL,no-donor control,no poses,no,12,0,0,0,,,,,0,0,,,,,1.5,c1ccc(-c2ccccc2)cc1
+CADINENE,no-donor control,no poses,no,15,0,0,0,,,,,0,0,,,,,1.7,CC1=CCC(C(C)C)C2CC(C)CCC12
+CHLOROFLUOROCARBON 113,no-donor control,all poses clash,no,8,24,24,0,,,,,0,0,,,2.007,F,8.2,FC(F)(Cl)C(F)(Cl)Cl
+CHLOROPENTAFLUOROETHANE,no-donor control,all poses clash,no,8,46,46,0,,,,,0,0,,,2.001,F,28.4,FC(F)(F)C(F)(F)Cl
+GUAIENE,no-donor control,no poses,no,15,0,0,0,,,,,0,0,,,,,1.6,CC(C)=C1CC[C@H](C)C2=C(C1)[C@@H](C)CC2
+OCTAFLUOROCYCLOBUTANE,no-donor control,all poses clash,no,12,68,68,0,,,,,0,0,,,1.968,C,331.0,FC1(F)C(F)(F)C(F)(F)C1(F)F
+VALENCENE,no-donor control,no poses,no,15,0,0,0,,,,,0,0,,,,,1.5,C=C(C)[C@@H]1CCC2=CCC[C@@H](C)[C@]2(C)C1
+perfluorohexane,no-donor control,no poses,no,20,0,0,0,,,,,0,0,,,,,591.6,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+Citric acid,reference,ok (heavy-atom retry),yes,13,38,14,24,2.001,O,O,2.051,23,0,2.001,O,2.001,O,212.2,O=C(O)CC(O)(CC(=O)O)C(=O)O
+L(+)-tartaric acid,reference,ok,yes,10,34,9,25,2.001,O,O,2.04,25,0,2.001,O,2.001,O,86.3,O=C(O)[C@H](O)[C@@H](O)C(=O)O
+EDTA,reference,ok,yes,20,25,9,16,2.007,O,O,2.04,16,0,2.007,O,2.001,O,461.7,O=C(O)CN(CCN(CC(=O)O)CC(=O)O)CC(=O)O
+FD&C RED NO. 1--DELISTED,shortlist,ok,yes,30,44,7,37,1.903,O,O,2.068,31,3,1.903,O,1.71,O,422.4,Cc1cc(C)c(N=Nc2c(O)c(S(=O)(=O)O)cc3cc(S(=O)(=O)O)ccc23)cc1C
+FD&C BLUE NO. 2,shortlist,ok,yes,28,54,6,48,1.91,O,O,2.062,42,4,1.91,O,1.825,O,581.0,O=C1C(c2[nH]c3ccc(S(=O)(=O)O)cc3c2O)=Nc2ccc(S(=O)(=O)O)cc21
+FD&C YELLOW NO. 6,shortlist,ok,yes,27,56,3,53,1.914,O,O,2.062,47,3,1.914,O,1.802,O,525.7,O=S(=O)(O)c1ccc(N=Nc2c(O)ccc3cc(S(=O)(=O)O)ccc23)cc1
+LIGNIN,shortlist,ok,yes,31,39,4,35,1.927,O,O,2.062,31,1,1.927,O,1.704,O,438.7,CC(=O)Nc1ccc(S(=O)(=O)O)c2cc(S(=O)(=O)O)c(N=Nc3ccccc3)c(O)c12
+LIGNOSULFONIC ACID,shortlist,ok,yes,32,13,2,11,1.956,O,O,2.084,8,1,1.956,O,1.71,O,318.8,COc1cc(CCCS(=O)(=O)O)ccc1OC(Cc1cccc(OC)c1O)CS(=O)(=O)O
+(Z)-3-HEXENYL PYRUVATE,shortlist,ok (heavy-atom retry),yes,12,20,9,11,2.001,O,O,2.062,10,0,2.001,O,1.942,C,28.4,CC/C=C\CCOC(=O)C(C)=O
+(TRIHYDROXY-PHENYL)-PROPAN-1-ONE,shortlist,ok,yes,20,22,1,21,2.001,O,O,2.04,21,0,2.001,O,2.001,O,213.1,O=C(CCc1ccc(O)cc1)c1c(O)cc(O)cc1O
+(+/-)-N-LACTOYLTYRAMINE,shortlist,ok (heavy-atom retry),yes,15,17,6,11,2.001,O,O,2.062,11,0,2.001,O,1.973,C,405.7,CC(O)C(=O)NCCc1ccc(O)cc1
+3-MERCAPTO-3-METHYLBUTYL ISOVALERATE,shortlist,ok (heavy-atom retry),yes,13,3,0,3,2.001,O,O,2.062,3,0,2.001,O,2.001,O,327.9,CC(C)CC(=O)OCCC(C)(C)S
+4-METHYLOCTANOIC ACID,shortlist,ok,yes,11,27,11,16,2.001,O,O,2.035,16,0,2.001,O,1.788,C,123.5,CCCCC(C)CCC(=O)O
+5-OXOOCTANOIC ACID,shortlist,ok,yes,11,26,12,14,2.001,O,O,2.062,14,0,2.001,O,2.001,O,125.7,CCCC(=O)CCCC(=O)O
+"ALPHA,ALPHA-DIMETHYLPHENETHYL ACETATE",shortlist,ok (heavy-atom retry),yes,14,15,6,9,2.001,O,O,2.062,9,0,2.001,O,1.873,C,131.2,CC(=O)OC(C)(C)Cc1ccccc1
+BORNYL VALERATE,shortlist,ok (heavy-atom retry),yes,17,6,1,5,2.001,O,O,2.04,5,0,2.001,O,1.945,C,66.6,CCCCC(=O)O[C@@H]1C[C@@H]2CC[C@@]1(C)C2(C)C
+CARYOPHYLLENE ALCOHOL ACETATE,shortlist,ok (heavy-atom retry),yes,19,7,2,5,2.001,O,O,2.024,5,0,2.001,O,1.869,C,73.4,CC(=O)OC1C2(C)CCCC1(C)C1CC(C)(C)CC12
+CINNAMYL FORMATE,shortlist,ok,yes,12,17,14,3,2.001,O,O,2.051,3,0,2.001,O,1.374,C,134.4,O=COC/C=C/c1ccccc1
+DIHYDRO-BETA-IONONE,shortlist,ok (heavy-atom retry),yes,14,13,6,7,2.001,O,O,2.04,7,0,2.001,O,2.001,O,40.2,CC(=O)CCC1=C(C)CCCC1(C)C
+Desoxycholic acid,shortlist,ok,yes,28,3,1,2,2.001,O,O,2.023,2,0,2.001,O,2.001,O,97.7,C[C@H](CCC(=O)O)[C@H]1CC[C@H]2[C@@H]3CC[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3C[C@H](O)[C@]12C
+Cholic acid,shortlist,ok (heavy-atom retry),yes,29,29,16,13,2.001,O,O,2.046,13,0,2.001,O,2.001,O,337.5,C[C@H](CCC(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3C[C@H](O)[C@]12C
+FD&C RED NO. 4--DELISTED,shortlist,ok,yes,29,30,1,29,2.001,O,O,2.046,28,0,2.001,O,1.837,O,263.7,Cc1cc(C)c(S(=O)(=O)O)cc1N=Nc1cc(S(=O)(=O)O)c2ccccc2c1O
+GAMMA-GLUTAMYL-VALYL-GLYCINE,shortlist,ok,yes,21,21,5,16,2.001,OXT,O,2.04,16,0,2.001,O,1.932,C,222.0,CC(C)[C@H](NC(=O)[C@@H](N)CCC(=O)O)C(=O)NCC(=O)O
+GUAIOL ACETATE,shortlist,ok (heavy-atom retry),yes,19,10,2,8,2.001,O,O,2.073,8,0,2.001,O,2.001,O,136.1,CC(=O)OC(C)(C)[C@@H]1CC[C@H](C)C2=C(C1)[C@@H](C)CC2
+GERANYL ACETOACETATE,shortlist,ok (heavy-atom retry),yes,17,20,11,9,2.001,O,O,2.035,9,0,2.001,O,1.784,C,191.3,CC(=O)CC(=O)OC/C=C(\C)CCC=C(C)C
+MENTHONE-8-THIOACETATE,shortlist,ok (heavy-atom retry),yes,15,14,4,10,2.001,O,O,2.062,10,0,2.001,O,1.839,C,193.7,CC(=O)SC(C)(C)C1CCC(C)CC1=O
+L-CYSTINE,shortlist,ok,yes,14,36,9,27,2.001,OXT,O,2.062,26,0,2.001,O,2.001,O,402.2,N[C@@H](CSSC[C@H](N)C(=O)O)C(=O)O
+N-(4-HYDROXY-3-METHOXYBENZYL)-8-METHYL-6-NONENAMIDE,shortlist,ok (heavy-atom retry),yes,22,25,9,16,2.001,O,O,2.062,16,0,2.001,O,1.353,C,163.4,COc1cc(CNC(=O)CCCC/C=C/C(C)C)ccc1O
+MONOMENTHYL SUCCINATE,shortlist,ok (heavy-atom retry),yes,18,34,19,15,2.001,O,O,2.04,15,0,2.001,O,1.694,C,314.2,CC(C)[C@@H]1CC[C@@H](C)C[C@H]1OC(=O)CCC(=O)O
+PINOCARVYL ISOBUTYRATE,shortlist,ok (heavy-atom retry),yes,16,7,0,7,2.001,O,O,2.062,7,0,2.001,O,2.001,O,103.4,C=C1C(OC(=O)C(C)C)CC2CC1C2(C)C
+NEOTAME,shortlist,ok (heavy-atom retry),yes,27,31,14,17,2.001,O,O,2.062,17,0,2.001,O,1.937,C,542.2,COC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CC(=O)O)NCCC(C)(C)C
+"ROSIN, WOOD, GLYCEROL ESTER",shortlist,ok,yes,27,3,0,3,2.001,O,O,2.046,3,0,2.001,O,2.001,O,143.8,CC(C)C1=CC2=CCC3C(C)(C(=O)OCC(O)CO)CCCC3(C)C2CC1
+(+/-)-2-HYDROXYPIPERITONE,shortlist,ok (heavy-atom retry),yes,12,21,0,21,2.007,O,O,2.062,21,0,2.007,O,2.007,O,19.1,CC1=C(O)C(=O)C(C(C)C)CC1
+"(-)-HOMOERIODICTYOL, SALT",shortlist,ok,yes,22,19,1,18,2.007,O,O,2.062,17,0,2.007,O,2.007,O,203.9,COc1cc(C2CC(=O)c3c(O)cc(O)cc3O2)ccc1O
+"1,2,5,6-TETRAHYDROCUMINIC ACID",shortlist,ok,yes,12,11,5,6,2.007,O,O,2.062,6,0,2.007,O,2.001,O,76.7,CC(C)C1=CCC(C(=O)O)CC1
+"1,1'-(TETRAHYDRO-6A-HYDROXY-2,3A,5-TRIMETHYLFURO[2,3-D]-1,3-DIOXOLE-2,5-DIYL)BIS-ETHANONE",shortlist,ok (heavy-atom retry),yes,18,18,0,18,2.007,O,O,2.046,18,0,2.007,O,2.007,O,187.2,CC(=O)C1(C)CC2(O)OC(C)(C(C)=O)OC2(C)O1
+(4-METHOXYBENZOYLOXY)ACETATE,shortlist,ok,yes,15,24,10,14,2.007,O,O,2.037,14,0,2.007,O,2.007,O,325.6,COc1ccc(C(=O)OCC(=O)O)cc1
+10-UNDECENOIC ACID,shortlist,ok (heavy-atom retry),yes,13,30,18,12,2.007,O,O,2.051,12,0,2.007,O,1.924,C,332.1,C=CCCCCCCCCC(=O)O
+2-TERT-PENTYLCYCLOHEXYL ACETATE,shortlist,ok (heavy-atom retry),yes,15,10,2,8,2.007,O,O,2.04,8,0,2.007,O,2.007,O,15.0,CCC(C)(C)C1CCCCC1OC(C)=O
+3-PHENYLPROPYL FORMATE,shortlist,ok,yes,12,9,7,2,2.007,O,O,2.035,2,0,2.007,O,1.5,C,122.6,O=COCCCc1ccccc1
+"3-(1-((3,5-DIMETHYLISOXAZOL-4-YL)METHYL)-1H-PYRAZOL-4-YL)-1-(3- HYDROXYBENZYL)IMIDAZOLIDINE-2,4-DIONE",shortlist,ok,yes,28,20,0,20,2.007,N,N,2.062,20,0,2.007,N,2.007,N,304.9,Cc1noc(C)c1Cn1cc(N2C(=O)CN(Cc3cccc(O)c3)C2=O)cn1
+4-HYDROXY-4-METHYL-7-CIS-DECANOIC ACID GAMMA LACTONE,shortlist,ok (heavy-atom retry),yes,13,11,1,10,2.007,O,O,2.051,10,0,2.007,O,2.007,O,12.1,CC/C=C\CCC1(C)CCC(=O)O1
+"4-(2,2,3-TRIMETHYLCYCLOPENTYL)BUTANOIC ACID",shortlist,ok,yes,14,18,7,11,2.007,O,O,2.062,11,0,2.007,O,2.001,O,111.5,CC1CCC(CCCC(=O)O)C1(C)C
+4-ETHYLOCTANOIC ACID,shortlist,ok,yes,12,21,10,11,2.007,O,O,2.024,11,0,2.007,O,1.951,C,108.7,CCCCC(CC)CCC(=O)O
+5-METHYLHEXYL ACETATE,shortlist,ok (heavy-atom retry),yes,11,14,9,5,2.007,O,O,2.035,5,0,2.007,O,1.807,C,24.3,CC(=O)OCCCCC(C)C
+5-METHYL-2-(METHYLTHIOMETHYL)-2-HEXENAL,shortlist,ok,yes,11,5,0,5,2.007,O,O,2.062,5,0,2.007,O,2.007,O,60.0,CSC/C(C=O)=C/CC(C)C
+4-PHENYL-2-BUTYL ACETATE,shortlist,ok (heavy-atom retry),yes,14,10,3,7,2.007,O,O,2.051,7,0,2.007,O,2.007,O,103.6,CC(=O)OC(C)CCc1ccccc1
+"3-[(4-AMINO-2,2-DIOXIDO-1H-2,1,3-BENZOTHIADIAZIN-5-YL)OXY]-2,2-DIMETHYL-N-PROPYLPROPANAMIDE",shortlist,ok,yes,24,29,3,26,2.007,O,O,2.062,26,0,2.007,O,1.806,O,360.5,CCCNC(=O)C(C)(C)COc1cccc2c1C(N)=NS(=O)(=O)N2
+6-METHYL-5-HEPTEN-2-YL ACETATE,shortlist,ok (heavy-atom retry),yes,12,20,5,15,2.007,O,O,2.051,15,0,2.007,O,1.961,C,97.0,CC(=O)OC(C)CCC=C(C)C
+ALPHA-BISABOLOL,shortlist,ok (heavy-atom retry),yes,16,4,0,4,2.007,O,O,2.015,4,0,2.007,O,2.007,O,41.0,CC(C)=CCC[C@@](C)(O)[C@H]1CC=C(C)CC1
+ALPHA-IONONE,shortlist,ok (heavy-atom retry),yes,14,15,4,11,2.007,O,O,2.04,11,0,2.007,O,1.899,C,99.3,CC(=O)/C=C/C1C(C)=CCCC1(C)C
+BETA-ISOMETHYLIONONE,shortlist,ok (heavy-atom retry),yes,15,11,3,8,2.007,O,O,2.062,8,0,2.007,O,2.007,O,13.1,CC(=O)C(C)=CC1=C(C)CCCC1(C)C
+ALPHA-TERPINYL ANTHRANILATE,shortlist,ok (heavy-atom retry),yes,20,9,1,8,2.007,N,N,2.062,8,0,2.007,N,2.007,N,111.0,CC1=CCC(C(C)(C)OC(=O)c2ccccc2N)CC1
+ASPARTAME,shortlist,ok,yes,21,18,5,13,2.007,O,O,2.062,12,0,2.007,O,2.007,O,208.1,COC(=O)[C@H](Cc1ccccc1)NC(=O)[C@@H](N)CC(=O)O
+ISOBORNYL ACETATE,shortlist,ok (heavy-atom retry),yes,14,10,3,7,2.007,O,O,2.062,7,0,2.007,O,2.007,O,76.0,CC(=O)O[C@@H]1C[C@H]2CC[C@]1(C)C2(C)C
+L-MENTHYL ETHYLENE GLYCOL CARBONATE,shortlist,ok,yes,17,5,0,5,2.007,O,O,2.007,5,0,2.007,O,2.007,O,146.2,CC(C)[C@@H]1CC[C@@H](C)C[C@H]1OC(=O)OCCO
+LINALYL FORMATE,shortlist,ok,yes,13,3,0,3,2.007,O,O,2.046,3,0,2.007,O,2.007,O,52.1,C=CC(C)(CCC=C(C)C)OC=O
+L-TRYPTOPHAN,shortlist,ok,yes,15,18,9,9,2.007,OXT,O,2.062,9,0,2.007,O,2.002,O,206.9,N[C@@H](Cc1c[nH]c2ccccc12)C(=O)O
+METHYL 2-OCTYNOATE,shortlist,ok (heavy-atom retry),yes,11,25,16,9,2.007,O,O,2.062,9,0,2.007,O,1.281,C,172.4,CCCCCC#CC(=O)OC
+MONOISOPROPYL CITRATE,shortlist,ok,yes,16,32,11,21,2.007,O,O,2.062,21,0,2.007,O,2.007,O,254.5,CC(C)OC(=O)CC(O)(CC(=O)O)C(=O)O
+N1-(2-METHOXY-4-METHYLBENZYL)-N2-(2-(5-METHYLPYRIDIN-2-YL)ETHYL)OXALAMIDE,shortlist,ok (heavy-atom retry),yes,25,24,13,11,2.007,N,N,2.051,11,0,2.007,N,1.313,C,266.0,COc1cc(C)ccc1CNC(=O)C(=O)NCCc1ccc(C)cn1
+TUBEROSE LACTONE,shortlist,ok,yes,14,11,3,8,2.007,O,O,2.062,8,0,2.007,O,2.007,O,102.7,CC/C=C\C/C=C\CC1CCC(=O)O1
+"VANILLIN 3-(L-MENTHOXY)PROPANE-1,2-DIOL ACETAL",shortlist,ok,yes,26,7,0,7,2.007,O,O,2.089,7,0,2.007,O,2.007,O,103.6,COc1cc(C2OCC(CO[C@@H]3C[C@H](C)CC[C@H]3C(C)C)O2)ccc1O
+"(2E,6Z,8E)-N-(2-METHYLPROPYL)-2,6,8-DECATRIENAMIDE",shortlist,ok (heavy-atom retry),yes,16,6,1,5,2.012,O,O,2.062,5,0,2.012,O,1.824,C,198.7,C/C=C/C=C\CC/C=C/C(=O)NCC(C)C
+"2,2-DIBROMO-3-NITRILOPROPIONAMIDE",shortlist,ok,yes,8,27,16,11,2.012,N,N,2.062,11,0,2.012,N,2.004,N,40.4,N#CC(Br)(Br)C(N)=O
+DODECYL GALLATE,shortlist,ok,yes,24,15,0,15,2.012,O,O,2.062,13,0,2.012,O,2.012,O,363.8,CCCCCCCCCCCCOC(=O)c1cc(O)c(O)c(O)c1
+LINALYL ACETATE,shortlist,ok (heavy-atom retry),yes,14,10,3,7,2.012,O,O,2.046,7,0,2.012,O,2.012,O,123.3,C=CC(C)(CCC=C(C)C)OC(C)=O
+Riboflavin,shortlist,ok,yes,27,12,2,10,2.012,O,O,2.057,10,0,2.012,O,2.012,O,383.8,Cc1cc2nc3c(=O)[nH]c(=O)nc-3n(C[C@H](O)[C@H](O)[C@H](O)CO)c2cc1C
+p-Hydroxybenzyl isothiocyanate,shortlist,ok,yes,11,18,9,9,2.012,O,O,2.353,2,0,2.012,O,1.705,C,256.6,Oc1ccc(CN=C=S)cc1
+1-(2-HYDROXYPHENYL)-3-(PYRIDIN-4-YL)PROPAN-1-ONE,shortlist,ok,yes,17,19,7,12,2.018,N,N,2.089,12,0,2.018,N,1.721,C,264.0,O=C(CCc1ccncc1)c1ccccc1O
+5-PENTYL-3H-FURAN-2-ONE,shortlist,ok,yes,11,17,5,12,2.018,O,O,2.037,12,0,2.018,O,2.001,O,83.3,CCCCCC1=CCC(=O)O1
+ALPHA-ISOMETHYLIONONE,shortlist,ok (heavy-atom retry),yes,15,11,4,7,2.018,O,O,2.062,7,0,2.018,O,1.848,C,11.4,CC(=O)/C(C)=C/C1C(C)=CCCC1(C)C
+D- or DL- pantothenate,shortlist,ok,yes,15,33,14,19,2.018,O,O,2.062,18,0,2.018,O,1.893,C,236.1,CC(C)(CO)[C@@H](O)C(=O)NCCC(=O)O
+DIISOPENTYL THIOMALATE,shortlist,ok (heavy-atom retry),yes,19,21,1,20,2.018,O,O,2.333,6,0,2.018,O,2.012,O,185.2,CC(C)CCOC(=O)CC(S)C(=O)OCCC(C)C
+S-ALLYL-L-CYSTEINE,shortlist,ok,yes,10,28,9,19,2.018,O2,O,2.062,17,0,2.018,O,1.96,C,203.7,C=CCSC[C@H](N)C(=O)O
+(-)-SCLAREOL,shortlist,ok (heavy-atom retry),yes,22,6,1,5,2.024,O,O,2.04,5,0,2.024,O,1.967,C,64.8,C=C[C@](C)(O)CC[C@@H]1[C@@]2(C)CCCC(C)(C)[C@@H]2CC[C@@]1(C)O
+1-P-MENTHEN-9-YL ACETATE,shortlist,ok (heavy-atom retry),yes,14,15,9,6,2.024,O,O,2.073,6,0,2.024,O,1.804,C,16.7,CC(=O)OCC(C)C1CC=C(C)CC1
+"2,2,6,7-TETRAMETHYLBICYCLO[4.3.0]NONA-4,9(1)-DIEN-8-ONE",shortlist,ok (heavy-atom retry),yes,14,14,0,14,2.024,O,O,2.062,14,0,2.024,O,2.024,O,49.7,CC1C(=O)C=C2C(C)(C)CC=CC21C
+2-ISOBUTYL-3-METHYLPYRAZINE,shortlist,ok (heavy-atom retry),yes,11,18,14,4,2.024,N,N,2.065,4,0,2.024,N,1.19,C,168.0,Cc1nccnc1CC(C)C
+"3,7-DIMETHYL-6-OCTENOIC ACID",shortlist,ok,yes,12,19,9,10,2.024,O,O,2.076,10,0,2.024,O,2.007,O,108.5,CC(C)=CCCC(C)CC(=O)O
+ALPHA-CAMPHOLENIC ALCOHOL,shortlist,ok,yes,11,4,0,4,2.024,O,O,2.051,4,0,2.024,O,2.024,O,47.1,CC1=CCC(CCO)C1(C)C
+ADVANTAME,shortlist,ok (heavy-atom retry),yes,33,17,9,8,2.024,O,O,2.061,8,0,2.024,O,1.773,C,327.7,COC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CC(=O)O)NCCCc1ccc(OC)c(O)c1
+ETHYL 5-HYDROXYOCTANOATE,shortlist,ok (heavy-atom retry),yes,13,16,10,6,2.024,O,O,2.076,6,0,2.024,O,1.264,C,210.5,CCCC(O)CCCC(=O)OCC
+GAMMA-NONALACTONE,shortlist,ok,yes,11,10,2,8,2.024,O,O,2.062,8,0,2.024,O,2.001,O,73.8,CCCCCC1CCC(=O)O1
+ISOBORNYL ISOBUTYRATE,shortlist,ok (heavy-atom retry),yes,16,6,0,6,2.024,O,O,2.057,6,0,2.024,O,2.024,O,11.6,CC(C)C(=O)O[C@@H]1C[C@H]2CC[C@]1(C)C2(C)C
+LINALOOL OXIDE PYRANOID,shortlist,ok (heavy-atom retry),yes,12,6,1,5,2.024,O,O,2.051,5,0,2.024,O,2.024,O,54.9,C=CC1(C)CCC(O)C(C)(C)O1
+NERYL ISOBUTYRATE,shortlist,ok (heavy-atom retry),yes,16,5,4,1,2.024,O,O,2.024,1,0,2.024,O,1.697,C,149.6,CC(C)=CCC/C(C)=C\COC(=O)C(C)C
+(E)-2-NONENOIC ACID,shortlist,ok,yes,11,27,18,9,2.035,O,O,2.062,9,0,2.035,O,1.95,C,183.6,CCCCCC/C=C/C(=O)O
+2-NONENOIC ACID GAMMA-LACTONE,shortlist,ok,yes,11,17,6,11,2.035,O,O,2.062,11,0,2.035,O,1.953,C,88.6,CCCCCC1C=CC(=O)O1
+9-DECEN-5-OLIDE,shortlist,ok,yes,12,4,0,4,2.035,O,O,2.048,4,0,2.035,O,2.035,O,59.2,C=CCCCC1CCCC(=O)O1
+"ALPHA,ALPHA-DIMETHYLPHENETHYL FORMATE",shortlist,ok,yes,13,3,2,1,2.035,O,O,2.035,1,0,2.035,O,2.035,O,56.5,CC(C)(Cc1ccccc1)OC=O
+Glycocholic acid,shortlist,ok,yes,33,7,0,7,2.035,O,O,2.062,5,0,2.035,O,2.035,O,306.9,C[C@H](CCC(=O)NCC(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3C[C@H](O)[C@]12C
+METHYL JASMONATE,shortlist,ok,yes,16,3,0,3,2.035,O,O,2.046,3,0,2.035,O,2.035,O,118.9,CC/C=C\C[C@H]1C(=O)CC[C@@H]1CC(=O)OC
+ORIN LACTONE,shortlist,ok,yes,13,7,1,6,2.035,O,O,2.076,6,0,2.035,O,2.035,O,84.9,CC(C)=CCCC1(C)CCC(=O)O1
+VETIVERYL ACETATE,shortlist,ok (heavy-atom retry),yes,19,14,7,7,2.035,O,O,2.062,7,0,2.035,O,2.024,O,114.1,CC(=O)OC1C=C(C)C2CC(=C(C)C)CC2C(C)C1
+2-(4-METHYL-5-THIAZOLYL)ETHYL PROPIONATE,shortlist,ok,yes,13,5,3,2,2.04,N,N,2.065,2,0,2.04,N,1.919,C,205.6,CCC(=O)OCCc1scnc1C
+"3-(L-MENTHOXY)-2-METHYLPROPANE-1,2-DIOL",shortlist,ok,yes,17,5,0,5,2.04,O,O,2.062,5,0,2.04,O,2.04,O,135.6,CC(C)[C@@H]1CC[C@@H](C)C[C@H]1OCC(C)(O)CO
+"DIHYDRO-2,4,6-TRIMETHYL-4H-1,3,5-DITHIAZINE",shortlist,ok (heavy-atom retry),yes,9,20,5,15,2.04,N,N,2.362,3,0,2.04,N,1.487,C,35.0,CC1NC(C)SC(C)S1
+ISOBORNYL 2-METHYLBUTYRATE,shortlist,ok (heavy-atom retry),yes,17,3,0,3,2.04,O,O,2.04,3,0,2.04,O,2.04,O,9.4,CCC(C)C(=O)OC1CC2CCC1(C)C2(C)C
+ISOBORNYL ISOVALERATE,shortlist,ok (heavy-atom retry),yes,17,6,0,6,2.04,O,O,2.065,6,0,2.04,O,2.04,O,58.6,CC(C)CC(=O)O[C@@H]1C[C@H]2CC[C@]1(C)C2(C)C
+2-METHYL-4-PHENYL-2-BUTYL ACETATE,shortlist,ok,yes,15,1,0,1,2.046,O,O,2.046,1,0,2.046,O,2.046,O,58.7,CC(=O)OC(C)(C)CCc1ccccc1
+ETHYL 2-ACETYL-3-PHENYLPROPIONATE,shortlist,ok (heavy-atom retry),yes,16,1,0,1,2.046,O,O,2.046,1,0,2.046,O,2.046,O,92.9,CCOC(=O)C(Cc1ccccc1)C(C)=O
+OXYSTEARIN,shortlist,ok,yes,23,5,4,1,2.046,O,O,2.046,1,0,2.046,O,2.001,O,446.2,CCCCCCCCCCCCCCCC(O)C(O)(O)C(=O)O
+"8,9-DEHYDROTHEASPIRONE",shortlist,ok,yes,15,1,0,1,2.051,O,O,2.051,1,0,2.051,O,2.051,O,55.4,CC1=CC[C@@]2(O1)C(C)=CC(=O)CC2(C)C
+BETA-CARYOPHYLLENE ALCOHOL,shortlist,ok (heavy-atom retry),yes,16,5,0,5,2.051,O,O,2.089,5,0,2.051,O,2.051,O,31.1,CC12CCCC(O)(C1)C1CC(C)(C)C1CC2
+ETHYL 4-(METHYLTHIO) BUTYRATE,shortlist,ok,yes,10,1,0,1,2.051,O,O,2.051,1,0,2.051,O,2.051,O,83.3,CCOC(=O)CCCSC
+(+/-)-2-METHYLTETRAHYDROFURAN-3-THIOL ACETATE,shortlist,ok,yes,10,1,0,1,2.062,O,O,2.062,1,0,2.062,O,2.062,O,15.4,CC(=O)SC1CCOC1C
+"(+/-)-CIS- AND TRANS-1,2-DIHYDROPERILLALDEHYDE",shortlist,ok,yes,11,4,2,2,2.062,O,O,2.062,2,0,2.062,O,2.024,O,77.2,C=C(C)C1CCC(C=O)CC1
+"(+/-)-N,N-DIMETHYL MENTHYL SUCCINAMIDE",shortlist,ok (heavy-atom retry),yes,20,10,6,4,2.062,O,O,2.062,4,0,2.062,O,1.551,C,125.7,CC(C)[C@@H]1CC[C@@H](C)C[C@H]1OC(=O)CCC(=O)N(C)C
+1-(METHYLTHIO)-3-OCTANONE,shortlist,ok,yes,11,1,0,1,2.062,O,O,2.062,1,0,2.062,O,2.062,O,76.0,CCCCCC(=O)CCSC
+3-(METHYLTHIO)PROPYL MERCAPTOACETATE,shortlist,ok,yes,10,16,2,14,2.062,O,O,2.391,1,0,2.062,O,2.008,O,169.0,CSCCCOC(=O)CS
+5-OXODECANOIC ACID,shortlist,ok,yes,13,8,7,1,2.062,O,O,2.062,1,0,2.062,O,1.789,C,119.0,CCCCCC(=O)CCCC(=O)O
+ALPHA-AMYLCINNAMYL FORMATE,shortlist,ok,yes,17,6,2,4,2.062,O,O,2.073,4,0,2.062,O,2.062,O,53.9,CCCCC/C(=C/c1ccccc1)COC=O
+ALPHA-ISOMETHYLIONYL ACETATE,shortlist,ok,yes,18,2,0,2,2.062,O,O,2.078,2,0,2.062,O,2.062,O,60.8,CC(=O)OC(C)/C(C)=C/C1C(C)=CCCC1(C)C
+CAMPHOLENE ACETATE,shortlist,ok,yes,14,1,0,1,2.062,O,O,2.062,1,0,2.062,O,2.062,O,59.2,CC(=O)OCCC1CC=C(C)C1(C)C
+CYCLOHEXANEETHYL ACETATE,shortlist,ok,yes,12,1,0,1,2.062,O,O,2.062,1,0,2.062,O,2.062,O,59.2,CC(=O)OCCC1CCCCC1
+ETHYL 5-(METHYLTHIO)VALERATE,shortlist,ok,yes,11,1,0,1,2.062,O,O,2.062,1,0,2.062,O,2.062,O,104.6,CCOC(=O)CCCCSC
+GAMMA-IONONE,shortlist,ok,yes,14,5,0,5,2.062,O,O,2.089,5,0,2.062,O,2.062,O,47.3,C=C1CCCC(C)(C)C1/C=C/C(C)=O
+"MENTHONE 1,2-GLYCEROL KETAL",shortlist,ok,yes,16,3,2,1,2.062,O,O,2.062,1,0,2.062,O,1.879,C,69.3,CC(C)[C@@H]1CC[C@@H](C)CC12OCC(CO)O2
+MENTHYL PYRROLIDONECARBOXYLATE,shortlist,ok,yes,19,4,0,4,2.062,O,O,2.062,4,0,2.062,O,2.062,O,141.7,CC(C)[C@@H]1CC[C@@H](C)C[C@H]1OC(=O)C1CCC(=O)N1
+N-ETHYL TRANS-2-CIS-6-NONADIENAMIDE,shortlist,ok,yes,13,1,0,1,2.062,O,O,2.062,1,0,2.062,O,2.062,O,66.2,CCC=CCCC=CC(=O)NCC
+"MONOMENTHYL GLUTARATE, L-",shortlist,ok,yes,19,2,0,2,2.062,O,O,2.076,2,0,2.062,O,2.062,O,158.2,CC(C)[C@@H]1CC[C@@H](C)C[C@H]1OC(=O)CCCC(=O)O
+OCTYL ACETATE,shortlist,ok,yes,12,1,0,1,2.062,O,O,2.062,1,0,2.062,O,2.062,O,75.9,CCCCCCCCOC(C)=O
+"SANTALOL, BETA",shortlist,ok,yes,16,3,0,3,2.062,O,O,2.089,3,0,2.062,O,2.062,O,63.4,C=C1[C@@H]2CC[C@@H](C2)[C@@]1(C)CC/C=C(/C)CO
+METHIONAL DIETHYL ACETAL,shortlist,ok (heavy-atom retry),yes,11,8,2,6,2.068,O,O,2.348,1,0,2.068,O,1.696,C,208.7,CCOC(CCSC)OCC
+TERPINYL ISOBUTYRATE,shortlist,ok (heavy-atom retry),yes,16,1,0,1,2.068,O,O,2.068,1,0,2.068,O,2.068,O,98.1,CC1=CCC(C(C)(C)OC(=O)C(C)C)CC1
+RHODINYL PHENYLACETATE,shortlist,ok (heavy-atom retry),yes,20,3,2,1,2.084,O,O,2.084,1,0,2.084,O,2.012,O,157.7,C=C(C)CCC[C@H](C)CCOC(=O)Cc1ccccc1
+TERPINYL FORMATE,shortlist,ok,yes,13,1,0,1,2.084,O,O,2.084,1,0,2.084,O,2.084,O,49.9,CC1=CCC(C(C)(C)OC=O)CC1
+BETA-IONYL ACETATE,shortlist,ok,yes,17,2,0,2,2.089,O,O,2.089,2,0,2.089,O,2.089,O,43.3,CC(=O)OC(C)C=CC1=C(C)CCCC1(C)C
+"(1R,2S,5R)-N-(4-METHOXYPHENYL)-5-METHYL-2-(1-METHYLETHYL)CYCLOHEXANECARBOXAMIDE",shortlist,ok (heavy-atom retry),yes,21,15,14,1,2.095,O,O,2.095,1,0,2.095,O,1.625,C,219.3,COc1ccc(NC(=O)[C@@H]2C[C@H](C)CC[C@H]2C(C)C)cc1
+2-METHYL-3-FURYL METHYLTHIOMETHYL DISULFIDE,shortlist,ok (heavy-atom retry),yes,11,31,7,24,2.095,O,O,2.353,1,0,2.095,O,1.617,C,55.4,CSCSSc1ccoc1C
+N-ETHYL-2-ISOPROPYL-5-METHYLCYCLOHEXANE CARBOXAMIDE,shortlist,ok (heavy-atom retry),yes,15,1,0,1,2.1,O,O,2.1,1,0,2.1,O,2.1,O,97.4,CCNC(=O)C1CC(C)CCC1C(C)C
+RUM,shortlist,ok,yes,24,1,0,1,2.1,O,O,2.1,1,0,2.1,O,2.1,O,209.9,N#Cc1ccccc1Cn1c(N2CCC[C@@H](N)C2)ncc(Br)c1=O
+DISODIUM ETHYLENEBISDITHIOCARBAMATE,shortlist,ok,yes,10,36,9,27,2.121,S,S,2.376,1,0,2.121,S,2.012,N,342.4,S=C(S)NCCNC(=S)S
+P-MENTH-1-EN-3-OL,shortlist,ok,yes,26,5,3,2,2.153,O,O,2.168,2,0,2.153,O,2.035,O,177.0,COc1cc([C@H]2OC[C@H]3[C@@H]2CO[C@@H]3c2ccc3c(c2)OCO3)ccc1O
+2-TETRAHYDROFURFURYL 2-MERCAPTOPROPIONATE,shortlist,ok,yes,12,9,0,9,2.226,O,O,2.391,0,0,2.226,O,2.226,O,128.6,CC(S)C(=O)OCC1CCCO1
+4-(METHYLTHIO)BUTYL ISOTHIOCYANATE,shortlist,ok,yes,9,19,12,7,2.304,S,S,2.386,0,0,2.304,S,1.678,C,261.9,CSCCCCN=C=S
+5-(METHYLTHIO)PENTYL ISOTHIOCYANATE,shortlist,ok,yes,10,23,12,11,2.304,S,S,2.391,0,0,2.304,S,1.651,C,203.5,CSCCCCCN=C=S
+BUTYL BETA-(METHYLTHIO)ACRYLATE,shortlist,ok,yes,11,4,0,4,2.304,S,S,2.391,0,0,2.304,S,2.304,S,94.1,CCCCOC(=O)/C=C/SC
+"1,8-OCTANEDITHIOL",shortlist,ok (heavy-atom retry),yes,10,14,2,12,2.309,S,S,2.379,0,0,2.309,S,2.309,S,424.1,SCCCCCCCCS
+2-ETHYLHEXYL 3-MERCAPTOPROPIONATE,shortlist,ok,yes,14,10,0,10,2.309,S,S,2.391,0,0,2.309,S,2.309,S,112.9,CCCCC(CC)COC(=O)CCS
+ETHYL PROPYL TRISULFIDE,shortlist,ok,yes,8,12,2,10,2.309,S,S,2.348,0,0,2.309,S,2.309,S,92.9,CCCSSSCC
+METHYL ISOPENTYL DISULFIDE,shortlist,ok,yes,8,10,0,10,2.309,S,S,2.349,0,0,2.309,S,2.309,S,63.3,CSSCCC(C)C
+METHYL BENZYL DISULFIDE,shortlist,ok,yes,10,12,1,11,2.314,S,S,2.353,0,0,2.314,S,2.314,S,67.7,CSSCc1ccccc1
+METHYL FURFURYL DISULFIDE,shortlist,ok,yes,9,18,3,15,2.314,S,S,2.353,0,0,2.314,S,1.821,C,99.1,CSSCc1ccco1
+"1,6-HEXANEDITHIOL",shortlist,ok,yes,8,7,0,7,2.329,S,S,2.391,0,0,2.329,S,2.329,S,125.1,SCCCCCCS
+"2,3 OR 10-MERCAPTOPINANE",shortlist,ok (heavy-atom retry),yes,11,10,0,10,2.343,S,S,2.376,0,0,2.343,S,2.343,S,22.4,CC1(S)CCC2CC1C2(C)C
+(+/-)-ETHYL 3-MERCAPTO-2-METHYLBUTANOATE,shortlist,ok,yes,10,4,0,4,2.348,S,S,2.372,0,0,2.348,S,2.348,S,93.5,CCOC(=O)C(C)C(C)S
+6-(METHYLTHIO)HEXYL ISOTHIOCYANATE,shortlist,ok,yes,11,28,17,11,2.348,S,S,2.386,0,0,2.348,S,1.668,C,246.0,CSCCCCCCN=C=S
+"1,9-NONANEDITHIOL",shortlist,ok,yes,11,14,0,14,2.353,S,S,2.391,0,0,2.353,S,2.353,S,97.0,SCCCCCCCCCS
+2-(4-METHYL-5-THIAZOLYL)ETHYL DECANOATE,shortlist,ok,yes,20,3,0,3,2.353,S,S,2.372,0,0,2.353,S,2.353,S,184.3,CCCCCCCCCC(=O)OCCc1scnc1C
+HEXYL 3-MERCAPTOBUTANOATE,shortlist,ok,yes,13,6,0,6,2.353,S,S,2.376,0,0,2.353,S,2.353,S,96.5,CCCCCCOC(=O)CC(C)S
+THIOGERANIOL,shortlist,ok,yes,11,8,0,8,2.353,S,S,2.391,0,0,2.353,S,2.353,S,61.2,CC(C)=CCC/C(C)=C/CS
+PHENETHYL ISOTHIOCYANATE,shortlist,ok,yes,11,14,9,5,2.367,S,S,2.376,0,0,2.367,S,1.681,C,216.2,S=C=NCCc1ccccc1
+2-(4-METHYL-5-THIAZOLYL)ETHYL ISOBUTYRATE,shortlist,ok,yes,14,3,1,2,2.391,S,S,2.391,0,0,2.391,S,2.314,S,148.6,Cc1scnc1CCOC(=O)C(C)C
+2-(4-METHYL-5-THIAZOLYL)ETHYL OCTANOATE,shortlist,ok,yes,18,2,1,1,2.391,S,S,2.391,0,0,2.391,S,2.353,S,200.7,CCCCCCCC(=O)OCCc1scnc1C
+3-(METHYLTHIO)PROPYL HEXANOATE,shortlist,ok,yes,13,1,0,1,2.391,S,S,2.391,0,0,2.391,S,2.391,S,72.9,CCCCCC(=O)OCCCSC
+3-MERCAPTOHEXYL HEXANOATE,shortlist,ok,yes,15,1,0,1,2.391,S,S,2.391,0,0,2.391,S,2.391,S,75.9,CCCCCC(=O)OCCC(S)CCC
+3-MERCAPTOHEPTYL ACETATE,shortlist,ok,yes,12,2,0,2,2.391,S,S,2.391,0,0,2.391,S,2.391,S,91.4,CCCCC(S)CCOC(C)=O
+METHYL OCTYL SULFIDE,shortlist,ok,yes,10,3,2,1,2.391,S,S,2.391,0,0,2.391,S,2.391,S,50.1,CCCCCCCCSC
+(+/-)-METHYL 5-ACETOXYHEXANOATE,shortlist,no poses,yes,13,0,0,0,,,,,0,0,,,,,2.5,COC(=O)CCCC(C)OC(C)=O
+"1-(3-(METHYLTHIO)-BUTYRYL)-2,6,6-TRIMETHYLCYCLOHEXENE",shortlist,no poses,yes,16,0,0,0,,,,,0,0,,,,,60.6,CSC(C)CC(=O)C1=C(C)CCCC1(C)C
+"2,2,6,7-TETRAMETHYLBICYCLO[4.3.0]NONA-4,9(1)-DIEN-8-OL",shortlist,no poses,yes,14,0,0,0,,,,,0,0,,,,,30.3,CC1C(O)C=C2C(C)(C)CC=CC21C
+2-(4-METHYL-5-THIAZOLYL)ETHYL BUTANOATE,shortlist,no poses,yes,14,0,0,0,,,,,0,0,,,,,1.6,CCCC(=O)OCCc1scnc1C
+2-(4-METHYL-5-THIAZOLYL)ETHYL FORMATE,shortlist,all poses clash,yes,11,1,1,0,,,,,0,0,,,2.007,O,27.3,Cc1ncsc1CCOC=O
+2-PENTYL-3-METHYL-2-CYCLOPENTEN-1-ONE,shortlist,no poses,yes,12,0,0,0,,,,,0,0,,,,,1.8,CCCCCC1=C(C)CCC1=O
+"3,9-DIMETHYL-6-(1-METHYLETHYL)-1,4-DIOXASPIRO[4.5]_x005FDECAN-2-ONE",shortlist,no poses,yes,16,0,0,0,,,,,0,0,,,,,71.4,CC1CCC(C(C)C)C2(C1)OC(=O)C(C)O2
+2-(4-METHYL-5-THIAZOLYL)ETHYL HEXANOATE,shortlist,no poses,yes,16,0,0,0,,,,,0,0,,,,,602.2,CCCCCC(=O)OCCc1scnc1C
+4-METHYL-5-THIAZOLEETHANOL ACETATE,shortlist,no poses,yes,12,0,0,0,,,,,0,0,,,,,1.7,CC(=O)OCCc1scnc1C
+"3-(1-((3,5-DIMETHYLISOXAZOL-4-YL)METHYL)-1H-PYRAZOL-4-YL)-1-(3- HYDROXYBENZYL)-5,5-DIMETHYLIMIDAZOLIDINE-2,4-DIONE",shortlist,no poses,yes,30,0,0,0,,,,,0,0,,,,,356.9,Cc1noc(C)c1Cn1cc(N2C(=O)N(Cc3cccc(O)c3)C(C)(C)C2=O)cn1
+BETA-IONONE,shortlist,no poses,yes,14,0,0,0,,,,,0,0,,,,,1.7,CC(=O)C=CC1=C(C)CCCC1(C)C
+BIS(1-MERCAPTOPROPYL)SULFIDE,shortlist,no poses,yes,9,0,0,0,,,,,0,0,,,,,1.7,CCC(S)SC(S)CC
+BORNYL ISOVALERATE,shortlist,no poses,yes,17,0,0,0,,,,,0,0,,,,,43.5,CC(C)CC(=O)O[C@@H]1C[C@@H]2CC[C@@]1(C)C2(C)C
+CUBEBOL,shortlist,no poses,yes,16,0,0,0,,,,,0,0,,,,,1.7,CC(C)[C@@H]1CC[C@@H](C)[C@@]23CC[C@](C)(O)[C@@H]2[C@@H]13
+CYCLOIONONE,shortlist,no poses,yes,14,0,0,0,,,,,0,0,,,,,28.2,CC1=CC=C2C(C)(C)CCCC2(C)O1
+CITRONELLYL FORMATE,shortlist,all poses clash,yes,13,5,5,0,,,,,0,0,,,1.87,C,106.3,CC(C)=CCCC(C)CCOC=O
+"CIS- AND TRANS-P-1(7),8-MENTHADIEN-2-YL ACETATE",shortlist,all poses clash,yes,14,6,6,0,,,,,0,0,,,1.976,C,114.9,C=C(COC(C)=O)C1CC=C(C)CC1
+CITRUS RED NO. 2,shortlist,all poses clash,yes,23,1,1,0,,,,,0,0,,,2.062,O,122.9,COc1ccc(OC)c(N=Nc2c(O)ccc3ccccc23)c1
+DIISOAMYL DISULFIDE,shortlist,no poses,yes,12,0,0,0,,,,,0,0,,,,,3.2,CC(C)CCSSCCC(C)C
+ETHYL METHYL-P-TOLYLGLYCIDATE,shortlist,no poses,yes,16,0,0,0,,,,,0,0,,,,,1.8,CCOC(=O)C1OC1(C)c1ccc(C)cc1
+Ascorbyl palmitate (palmitoyl L-ascorbic),shortlist,timed out,yes,29,0,0,0,,,,,0,0,,,,,600.2,CCCCCCCCCCCCCCCC(=O)OC[C@H](O)[C@H]1OC(=O)C(O)=C1O
+ISOAMYL PYRUVATE,shortlist,no poses,yes,11,0,0,0,,,,,0,0,,,,,1.8,CC(=O)C(=O)OCCC(C)C
+"L-MENTHYL (R,S)-3-HYDROXYBUTYRATE",shortlist,no poses,yes,17,0,0,0,,,,,0,0,,,,,3.3,CC(O)CC(=O)O[C@@H]1C[C@H](C)CC[C@H]1C(C)C
+FD&C YELLOW NO. 5,shortlist,timed out,yes,31,0,0,0,,,,,0,0,,,,,600.2,O=C(O)C1=NN(c2ccc(S(=O)(=O)O)cc2)C(=O)C1N=Nc1ccc(S(=O)(=O)O)cc1
+GLYCERYL MONOOLEATE,shortlist,all poses clash,yes,25,5,5,0,,,,,0,0,,,2.007,O,394.0,CCCCCCCC/C=C\CCCCCCCC(=O)OCC(O)CO
+LINALYL ISOVALERATE,shortlist,no poses,yes,17,0,0,0,,,,,0,0,,,,,3.3,C=CC(C)(CCC=C(C)C)OC(=O)CC(C)C
+LINALYL PHENYLACETATE,shortlist,no poses,yes,20,0,0,0,,,,,0,0,,,,,45.9,C=CC(C)(CCC=C(C)C)OC(=O)Cc1ccccc1
+"METHYL 3,7-DIMETHYL-6-OCTENOATE",shortlist,no poses,yes,13,0,0,0,,,,,0,0,,,,,66.2,COC(=O)CC(C)CCC=C(C)C
+"N-3,7-DIMETHYL-2,6-OCTADIENYLCYCLOPROPYLCARBOXAMIDE",shortlist,no poses,yes,16,0,0,0,,,,,0,0,,,,,3.3,CC(C)=CCC/C(C)=C/CNC(=O)C1CC1
+N-[(ETHOXYCARBONYL)METHYL)-P-MENTHANE-3-CARBOXAMIDE,shortlist,no poses,yes,19,0,0,0,,,,,0,0,,,,,78.8,CCOC(=O)CNC(=O)[C@@H]1C[C@H](C)CC[C@H]1C(C)C
+NERYL FORMATE,shortlist,all poses clash,yes,13,1,1,0,,,,,0,0,,,2.062,O,93.1,CC(C)=CCC/C(C)=C\COC=O
+"N-[2-(3,4-DIMETHOXYPHENYL)ETHYL]-3,4-DIMETHOXYCINNAMIC ACID AMIDE",shortlist,no poses,yes,27,0,0,0,,,,,0,0,,,,,296.3,COc1ccc(C=CC(=O)NCCc2ccc(OC)c(OC)c2)cc1OC
+PERILLYL ACETATE,shortlist,all poses clash,yes,14,7,7,0,,,,,0,0,,,1.627,C,77.8,C=C(C)C1CC=C(COC(C)=O)CC1
+"N-(2-METHYLCYCLOHEXYL)-2,3,4,5,6-PENTAFLUOROBENZAMIDE",shortlist,no poses,yes,21,0,0,0,,,,,0,0,,,,,600.9,CC1CCCCC1NC(=O)c1c(F)c(F)c(F)c(F)c1F
+QUININE BISULFATE,shortlist,no poses,yes,24,0,0,0,,,,,0,0,,,,,155.1,C=C[C@H]1CN2CC[C@H]1C[C@H]2[C@H](O)c1ccnc2ccc(OC)cc12
+TERPINYL ACETATE,shortlist,no poses,yes,14,0,0,0,,,,,0,0,,,,,1.9,CC(=O)OC(C)(C)C1CC=C(C)CC1
+TERPINYL CINNAMATE,shortlist,no poses,yes,21,0,0,0,,,,,0,0,,,,,31.2,CC1=CC[C@@H](C(C)(C)OC(=O)/C=C/c2ccccc2)CC1
+OCTYL GALLATE,shortlist,no poses,yes,20,0,0,0,,,,,0,0,,,,,597.6,CCCCCCCCOC(=O)c1cc(O)c(O)c(O)c1
+Triethyl citrate,shortlist,no poses,yes,19,0,0,0,,,,,0,0,,,,,153.2,CCOC(=O)CC(O)(CC(=O)OCC)C(=O)OCC
+SORBITAN MONOOLEATE,shortlist,no poses,yes,30,0,0,0,,,,,0,0,,,,,598.3,CCCCCCCC/C=C\CCCCCCCC(=O)OC[C@@H](O)[C@H]1OC[C@H](O)[C@H]1O
+SORBITAN MONOSTEARATE,shortlist,no poses,yes,30,0,0,0,,,,,0,0,,,,,598.3,CCCCCCCCCCCCCCCCCC(=O)OC[C@@H](O)[C@H]1OC[C@H](O)[C@H]1O
