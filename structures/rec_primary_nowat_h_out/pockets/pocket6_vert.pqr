@@ -4,7 +4,7 @@ HEADER It represent the voronoi vertices of a single pocket found by the
 HEADER algorithm.                                                                
 HEADER                                                                           
 HEADER Information about the pocket     6:
-HEADER 0  - Pocket Score                      : 0.0947
+HEADER 0  - Pocket Score                      : 0.0903
 HEADER 1  - Drug Score                        : 0.0084
 HEADER 2  - Number of V. Vertices             :    24
 HEADER 3  - Mean alpha-sphere radius          : 3.8599
@@ -13,7 +13,7 @@ HEADER 5  - Mean B-factor                     : 0.3404
 HEADER 6  - Hydrophobicity Score              : 25.1429
 HEADER 7  - Polarity Score                    :     4
 HEADER 8  - Volume Score                      : 5.5714
-HEADER 9  - Real volume (approximation)       : 310.7079
+HEADER 9  - Real volume (approximation)       : 304.8503
 HEADER 10 - Charge Score                      :     2
 HEADER 11 - Local hydrophobic density Score   : 15.8824
 HEADER 12 - Number of apolar alpha sphere     :    17

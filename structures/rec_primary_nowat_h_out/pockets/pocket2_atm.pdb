@@ -12,7 +12,7 @@ HEADER 5  - Mean B-factor of pocket residues  : 0.3667
 HEADER 6  - Hydrophobicity Score              : 48.8889
 HEADER 7  - Polarity Score                    :     2
 HEADER 8  - Amino Acid based volume Score     : 4.1111
-HEADER 9  - Pocket volume (Monte Carlo)       : 79.3686
+HEADER 9  - Pocket volume (Monte Carlo)       : 81.4797
 HEADER 10 - Pocket volume (convex hull)       : 3.3137
 HEADER 11 - Charge Score                      :     0
 HEADER 12 - Local hydrophobic density Score   : 22.0000

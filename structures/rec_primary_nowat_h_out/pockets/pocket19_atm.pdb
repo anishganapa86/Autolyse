@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    19:
+HEADER 0  - Pocket Score                      : -0.1060
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.0244
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5997
+HEADER 5  - Mean B-factor of pocket residues  : 0.9596
+HEADER 6  - Hydrophobicity Score              : 26.8333
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 283.6983
+HEADER 10 - Pocket volume (convex hull)       : 7.8332
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.1333
+ATOM     64   CD LYS A  11      34.746  44.545  82.199  0.00  0.00           C 0
+ATOM     63   CG LYS A  11      35.273  45.104  83.520  0.00  0.00           C 0
+ATOM      1    N SER A   7      41.942  48.541  82.087  0.00  0.00           N 0
+ATOM     66   NZ LYS A  11      34.188  46.792  81.194  0.00  0.00           N 0
+ATOM     28    O LEU A   9      39.491  46.471  86.215  0.57  3.21           O 0
+ATOM      4    O SER A   7      42.574  46.876  84.141  0.00  7.50           O 0
+ATOM   3204   CB ALA A 210      37.293  48.689  85.030  0.00  0.00           C 0
+ATOM      6   OG SER A   7      40.666  49.749  84.574  0.73  1.07           O 0
+ATOM   3213    O PRO A 211      35.267  50.915  82.456  0.32  7.50           O 0
+ATOM   3216   CD PRO A 211      37.599  52.350  84.768  0.00  0.00           C 0
+ATOM      5   CB SER A   7      41.825  50.234  83.907  0.00  0.00           C 0
+ATOM   3227    O TRP A 212      34.863  53.243  80.010  0.68  3.21           O 0
+ATOM   3214   CB PRO A 211      36.156  53.847  83.613  0.00  0.00           C 0
+ATOM   3215   CG PRO A 211      37.403  53.780  84.422  0.00  0.00           C 0
+TER
+END

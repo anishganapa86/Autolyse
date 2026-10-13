@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    20:
+HEADER 0  - Pocket Score                      : 0.0151
+HEADER 1  - Drug Score                        : 0.0010
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.7706
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5523
+HEADER 5  - Mean B-factor of pocket residues  : 0.2835
+HEADER 6  - Hydrophobicity Score              : 29.7500
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 5.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 144.7159
+HEADER 10 - Pocket volume (convex hull)       : 1.2898
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 14.0000
+HEADER 13 - Number of apolar alpha sphere     :    15
+HEADER 14 - Proportion of apolar alpha sphere : 0.8824
+ATOM   2856   CG GLN A 410       3.815  -2.111  36.857  0.00  0.00           C 0
+ATOM   2791   CG GLU A 406       5.983  -1.857  30.532  0.00  0.00           C 0
+ATOM   2864  NE2 GLN A 410       1.578  -1.384  36.382  0.00  0.00           N 0
+ATOM   2790   CB GLU A 406       6.790  -1.918  31.846  0.00  0.00           C 0
+ATOM   2794  OE2 GLU A 406       5.592  -4.228  30.542  0.79  3.21           O 0
+ATOM   2837  CD2 TYR A 409       3.058   1.773  34.079  0.00  0.00           C 0
+ATOM   2787   CA GLU A 406       7.043  -0.564  32.529  0.00  0.00           C 0
+ATOM   2789    O GLU A 406       6.562  -0.394  34.874  0.00  0.00           O 0
+ATOM    580  CD1 LEU A 229       5.119   1.650  30.623  0.00  0.00           C 0
+ATOM    581  CD2 LEU A 229       3.086   1.906  29.203  0.00  0.00           C 0
+ATOM   2839  CE2 TYR A 409       1.668   1.753  34.099  0.00  0.00           C 0
+ATOM   2792   CD GLU A 406       5.458  -3.168  29.927  0.00  0.00           C 0
+ATOM   2793  OE1 GLU A 406       4.897  -3.151  28.831  0.00  0.00           O 0
+TER
+END

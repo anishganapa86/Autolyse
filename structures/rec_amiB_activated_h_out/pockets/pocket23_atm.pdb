@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    23:
+HEADER 0  - Pocket Score                      : -0.0087
+HEADER 1  - Drug Score                        : 0.0060
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.6055
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5193
+HEADER 5  - Mean B-factor of pocket residues  : 0.5738
+HEADER 6  - Hydrophobicity Score              : -10.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 314.7304
+HEADER 10 - Pocket volume (convex hull)       : 17.3996
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 15.0000
+HEADER 13 - Number of apolar alpha sphere     :    16
+HEADER 14 - Proportion of apolar alpha sphere : 0.7619
+ATOM   1465    O ASN A 288      21.761  19.201  48.666  0.00  0.00           O 0
+ATOM   1464    C ASN A 288      20.868  19.898  48.122  0.00  0.00           C 0
+ATOM   1473  OD1 ASN A 288      20.007  19.335  50.756  0.59  3.21           O 0
+ATOM   2264   CD ARG A 372      19.978  24.534  48.016  0.00  0.00           C 0
+ATOM   2298   CG PRO A 374      14.065  21.947  49.713  0.00  0.00           C 0
+ATOM   1472  ND2 ASN A 288      17.876  19.777  51.316  0.60  8.75           N 0
+ATOM   1602  CD1 LEU A 330      15.526  25.691  53.187  0.00  0.00           C 0
+ATOM   2268  NH2 ARG A 372      18.580  27.004  47.916  0.60  8.75           N 0
+ATOM   2299   CD PRO A 374      14.552  21.722  48.294  0.00  0.00           C 0
+ATOM   2313  OD1 ASP A 375      11.663  22.319  46.761  0.84  8.57           O 0
+ATOM   1025  NH1 ARG A 258      12.691  23.384  44.643  0.00  0.00           N 0
+ATOM   1466   CB ASN A 288      18.484  19.879  48.972  0.00  0.00           C 0
+ATOM   1467   CG ASN A 288      18.853  19.634  50.426  0.00  0.00           C 0
+ATOM   1603  CD2 LEU A 330      13.142  25.137  52.627  0.00  0.00           C 0
+ATOM   1600   CB LEU A 330      14.451  23.681  54.201  0.00  0.00           C 0
+ATOM   2297   CB PRO A 374      14.234  20.602  50.375  0.00  0.00           C 0
+ATOM   2262   CB ARG A 372      18.514  23.392  46.298  0.00  0.00           C 0
+ATOM   2261    O ARG A 372      15.824  23.010  45.457  0.47  8.57           O 0
+ATOM   2263   CG ARG A 372      19.693  23.259  47.255  0.00  0.00           C 0
+TER
+END

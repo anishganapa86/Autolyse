@@ -3,7 +3,7 @@ HEADER This is a pdb format file writen by the programm fpocket.
 HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
 HEADER                                                                           
 HEADER Information about the pocket     5:
-HEADER 0  - Pocket Score                      : 0.1010
+HEADER 0  - Pocket Score                      : 0.1141
 HEADER 1  - Drug Score                        : 0.0315
 HEADER 2  - Number of alpha spheres           :    50
 HEADER 3  - Mean alpha-sphere radius          : 3.4701
@@ -12,7 +12,7 @@ HEADER 5  - Mean B-factor of pocket residues  : 0.3164
 HEADER 6  - Hydrophobicity Score              : 30.8333
 HEADER 7  - Polarity Score                    :     6
 HEADER 8  - Amino Acid based volume Score     : 4.4167
-HEADER 9  - Pocket volume (Monte Carlo)       : 349.9906
+HEADER 9  - Pocket volume (Monte Carlo)       : 345.5248
 HEADER 10 - Pocket volume (convex hull)       : 92.3147
 HEADER 11 - Charge Score                      :     1
 HEADER 12 - Local hydrophobic density Score   : 21.6800
@@ -36,7 +36,7 @@ ATOM    594  CD2 PHE A  42      16.134  77.911  96.098  0.00  0.00           C 0
 ATOM    610    O PRO A  43      17.580  78.079 101.827  0.74  2.14           O 0
 ATOM    522    C TYR A  38      19.951  80.481  92.395  0.00  0.00           C 0
 ATOM    541    N THR A  39      19.276  80.674  93.524  0.73  1.09           N 0
-ATOM    555    N SER A  40      18.724  83.798  94.895  0.70  2.19           N 0
+ATOM    555    N SER A  40      18.724  83.798  94.895  0.68  3.28           N 0
 ATOM    523    O TYR A  38      19.919  81.265  91.437  0.39  8.57           O 0
 ATOM   1439    O THR A  97      18.719  76.227  93.880  0.00  0.00           O 0
 ATOM   1451   CA ALA A  98      20.125  74.868  95.784  0.00  0.00           C 0

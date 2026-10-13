@@ -3,41 +3,38 @@ HEADER This is a pdb format file writen by the programm fpocket.
 HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
 HEADER                                                                           
 HEADER Information about the pocket    15:
-HEADER 0  - Pocket Score                      : -0.0214
-HEADER 1  - Drug Score                        : 0.0005
-HEADER 2  - Number of alpha spheres           :    22
-HEADER 3  - Mean alpha-sphere radius          : 3.9292
-HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5550
-HEADER 5  - Mean B-factor of pocket residues  : 0.3759
-HEADER 6  - Hydrophobicity Score              : 4.2000
-HEADER 7  - Polarity Score                    :     9
-HEADER 8  - Amino Acid based volume Score     : 4.5000
-HEADER 9  - Pocket volume (Monte Carlo)       : 295.4515
-HEADER 10 - Pocket volume (convex hull)       : 21.6647
-HEADER 11 - Charge Score                      :    -3
-HEADER 12 - Local hydrophobic density Score   : 2.0000
-HEADER 13 - Number of apolar alpha sphere     :     3
-HEADER 14 - Proportion of apolar alpha sphere : 0.1364
-ATOM   2135  NE2 GLN A 143      26.574  66.630  93.674  0.65  2.19           N 0
-ATOM   2185   CG TYR A 146      31.323  67.113  97.696  0.00  0.00           C 0
-ATOM   2187  CD2 TYR A 146      30.293  67.834  98.307  0.00  0.00           C 0
-ATOM   2134  OE1 GLN A 143      26.575  67.026  95.890  0.49  3.21           O 0
-ATOM   2184   CB TYR A 146      31.076  65.724  97.163  0.00  0.00           C 0
-ATOM   2191   OH TYR A 146      31.987  70.946  99.223  0.00  0.00           O 0
-ATOM    531   OH TYR A  38      25.058  74.849  94.682  0.70  4.29           O 0
-ATOM   1495  OD2 ASP A 101      28.445  73.316 101.152  0.43  6.43           O 0
-ATOM    501  OE2 GLU A  36      27.761  75.755  92.832  0.00  0.00           O 0
-ATOM   1479  OG1 THR A 100      25.742  69.994  98.030  0.46  4.29           O 0
-ATOM   2189  CE2 TYR A 146      30.507  69.121  98.808  0.00  0.00           C 0
-ATOM   1428  OE1 GLU A  96      24.806  70.319  93.562  0.00  0.00           O 0
-ATOM   2212   OH TYR A 147      27.048  69.598 100.334  0.00  0.00           O 0
-ATOM   2186  CD1 TYR A 146      32.593  67.703  97.618  0.00  0.00           C 0
-ATOM   2119  CG2 THR A 142      29.581  64.831  92.170  0.00  0.00           C 0
-ATOM   2116    O THR A 142      29.842  63.400  95.004  0.52  1.07           O 0
-ATOM   1474    N THR A 100      23.955  72.104  98.329  0.56  2.19           N 0
-ATOM   1464   CB PRO A  99      24.071  75.537  98.410  0.00  0.00           C 0
-ATOM   1488    N ASP A 101      24.892  71.948 100.907  0.00  0.00           N 0
-ATOM   1461   CA PRO A  99      23.434  74.371  97.623  0.00  0.00           C 0
-ATOM   1429  OE2 GLU A  96      24.919  72.430  94.164  0.30  2.14           O 0
+HEADER 0  - Pocket Score                      : 0.0133
+HEADER 1  - Drug Score                        : 0.0021
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.5668
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4540
+HEADER 5  - Mean B-factor of pocket residues  : 0.5265
+HEADER 6  - Hydrophobicity Score              : 24.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 5.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 129.8090
+HEADER 10 - Pocket volume (convex hull)       : 3.9372
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 14.0000
+HEADER 13 - Number of apolar alpha sphere     :    15
+HEADER 14 - Proportion of apolar alpha sphere : 0.6522
+ATOM   3078  CD2 LEU A 203      32.526  50.464  95.065  0.00  0.00           C 0
+ATOM   3059  CE2 TYR A 202      31.774  54.437  97.344  0.00  0.00           C 0
+ATOM   3003   OH TYR A 199      29.455  47.904  97.612  0.43  9.64           O 0
+ATOM   2263   NZ LYS A 150      33.838  51.891 101.736  0.00  0.00           N 0
+ATOM   3181  NE2 GLN A 208      35.050  52.117  96.791  0.88  2.19           N 0
+ATOM   3180  OE1 GLN A 208      35.877  50.036  97.024  0.66  8.57           O 0
+ATOM   3000  CE1 TYR A 199      27.805  49.550  97.117  0.00  0.00           C 0
+ATOM   3002   CZ TYR A 199      28.625  48.516  96.702  0.00  0.00           C 0
+ATOM   3057  CD2 TYR A 202      31.012  54.221  96.210  0.00  0.00           C 0
+ATOM   2995    O TYR A 199      28.872  51.931  92.916  0.00  0.00           O 0
+ATOM   2998  CD1 TYR A 199      26.957  50.165  96.190  0.00  0.00           C 0
+ATOM   3076   CG LEU A 203      31.741  50.320  93.766  0.00  0.00           C 0
+ATOM   2259   CB LYS A 150      29.711  54.238 101.883  0.00  0.00           C 0
+ATOM   2280    O PRO A 151      26.209  51.914 100.164  0.67  6.43           O 0
+ATOM   2283   CD PRO A 151      28.352  54.274  98.473  0.00  0.00           C 0
+ATOM   2282   CG PRO A 151      27.646  53.371  97.530  0.00  0.00           C 0
+ATOM   2261   CD LYS A 150      32.106  53.661 101.432  0.00  0.00           C 0
+ATOM   2262   CE LYS A 150      32.597  52.509 102.296  0.00  0.00           C 0
 TER
 END

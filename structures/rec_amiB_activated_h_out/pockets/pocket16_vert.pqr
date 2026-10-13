@@ -4,40 +4,40 @@ HEADER It represent the voronoi vertices of a single pocket found by the
 HEADER algorithm.                                                                
 HEADER                                                                           
 HEADER Information about the pocket    16:
-HEADER 0  - Pocket Score                      : -0.0135
-HEADER 1  - Drug Score                        : 0.0060
+HEADER 0  - Pocket Score                      : 0.0624
+HEADER 1  - Drug Score                        : 0.0003
 HEADER 2  - Number of V. Vertices             :    21
-HEADER 3  - Mean alpha-sphere radius          : 3.6055
-HEADER 4  - Mean alpha-sphere SA              : 0.5193
-HEADER 5  - Mean B-factor                     : 0.5738
-HEADER 6  - Hydrophobicity Score              : -10.0000
-HEADER 7  - Polarity Score                    :     4
-HEADER 8  - Volume Score                      : 4.6667
-HEADER 9  - Real volume (approximation)       : 325.2214
-HEADER 10 - Charge Score                      :     1
-HEADER 11 - Local hydrophobic density Score   : 15.0000
-HEADER 12 - Number of apolar alpha sphere     :    16
-HEADER 13 - Proportion of apolar alpha sphere : 0.7619
-ATOM      1    O STP    16      22.322  22.641  50.701    0.00     4.04
-ATOM      2    C STP    16      17.418  23.519  50.670    0.00     3.82
-ATOM      3    C STP    16      16.800  24.446  49.931    0.00     3.71
-ATOM      4    C STP    16      16.690  24.363  49.420    0.00     3.58
-ATOM      5    O STP    16      13.665  26.174  48.095    0.00     4.54
-ATOM      6    C STP    16      17.430  23.113  50.092    0.00     3.58
-ATOM      7    O STP    16      20.006  23.358  52.086    0.00     4.24
-ATOM      8    C STP    16      18.319  22.873  50.313    0.00     3.28
-ATOM      9    C STP    16      15.118  25.714  49.273    0.00     3.94
-ATOM     10    O STP    16      13.625  26.312  48.145    0.00     4.66
-ATOM     11    C STP    16      16.585  22.848  51.744    0.00     3.36
-ATOM     12    C STP    16      16.294  22.466  51.917    0.00     3.18
-ATOM     13    C STP    16      16.682  24.345  49.088    0.00     3.47
-ATOM     14    O STP    16      16.181  24.676  48.369    0.00     3.37
-ATOM     15    C STP    16      18.985  22.615  50.100    0.00     3.00
-ATOM     16    C STP    16      17.111  23.535  49.261    0.00     3.28
-ATOM     17    C STP    16      20.569  22.289  50.053    0.00     3.09
-ATOM     18    C STP    16      20.302  22.317  50.108    0.00     3.07
-ATOM     19    C STP    16      17.346  23.137  49.840    0.00     3.49
-ATOM     20    C STP    16      17.387  23.088  49.906    0.00     3.52
-ATOM     21    C STP    16      17.370  23.070  49.858    0.00     3.49
+HEADER 3  - Mean alpha-sphere radius          : 3.5555
+HEADER 4  - Mean alpha-sphere SA              : 0.5784
+HEADER 5  - Mean B-factor                     : 0.3719
+HEADER 6  - Hydrophobicity Score              : 9.6250
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Volume Score                      : 4.0000
+HEADER 9  - Real volume (approximation)       : 290.5505
+HEADER 10 - Charge Score                      :     0
+HEADER 11 - Local hydrophobic density Score   : 1.0000
+HEADER 12 - Number of apolar alpha sphere     :     4
+HEADER 13 - Proportion of apolar alpha sphere : 0.1905
+ATOM      1    O STP    16      10.406   1.427  51.768    0.00     3.58
+ATOM      2    O STP    16      10.062   1.119  51.584    0.00     3.60
+ATOM      3    C STP    16       9.952   1.166  51.435    0.00     3.53
+ATOM      4    O STP    16      10.095   1.203  51.536    0.00     3.57
+ATOM      5    O STP    16       8.489   1.072  50.415    0.00     3.41
+ATOM      6    O STP    16      10.173   0.517  52.492    0.00     4.09
+ATOM      7    O STP    16      10.407   1.402  51.799    0.00     3.59
+ATOM      8    O STP    16      10.857   2.539  54.897    0.00     4.22
+ATOM      9    C STP    16      10.462   1.921  51.843    0.00     3.30
+ATOM     10    O STP    16      10.653   2.645  52.943    0.00     3.14
+ATOM     11    O STP    16       7.643   0.732  50.215    0.00     3.75
+ATOM     12    O STP    16       5.654   2.329  49.966    0.00     3.52
+ATOM     13    O STP    16       3.543   1.518  48.629    0.00     3.64
+ATOM     14    O STP    16       4.015   2.208  48.633    0.00     3.33
+ATOM     15    O STP    16       5.905   2.452  49.860    0.00     3.39
+ATOM     16    O STP    16       8.195   1.377  50.234    0.00     3.23
+ATOM     17    O STP    16       7.464   1.352  49.990    0.00     3.41
+ATOM     18    C STP    16       3.842   2.476  48.591    0.00     3.17
+ATOM     19    C STP    16       3.343   1.886  48.576    0.00     3.40
+ATOM     20    O STP    16       3.428  -0.147  48.800    0.00     4.17
+ATOM     21    O STP    16       3.532   1.489  48.602    0.00     3.64
 TER
 END

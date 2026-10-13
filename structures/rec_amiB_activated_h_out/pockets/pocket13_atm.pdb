@@ -3,39 +3,36 @@ HEADER This is a pdb format file writen by the programm fpocket.
 HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
 HEADER                                                                           
 HEADER Information about the pocket    13:
-HEADER 0  - Pocket Score                      : 0.0456
-HEADER 1  - Drug Score                        : 0.0002
-HEADER 2  - Number of alpha spheres           :    26
-HEADER 3  - Mean alpha-sphere radius          : 3.7652
-HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6039
-HEADER 5  - Mean B-factor of pocket residues  : 0.2669
-HEADER 6  - Hydrophobicity Score              : 11.1429
-HEADER 7  - Polarity Score                    :     4
-HEADER 8  - Amino Acid based volume Score     : 3.4286
-HEADER 9  - Pocket volume (Monte Carlo)       : 282.7637
-HEADER 10 - Pocket volume (convex hull)       : 14.8247
+HEADER 0  - Pocket Score                      : 0.0904
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.3142
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6558
+HEADER 5  - Mean B-factor of pocket residues  : 0.3385
+HEADER 6  - Hydrophobicity Score              : -2.7500
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 119.4935
+HEADER 10 - Pocket volume (convex hull)       : 5.2236
 HEADER 11 - Charge Score                      :     1
-HEADER 12 - Local hydrophobic density Score   : 8.0000
-HEADER 13 - Number of apolar alpha sphere     :     9
-HEADER 14 - Proportion of apolar alpha sphere : 0.3462
-ATOM    295   CA THR A 213      25.337   3.129  21.953  0.00  0.00           C 0
-ATOM    318  NH2 ARG A 214      26.354   7.843  18.617  0.55  8.75           N 0
-ATOM    290    O GLY A 212      27.243   4.301  20.377  0.58  4.29           O 0
-ATOM    299  CG2 THR A 213      24.193   1.047  21.010  0.00  0.00           C 0
-ATOM    379  ND2 ASN A 217      22.549   8.299  20.893  0.71  5.47           N 0
-ATOM    298   CB THR A 213      24.188   2.104  22.098  0.00  0.00           C 0
-ATOM    372    O ASN A 217      18.138   6.567  23.439  0.45  4.29           O 0
-ATOM    389  CG2 VAL A 218      20.489   3.357  25.827  0.00  0.00           C 0
-ATOM    373   CB ASN A 217      20.523   7.766  22.091  0.00  0.00           C 0
-ATOM    308    N ARG A 214      24.839   5.232  23.073  0.00  0.00           N 0
-ATOM    313   CG ARG A 214      26.229   7.587  21.847  0.00  0.00           C 0
-ATOM    371    C ASN A 217      19.155   6.943  24.012  0.00  0.00           C 0
-ATOM    383    N VAL A 218      19.642   6.345  25.107  0.00  0.00           N 0
-ATOM   2631   CA ALA A 396      19.528  -0.442  23.085  0.00  0.00           C 0
-ATOM   2712  NE2 GLN A 401      16.710   1.981  23.978  0.00  0.00           N 0
-ATOM    311    O ARG A 214      22.936   6.589  24.745  0.00  0.00           O 0
-ATOM   2634   CB ALA A 396      20.731  -0.552  22.189  0.00  0.00           C 0
-ATOM    300  OG1 THR A 213      24.182   1.457  23.367  0.00  0.00           O 0
-ATOM   2633    O ALA A 396      18.006  -0.980  21.309  0.41  9.64           O 0
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.3125
+ATOM   2987  OE1 GLN A 417      -3.547   1.341  41.696  0.81  3.21           O 0
+ATOM   2897    O ARG A 413       0.810   3.031  42.557  0.00  0.00           O 0
+ATOM   2929  OD1 ASN A 414       2.306  -1.560  41.904  0.00  0.00           O 0
+ATOM   2900   CD ARG A 413      -0.465   0.805  38.696  0.00  0.00           C 0
+ATOM   2918    N ASN A 414       2.439   1.521  42.120  0.00  0.00           N 0
+ATOM   2977   CB GLN A 417      -1.494   2.421  44.027  0.00  0.00           C 0
+ATOM   2978   CG GLN A 417      -2.710   1.520  43.938  0.00  0.00           C 0
+ATOM   2896    C ARG A 413       1.671   2.580  41.817  0.00  0.00           C 0
+ATOM   2919   CA ASN A 414       2.331   0.806  43.387  0.00  0.00           C 0
+ATOM   2921    O ASN A 414       1.632   1.663  45.504  0.00  0.00           O 0
+ATOM   2922   CB ASN A 414       3.416  -0.262  43.564  0.00  0.00           C 0
+ATOM   2990    N ALA A 418      -0.946   3.421  46.851  0.00  0.00           N 0
+ATOM   2994   CB ALA A 418      -0.043   2.157  48.715  0.00  0.00           C 0
+ATOM   2991   CA ALA A 418      -1.073   3.174  48.284  0.00  0.00           C 0
+ATOM   2975    C GLN A 417      -1.988   3.780  46.087  0.00  0.00           C 0
+ATOM   2976    O GLN A 417      -3.077   4.101  46.546  0.00  0.00           O 0
 TER
 END

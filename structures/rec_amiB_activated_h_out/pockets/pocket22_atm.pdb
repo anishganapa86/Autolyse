@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    22:
+HEADER 0  - Pocket Score                      : -0.0028
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.7577
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6454
+HEADER 5  - Mean B-factor of pocket residues  : 0.3917
+HEADER 6  - Hydrophobicity Score              : 2.5000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.8333
+HEADER 9  - Pocket volume (Monte Carlo)       : 193.9837
+HEADER 10 - Pocket volume (convex hull)       : 5.5731
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1667
+ATOM   1081    C ASN A 261       4.671  20.201  39.089  0.00  0.00           C 0
+ATOM   1080   CA ASN A 261       4.519  21.709  38.907  0.00  0.00           C 0
+ATOM   1083   CB ASN A 261       3.045  22.103  39.038  0.00  0.00           C 0
+ATOM   1089  ND2 ASN A 261       2.422  23.867  40.580  0.43  5.47           N 0
+ATOM   1082    O ASN A 261       3.681  19.487  39.198  0.00  0.00           O 0
+ATOM   1113  ND2 ASN A 263       2.428  17.654  42.249  0.71  9.84           N 0
+ATOM   1019    O ARG A 258       7.058  23.952  38.382  0.16  8.57           O 0
+ATOM   1017   CA ARG A 258       9.227  23.134  38.872  0.00  0.00           C 0
+ATOM   1020   CB ARG A 258      10.193  24.135  39.515  0.00  0.00           C 0
+ATOM   1021   CG ARG A 258      10.748  23.698  40.862  0.00  0.00           C 0
+ATOM   1096    O ALA A 262       6.477  18.675  41.585  0.61  5.36           O 0
+ATOM   2326  CD1 ILE A 376       9.153  20.085  42.291  0.00  0.00           C 0
+ATOM   2324  CG1 ILE A 376       9.013  19.257  43.557  0.00  0.00           C 0
+ATOM   2314  OD2 ASP A 375       9.771  22.561  45.651  0.00  0.00           O 0
+ATOM   1093    N ALA A 262       5.907  19.708  39.107  0.00  0.00           N 0
+TER
+END

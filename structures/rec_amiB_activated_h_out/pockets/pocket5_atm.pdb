@@ -4,7 +4,7 @@ HEADER It represents the atoms contacted by the voronoi vertices of the pocket.
 HEADER                                                                           
 HEADER Information about the pocket     5:
 HEADER 0  - Pocket Score                      : 0.1630
-HEADER 1  - Drug Score                        : 0.0006
+HEADER 1  - Drug Score                        : 0.0007
 HEADER 2  - Number of alpha spheres           :    27
 HEADER 3  - Mean alpha-sphere radius          : 3.7957
 HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6901
@@ -12,7 +12,7 @@ HEADER 5  - Mean B-factor of pocket residues  : 0.4478
 HEADER 6  - Hydrophobicity Score              : -3.2857
 HEADER 7  - Polarity Score                    :     5
 HEADER 8  - Amino Acid based volume Score     : 5.1429
-HEADER 9  - Pocket volume (Monte Carlo)       : 400.4762
+HEADER 9  - Pocket volume (Monte Carlo)       : 385.3484
 HEADER 10 - Pocket volume (convex hull)       : 37.4695
 HEADER 11 - Charge Score                      :     3
 HEADER 12 - Local hydrophobic density Score   : 7.5556
@@ -34,11 +34,11 @@ ATOM   2145   CA GLU A 364      21.503   4.160  47.686  0.00  0.00           C 0
 ATOM   2148   CB GLU A 364      22.670   3.941  46.730  0.00  0.00           C 0
 ATOM   2045    C HIS A 359      23.631  -3.673  42.532  0.00  0.00           C 0
 ATOM   2027    O LEU A 358      22.141  -6.418  41.468  0.62  5.36           O 0
-ATOM   2046    O HIS A 359      24.656  -3.671  43.191  0.29  6.43           O 0
+ATOM   2046    O HIS A 359      24.656  -3.671  43.191  0.30  7.50           O 0
 ATOM   2089   NE ARG A 361      19.082  -8.632  46.174  0.00  0.00           N 0
 ATOM   2115  NH1 ARG A 362      18.608  -6.561  50.230  0.00  0.00           N 0
 ATOM   2092  NH2 ARG A 361      17.851  -8.841  48.077  0.00  0.00           N 0
-ATOM   2113   NE ARG A 362      19.373  -4.642  51.275  0.73  6.56           N 0
+ATOM   2113   NE ARG A 362      19.373  -4.642  51.275  0.73  5.47           N 0
 ATOM   2061   CA LYS A 360      22.279  -2.804  44.389  0.00  0.00           C 0
 ATOM   2060    N LYS A 360      22.468  -3.198  42.998  0.00  0.00           N 0
 ATOM   2064   CB LYS A 360      22.650  -1.349  44.682  0.00  0.00           C 0
