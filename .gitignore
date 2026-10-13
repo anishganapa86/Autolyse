@@ -19,3 +19,6 @@ benchmark/*/*.sdf
 benchmark/*/*.sdf.gz
 structures/*.pqr
 figures/*.pse
+
+# Third-party downloads — re-fetchable, not ours to redistribute
+external/
