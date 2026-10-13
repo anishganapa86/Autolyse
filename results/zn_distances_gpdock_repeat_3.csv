@@ -1,0 +1,4 @@
+compound,group,status,has_donor,heavy_atoms,n_poses,n_clash,n_used,donor_min,donor_atom,donor_element,donor_median,in_window,below_ref_o,any_min,any_element,raw_any_min,raw_any_element,clash_donor,clash_other,seconds,smiles
+L(+)-tartaric acid,reference,ok,yes,10,27,7,20,2.001,O,O,2.04,20,0,2.001,O,2.001,O,1.9,2.6,79.6,O=C(O)[C@H](O)[C@@H](O)C(=O)O
+Citric acid,reference,ok (heavy-atom retry),yes,13,41,16,25,2.001,O,O,2.062,24,0,2.001,O,1.865,C,1.9,2.6,176.1,O=C(O)CC(O)(CC(=O)O)C(=O)O
+EDTA,reference,ok,yes,20,23,9,14,2.012,O,O,2.037,14,0,2.012,O,2.002,O,1.9,2.6,417.5,O=C(O)CN(CCN(CC(=O)O)CC(=O)O)CC(=O)O
