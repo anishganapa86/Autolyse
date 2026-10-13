@@ -29,6 +29,34 @@ KEYS = [
 ]
 
 
+def pocket_file(out_dir, n, kind, offset=0):
+    path = os.path.join(out_dir, "pockets", "pocket%d_%s" % (n + offset, kind))
+    return path if os.path.exists(path) else None
+
+
+def detect_offset(out_dir, pockets):
+    scores = {}
+    for offset in (0, -1):
+        agree = total = 0
+        for n in sorted(pockets):
+            expected = pockets[n].get("Number of Alpha Spheres")
+            vert = pocket_file(out_dir, n, "vert.pqr", offset)
+            if expected is None or vert is None:
+                continue
+            total += 1
+            if len(alpha_centres(vert)) == int(expected):
+                agree += 1
+        scores[offset] = (agree, total)
+    best = max(scores, key=lambda o: scores[o][0])
+    agree, total = scores[best]
+    if total and agree < total:
+        print("  WARNING: alpha sphere counts in %d of %d pocket files disagree with the info file"
+              % (total - agree, total))
+    if best != 0:
+        print("  note: pocket files are offset by %d relative to the info file numbering" % best)
+    return best
+
+
 def zinc_xyz(path):
     for line in open(path):
         if line.startswith(("ATOM", "HETATM")) and line[17:20].strip() == "ZN":
@@ -103,30 +131,52 @@ def describe(out_dir, receptor, label, zn, top):
         raise SystemExit("no info file in " + out_dir)
     pockets = parse_info(info_files[0])
     print("  fpocket found %d pockets" % len(pockets))
+    offset = detect_offset(out_dir, pockets)
 
+    cat = CATALYTIC.get(label, [])
     ranked = []
+    all_lining = {}
     for n in sorted(pockets):
-        vert = os.path.join(out_dir, "pockets", "pocket%d_vert.pqr" % (n - 1))
-        if not os.path.exists(vert):
-            vert = os.path.join(out_dir, "pockets", "pocket%d_vert.pqr" % n)
-        if not os.path.exists(vert):
+        vert = pocket_file(out_dir, n, "vert.pqr", offset)
+        if vert is None:
             continue
         pts = alpha_centres(vert)
         if not pts or zn is None:
             continue
+        atm = pocket_file(out_dir, n, "atm.pdb", offset)
+        lining = lining_residues(atm) if atm else {}
+        for resi in lining:
+            all_lining.setdefault(resi, []).append(n)
         d = min(math.dist(p, zn) for p in pts)
-        ranked.append((d, n, vert))
-    ranked.sort()
+        ranked.append((d, n, vert, lining, len([r for r in cat if r in lining])))
+    ranked.sort(key=lambda row: row[0])
 
     if not ranked:
         print("  could not locate pockets relative to the zinc")
         return None
 
-    d, n, vert = ranked[0]
-    print("  pocket nearest the catalytic zinc: pocket %d, closest alpha sphere %.2f A away" % (n, d))
+    holders = [row for row in ranked if row[4] > 0]
+    if cat and holders:
+        best_count = max(row[4] for row in holders)
+        chosen = [row for row in holders if row[4] == best_count][0]
+        if len(holders) > 1:
+            print("  catalytic residues are split across %d pockets: %s" % (
+                len(holders),
+                ", ".join("pocket %d (%d of %d, %.1f A)" % (row[1], row[4], len(cat), row[0])
+                          for row in holders)))
+            print("  WARNING: the catalytic site is fragmented; descriptors for any single pocket")
+            print("           describe only part of it and are not comparable across receptors")
+    else:
+        chosen = ranked[0]
+    d, n, vert, residues, n_cat = chosen
+
+    if chosen is not ranked[0]:
+        print("  pocket nearest the zinc is pocket %d at %.2f A, but pocket %d holds more catalytic"
+              " residues and is used below" % (ranked[0][1], ranked[0][0], n))
+    print("  pocket characterised: pocket %d, closest alpha sphere %.2f A from the zinc" % (n, d))
     if d > 6.0:
         print("  WARNING: that is far from the zinc; fpocket may not have detected the catalytic site")
-    others = ", ".join("pocket %d at %.1f A" % (p[1], p[0]) for p in ranked[1:4])
+    others = ", ".join("pocket %d at %.1f A" % (row[1], row[0]) for row in ranked[1:4])
     if others:
         print("  next nearest: %s" % others)
 
@@ -135,20 +185,6 @@ def describe(out_dir, receptor, label, zn, top):
     for key, pretty in KEYS:
         if key in data:
             print("    %-22s %10.2f" % (pretty, data[key]))
-
-    all_lining = {}
-    for _, pn, _ in ranked:
-        for cand in (pn - 1, pn):
-            path = os.path.join(out_dir, "pockets", "pocket%d_atm.pdb" % cand)
-            if os.path.exists(path):
-                for resi in lining_residues(path):
-                    all_lining.setdefault(resi, []).append(pn)
-                break
-
-    atm = os.path.join(out_dir, "pockets", "pocket%d_atm.pdb" % (n - 1))
-    if not os.path.exists(atm):
-        atm = os.path.join(out_dir, "pockets", "pocket%d_atm.pdb" % n)
-    residues = lining_residues(atm) if os.path.exists(atm) else {}
     if residues:
         ordered = sorted(residues, key=lambda r: int(r))
         print("  lining residues (%d): %s" % (
@@ -183,7 +219,8 @@ def describe(out_dir, receptor, label, zn, top):
             print("    these residues are spread over %d pocket(s): %s" % (
                 len(spread), ", ".join("pocket %d (%d residues)" % (p, c)
                                        for p, c in sorted(spread.items(), key=lambda kv: -kv[1]))))
-    return {"pocket": n, "distance": d, "data": data, "residues": residues}
+    return {"pocket": n, "distance": d, "data": data, "residues": residues,
+            "fragmented": bool(cat) and len(holders) > 1}
 
 
 def main():
@@ -232,6 +269,10 @@ def main():
 
     usable = {k: v for k, v in results.items() if v}
     if len(usable) >= 2:
+        split = [k for k, v in usable.items() if v.get("fragmented")]
+        if split:
+            print("WARNING: the catalytic site is fragmented in %s, so the comparison below is"
+                  " between objects of different kinds" % ", ".join(split))
         print("comparison of the catalytic pocket across receptors")
         labels = list(usable)
         print("  %-24s %s" % ("descriptor", "".join("%14s" % l for l in labels)))

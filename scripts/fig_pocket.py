@@ -42,13 +42,17 @@ def alpha_spheres(path):
     return pts, radii
 
 
+def pocket_number(path):
+    return int(os.path.basename(path).split("_")[0].replace("pocket", ""))
+
+
 def pick_pocket(out_dir, zn, explicit):
     cands = sorted(glob.glob(os.path.join(out_dir, "pockets", "pocket*_vert.pqr")))
     if not cands:
         sys.exit("no pocket vert files in " + out_dir)
     if explicit:
         for path in cands:
-            if os.path.basename(path) == "pocket%d_vert.pqr" % (explicit - 1):
+            if pocket_number(path) == explicit:
                 return path, explicit
         sys.exit("pocket %d not found in %s" % (explicit, out_dir))
     best = None
@@ -57,7 +61,7 @@ def pick_pocket(out_dir, zn, explicit):
         if not pts:
             continue
         d = min(math.dist(p, zn) for p in pts)
-        number = int(os.path.basename(path).split("_")[0].replace("pocket", "")) + 1
+        number = pocket_number(path)
         if best is None or d < best[0]:
             best = (d, path, number)
     if best is None:

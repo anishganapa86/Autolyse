@@ -36,10 +36,12 @@ HYDROCARBONS = [
 
 
 FIELDS = ["compound", "group", "status", "has_donor", "heavy_atoms",
+          "n_conformers", "conf_with_pose", "conf_with_plausible",
           "n_poses", "n_clash", "n_used",
           "donor_min", "donor_atom", "donor_element", "donor_median",
           "in_window", "below_ref_o", "any_min", "any_element",
-          "raw_any_min", "raw_any_element", "seconds", "smiles"]
+          "raw_any_min", "raw_any_element", "clash_donor", "clash_other",
+          "seconds", "smiles"]
 
 
 def load_progress(path):
@@ -51,13 +53,15 @@ def load_progress(path):
             name = row.get("compound")
             if not name:
                 continue
-            for key in ("heavy_atoms", "n_poses", "n_clash", "n_used", "in_window",
-                        "below_ref_o"):
+            for key in ("heavy_atoms", "n_conformers", "conf_with_pose",
+                        "conf_with_plausible", "n_poses", "n_clash", "n_used",
+                        "in_window", "below_ref_o"):
                 try:
                     row[key] = int(float(row[key]))
                 except (TypeError, ValueError, KeyError):
                     row[key] = 0
-            for key in ("donor_min", "donor_median", "any_min", "raw_any_min", "seconds"):
+            for key in ("donor_min", "donor_median", "any_min", "raw_any_min",
+                        "clash_donor", "clash_other", "seconds"):
                 try:
                     row[key] = float(row[key])
                 except (TypeError, ValueError, KeyError):
@@ -315,66 +319,44 @@ def ensure_executable(repo):
         print("not present or unusable: %s" % ", ".join(missing))
 
 
+def slugify(name):
+    return "".join(c if c.isalnum() or c in "-_" else "_" for c in name)[:60]
+
+
+def ligand_conformers(name, smiles, cfg):
+    cache = os.path.join(cfg["workdir"], "ligands", slugify(name))
+    os.makedirs(cache, exist_ok=True)
+    paths = []
+    for k in range(1, cfg["conformers"] + 1):
+        path = os.path.join(cache, "conf_%d.mol2" % k)
+        if not os.path.exists(path) or os.path.getsize(path) == 0:
+            run(["obabel", "-:%s" % smiles, "-O", path, "--gen3d", "-h"],
+                timeout=cfg["timeout"])
+        if os.path.exists(path) and os.path.getsize(path) > 0:
+            paths.append(path)
+    return paths
+
+
 def dock_one(task):
     name, smiles, group, cfg = task
-    slug = "".join(c if c.isalnum() or c in "-_" else "_" for c in name)[:60]
-    cell = os.path.join(cfg["workdir"], "cells", slug)
-    os.makedirs(cell, exist_ok=True)
+    slug = slugify(name)
     result = {
         "compound": name, "group": group, "smiles": smiles,
         "has_donor": "yes" if has_donor(smiles) else "no",
         "heavy_atoms": len(heavy_elements(smiles)),
+        "n_conformers": 0, "conf_with_pose": 0, "conf_with_plausible": 0,
         "n_poses": 0, "n_clash": 0, "n_used": 0,
-        "donor_min": None, "donor_atom": "", "donor_element": "",
-        "any_min": None, "any_element": "", "in_window": 0,
-        "below_ref_o": 0, "donor_median": None,
+        "donor_min": None, "donor_atom": "", "donor_element": "", "donor_median": None,
+        "in_window": 0, "below_ref_o": 0, "any_min": None, "any_element": "",
         "raw_any_min": None, "raw_any_element": "", "status": "", "seconds": 0.0,
+        "clash_donor": cfg["clash_donor"], "clash_other": cfg["clash_other"],
     }
     started = time.time()
 
-    mol2 = os.path.join(cell, "lig.mol2")
-    proc = run(["obabel", "-:%s" % smiles, "-O", mol2, "--gen3d", "-h"],
-               timeout=cfg["timeout"])
-    if proc is None or not os.path.exists(mol2) or os.path.getsize(mol2) == 0:
+    confs = ligand_conformers(name, smiles, cfg)
+    result["n_conformers"] = len(confs)
+    if not confs:
         result["status"] = "3d generation failed"
-        result["seconds"] = round(time.time() - started, 1)
-        return result
-
-    shutil.copy2(cfg["receptor"], os.path.join(cell, "receptor.pdb"))
-    stage_support(cfg["repo"], cell)
-
-    cmd = ["./" + cfg["binary"], "-PRO", "receptor.pdb", "-LIG", "lig.mol2",
-           "-ION", "1", "-HOH", str(cfg["waters"])]
-    proc = run(cmd, cwd=cell, timeout=cfg["timeout"])
-    if proc is None:
-        result["status"] = "timed out"
-        result["seconds"] = round(time.time() - started, 1)
-        return result
-
-    out = os.path.join(cell, "out.pdb")
-    if not os.path.exists(out) or os.path.getsize(out) == 0:
-        for helper in ("./gp_heavy", "./gb_heavy"):
-            if not os.path.exists(os.path.join(cell, helper[2:])):
-                continue
-            if run([helper, "-LIG", "lig.mol2"], cwd=cell, timeout=cfg["timeout"]) is None:
-                continue
-            if os.path.exists(os.path.join(cell, "heavy_lig.mol2")):
-                break
-        if os.path.exists(os.path.join(cell, "heavy_lig.mol2")):
-            result["status"] = "heavy-atom retry"
-            run(["./" + cfg["binary"], "-PRO", "receptor.pdb", "-LIG", "heavy_lig.mol2",
-                 "-ION", "1", "-HOH", str(cfg["waters"])], cwd=cell, timeout=cfg["timeout"])
-    if not os.path.exists(out) or os.path.getsize(out) == 0:
-        result["status"] = "no poses"
-        result["seconds"] = round(time.time() - started, 1)
-        if not cfg["keep"]:
-            shutil.rmtree(cell, ignore_errors=True)
-        return result
-
-    poses = parse_poses(out)
-    result["n_poses"] = len(poses)
-    if not poses:
-        result["status"] = "unparsable out.pdb"
         result["seconds"] = round(time.time() - started, 1)
         return result
 
@@ -383,44 +365,88 @@ def dock_one(task):
     best_donor = None
     best_any = None
     raw_any = None
-    clashing = 0
-    for pose in poses:
-        local_donor = None
-        local_any = None
-        clash = False
-        for atom in pose:
-            d = math.dist(atom["xyz"], zn)
-            if raw_any is None or d < raw_any[0]:
-                raw_any = (d, atom)
-            if d < cfg["clash_donor"]:
-                clash = True
-            elif atom["element"] not in DONOR and d < cfg["clash_other"]:
-                clash = True
-            if local_any is None or d < local_any[0]:
-                local_any = (d, atom)
-            if atom["element"] in DONOR:
-                if local_donor is None or d < local_donor[0]:
-                    local_donor = (d, atom)
-        if clash:
-            clashing += 1
-            continue
-        if local_any and (best_any is None or local_any[0] < best_any[0]):
-            best_any = local_any
-        if local_donor:
-            donor_dists.append(local_donor[0])
-            if best_donor is None or local_donor[0] < best_donor[0]:
-                best_donor = local_donor
+    total_poses = 0
+    total_clash = 0
 
-    result["n_clash"] = clashing
-    result["n_used"] = len(poses) - clashing
+    for k, conf in enumerate(confs, 1):
+        cell = os.path.join(cfg["workdir"], "cells", slug, "conf_%d" % k)
+        os.makedirs(cell, exist_ok=True)
+        shutil.copy2(conf, os.path.join(cell, "lig.mol2"))
+        shutil.copy2(cfg["receptor"], os.path.join(cell, "receptor.pdb"))
+        stage_support(cfg["repo"], cell)
+
+        proc = run(["./" + cfg["binary"], "-PRO", "receptor.pdb", "-LIG", "lig.mol2",
+                    "-ION", "1", "-HOH", str(cfg["waters"])], cwd=cell,
+                   timeout=cfg["timeout"])
+        out = os.path.join(cell, "out.pdb")
+        if proc is not None and (not os.path.exists(out) or os.path.getsize(out) == 0):
+            for helper in ("gp_heavy", "gb_heavy"):
+                if not os.path.exists(os.path.join(cell, helper)):
+                    continue
+                if run(["./" + helper, "-LIG", "lig.mol2"], cwd=cell,
+                       timeout=cfg["timeout"]) is None:
+                    continue
+                if os.path.exists(os.path.join(cell, "heavy_lig.mol2")):
+                    run(["./" + cfg["binary"], "-PRO", "receptor.pdb",
+                         "-LIG", "heavy_lig.mol2", "-ION", "1", "-HOH", str(cfg["waters"])],
+                        cwd=cell, timeout=cfg["timeout"])
+                    break
+
+        if not os.path.exists(out) or os.path.getsize(out) == 0:
+            if not cfg["keep"]:
+                shutil.rmtree(cell, ignore_errors=True)
+            continue
+
+        poses = parse_poses(out)
+        if poses:
+            result["conf_with_pose"] += 1
+        total_poses += len(poses)
+        plausible_here = 0
+        for pose in poses:
+            local_donor = None
+            local_any = None
+            clash = False
+            for atom in pose:
+                d = math.dist(atom["xyz"], zn)
+                if raw_any is None or d < raw_any[0]:
+                    raw_any = (d, atom)
+                if d < cfg["clash_donor"]:
+                    clash = True
+                elif atom["element"] not in DONOR and d < cfg["clash_other"]:
+                    clash = True
+                if local_any is None or d < local_any[0]:
+                    local_any = (d, atom)
+                if atom["element"] in DONOR:
+                    if local_donor is None or d < local_donor[0]:
+                        local_donor = (d, atom)
+            if clash:
+                total_clash += 1
+                continue
+            plausible_here += 1
+            if local_any and (best_any is None or local_any[0] < best_any[0]):
+                best_any = local_any
+            if local_donor:
+                donor_dists.append(local_donor[0])
+                if best_donor is None or local_donor[0] < best_donor[0]:
+                    best_donor = local_donor
+        if plausible_here:
+            result["conf_with_plausible"] += 1
+        if not cfg["keep"]:
+            shutil.rmtree(cell, ignore_errors=True)
+
+    result["n_poses"] = total_poses
+    result["n_clash"] = total_clash
+    result["n_used"] = total_poses - total_clash
     if raw_any:
         result["raw_any_min"] = round(raw_any[0], 3)
         result["raw_any_element"] = raw_any[1]["element"]
+    result["seconds"] = round(time.time() - started, 1)
+
+    if total_poses == 0:
+        result["status"] = "no poses in any conformer"
+        return result
     if result["n_used"] == 0:
         result["status"] = "all poses clash"
-        result["seconds"] = round(time.time() - started, 1)
-        if not cfg["keep"]:
-            shutil.rmtree(cell, ignore_errors=True)
         return result
 
     if best_donor:
@@ -433,10 +459,7 @@ def dock_one(task):
     if best_any:
         result["any_min"] = round(best_any[0], 3)
         result["any_element"] = best_any[1]["element"]
-    result["status"] = "ok (heavy-atom retry)" if result["status"] == "heavy-atom retry" else "ok"
-    result["seconds"] = round(time.time() - started, 1)
-    if not cfg["keep"]:
-        shutil.rmtree(cell, ignore_errors=True)
+    result["status"] = "ok"
     return result
 
 
@@ -451,9 +474,12 @@ def summarise(rows, group):
     total_poses = sum(r["n_poses"] for r in sel)
     total_clash = sum(r["n_clash"] for r in sel)
     raw = [r["raw_any_min"] for r in sel if r["raw_any_min"] is not None]
+    confs = sum(r.get("n_conformers") or 0 for r in sel)
+    confs_ok = sum(r.get("conf_with_plausible") or 0 for r in sel)
     return {
         "group": group, "n": len(sel),
         "clash_pct": 100.0 * total_clash / total_poses if total_poses else 0.0,
+        "conf_pct": 100.0 * confs_ok / confs if confs else 0.0,
         "raw_any_min": min(raw) if raw else None,
         "donor_min": min(donor) if donor else None,
         "donor_median": percentile(donor, 50),
@@ -489,12 +515,26 @@ def report(rows, args):
             "%s %d" % (k, v) for k, v in sorted(tally.items(), key=lambda kv: -kv[1]))))
     print()
 
-    header = "%-20s %5s %8s %9s %8s %12s %7s %7s %9s"
+    header = "%-20s %5s %8s %9s %8s %12s %7s %7s %9s %9s"
     print("reference distances: Zn-O %.2f, Zn-N %.2f, Zn-S %.2f" % (REF_ZN_O, REF_ZN_N, REF_ZN_S))
-    print("poses rejected when any atom is under %.2f A of the zinc, or a non-O/N/S heavy atom"
-          " is under %.2f A" % (args.clash_donor, args.clash_other))
+    pairs = set()
+    for r in rows:
+        cd, co = r.get("clash_donor"), r.get("clash_other")
+        if cd and co:
+            pairs.add((float(cd), float(co)))
+    if not pairs:
+        print("WARNING: these rows record no clash thresholds, so the filter used is unknown;"
+              " they predate threshold recording")
+    elif len(pairs) == 1:
+        cd, co = pairs.pop()
+        print("poses rejected when any atom is under %.2f A of the zinc, or a non-O/N/S heavy"
+              " atom is under %.2f A" % (cd, co))
+    else:
+        print("WARNING: rows were produced under %d different threshold settings (%s);"
+              " they are not comparable in one table" % (
+                  len(pairs), "; ".join("%.2f/%.2f" % p for p in sorted(pairs))))
     print(header % ("group", "n", "min O/N/S", "median", "min any", "in 1.9-2.2", "<1.97",
-                    "poses", "clash %"))
+                    "poses", "clash %", "conf ok %"))
     stats = {}
     for group in ("shortlist", "reference", "library control", "no-donor control",
                   "hydrocarbon control"):
@@ -509,7 +549,7 @@ def report(rows, args):
             "%.2f" % s["any_min"] if s["any_min"] is not None else "-",
             "%d (%.0f%%)" % (s["reaching"], s["reaching_pct"]),
             s["below"], "%.0f" % s["poses"] if s["poses"] else "-",
-            "%.0f%%" % s["clash_pct"]))
+            "%.0f%%" % s["clash_pct"], "%.0f%%" % s["conf_pct"]))
     print()
 
     timed = [r for r in rows if r.get("seconds")]
@@ -530,7 +570,7 @@ def report(rows, args):
             continue
         usable = [r for r in sel if r["status"].startswith("ok")]
         allclash = [r for r in sel if r["status"] == "all poses clash"]
-        nopose = [r for r in sel if r["status"] == "no poses"]
+        nopose = [r for r in sel if r["status"].startswith("no poses")]
         other = [r for r in sel if r not in usable and r not in allclash and r not in nopose]
         print("  %s: %d compounds, %d with a physically plausible pose, %d where every pose"
               " clashed, %d with no pose at all%s"
@@ -553,6 +593,8 @@ def report(rows, args):
         else:
             print("    no donor-free compound produced a physically plausible pose, which is the"
                   " expected result and means the filter is working")
+    print("  'conf ok %' is the share of docked conformers giving a clash-free pose; a compound"
+          " counts as reaching coordination if any of its conformers does")
     if sl:
         print("  shortlist reaching 1.9-2.2 A: %d of %d (%.0f%%)"
               % (sl["reaching"], sl["n"], sl["reaching_pct"]))
@@ -594,6 +636,8 @@ def main():
     ap.add_argument("--progress", default="",
                     help="resume file, default <workdir>/progress.csv")
     ap.add_argument("--fresh", action="store_true", help="ignore any existing resume file")
+    ap.add_argument("--conformers", type=int, default=5,
+                    help="cached 3D conformers generated and docked per compound")
     ap.add_argument("--merge", action="append", default=[],
                     help="an existing results CSV to fold in, repeatable")
     ap.add_argument("--report-only", action="store_true",
@@ -705,6 +749,7 @@ def main():
         "keep": args.keep_cells,
         "clash_donor": args.clash_donor,
         "clash_other": args.clash_other,
+        "conformers": max(1, args.conformers),
     }
     jobs = [(name, by_name[name], group, cfg) for name, group in tasks]
 
