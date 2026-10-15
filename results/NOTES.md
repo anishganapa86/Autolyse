@@ -1,3 +1,51 @@
+> **Under revision as of 2026-10-14.** The zinc-coordination claims below are
+> being rewritten. Four measurements taken after they were written contradict
+> them, and the corrected versions are not yet in this file.
+>
+> 1. **Distance to the zinc is itself the enrichment.** On the HDAC8 benchmark,
+>    ranking compounds by closest ligand O/N/S to the catalytic zinc gives
+>    ROC AUC **0.900 (95% CI 0.868–0.929)**, against **0.884 (0.851–0.915)** for
+>    `cnn_affinity`. The intervals overlap and distance is nominally better, so
+>    the statement "enrichment does not come from metal coordination" is
+>    withdrawn. The two are not identical, however: distance-only EF1% is 2.0
+>    against 12.0 for `cnn_affinity`, so the CNN score concentrates actives at
+>    the very top of the ranking better than geometry alone.
+> 2. **GNINA does place real zinc binders in near-coordination geometry.**
+>    HDAC8 actives' closest approach: p10 2.21 Å, median **2.40 Å**, p75 2.57 Å.
+>    Decoys: median **6.65 Å**. 69% of actives fall within 2.5 Å against 7.6% of
+>    decoys. What survives of the original claim is narrower: GNINA never
+>    reaches the 1.97 Å Zn–O reference (0 of 1,653 on HDAC8, 0 of 3,056 across
+>    the two amidases), but it does put donor atoms in a tight shell at
+>    2.2–2.6 Å — contact distance, systematically 0.3–0.6 Å long.
+> 3. **Raw proximity rates are not comparable between receptors, so no hit list
+>    in this file is calibrated.** The same library gives 9.2% of compounds
+>    within 2.5 Å on AmiE and 38.6% on AmiB. Eliminated as explanations: box
+>    size (all three boxes are identical 26 Å cubes), box centring (offset
+>    0.00 Å in every case), wrong zinc (8C0J's second zinc is 46 Å away in
+>    chain C, outside the box, and the survey uses chain A), and molecular size
+>    (Spearman rho −0.06 on MW and −0.01 on heavy atoms for AmiE; median MW 184
+>    in the near-zinc set against 186 in the rest). The 140-compound AmiE list
+>    at 2.5 Å is therefore not a hit list.
+> 4. **Against a per-receptor random-placement null, both amidases enrich
+>    strongly but by different factors.** Random rigid placement of the same
+>    conformers in the same box, keeping only clash-free poses, reaches 2.5 Å
+>    at 0.037% on AmiE (12 hits in 290,056 placements) and 0.589% on AmiB
+>    (194 in 295,860) for best-of-9-modes. Enrichment over that null is
+>    **247x (95% CI 141–478)** for AmiE and **66x (57–76)** for AmiB —
+>    non-overlapping, so AmiE is the more selective pocket by roughly 3.7x.
+>    Molecular-scale accessibility of the zinc differs 16x between the pockets
+>    while the raw rates differ only 4.2x, which is why the earlier single-atom
+>    grid estimate (0.093% vs 0.126% of open volume) appeared to under-explain
+>    the gap: one atom fits beside AmiE's zinc, a whole molecule does not.
+>    Replication between the two amidases holds qualitatively — both two orders
+>    of magnitude above chance, neither ever coordinating — but not
+>    quantitatively, and should not be written as "the same result."
+>
+> Open: a property-matched empirical baseline (decoys docked into AmiE and AmiB
+> with identical settings) would sit alongside the geometric null, but nothing
+> above depends on it. Until the body of this file is rewritten, treat every
+> per-compound zinc distance here as uncalibrated.
+
 > **Under revision as of 2026-10-13.** The zinc-coordination claims below are
 > being rewritten. Three measurements taken after they were written contradict
 > them, and the corrected versions are not yet in this file.
