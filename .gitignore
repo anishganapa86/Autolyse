@@ -22,3 +22,6 @@ figures/*.pse
 
 # Third-party downloads — re-fetchable, not ours to redistribute
 external/
+
+# Third-party downloads — re-fetchable, not ours to redistribute
+external/
