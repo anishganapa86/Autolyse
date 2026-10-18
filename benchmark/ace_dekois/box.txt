@@ -1,0 +1,6 @@
+center_x = 43.763
+center_y = 38.594
+center_z = 46.590
+size_x = 26.0
+size_y = 26.0
+size_z = 26.0
