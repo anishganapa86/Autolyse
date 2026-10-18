@@ -216,12 +216,27 @@ def main():
     ap.add_argument("--tries", type=int, default=40)
     ap.add_argument("--grid", type=float, default=0.8)
     ap.add_argument("--out", default="results/random_pose_null.csv")
+    ap.add_argument("--target", action="append", default=[],
+                    help="label:receptor.pdb:box.txt[:observed.csv], repeatable; "
+                         "overrides the built-in amidase pair")
+    ap.add_argument("--sdf", default=SDF)
     args = ap.parse_args()
 
-    if not os.path.exists(SDF):
-        raise SystemExit("missing " + SDF)
-    mols = read_sdf(SDF, None)
-    print("%s: %d molecules with 3D coordinates" % (SDF, len(mols)))
+    targets = TARGETS
+    if args.target:
+        targets = []
+        for spec in args.target:
+            parts = spec.split(":")
+            if len(parts) == 3:
+                parts = parts + [""]
+            if len(parts) != 4:
+                raise SystemExit("--target wants label:receptor:box[:observed], got " + spec)
+            targets.append(tuple(parts))
+
+    if not os.path.exists(args.sdf):
+        raise SystemExit("missing " + args.sdf)
+    mols = read_sdf(args.sdf, None)
+    print("%s: %d molecules with 3D coordinates" % (args.sdf, len(mols)))
     names = sorted(mols)
     if args.max_ligands:
         rng0 = random.Random(args.seed)
@@ -232,7 +247,7 @@ def main():
     print()
 
     rows = []
-    for label, rec, box, obs_path in TARGETS:
+    for label, rec, box, obs_path in targets:
         if not os.path.exists(rec) or not os.path.exists(box):
             print("%s: missing receptor or box, skipped" % label)
             print()
@@ -338,7 +353,8 @@ def main():
         p_place = hit_place / float(tot_place)
         p_best = 1.0 - (1.0 - p_place) ** args.modes
 
-        obs, _ = observed(obs_path, args.cutoff) if os.path.exists(obs_path) else ({}, None)
+        obs, _ = (observed(obs_path, args.cutoff)
+                  if obs_path and os.path.exists(obs_path) else ({}, None))
         obs_rate = None
         if obs:
             obs_rate = sum(1 for d in obs.values() if d <= args.cutoff) / float(len(obs))
