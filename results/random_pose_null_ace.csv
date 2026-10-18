@@ -1,0 +1,2 @@
+target,p_single,p_best_of_modes,modes,observed,enrichment,placements_kept,placements_rejected,ligands,cutoff,clearance,samples_requested,analytic_f_atom,analytic_p_any,median_donors,random_hits,p_best_lo,p_best_hi
+ACE (DEKOIS),0.0013151467327997596,0.01177424529946236,9,0.2814516129032258,23.904004523846428,26613,11881852,128,2.5,2.7,2000,0.00220799293442261,0.16393186309156282,9,35,0.00821428628571097,0.01634153389516435
