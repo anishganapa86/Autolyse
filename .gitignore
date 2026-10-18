@@ -25,3 +25,8 @@ external/
 
 # Third-party downloads — re-fetchable, not ours to redistribute
 external/
+
+# Per-ligand docking intermediates. Input SDFs regenerate by splitting
+# subset_stage1.sdf; poses are archived per target as results/poses_<target>.tar
+results/dock_*/ligands/
+results/dock_*/poses/
