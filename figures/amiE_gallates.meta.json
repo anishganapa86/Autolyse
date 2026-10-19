@@ -1,0 +1,19 @@
+{
+ "legend": [
+  {
+   "label": "octyl gallate",
+   "color": "#2a78d6",
+   "dist": 2.48
+  },
+  {
+   "label": "dodecyl gallate",
+   "color": "#eb6834",
+   "dist": 2.28
+  }
+ ],
+ "zinc_residues": [
+  "D179",
+  "H165",
+  "H60"
+ ]
+}

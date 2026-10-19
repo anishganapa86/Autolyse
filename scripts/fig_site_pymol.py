@@ -34,7 +34,32 @@ def die(msg):
     sys.exit(1)
 
 
+def pick_best_state(name, znsel):
+    zcoord = cmd.get_model(znsel).atom[0].coord
+    best = None
+    for st in range(1, cmd.count_states(name) + 1):
+        heavy = [a for a in cmd.get_model(name, state=st).atom
+                 if a.symbol.strip().upper() not in ("H", "D")]
+        if not heavy:
+            continue
+        d = min(sum((a.coord[k] - zcoord[k]) ** 2 for k in range(3)) ** 0.5
+                for a in heavy)
+        if best is None or d < best[1]:
+            best = (st, d)
+    return best
+
+
 def load_ligand(path, name, pose):
+    if path.lower().endswith(".gz"):
+        import gzip
+        import shutil
+        import tempfile
+        inner = os.path.splitext(path)[0]
+        tmp = os.path.join(tempfile.gettempdir(),
+                           "pml_" + os.path.basename(inner))
+        with gzip.open(path, "rb") as fi, open(tmp, "wb") as fo:
+            shutil.copyfileobj(fi, fo)
+        path = tmp
     ext = os.path.splitext(path)[1].lower()
     if ext == ".pdbqt":
         conv = os.path.splitext(path)[0] + "_pml.sdf"
@@ -44,6 +69,8 @@ def load_ligand(path, name, pose):
         path = conv
     cmd.load(path, name)
     n = cmd.count_states(name)
+    if pose == 0:
+        return n
     if n > 1:
         cmd.split_states(name, first=pose, last=pose, prefix=name + "_s")
         kept = [o for o in cmd.get_object_list() if o.startswith(name + "_s")]
@@ -72,19 +99,23 @@ def main():
     ligs = argval("--ligand", many=True)
     names = argval("--name", many=True)
     out = argval("--out", "figures/site")
-    pose = int(argval("--pose", "1"))
+    posearg = argval("--pose", "1")
+    pose = 0 if posearg.lower() == "best" else int(posearg)
     coord_cut = float(argval("--coord-cutoff", "2.7"))
     pad = float(argval("--pad", "4.5"))
     w = int(argval("--width", "2200"))
     h = int(argval("--height", "1650"))
     turn = argval("--turn", "0,0,0")
     lab = float(argval("--label-size", "1.0"))
+    roff = float(argval("--label-offset", "2.6"))
+    lgap = float(argval("--label-gap", "4.0"))
+    lift = float(argval("--label-lift", "2.6"))
     viewfile = argval("--view")
     show_cartoon = not hasflag("--no-cartoon")
 
     if not rec or not ligs:
         die("usage: pymol -cq fig_site_pymol.py -- --receptor R.pdb --ligand L.sdf "
-            "[--ligand L2.sdf] [--name 'octyl gallate'] --out figures/x")
+            "[--ligand L2.sdf] [--name 'octyl gallate'] [--pose best] --out figures/x")
     if not os.path.exists(rec):
         die("missing receptor " + rec)
 
@@ -117,6 +148,17 @@ def main():
     else:
         zn_index = zincs[0].index
     cmd.select("zn", "rec and index %d" % zn_index)
+
+    if pose == 0:
+        for tag in tags:
+            st, d = pick_best_state(tag, "zn")
+            print("%s: state %d of %d is closest to the zinc (%.2f A)"
+                  % (tag, st, cmd.count_states(tag), d))
+            cmd.split_states(tag, first=st, last=st, prefix=tag + "_b")
+            kept = [o for o in cmd.get_object_list() if o.startswith(tag + "_b")]
+            cmd.delete(tag)
+            cmd.set_name(kept[0], tag)
+            cmd.remove(tag + " and hydro")
 
     cmd.select("coordshell",
                "byres (rec and polymer and (elem N+O+S) within %.2f of zn)" % coord_cut)
@@ -165,6 +207,8 @@ def main():
         cmd.hide("labels", "zn_coordination")
 
     legend = []
+    zc = cmd.get_model("zn").atom[0].coord
+    labobjs = []
     print()
     print("%-28s %-18s %s" % ("ligand", "closest atom", "distance to Zn"))
     for i, tag in enumerate(tags):
@@ -173,22 +217,57 @@ def main():
         cmd.distance(obj, "zn", "%s and index %d" % (tag, at.index))
         cmd.set("dash_color", SERIES[i % len(SERIES)], obj)
         cmd.set("dash_width", 4.5, obj)
-        cmd.set("label_color", INK, obj)
-        cmd.set("label_size", -lab * 1.15, obj)
-        cmd.set("label_position", (0, 1.1 + 1.5 * i, 2.6), obj)
+        cmd.hide("labels", obj)
+        u = [(at.coord[k] - zc[k]) / d for k in range(3)]
+        off = d + 2.4 + 3.0 * i
+        lo = "dlab_%s" % tag
+        cmd.pseudoatom(lo, pos=[zc[k] + u[k] * off for k in range(3)],
+                       label="%.2f \xc5" % d)
+        cmd.set("label_color", SERIES[i % len(SERIES)], lo)
+        cmd.set("label_size", -lab * 1.15, lo)
+        cmd.set("label_position", (0, 0, lift), lo)
+        labobjs.append(lo)
         label = names[i] if i < len(names) else os.path.splitext(os.path.basename(ligs[i]))[0]
         print("%-28s %-18s %.2f A" % (label, at.name, d))
         legend.append({"label": label, "color": HEXES[i % len(HEXES)], "dist": round(d, 2)})
 
+    rlabs = []
     for a in cmd.get_model("coordshell and name CA").atom:
-        cmd.label("rec and index %d" % a.index,
-                  '"%s%s"' % (AA3.get(a.resn.upper(), a.resn.title()), a.resi))
-    cmd.set("label_color", INK, "coordshell and name CA")
-    cmd.set("label_position", (0, 1.4, 3.0), "coordshell and name CA")
+        v = [a.coord[k] - zc[k] for k in range(3)]
+        n = sum(x * x for x in v) ** 0.5 or 1.0
+        rlabs.append(["rlab_%s_%s" % (a.chain or "X", a.resi),
+                      [a.coord[k] + v[k] / n * roff for k in range(3)],
+                      "%s%s" % (AA3.get(a.resn.upper(), a.resn.title()), a.resi)])
+
+    for _ in range(40):
+        moved = False
+        for x in range(len(rlabs)):
+            for y in range(x + 1, len(rlabs)):
+                px, py = rlabs[x][1], rlabs[y][1]
+                dv = [py[k] - px[k] for k in range(3)]
+                dn = sum(c * c for c in dv) ** 0.5
+                if dn >= lgap:
+                    continue
+                if dn < 1e-6:
+                    dv, dn = [0.0, 1.0, 0.0], 1.0
+                step = (lgap - dn) / 2.0
+                for k in range(3):
+                    px[k] -= dv[k] / dn * step
+                    py[k] += dv[k] / dn * step
+                moved = True
+        if not moved:
+            break
+
+    for rl, pos, text in rlabs:
+        cmd.pseudoatom(rl, pos=pos, label=text)
+        cmd.set("label_color", INK, rl)
+        cmd.set("label_size", -lab, rl)
+        cmd.set("label_position", (0, 0, lift), rl)
+        labobjs.append(rl)
     cmd.label("zn", '"Zn"')
     cmd.set("label_color", INK, "zn")
     cmd.set("label_size", -lab * 1.2, "zn")
-    cmd.set("label_position", (0, -3.1, 3.4), "zn")
+    cmd.set("label_position", (0, -3.1, lift + 0.8), "zn")
 
     cmd.set("ray_opaque_background", 1)
     cmd.set("ray_trace_mode", 1)
@@ -204,6 +283,8 @@ def main():
     cmd.set("transparency_mode", 2)
 
     focus = "zn or coordshell or " + ligsel
+    if labobjs:
+        focus = focus + " or " + " or ".join(labobjs)
     if viewfile and os.path.exists(viewfile):
         cmd.set_view(json.load(open(viewfile)))
     else:
