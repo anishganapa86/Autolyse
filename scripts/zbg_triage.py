@@ -11,7 +11,10 @@ except ImportError:
     sys.exit("needs rdkit: conda install -c conda-forge rdkit")
 
 ZBG = [
-    ("alpha-hydroxy enone (maltol-type)", "[OX2H1][c,C]~[c,C]=[OX1]", "O,O bidentate"),
+    ("hydroxypyranone (maltol/kojic)", "[#8;R1]1[#6]=,:[#6][#6](=[OX1])[#6]([OX2H1])=,:[#6]1", "O,O bidentate"),
+    ("hydroxypyridinone", "[#7;R1]1[#6]=,:[#6][#6](=[OX1])[#6]([OX2H1])=,:[#6]1", "O,O bidentate"),
+    ("tropolone", "[OX2H1][#6]1=,:[#6][#6]=,:[#6][#6]=,:[#6][#6]1=[OX1]", "O,O bidentate"),
+    ("ene-diol (reductone/ascorbate)", "[OX2H1][#6;R]=,:[#6;R][OX2H1]", "O,O bidentate"),
     ("hydroxypyranone ring", "[OX2H1][c,C]1~[c,C](=[OX1])[c,C]~[o,O][c,C]~[c,C]1", "O,O bidentate"),
     ("catechol", "c([OX2H1])c([OX2H1])", "O,O bidentate"),
     ("galloyl / pyrogallol", "c([OX2H1])c([OX2H1])c([OX2H1])", "O,O bidentate"),
