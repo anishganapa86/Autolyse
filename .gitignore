@@ -30,3 +30,4 @@ external/
 # subset_stage1.sdf; poses are archived per target as results/poses_<target>.tar
 results/dock_*/ligands/
 results/dock_*/poses/
+*.bak

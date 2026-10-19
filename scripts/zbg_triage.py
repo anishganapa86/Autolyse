@@ -11,11 +11,7 @@ except ImportError:
     sys.exit("needs rdkit: conda install -c conda-forge rdkit")
 
 ZBG = [
-    ("hydroxypyranone (maltol/kojic)", "[#8;R1]1[#6]=,:[#6][#6](=[OX1])[#6]([OX2H1])=,:[#6]1", "O,O bidentate"),
-    ("hydroxypyridinone", "[#7;R1]1[#6]=,:[#6][#6](=[OX1])[#6]([OX2H1])=,:[#6]1", "O,O bidentate"),
-    ("tropolone", "[OX2H1][#6]1=,:[#6][#6]=,:[#6][#6]=,:[#6][#6]1=[OX1]", "O,O bidentate"),
-    ("ene-diol (reductone/ascorbate)", "[OX2H1][#6;R]=,:[#6;R][OX2H1]", "O,O bidentate"),
-    ("hydroxypyranone ring", "[OX2H1][c,C]1~[c,C](=[OX1])[c,C]~[o,O][c,C]~[c,C]1", "O,O bidentate"),
+    ("hydroxypyranone ring", "[OX2H1][#6]1=,:[#6][#8][#6]=,:[#6][#6]1=[OX1]", "O,O bidentate"),
     ("catechol", "c([OX2H1])c([OX2H1])", "O,O bidentate"),
     ("galloyl / pyrogallol", "c([OX2H1])c([OX2H1])c([OX2H1])", "O,O bidentate"),
     ("salicylate", "[OX2H1]c1ccccc1[CX3](=[OX1])[OX2H1,OX1-]", "O,O bidentate"),
@@ -24,10 +20,11 @@ ZBG = [
     ("thiol", "[SX2H1]", "S monodentate"),
     ("thioether", "[#6][SX2][#6]", "S weak"),
     ("alpha-hydroxy acid", "[OX2H1][CX4][CX3](=[OX1])[OX2H1,OX1-]", "O,O bidentate"),
-    ("beta-diketone / enol", "[CX3](=[OX1])[CX4H2][CX3]=[OX1]", "O,O bidentate"),
+    ("beta-diketone / enol", "[#6][CX3](=[OX1])[CX4H2][CX3](=[OX1])[#6]", "O,O bidentate"),
     ("picolinic acid", "n1ccccc1[CX3](=[OX1])[OX2H1,OX1-]", "N,O bidentate"),
-    ("hydroxypyridinone", "[OX1]=[#6]1[#6]([OX2H1])=[#6][#7][#6]=[#6]1", "O,O bidentate"),
+    ("hydroxypyridinone", "[OX2H1][#6]1=,:[#6][#7][#6]=,:[#6][#6]1=[OX1]", "O,O bidentate"),
     ("tropolone", "[OX2H1]c1cccccc1=O", "O,O bidentate"),
+    ("ene-diol (reductone/ascorbate)", "[OX2H][CX3]=[CX3][OX2H]", "O,O bidentate"),
     ("carboxylate (mono)", "[CX3](=[OX1])[OX2H1,OX1-]", "O monodentate"),
     ("1,2-aminoalcohol", "[NX3;H2,H1][CX4][CX4][OX2H1]", "N,O bidentate"),
 ]
@@ -39,10 +36,10 @@ BLOCKERS = [
     ("carboxylic ester", "[CX3](=[OX1])[OX2][CX4]"),
 ]
 
-STRONG = {"alpha-hydroxy enone (maltol-type)", "hydroxypyranone ring", "catechol",
+STRONG = {"hydroxypyranone ring", "catechol",
           "galloyl / pyrogallol", "salicylate", "salicylaldehyde", "hydroxamate",
           "thiol", "alpha-hydroxy acid", "beta-diketone / enol", "picolinic acid",
-          "hydroxypyridinone", "tropolone"}
+          "hydroxypyridinone", "tropolone", "ene-diol (reductone/ascorbate)"}
 
 
 def compile_all(pairs):
@@ -89,9 +86,24 @@ def main():
         if mol is None:
             bad += 1
             continue
-        hits = [n for n, p, _d in zbgs if mol.HasSubstructMatch(p)]
-        blocks = [n for n, p in blockers if mol.HasSubstructMatch(p)]
+        hits = []
+        hit_atoms = {}
+        for n, p, _d in zbgs:
+            ms = mol.GetSubstructMatches(p)
+            if ms:
+                hits.append(n)
+                hit_atoms[n] = set(a for m in ms for a in m
+                                   if mol.GetAtomWithIdx(a).GetAtomicNum() != 6)
         strong_hits = [h for h in hits if h in STRONG]
+        strong_atoms = set()
+        for h in strong_hits:
+            strong_atoms |= hit_atoms[h]
+        blocks = []
+        for n, p in blockers:
+            for m in mol.GetSubstructMatches(p):
+                if strong_atoms & set(m):
+                    blocks.append(n)
+                    break
         for h in hits:
             counts[h] = counts.get(h, 0) + 1
         out_rows.append({"compound": name, "smiles": smi,
@@ -116,7 +128,8 @@ def main():
           % (len(strong_free), len(out_rows),
              100.0 * len(strong_free) / len(out_rows) if out_rows else 0))
     unblocked = [t for t in strong_free if not t[2]]
-    print("  of those, %d carry no esterified/etherified blocking group" % len(unblocked))
+    if len(unblocked) != len(strong_free):
+        print("  of those, %d have no blocking group on the chelating motif itself" % len(unblocked))
     print()
 
     if args.list:
