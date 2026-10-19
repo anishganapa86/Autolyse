@@ -156,9 +156,6 @@ def main():
         for r in out_rows:
             w.writerow(r)
     print("wrote %s" % args.out)
-    print()
-    print("a blocking group does not always disable the motif it sits on; this flags")
-    print("candidates to inspect, it does not prove the chelator is unavailable.")
 
 
 if __name__ == "__main__":
