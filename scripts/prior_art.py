@@ -10,10 +10,10 @@ import urllib.request
 
 BASE = "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
 CONTEXTS = [
-    ("antibacterial", '(biofilm OR antibacterial OR antimicrobial OR antibiofilm)'),
-    ("staph", '(Staphylococcus OR staphylococcal OR MRSA)'),
-    ("autolysin", '(autolysin OR amidase OR "peptidoglycan hydrolase" OR AtlE OR AtlA)'),
-    ("zinc", '(zinc OR metalloenzyme OR chelation OR chelator)'),
+    ("antibacterial", 'TITLE_ABS:(biofilm OR antibacterial OR antimicrobial OR antibiofilm OR bactericidal)'),
+    ("staph", 'TITLE_ABS:(Staphylococcus OR staphylococcal OR MRSA)'),
+    ("autolysin", 'TITLE_ABS:(autolysin OR amidase OR "peptidoglycan hydrolase" OR AtlE OR AtlA OR autolysis)'),
+    ("zinc", 'TITLE_ABS:(zinc OR metalloenzyme OR chelation OR chelator OR metalloprotein)'),
 ]
 
 
@@ -29,9 +29,9 @@ def clean_name(name):
 
 
 def query(term, context, timeout, email):
-    q = '"%s" AND %s' % (term.replace('"', ""), context)
+    q = 'TITLE_ABS:"%s" AND %s' % (term.replace('"', ""), context)
     params = {"query": q, "format": "json", "pageSize": "5",
-              "resultType": "lite", "sort": "CITED desc"}
+              "resultType": "lite"}
     if email:
         params["email"] = email
     url = BASE + "?" + urllib.parse.urlencode(params)
@@ -146,12 +146,21 @@ def main():
             if total:
                 flagged.append(label)
             print("  %-14s %4d hit%s" % (label, total, "" if total == 1 else "s"))
-            for h in hits[:2]:
+            for h in hits[:3]:
                 if h["title"]:
                     print("      %s (%s %s)" % (h["title"][:78], h["journal"][:28], h["year"]))
         row["flagged"] = ";".join(flagged)
-        row["verdict"] = ("PRIOR ART" if row.get("n_antibacterial") or row.get("n_staph")
-                          else "clear")
+        na = row.get("n_antibacterial") or 0
+        ns = row.get("n_staph") or 0
+        nl = row.get("n_autolysin") or 0
+        if nl:
+            row["verdict"] = "PRIOR ART - autolysin context"
+        elif ns:
+            row["verdict"] = "PRIOR ART - Staphylococcus"
+        elif na:
+            row["verdict"] = "prior art - antibacterial, other organisms"
+        else:
+            row["verdict"] = "clear"
         print("  -> %s" % row["verdict"])
         print()
         rows.append(row)
@@ -170,15 +179,16 @@ def main():
             w.writerow(r)
     print("wrote %s and %s" % (args.out, args.cache))
     print()
-    pa = [r for r in rows if r["verdict"] == "PRIOR ART"]
-    print("%d of %d compounds have antibacterial or Staphylococcus prior art"
-          % (len(pa), len(rows)))
-    if pa:
-        print("  " + ", ".join(r["compound"][:30] for r in pa))
+    for tag in ("PRIOR ART - autolysin context", "PRIOR ART - Staphylococcus",
+                "prior art - antibacterial, other organisms", "clear"):
+        sel = [r for r in rows if r["verdict"] == tag]
+        if sel:
+            print("%-44s %2d: %s" % (tag, len(sel),
+                                     ", ".join(r["compound"][:26] for r in sel)))
     print()
-    print("a hit count is not proof the compound was tested on your target; read the")
-    print("titles. a zero is weaker evidence than it looks, since common chemical names")
-    print("are inconsistent across papers.")
+    print("queries are restricted to title and abstract, so a hit means the compound")
+    print("is named in the abstract of a paper about that topic. still read the titles:")
+    print("a review that mentions the compound in passing will match.")
 
 
 if __name__ == "__main__":
