@@ -1,0 +1,8 @@
+name,smiles
+C01_methyl_gallate,COC(=O)c1cc([O-])c(O)c(O)c1
+C02_ethyl_gallate,CCOC(=O)c1cc([O-])c(O)c(O)c1
+C03_propyl_gallate,CCCOC(=O)c1cc([O-])c(O)c(O)c1
+C04_butyl_gallate,CCCCOC(=O)c1cc([O-])c(O)c(O)c1
+C06_hexyl_gallate,CCCCCCOC(=O)c1cc([O-])c(O)c(O)c1
+C08_octyl_gallate,CCCCCCCCOC(=O)c1cc([O-])c(O)c(O)c1
+C12_dodecyl_gallate,CCCCCCCCCCCCOC(=O)c1cc([O-])c(O)c(O)c1

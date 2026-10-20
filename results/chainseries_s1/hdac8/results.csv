@@ -1,0 +1,8 @@
+id,name,status,seconds,n_poses,top_cnn_score,top_cnn_affinity,top_vina,best_cnn_affinity,best_vina,error
+00001_C01_methyl_gallate,C01_methyl_gallate,ok,3.44,9,0.8160586357,4.7849273682,-5.28096,4.7849273682,-5.65554,
+00002_C02_ethyl_gallate,C02_ethyl_gallate,ok,3.63,9,0.9131821394,5.4651207924,-5.11528,5.4651207924,-5.27847,
+00003_C03_propyl_gallate,C03_propyl_gallate,ok,3.95,9,0.8343438506,4.8173007965,-5.2599,5.0135712624,-5.6273,
+00004_C04_butyl_gallate,C04_butyl_gallate,ok,4.22,9,0.7901802659,5.0774788857,-5.23982,5.2723069191,-5.6726,
+00005_C06_hexyl_gallate,C06_hexyl_gallate,ok,4.84,9,0.7951193452,5.3034806252,-6.12989,5.5005278587,-6.12989,
+00006_C08_octyl_gallate,C08_octyl_gallate,ok,5.87,9,0.5448440909,5.3203625679,-5.02231,5.3203625679,-6.35395,
+00007_C12_dodecyl_gallate,C12_dodecyl_gallate,ok,8.43,9,0.5205187798,5.3788380623,-5.09661,5.9150872231,-6.05855,
