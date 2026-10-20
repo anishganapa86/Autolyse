@@ -1,0 +1,3 @@
+id,name,status,seconds,n_poses,top_cnn_score,top_cnn_affinity,top_vina,best_cnn_affinity,best_vina,error
+00001_OCTYL_GALLATE_s4,OCTYL_GALLATE_s4,ok,5.4,9,0.9030790329,5.6581254005,-6.81092,5.8006567955,-7.39764,
+00002_DODECYL_GALLATE_s4,DODECYL_GALLATE_s4,ok,7.91,9,0.8713570833,5.950445652,-6.23932,6.0914711952,-7.43745,

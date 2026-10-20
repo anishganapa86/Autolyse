@@ -1,0 +1,20 @@
+{
+  "started": "2026-10-19T19:32:29",
+  "gnina_version": "gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.",
+  "receptor": "benchmark/adam17_dekois/receptor_clean.pdb",
+  "ligands": "library/counterscreen_3d.sdf",
+  "box": {
+    "center_x": "51.839",
+    "center_y": "35.181",
+    "center_z": "41.136",
+    "size_x": "26.0",
+    "size_y": "26.0",
+    "size_z": "26.0"
+  },
+  "cnn_scoring": "rescore",
+  "exhaustiveness": 8,
+  "num_modes": 9,
+  "seed": 0,
+  "no_gpu": false,
+  "n_ligands": 2
+}
