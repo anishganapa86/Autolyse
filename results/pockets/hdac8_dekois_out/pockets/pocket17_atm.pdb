@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    17:
+HEADER 0  - Pocket Score                      : -0.0949
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 4.0996
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5815
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 2.6667
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 3.5556
+HEADER 9  - Pocket volume (Monte Carlo)       : 245.3312
+HEADER 10 - Pocket volume (convex hull)       : 7.6837
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1875
+ATOM     61   OH TYR A  20      -1.035  25.410  -3.234  0.62  6.43           O 0
+ATOM    229  NE2 HIS A  42      -2.599  26.726  -5.912  0.00  0.00           N 0
+ATOM    259  OE1 GLU A  46      -3.968  30.620  -4.362  0.00  0.00           O 0
+ATOM    260  OE2 GLU A  46      -2.971  31.381  -6.171  0.27  9.64           O 0
+ATOM    227  CD2 HIS A  42      -1.577  26.717  -6.835  0.00  0.00           C 0
+ATOM   2313  OE1 GLU A 335       3.728  32.444  -6.674  0.54  6.43           O 0
+ATOM    234   CB SER A  43      -0.221  30.795  -9.563  0.00  0.00           C 0
+ATOM    101  CG1 VAL A  25       3.045  24.100  -7.411  0.00  0.00           C 0
+ATOM     69   CA PRO A  22       1.718  23.242  -1.964  0.00  0.00           C 0
+ATOM     71    O PRO A  22       3.852  22.771  -2.883  0.00  0.00           O 0
+ATOM     72   CB PRO A  22       1.744  24.329  -0.882  0.00  0.00           C 0
+ATOM    202    O SER A  39       1.572  28.318 -10.510  0.59  1.07           O 0
+ATOM    204   OG SER A  39       4.831  26.818  -8.160  0.38  6.43           O 0
+ATOM    203   CB SER A  39       4.440  27.432  -9.377  0.00  0.00           C 0
+ATOM    108   OG SER A  26       6.361  24.016  -3.118  0.73  8.57           O 0
+ATOM    200   CA SER A  39       3.216  26.720  -9.949  0.00  0.00           C 0
+ATOM    100   CB VAL A  25       2.489  22.921  -6.622  0.00  0.00           C 0
+TER
+END

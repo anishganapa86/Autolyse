@@ -1,0 +1,44 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     7:
+HEADER 0  - Pocket Score                      : -0.0408
+HEADER 1  - Drug Score                        : 0.0132
+HEADER 2  - Number of alpha spheres           :    28
+HEADER 3  - Mean alpha-sphere radius          : 4.1798
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5967
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 40.1111
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 295.1017
+HEADER 10 - Pocket volume (convex hull)       : 6.6582
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 17.6842
+HEADER 13 - Number of apolar alpha sphere     :    19
+HEADER 14 - Proportion of apolar alpha sphere : 0.6786
+ATOM    272  CD1 ILE A 252      35.864  45.324  59.683  0.00  0.00           C 0
+ATOM    493  CG2 ILE A 279      39.552  48.506  55.098  0.00  0.00           C 0
+ATOM    270  CG1 ILE A 252      36.792  44.601  58.658  0.00  0.00           C 0
+ATOM    520  CD1 ILE A 282      36.039  46.728  55.508  0.00  0.00           C 0
+ATOM    491   CB ILE A 279      40.808  47.915  55.737  0.00  0.00           C 0
+ATOM    490    O ILE A 279      41.626  50.575  56.905  0.00  0.00           O 0
+ATOM    271  CG2 ILE A 252      38.381  43.682  60.454  0.00  0.00           C 0
+ATOM    494  CD1 ILE A 279      39.833  45.559  55.685  0.00  0.00           C 0
+ATOM    492  CG1 ILE A 279      41.014  46.443  55.354  0.00  0.00           C 0
+ATOM    487    N ILE A 279      43.191  48.346  56.188  0.79  2.19           N 0
+ATOM    299   CA ASP A 256      44.186  41.354  59.556  0.00  0.00           C 0
+ATOM    483   CG GLN A 278      45.090  49.849  58.823  0.00  0.00           C 0
+ATOM    479   CA GLN A 278      45.545  48.296  56.816  0.00  0.00           C 0
+ATOM    296  CG2 ILE A 255      43.890  44.015  55.701  0.00  0.00           C 0
+ATOM    268    O ILE A 252      40.555  41.893  58.784  0.60  2.14           O 0
+ATOM    473    O ILE A 277      47.557  46.542  57.533  0.00  0.00           O 0
+ATOM   2013  NH1 ARG A 473      48.126  47.535  61.478  0.15  9.84           N 0
+ATOM    304  OD1 ASP A 256      44.536  42.093  62.585  0.00  0.00           O 0
+ATOM    331  OD2 ASP A 259      48.692  44.184  60.385  0.19  8.57           O 0
+ATOM    328   CB ASP A 259      48.008  42.902  58.493  0.00  0.00           C 0
+ATOM    302   CB ASP A 256      43.190  41.309  60.747  0.00  0.00           C 0
+ATOM    298    N ASP A 256      43.466  41.396  58.289  0.00  0.00           N 0
+TER
+END

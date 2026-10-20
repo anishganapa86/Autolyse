@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     1:
+HEADER 0  - Pocket Score                      : 0.0252
+HEADER 1  - Drug Score                        : 0.0005
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.7198
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4301
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 1.1111
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.1111
+HEADER 9  - Pocket volume (Monte Carlo)       : 257.2003
+HEADER 10 - Pocket volume (convex hull)       : 15.1005
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2105
+ATOM    919    O LYS A 331      44.795  57.610  48.902  0.35  5.36           O 0
+ATOM    932    N CYS A 333      47.255  53.643  48.737  0.59  4.37           N 0
+ATOM   1972    O CYS A 469      51.290  55.545  51.483  0.64  6.43           O 0
+ATOM   1993  NE2 GLN A 471      47.962  58.061  53.684  0.00  0.00           N 0
+ATOM    926   CA VAL A 332      45.294  54.988  48.317  0.00  0.00           C 0
+ATOM   1973   CB CYS A 469      52.023  56.078  48.744  0.00  0.00           C 0
+ATOM   1970   CA CYS A 469      52.804  56.570  49.965  0.00  0.00           C 0
+ATOM   1963    O GLU A 468      53.768  58.798  48.810  0.00  0.00           O 0
+ATOM     50   CB LYS A 226      46.104  53.139  53.538  0.00  0.00           C 0
+ATOM    503  OE2 GLU A 280      43.745  56.144  53.889  0.54  2.14           O 0
+ATOM   1179   CD PRO A 366      49.295  55.764  45.267  0.00  0.00           C 0
+ATOM   1178   CG PRO A 366      48.340  56.714  44.583  0.00  0.00           C 0
+ATOM   1176    O PRO A 366      50.818  57.135  42.416  0.52  6.43           O 0
+ATOM   1968  OE2 GLU A 468      54.907  56.963  44.023  0.85  4.29           O 0
+ATOM   1965   CG GLU A 468      55.359  57.729  46.237  0.00  0.00           C 0
+ATOM    927    C VAL A 332      46.531  54.267  47.810  0.00  0.00           C 0
+TER
+END

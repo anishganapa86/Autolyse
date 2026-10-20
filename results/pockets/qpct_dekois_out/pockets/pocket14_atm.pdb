@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    14:
+HEADER 0  - Pocket Score                      : 0.0453
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.9106
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6978
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 0.5556
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 3.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 174.3678
+HEADER 10 - Pocket volume (convex hull)       : 5.5421
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.0952
+ATOM   1513   CG PRO A 227     -15.347 -21.412  42.441  0.00  0.00           C 0
+ATOM   1498    O SER A 225     -14.907 -16.582  42.252  0.00  0.00           O 0
+ATOM   1508    N PRO A 227     -16.035 -20.102  40.625  0.63  1.09           N 0
+ATOM   1514   CD PRO A 227     -16.117 -20.105  42.097  0.00  0.00           C 0
+ATOM   1574   CB SER A 236     -12.662 -18.948  36.931  0.00  0.00           C 0
+ATOM   1566    O THR A 235     -13.224 -22.612  38.221  0.83  3.21           O 0
+ATOM   1493    O ALA A 224     -11.694 -16.278  38.810  0.48  5.36           O 0
+ATOM   1601  CE1 HIS A 239      -8.955 -20.664  35.504  0.00  0.00           C 0
+ATOM   1562    O GLY A 234      -8.762 -23.360  38.387  0.41  9.64           O 0
+ATOM   1561    C GLY A 234      -9.707 -23.941  38.952  0.00  0.00           C 0
+ATOM   1551    O ARG A 233     -10.286 -24.770  42.887  0.00  0.00           O 0
+ATOM   1565    C THR A 235     -12.361 -22.409  37.377  0.00  0.00           C 0
+ATOM   1570    N SER A 236     -12.357 -21.343  36.571  0.00  0.00           N 0
+ATOM   1560   CA GLY A 234      -9.512 -24.587  40.304  0.00  0.00           C 0
+ATOM   1563    N THR A 235     -10.925 -24.027  38.443  0.00  0.00           N 0
+ATOM   1509   CA PRO A 227     -15.706 -21.439  40.110  0.00  0.00           C 0
+ATOM   1497    C SER A 225     -14.607 -16.294  41.086  0.00  0.00           C 0
+ATOM   1503    C THR A 226     -16.060 -19.083  39.733  0.00  0.00           C 0
+ATOM   1496   CA SER A 225     -13.410 -15.389  40.783  0.00  0.00           C 0
+TER
+END

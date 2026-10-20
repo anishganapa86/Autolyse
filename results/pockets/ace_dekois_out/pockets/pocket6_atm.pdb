@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     6:
+HEADER 0  - Pocket Score                      : -0.0052
+HEADER 1  - Drug Score                        : 0.0095
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.8118
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6393
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 10.1667
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 235.9021
+HEADER 10 - Pocket volume (convex hull)       : 9.8400
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 14.7500
+HEADER 13 - Number of apolar alpha sphere     :    16
+HEADER 14 - Proportion of apolar alpha sphere : 0.7619
+ATOM   4345    C PRO A 575      46.996  58.405  41.570  0.00  0.00           C 0
+ATOM   4355   CG GLU A 576      47.737  61.267  44.604  0.00  0.00           C 0
+ATOM   4379  OE1 GLN A 579      50.345  62.020  38.431  0.00  0.00           O 0
+ATOM   4347   CB PRO A 575      44.790  59.174  40.573  0.00  0.00           C 0
+ATOM   4346    O PRO A 575      47.932  58.386  40.773  0.66  1.07           O 0
+ATOM   4354   CB GLU A 576      48.298  59.863  44.715  0.00  0.00           C 0
+ATOM   4388  CD2 LEU A 580      54.751  58.848  44.481  0.00  0.00           C 0
+ATOM   4357  OE1 GLU A 576      48.606  61.980  46.706  0.00  0.00           O 0
+ATOM   4377   CG GLN A 579      51.904  60.466  39.378  0.00  0.00           C 0
+ATOM   4376   CB GLN A 579      51.016  59.409  40.015  0.00  0.00           C 0
+ATOM   4350    N GLU A 576      47.143  58.773  42.839  0.00  0.00           N 0
+ATOM   4421   CB PRO A 585      47.139  59.953  37.359  0.00  0.00           C 0
+ATOM   4386   CG LEU A 580      53.531  57.926  44.441  0.00  0.00           C 0
+ATOM   4387  CD1 LEU A 580      53.158  57.479  45.844  0.00  0.00           C 0
+ATOM   4288  CD1 LEU A 568      50.460  57.079  47.871  0.00  0.00           C 0
+ATOM   4289  CD2 LEU A 568      51.101  58.022  50.102  0.00  0.00           C 0
+ATOM   4353    O GLU A 576      50.556  58.049  43.172  0.00  0.00           O 0
+ATOM   4351   CA GLU A 576      48.450  59.169  43.359  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    10:
+HEADER 0  - Pocket Score                      : -0.0408
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 4.0275
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6815
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 14.0000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 6.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 248.5347
+HEADER 10 - Pocket volume (convex hull)       : 10.6394
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2222
+ATOM   1957   CE LYS A 289     -19.653  22.151 -23.634  0.00  0.00           C 0
+ATOM   1995  NE2 GLN A 293     -20.692  17.949 -23.490  0.41  3.28           N 0
+ATOM   1994  OE1 GLN A 293     -22.760  17.124 -23.702  0.00  0.00           O 0
+ATOM   1958   NZ LYS A 289     -20.344  23.323 -24.241  0.00  0.00           N 0
+ATOM   1956   CD LYS A 289     -18.455  21.726 -24.465  0.00  0.00           C 0
+ATOM   1992   CG GLN A 293     -20.977  15.910 -24.752  0.00  0.00           C 0
+ATOM   1952    C LYS A 289     -16.954  17.423 -24.693  0.00  0.00           C 0
+ATOM   1959    N TYR A 290     -16.574  16.900 -25.877  0.00  0.00           N 0
+ATOM   1993   CD GLN A 293     -21.553  17.053 -23.950  0.00  0.00           C 0
+ATOM   1955   CG LYS A 289     -17.936  20.375 -24.007  0.00  0.00           C 0
+ATOM   1953    O LYS A 289     -17.895  16.990 -24.038  0.00  0.00           O 0
+ATOM   1928   CA LYS A 286     -13.789  20.548 -28.014  0.00  0.00           C 0
+ATOM   1930    O LYS A 286     -14.777  18.366 -27.757  0.60  1.07           O 0
+ATOM   1954   CB LYS A 289     -16.662  19.935 -24.715  0.00  0.00           C 0
+ATOM   1932   CG LYS A 286     -14.530  22.141 -29.869  0.00  0.00           C 0
+ATOM   1965  CD1 TYR A 290     -18.245  14.511 -29.452  0.00  0.00           C 0
+ATOM   1603   OH TYR A 241     -17.337  17.492 -31.065  0.00  0.00           O 0
+ATOM   1960   CA TYR A 290     -17.209  15.741 -26.499  0.00  0.00           C 0
+TER
+END

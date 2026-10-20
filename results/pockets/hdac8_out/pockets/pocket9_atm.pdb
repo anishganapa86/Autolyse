@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     9:
+HEADER 0  - Pocket Score                      : 0.1522
+HEADER 1  - Drug Score                        : 0.0106
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 3.8010
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4680
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 7.5714
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.8571
+HEADER 9  - Pocket volume (Monte Carlo)       : 293.9988
+HEADER 10 - Pocket volume (convex hull)       : 13.1557
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 13.0000
+HEADER 13 - Number of apolar alpha sphere     :    14
+HEADER 14 - Proportion of apolar alpha sphere : 0.5600
+ATOM   1554   CB ASP A 175     -19.353  16.077 -33.182  0.00  0.00           C 0
+ATOM   1160   CD LYS A 134     -17.807  17.599 -26.430  0.00  0.00           C 0
+ATOM   1147   CD LYS A 133     -20.137  21.119 -31.910  0.00  0.00           C 0
+ATOM   1159   CG LYS A 134     -18.668  18.864 -26.432  0.00  0.00           C 0
+ATOM   1557  OD2 ASP A 175     -18.958  18.239 -34.101  0.00  0.00           O 0
+ATOM   1154    N LYS A 134     -20.961  20.154 -27.401  0.00  0.00           N 0
+ATOM   1562    O ALA A 176     -20.962  11.436 -29.624  0.00  0.00           O 0
+ATOM   1553    O ASP A 175     -19.493  12.943 -32.008  0.00  0.00           O 0
+ATOM   1560   CA ALA A 176     -21.537  13.646 -30.351  0.00  0.00           C 0
+ATOM   1530    O GLY A 172     -22.982  16.832 -32.378  0.00  0.00           O 0
+ATOM    497   CZ PHE A  58     -23.365  17.603 -27.883  0.00  0.00           C 0
+ATOM    481    O THR A  57     -24.481  13.575 -21.754  0.48  9.64           O 0
+ATOM    493  CD1 PHE A  58     -23.524  15.853 -26.184  0.00  0.00           C 0
+ATOM    488   CA PHE A  58     -24.144  16.006 -23.013  0.00  0.00           C 0
+ATOM    490    O PHE A  58     -22.313  17.393 -23.627  0.66  5.36           O 0
+ATOM   1161   CE LYS A 134     -17.402  17.214 -25.005  0.00  0.00           C 0
+ATOM   1158   CB LYS A 134     -20.013  18.613 -25.748  0.00  0.00           C 0
+ATOM   1552    C ASP A 175     -20.168  13.909 -32.309  0.00  0.00           C 0
+ATOM    495  CE1 PHE A  58     -22.956  16.352 -27.376  0.00  0.00           C 0
+ATOM   1559    N ALA A 176     -21.181  14.330 -31.579  0.00  0.00           N 0
+TER
+END

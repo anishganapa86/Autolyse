@@ -1,0 +1,45 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     2:
+HEADER 0  - Pocket Score                      : 0.2656
+HEADER 1  - Drug Score                        : 0.0129
+HEADER 2  - Number of alpha spheres           :    31
+HEADER 3  - Mean alpha-sphere radius          : 3.9711
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5345
+HEADER 5  - Mean B-factor of pocket residues  : 0.5016
+HEADER 6  - Hydrophobicity Score              : 11.3000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.7000
+HEADER 9  - Pocket volume (Monte Carlo)       : 247.2967
+HEADER 10 - Pocket volume (convex hull)       : 11.6976
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 11.0000
+HEADER 13 - Number of apolar alpha sphere     :    12
+HEADER 14 - Proportion of apolar alpha sphere : 0.3871
+ATOM    199   CD LYS A  30      31.675  59.472  79.636  0.00  0.00           C 0
+ATOM   1629  CG2 ILE A 204      34.066  54.896  87.071  0.00  0.00           C 0
+ATOM   1681   CB PRO A 211      36.156  53.847  83.613  0.00  0.00           C 0
+ATOM    200   CE LYS A  30      33.118  59.152  79.269  0.00  0.00           C 0
+ATOM   1694  CE3 TRP A 212      28.949  53.922  81.773  0.00  0.00           C 0
+ATOM   1602   NZ LYS A 201      27.531  56.962  85.085  0.61  3.28           N 0
+ATOM    188    O MET A  29      28.215  57.589  80.476  0.40  1.07           O 0
+ATOM    183  OD1 ASN A  28      31.811  54.951  78.921  0.41  1.07           O 0
+ATOM   1630  CD1 ILE A 204      31.725  52.815  86.489  0.00  0.00           C 0
+ATOM   1599   CG LYS A 201      27.616  55.468  87.686  0.00  0.00           C 0
+ATOM   1627   CB ILE A 204      33.256  54.111  88.113  0.00  0.00           C 0
+ATOM   1687    O TRP A 212      34.863  53.243  80.010  0.68  3.21           O 0
+ATOM    194   CA LYS A  30      28.686  60.275  79.792  0.00  0.00           C 0
+ATOM    202    N ALA A  31      27.602  61.416  81.639  0.59  3.28           N 0
+ATOM   1597    O LYS A 201      31.056  55.846  90.455  0.00  0.00           O 0
+ATOM   1595   CA LYS A 201      29.189  54.692  89.504  0.00  0.00           C 0
+ATOM   1684    N TRP A 212      33.663  52.490  82.272  0.68  2.19           N 0
+ATOM   1691  CD2 TRP A 212      29.582  52.802  82.329  0.00  0.00           C 0
+ATOM   1076  OD1 ASP A 138      28.354  59.664  86.018  0.00  0.00           O 0
+ATOM   1636   CG LYS A 205      32.389  58.770  90.208  0.00  0.00           C 0
+ATOM   1638   CE LYS A 205      30.220  59.933  89.654  0.00  0.00           C 0
+ATOM   1639   NZ LYS A 205      30.798  60.829  88.611  0.62  4.37           N 0
+ATOM   1598   CB LYS A 201      28.123  55.692  89.087  0.00  0.00           C 0
+TER
+END

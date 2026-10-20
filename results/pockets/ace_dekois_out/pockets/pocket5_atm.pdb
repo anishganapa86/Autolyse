@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     5:
+HEADER 0  - Pocket Score                      : -0.0021
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.9634
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7045
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 30.7143
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.8571
+HEADER 9  - Pocket volume (Monte Carlo)       : 257.2352
+HEADER 10 - Pocket volume (convex hull)       : 4.7875
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0667
+ATOM   1874   CG LEU A 266      35.151  24.620  14.203  0.00  0.00           C 0
+ATOM   1791  NE2 HIS A 256      35.147  20.717  14.256  0.52  5.47           N 0
+ATOM   1869    N LEU A 266      32.547  25.361  15.636  0.00  0.00           N 0
+ATOM   1875  CD1 LEU A 266      35.586  24.085  12.850  0.00  0.00           C 0
+ATOM   1832    O ALA A 261      31.183  19.013  16.138  0.69  8.57           O 0
+ATOM   1866   CG ASN A 265      28.942  25.718  16.233  0.00  0.00           C 0
+ATOM   1865   CB ASN A 265      29.549  24.984  17.415  0.00  0.00           C 0
+ATOM   1862   CA ASN A 265      30.875  24.314  17.070  0.00  0.00           C 0
+ATOM   1861    N ASN A 265      31.371  23.546  18.207  0.00  0.00           N 0
+ATOM   1856    O ILE A 264      32.342  21.947  16.953  0.46  2.14           O 0
+ATOM   1837    O GLN A 262      28.886  17.477  19.020  0.00  0.00           O 0
+ATOM   1855    C ILE A 264      32.086  22.436  18.052  0.00  0.00           C 0
+ATOM   1867  OD1 ASN A 265      29.645  26.130  15.311  0.71  6.43           O 0
+ATOM   1868  ND2 ASN A 265      27.629  25.900  16.267  0.00  0.00           N 0
+ATOM   1853    N ILE A 264      32.111  20.381  19.399  0.00  0.00           N 0
+ATOM   1845    C HIS A 263      31.463  19.934  20.470  0.00  0.00           C 0
+ATOM   1846    O HIS A 263      31.210  20.645  21.445  0.00  0.00           O 0
+TER
+END

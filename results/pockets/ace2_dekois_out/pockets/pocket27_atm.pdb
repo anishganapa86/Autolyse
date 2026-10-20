@@ -1,0 +1,34 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    27:
+HEADER 0  - Pocket Score                      : -0.1355
+HEADER 1  - Drug Score                        : 0.0005
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.9223
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4616
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 37.1429
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 91.0454
+HEADER 10 - Pocket volume (convex hull)       : 0.2699
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.3125
+ATOM   3454  CD1 ILE A 446      52.194   4.828  17.042  0.00  0.00           C 0
+ATOM   3426  NE2 GLN A 442      55.746   6.865  20.132  0.57  4.37           N 0
+ATOM   3143  OE1 GLU A 406      47.543   7.689  19.649  0.29  9.64           O 0
+ATOM   3446  CG2 THR A 445      51.247   3.804  21.575  0.00  0.00           C 0
+ATOM   3164    O SER A 409      52.553  11.687  19.203  0.68  3.21           O 0
+ATOM   3174  CD2 LEU A 410      52.039   8.515  15.254  0.00  0.00           C 0
+ATOM   3425  OE1 GLN A 442      55.635   8.135  18.277  0.67  2.14           O 0
+ATOM   3165   CB SER A 409      49.668  11.259  20.396  0.00  0.00           C 0
+ATOM   2861  CD1 LEU A 370      52.333   9.971  23.433  0.00  0.00           C 0
+ATOM   3163    C SER A 409      51.428  11.933  18.777  0.00  0.00           C 0
+ATOM   3167    N LEU A 410      51.103  11.764  17.506  0.00  0.00           N 0
+ATOM   3452  CG1 ILE A 446      51.431   3.829  17.905  0.00  0.00           C 0
+TER
+END

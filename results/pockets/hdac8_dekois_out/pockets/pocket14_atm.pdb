@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    14:
+HEADER 0  - Pocket Score                      : -0.0614
+HEADER 1  - Drug Score                        : 0.0032
+HEADER 2  - Number of alpha spheres           :    26
+HEADER 3  - Mean alpha-sphere radius          : 3.6179
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4369
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 38.7143
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.4286
+HEADER 9  - Pocket volume (Monte Carlo)       : 183.8096
+HEADER 10 - Pocket volume (convex hull)       : 8.2490
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 18.0000
+HEADER 13 - Number of apolar alpha sphere     :    19
+HEADER 14 - Proportion of apolar alpha sphere : 0.7308
+ATOM   2415  OE2 GLU A 347      -9.911  34.511 -25.048  0.45  4.29           O 0
+ATOM   1910  CG2 VAL A 282     -10.396  28.217 -28.233  0.00  0.00           C 0
+ATOM   2412   CG GLU A 347      -8.431  33.791 -26.767  0.00  0.00           C 0
+ATOM   2178  CE1 TYR A 317     -11.502  28.179 -23.854  0.00  0.00           C 0
+ATOM   2416    N ILE A 348      -4.560  31.675 -27.720  0.00  0.00           N 0
+ATOM   1895  OG1 THR A 280      -7.212  27.133 -30.278  0.00  0.00           O 0
+ATOM   1903   CD PRO A 281      -5.280  27.021 -26.948  0.00  0.00           C 0
+ATOM   2176  CD1 TYR A 317     -10.464  28.342 -22.942  0.00  0.00           C 0
+ATOM   1901   CB PRO A 281      -6.492  26.002 -25.247  0.00  0.00           C 0
+ATOM   2174   CB TYR A 317      -8.441  27.491 -21.675  0.00  0.00           C 0
+ATOM   2402    O LEU A 346      -5.014  31.707 -23.974  0.71  2.14           O 0
+ATOM   2175   CG TYR A 317      -9.561  27.312 -22.680  0.00  0.00           C 0
+ATOM   1902   CG PRO A 281      -5.172  26.681 -25.514  0.00  0.00           C 0
+ATOM   2404   CG LEU A 346      -7.023  31.797 -21.277  0.00  0.00           C 0
+ATOM   2407    N GLU A 347      -5.972  33.541 -24.926  0.00  0.00           N 0
+ATOM   2401    C LEU A 346      -5.463  32.856 -23.871  0.00  0.00           C 0
+ATOM   2406  CD2 LEU A 346      -8.445  31.688 -20.713  0.00  0.00           C 0
+ATOM   2408   CA GLU A 347      -6.047  32.963 -26.264  0.00  0.00           C 0
+ATOM   2411   CB GLU A 347      -6.970  33.769 -27.195  0.00  0.00           C 0
+ATOM   2419    O ILE A 348      -4.659  31.092 -30.445  0.00  0.00           O 0
+TER
+END

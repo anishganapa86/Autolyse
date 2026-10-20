@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     3:
+HEADER 0  - Pocket Score                      : 0.0375
+HEADER 1  - Drug Score                        : 0.0008
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.7530
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4454
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 6.8000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 280.7398
+HEADER 10 - Pocket volume (convex hull)       : 11.9040
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.1333
+ATOM   1831    O ASP A 272       7.054  24.460 -30.264  0.44  3.21           O 0
+ATOM   1826    C GLY A 271       5.208  27.169 -29.231  0.00  0.00           C 0
+ATOM   1827    O GLY A 271       6.101  27.655 -28.517  0.28  2.14           O 0
+ATOM   1825   CA GLY A 271       4.389  28.058 -30.147  0.00  0.00           C 0
+ATOM   1856   SG CYS A 275       8.401  24.845 -35.031  0.00  0.00           S 0
+ATOM   1837   CA PRO A 273       9.462  24.129 -28.858  0.00  0.00           C 0
+ATOM   1855   CB CYS A 275       8.534  23.654 -33.672  0.00  0.00           C 0
+ATOM   1824    N GLY A 271       3.380  27.354 -30.952  0.70  1.09           N 0
+ATOM   1852   CA CYS A 275       7.215  22.992 -33.261  0.00  0.00           C 0
+ATOM   1857    N SER A 276       5.551  21.332 -34.037  0.00  0.00           N 0
+ATOM   1832   CB ASP A 272       4.896  23.602 -28.157  0.00  0.00           C 0
+ATOM   1851    N CYS A 275       7.417  22.328 -31.966  0.00  0.00           N 0
+ATOM   1814    O ILE A 269       2.016  24.735 -29.433  0.00  0.00           O 0
+ATOM   1866    O PHE A 277       1.664  23.105 -34.016  0.58  2.14           O 0
+ATOM   2459  NH1 ARG A 353       5.161  24.306 -36.477  0.69  2.19           N 0
+ATOM   2443   OG SER A 351       2.900  28.102 -36.016  0.67  5.36           O 0
+ATOM   2442   CB SER A 351       2.829  29.515 -36.014  0.00  0.00           C 0
+ATOM   1799    O ASP A 267       3.188  20.218 -29.009  0.39  1.07           O 0
+TER
+END

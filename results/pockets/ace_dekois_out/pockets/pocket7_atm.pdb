@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     7:
+HEADER 0  - Pocket Score                      : -0.0369
+HEADER 1  - Drug Score                        : 0.0025
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.8128
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5681
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : -3.8000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.6000
+HEADER 9  - Pocket volume (Monte Carlo)       : 179.3084
+HEADER 10 - Pocket volume (convex hull)       : 5.7717
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 11.0000
+HEADER 13 - Number of apolar alpha sphere     :    12
+HEADER 14 - Proportion of apolar alpha sphere : 0.6316
+ATOM      5   CB ASP A  40      34.164  71.307  66.082  0.00  0.00           C 0
+ATOM     27   CB GLU A  43      35.786  67.567  68.983  0.00  0.00           C 0
+ATOM      2   CA ASP A  40      35.516  71.700  66.671  0.00  0.00           C 0
+ATOM     28   CG GLU A  43      35.106  67.294  70.321  0.00  0.00           C 0
+ATOM     31  OE2 GLU A  43      32.893  66.406  70.397  0.00  0.00           O 0
+ATOM    523  CE2 PHE A 102      34.150  65.805  65.624  0.00  0.00           C 0
+ATOM    521  CD2 PHE A 102      33.477  66.006  64.423  0.00  0.00           C 0
+ATOM    508    O LYS A 101      28.246  66.395  64.097  0.09  7.50           O 0
+ATOM    515   CA PHE A 102      30.553  65.815  62.694  0.00  0.00           C 0
+ATOM      8  OD2 ASP A  40      32.796  71.329  64.161  0.00  6.43           O 0
+ATOM    520  CD1 PHE A 102      32.521  63.815  64.573  0.00  0.00           C 0
+ATOM    509   CB LYS A 101      27.664  63.936  65.879  0.00  0.00           C 0
+ATOM    507    C LYS A 101      28.520  65.212  63.881  0.00  0.00           C 0
+ATOM    519   CG PHE A 102      32.660  65.015  63.886  0.00  0.00           C 0
+ATOM    522  CE1 PHE A 102      33.190  63.600  65.776  0.00  0.00           C 0
+ATOM    487  OE1 GLN A  98      29.338  62.102  68.852  0.48  6.43           O 0
+ATOM    524   CZ PHE A 102      34.007  64.597  66.303  0.00  0.00           C 0
+TER
+END

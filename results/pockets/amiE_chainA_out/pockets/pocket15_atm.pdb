@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    15:
+HEADER 0  - Pocket Score                      : 0.0469
+HEADER 1  - Drug Score                        : 0.0027
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.9151
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6140
+HEADER 5  - Mean B-factor of pocket residues  : 0.1769
+HEADER 6  - Hydrophobicity Score              : 13.1429
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.4286
+HEADER 9  - Pocket volume (Monte Carlo)       : 189.8211
+HEADER 10 - Pocket volume (convex hull)       : 2.3882
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.5000
+ATOM    540  CG2 ILE A  73      14.927  76.562  87.758  0.00  0.00           C 0
+ATOM    542    N ALA A  74      11.409  77.116  86.721  0.73  1.09           N 0
+ATOM    543   CA ALA A  74      10.669  78.371  86.783  0.00  0.00           C 0
+ATOM    546   CB ALA A  74      10.179  78.794  85.388  0.00  0.00           C 0
+ATOM    573   CE LYS A  77      15.755  79.759  89.498  0.00  0.00           C 0
+ATOM    516    O ASP A  70      11.897  76.012  83.977  0.72  3.21           O 0
+ATOM    572   CD LYS A  77      14.444  80.508  89.709  0.00  0.00           C 0
+ATOM    723  CD1 ILE A  95      18.945  72.751  84.196  0.00  0.00           C 0
+ATOM    520  OD2 ASP A  70      15.756  75.290  80.833  0.00  0.00           O 0
+ATOM    258  OD2 ASP A  37      18.276  78.027  86.823  0.64  6.43           O 0
+ATOM    707  NH2 ARG A  93      20.397  74.766  81.593  0.00  5.47           N 0
+ATOM    514   CA ASP A  70      13.240  74.664  82.539  0.00  0.00           C 0
+ATOM    517   CB ASP A  70      13.426  75.286  81.157  0.00  0.00           C 0
+ATOM    541  CD1 ILE A  73      16.228  73.918  86.623  0.00  0.00           C 0
+ATOM    538   CB ILE A  73      14.159  75.398  87.114  0.00  0.00           C 0
+TER
+END

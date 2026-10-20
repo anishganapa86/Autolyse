@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    14:
+HEADER 0  - Pocket Score                      : -0.0948
+HEADER 1  - Drug Score                        : 0.0007
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 3.9143
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4779
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 6.4444
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.8889
+HEADER 9  - Pocket volume (Monte Carlo)       : 283.2613
+HEADER 10 - Pocket volume (convex hull)       : 11.3792
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 11.0000
+HEADER 13 - Number of apolar alpha sphere     :    12
+HEADER 14 - Proportion of apolar alpha sphere : 0.4800
+ATOM    598    O LYS A 292      25.829  48.175  27.725  0.66  2.14           O 0
+ATOM    605   CA PRO A 293      24.560  47.483  25.389  0.00  0.00           C 0
+ATOM    611    N GLY A 294      26.886  46.885  24.957  0.63  8.75           N 0
+ATOM    684   NZ LYS A 302      23.115  40.245  28.655  0.00  0.00           N 0
+ATOM    591    O VAL A 291      23.657  47.696  30.378  0.00  0.00           O 0
+ATOM    594  CG2 VAL A 291      26.272  46.146  31.508  0.00  0.00           C 0
+ATOM    671    N ALA A 301      26.559  42.085  36.007  0.56  1.09           N 0
+ATOM    573    O GLN A 289      25.441  46.093  35.975  0.00  0.00           O 0
+ATOM    675   CB ALA A 301      24.560  40.633  36.101  0.00  0.00           C 0
+ATOM    676    N LYS A 302      26.909  39.986  34.071  0.71  1.09           N 0
+ATOM    667   CB MET A 300      28.339  44.209  34.573  0.00  0.00           C 0
+ATOM    618    O GLU A 295      28.995  46.453  29.091  0.70  6.43           O 0
+ATOM    682   CD LYS A 302      25.001  40.027  30.255  0.00  0.00           C 0
+ATOM    680   CB LYS A 302      27.027  39.418  31.691  0.00  0.00           C 0
+ATOM    670   CE MET A 300      30.068  42.402  31.373  0.00  0.00           C 0
+ATOM    681   CG LYS A 302      25.510  39.253  31.480  0.00  0.00           C 0
+ATOM    669   SD MET A 300      29.538  43.864  32.126  0.00  0.00           S 0
+ATOM    683   CE LYS A 302      23.497  39.828  30.013  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    11:
+HEADER 0  - Pocket Score                      : 0.1333
+HEADER 1  - Drug Score                        : 0.0101
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.7968
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5674
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 9.8000
+HEADER 7  - Polarity Score                    :     1
+HEADER 8  - Amino Acid based volume Score     : 2.6000
+HEADER 9  - Pocket volume (Monte Carlo)       : 223.3877
+HEADER 10 - Pocket volume (convex hull)       : 2.5742
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 12.0000
+HEADER 13 - Number of apolar alpha sphere     :    13
+HEADER 14 - Proportion of apolar alpha sphere : 0.7222
+ATOM   1769    O GLY A 198     -17.289  22.134 -44.396  0.00  0.00           O 0
+ATOM   1718    O SER A 192     -19.471  25.314 -48.509  0.68  1.07           O 0
+ATOM   1730    N GLY A 194     -17.864  28.076 -47.966  0.00  0.00           N 0
+ATOM   1724   CA PRO A 193     -17.432  26.722 -49.911  0.00  0.00           C 0
+ATOM   1713   CZ PHE A 191     -17.468  20.009 -47.786  0.00  0.00           C 0
+ATOM   1717    C SER A 192     -19.384  25.188 -49.739  0.00  0.00           C 0
+ATOM   1723    N PRO A 193     -18.435  25.812 -50.467  0.00  0.00           N 0
+ATOM   1729   CD PRO A 193     -18.102  25.492 -51.841  0.00  0.00           C 0
+ATOM   1727   CB PRO A 193     -16.247  26.650 -50.721  0.00  0.00           C 0
+ATOM   1728   CG PRO A 193     -16.715  26.078 -52.049  0.00  0.00           C 0
+ATOM   1712  CE2 PHE A 191     -17.956  19.140 -48.784  0.00  0.00           C 0
+ATOM   1716   CA SER A 192     -20.346  24.277 -50.490  0.00  0.00           C 0
+ATOM   1706    O PHE A 191     -21.510  21.886 -51.143  0.65  5.36           O 0
+ATOM   1710  CD2 PHE A 191     -19.326  19.154 -49.124  0.00  0.00           C 0
+ATOM   1711  CE1 PHE A 191     -18.349  20.894 -47.129  0.00  0.00           C 0
+ATOM   1767   CA GLY A 198     -18.989  23.798 -44.124  0.00  0.00           C 0
+TER
+END

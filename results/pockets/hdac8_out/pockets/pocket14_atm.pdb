@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    14:
+HEADER 0  - Pocket Score                      : 0.1042
+HEADER 1  - Drug Score                        : 0.0008
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.7431
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4481
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 43.5714
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.1429
+HEADER 9  - Pocket volume (Monte Carlo)       : 198.1131
+HEADER 10 - Pocket volume (convex hull)       : 7.4698
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.2857
+ATOM   2827   CZ PHE A 325     -57.355  33.975 -45.342  0.00  0.00           C 0
+ATOM   2778   CB ILE A 319     -54.535  29.497 -45.309  0.00  0.00           C 0
+ATOM   2774    N ILE A 319     -56.227  28.228 -46.602  0.36  4.37           N 0
+ATOM   2870    N VAL A 333     -52.884  29.850 -49.375  0.44  5.47           N 0
+ATOM   2847    O TYR A 328     -50.778  33.666 -47.751  0.42  3.21           O 0
+ATOM   2866    O PRO A 330     -53.234  36.217 -51.951  0.00  0.00           O 0
+ATOM   2826  CE2 PHE A 325     -56.843  35.245 -45.000  0.00  0.00           C 0
+ATOM   2848   CB TYR A 328     -50.736  32.422 -45.291  0.00  0.00           C 0
+ATOM   2865    C PRO A 330     -52.168  35.821 -51.479  0.00  0.00           C 0
+ATOM   2859   CA GLY A 329     -50.437  36.368 -48.150  0.00  0.00           C 0
+ATOM   2858    N GLY A 329     -50.119  35.660 -46.923  0.00  0.00           N 0
+ATOM   2820    O PHE A 325     -52.874  34.975 -43.343  0.55  2.14           O 0
+ATOM   2825  CE1 PHE A 325     -57.298  32.918 -44.409  0.00  0.00           C 0
+ATOM   2832    O THR A 326     -51.100  37.523 -44.425  0.39  3.21           O 0
+ATOM   2830   CA THR A 326     -52.760  37.682 -42.656  0.00  0.00           C 0
+ATOM   2824  CD2 PHE A 325     -56.275  35.458 -43.725  0.00  0.00           C 0
+ATOM   2846    C TYR A 328     -50.318  34.349 -46.834  0.00  0.00           C 0
+TER
+END

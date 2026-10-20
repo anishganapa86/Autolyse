@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    13:
+HEADER 0  - Pocket Score                      : -0.0636
+HEADER 1  - Drug Score                        : 0.0006
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.9702
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6701
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 8.8000
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 3.6000
+HEADER 9  - Pocket volume (Monte Carlo)       : 232.0962
+HEADER 10 - Pocket volume (convex hull)       : 3.8899
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.6000
+ATOM   1003    C PRO A 163      41.469  18.339  44.662  0.00  0.00           C 0
+ATOM   1004    O PRO A 163      41.741  18.421  43.464  0.00  0.00           O 0
+ATOM   1006   CG PRO A 163      43.463  17.724  46.776  0.00  0.00           C 0
+ATOM   1009   CA ASP A 164      39.956  16.455  44.305  0.00  0.00           C 0
+ATOM   1011    O ASP A 164      39.774  16.639  41.919  0.65  1.07           O 0
+ATOM   1038  ND2 ASN A 167      43.764  14.867  39.989  0.46  5.47           N 0
+ATOM   1014  OD1 ASP A 164      40.598  14.605  46.408  0.69  7.50           O 0
+ATOM   1036   CG ASN A 167      44.086  16.138  40.204  0.00  0.00           C 0
+ATOM   1035   CB ASN A 167      43.052  16.986  40.915  0.00  0.00           C 0
+ATOM   1005   CB PRO A 163      43.591  18.917  45.850  0.00  0.00           C 0
+ATOM   1037  OD1 ASN A 167      45.159  16.625  39.837  0.19  9.64           O 0
+ATOM    974  CD2 LEU A 159      36.597  13.565  42.826  0.00  0.00           C 0
+ATOM   1045  CG2 VAL A 168      38.539  14.666  39.385  0.00  0.00           C 0
+ATOM   1012   CB ASP A 164      38.917  15.674  45.112  0.00  0.00           C 0
+TER
+END

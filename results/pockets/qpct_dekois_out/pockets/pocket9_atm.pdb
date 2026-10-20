@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     9:
+HEADER 0  - Pocket Score                      : 0.0639
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.6707
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4069
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : -7.1111
+HEADER 7  - Polarity Score                    :     8
+HEADER 8  - Amino Acid based volume Score     : 3.1111
+HEADER 9  - Pocket volume (Monte Carlo)       : 205.4739
+HEADER 10 - Pocket volume (convex hull)       : 12.2316
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM   1980   CB ASP A 286     -25.571  -3.201  -1.592  0.00  0.00           C 0
+ATOM   2433  OD2 ASP A 340     -24.121   0.846   3.736  0.00  0.00           O 0
+ATOM   1983  OD2 ASP A 286     -27.608  -1.951  -1.637  0.00  0.00           O 0
+ATOM   2448   OG SER A 342     -26.628  -2.743   2.164  0.47  2.14           O 0
+ATOM   1979    O ASP A 286     -23.051  -3.938  -0.848  0.00  0.00           O 0
+ATOM   2018   CA GLY A 291     -15.280  -3.842  -0.458  0.00  0.00           C 0
+ATOM   2020    O GLY A 291     -16.645  -4.425   1.433  0.54  4.29           O 0
+ATOM   1708  OD1 ASN A 254     -18.793   0.746   1.565  0.62  1.07           O 0
+ATOM   1999   OG SER A 288     -17.211  -4.644  -3.509  0.00  0.00           O 0
+ATOM   1994    N SER A 288     -19.433  -6.290  -2.440  0.62  1.09           N 0
+ATOM   2454  OG1 THR A 343     -23.248  -2.056   4.695  0.46  2.14           O 0
+ATOM   2040  CE1 TYR A 293     -19.556  -4.700   4.410  0.00  0.00           C 0
+ATOM   1985   CA HIS A 287     -21.690  -6.254  -1.506  0.00  0.00           C 0
+ATOM   2432  OD1 ASP A 340     -25.802  -0.495   4.138  0.58  3.21           O 0
+ATOM   2043   OH TYR A 293     -21.740  -5.346   3.668  0.62  2.14           O 0
+ATOM   1991  CD2 HIS A 287     -20.335  -7.710   1.393  0.00  0.00           C 0
+ATOM   1702    N ASN A 254     -19.474   0.521   4.644  0.00  0.00           N 0
+TER
+END

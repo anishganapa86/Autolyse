@@ -1,0 +1,46 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     6:
+HEADER 0  - Pocket Score                      : 0.2290
+HEADER 1  - Drug Score                        : 0.0104
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.9864
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6793
+HEADER 5  - Mean B-factor of pocket residues  : 0.3877
+HEADER 6  - Hydrophobicity Score              : -8.5000
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 3.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 404.3084
+HEADER 10 - Pocket volume (convex hull)       : 28.9842
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 7.5556
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.3913
+ATOM    945  OD2 ASP A  65       3.598  61.618  80.969  0.00  0.00           O 0
+ATOM    944  OD1 ASP A  65       5.315  61.375  82.291  0.56  5.36           O 0
+ATOM    943   CG ASP A  65       4.218  61.897  82.013  0.00  0.00           C 0
+ATOM   2787   OG SER A 186       6.181  55.165  83.850  0.79  7.50           O 0
+ATOM    942   CB ASP A  65       3.586  62.900  82.975  0.00  0.00           C 0
+ATOM   1823  CE1 HIS A 122       6.397  61.408  85.706  0.00  0.00           C 0
+ATOM   2724  CD1 TYR A 183       8.004  58.516  85.443  0.00  0.00           C 0
+ATOM   2719   CA TYR A 183       7.312  56.185  87.382  0.00  0.00           C 0
+ATOM   2706   CG GLN A 182       3.077  54.212  88.927  0.00  0.00           C 0
+ATOM   2718    N TYR A 183       6.669  55.533  88.533  0.65  3.28           N 0
+ATOM   2704    O GLN A 182       5.902  53.793  87.299  0.52  1.07           O 0
+ATOM   2786   CB SER A 186       5.322  54.031  83.829  0.00  0.00           C 0
+ATOM   2652   CB ALA A 178       4.565  55.782  96.748  0.00  0.00           C 0
+ATOM   2650    C ALA A 178       6.584  56.848  95.640  0.00  0.00           C 0
+ATOM   2658    N ASP A 179       6.937  58.041  95.168  0.00  0.00           N 0
+ATOM   2648    N ALA A 178       5.051  58.162  97.111  0.00  0.00           N 0
+ATOM   2705   CB GLN A 182       4.143  54.300  90.042  0.00  0.00           C 0
+ATOM   2651    O ALA A 178       6.987  55.784  95.134  0.54  1.07           O 0
+ATOM    895  OD2 ASP A  61       7.369  61.172  89.182  0.40  3.21           O 0
+ATOM   2722   CB TYR A 183       7.961  57.528  87.761  0.00  0.00           C 0
+ATOM   2659   CA ASP A 179       7.870  58.142  94.046  0.00  0.00           C 0
+ATOM   2701    N GLN A 182       6.470  53.890  90.756  0.55  1.09           N 0
+ATOM   2662   CB ASP A 179       7.969  59.584  93.511  0.00  0.00           C 0
+ATOM    894  OD1 ASP A  61       8.124  59.514  90.406  0.00  0.00           O 0
+TER
+END

@@ -1,0 +1,63 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    32:
+HEADER 0  - Pocket Score                      : -0.1858
+HEADER 1  - Drug Score                        : 0.1864
+HEADER 2  - Number of alpha spheres           :    63
+HEADER 3  - Mean alpha-sphere radius          : 3.8335
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5052
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 26.1333
+HEADER 7  - Polarity Score                    :     8
+HEADER 8  - Amino Acid based volume Score     : 4.5333
+HEADER 9  - Pocket volume (Monte Carlo)       : 626.0377
+HEADER 10 - Pocket volume (convex hull)       : 130.7401
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 13.5556
+HEADER 13 - Number of apolar alpha sphere     :    18
+HEADER 14 - Proportion of apolar alpha sphere : 0.2857
+ATOM   2724   CE LYS A 353      22.625  25.477  23.989  0.00  0.00           C 0
+ATOM    156  OE1 GLU A  37      21.826  21.632  20.818  0.38  6.43           O 0
+ATOM   2725   NZ LYS A 353      21.784  26.108  22.917  0.00  0.00           N 0
+ATOM   2718   CA LYS A 353      24.168  22.738  24.204  0.00  0.00           C 0
+ATOM    181  CD2 PHE A  40      23.116  14.930  24.561  0.00  0.00           C 0
+ATOM    183  CE2 PHE A  40      24.341  14.318  24.495  0.00  0.00           C 0
+ATOM   3022  CE1 PHE A 390      21.309  15.701  20.583  0.00  0.00           C 0
+ATOM   2714   CA GLY A 352      25.697  19.291  23.826  0.00  0.00           C 0
+ATOM   2703  OD1 ASP A 350      29.346  16.545  21.321  0.59  6.43           O 0
+ATOM   2961  OD1 ASP A 382      32.470  14.714  20.469  0.57  7.50           O 0
+ATOM   2701   CB ASP A 350      29.894  15.723  23.522  0.00  0.00           C 0
+ATOM   2987   OH TYR A 385      30.711  14.048  18.132  0.43  2.14           O 0
+ATOM   2958    O ASP A 382      31.328  19.004  18.458  0.00  0.00           O 0
+ATOM   2989   CA ALA A 386      28.731  21.005  16.717  0.00  0.00           C 0
+ATOM   2992   CB ALA A 386      29.253  22.020  17.735  0.00  0.00           C 0
+ATOM   2704  OD2 ASP A 350      28.714  17.747  23.051  0.63  3.21           O 0
+ATOM   2748   CZ PHE A 356      31.227  21.780  21.805  0.00  0.00           C 0
+ATOM   3048   NE ARG A 393      25.249  18.647  16.977  0.00  0.00           N 0
+ATOM   3058  OD1 ASN A 394      27.363  11.753  17.613  0.00  0.00           O 0
+ATOM   3017    O PHE A 390      23.306  14.933  16.219  0.46  4.29           O 0
+ATOM   3031  CD1 LEU A 391      21.066  10.970  15.553  0.00  0.00           C 0
+ATOM   3023  CE2 PHE A 390      20.198  14.174  19.133  0.00  0.00           C 0
+ATOM    184   CZ PHE A  40      24.436  12.966  24.672  0.00  0.00           C 0
+ATOM   2702   CG ASP A 350      29.275  16.744  22.560  0.00  0.00           C 0
+ATOM   2700    O ASP A 350      27.732  15.212  25.376  0.71  6.43           O 0
+ATOM   3024   CZ PHE A 390      20.664  14.498  20.387  0.00  0.00           C 0
+ATOM    182  CE1 PHE A  40      23.310  12.228  24.915  0.00  0.00           C 0
+ATOM    180  CD1 PHE A  40      22.085  12.839  24.980  0.00  0.00           C 0
+ATOM    421  CZ2 TRP A  69      18.693  11.186  22.679  0.00  0.00           C 0
+ATOM   2717    N LYS A 353      24.552  21.417  23.726  0.55  2.19           N 0
+ATOM   3049   CZ ARG A 393      24.375  19.505  17.500  0.00  0.00           C 0
+ATOM   3051  NH2 ARG A 393      24.312  20.744  17.040  0.24  7.66           N 0
+ATOM   3047   CD ARG A 393      25.429  17.278  17.456  0.00  0.00           C 0
+ATOM   3044    O ARG A 393      27.259  13.746  16.382  0.32  2.14           O 0
+ATOM   3046   CG ARG A 393      25.621  16.264  16.352  0.00  0.00           C 0
+ATOM   2726    N GLY A 354      26.505  23.231  23.761  0.53  4.37           N 0
+ATOM   3050  NH1 ARG A 393      23.591  19.135  18.508  0.68  2.19           N 0
+ATOM   3020  CD1 PHE A 390      21.479  16.579  19.511  0.00  0.00           C 0
+ATOM   2719    C LYS A 353      25.408  23.612  24.414  0.00  0.00           C 0
+ATOM   2720    O LYS A 353      25.371  24.605  25.145  0.44  7.50           O 0
+ATOM   2727   CA GLY A 354      27.740  23.987  23.866  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    14:
+HEADER 0  - Pocket Score                      : -0.0531
+HEADER 1  - Drug Score                        : 0.0177
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.9473
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5062
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 8.8000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.6000
+HEADER 9  - Pocket volume (Monte Carlo)       : 162.2967
+HEADER 10 - Pocket volume (convex hull)       : 1.0120
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 11.0000
+HEADER 13 - Number of apolar alpha sphere     :    12
+HEADER 14 - Proportion of apolar alpha sphere : 0.7500
+ATOM    654   CG GLN A  98      18.507   6.092   6.927  0.00  0.00           C 0
+ATOM    620   CG LYS A  94      16.931   8.731   2.876  0.00  0.00           C 0
+ATOM    679  NE2 GLN A 101      12.735   5.948   7.729  0.81  5.47           N 0
+ATOM    618    O LYS A  94      17.084   9.188   6.319  0.00  0.00           O 0
+ATOM    548  CD1 LEU A  85      11.590   1.979   0.993  0.00  0.00           C 0
+ATOM    550    N GLN A  86      11.712   5.805   1.442  0.84  1.09           N 0
+ATOM    554   CB GLN A  86      12.158   6.214  -0.923  0.00  0.00           C 0
+ATOM    555   CG GLN A  86      11.422   4.878  -1.041  0.00  0.00           C 0
+ATOM    622   CE LYS A  94      17.253   6.868   1.226  0.00  0.00           C 0
+ATOM    623   NZ LYS A  94      17.701   6.504  -0.147  0.62  7.66           N 0
+ATOM    546   CB LEU A  85      11.574   3.537   2.942  0.00  0.00           C 0
+ATOM    544    C LEU A  85      11.673   6.030   2.749  0.00  0.00           C 0
+ATOM    543   CA LEU A  85      11.191   4.866   3.611  0.00  0.00           C 0
+ATOM    545    O LEU A  85      12.014   7.098   3.260  0.69  1.07           O 0
+TER
+END

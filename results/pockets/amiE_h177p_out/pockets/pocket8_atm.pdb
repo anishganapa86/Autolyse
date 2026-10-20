@@ -1,0 +1,45 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     8:
+HEADER 0  - Pocket Score                      : 0.1734
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.8852
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6835
+HEADER 5  - Mean B-factor of pocket residues  : 0.2394
+HEADER 6  - Hydrophobicity Score              : 9.6364
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 3.0909
+HEADER 9  - Pocket volume (Monte Carlo)       : 286.7833
+HEADER 10 - Pocket volume (convex hull)       : 12.7538
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 0.6667
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1304
+ATOM   1556   CG TRP A 105      11.517  73.634 102.388  0.00  0.00           C 0
+ATOM   1651  OD1 ASN A 112      11.270  69.495 103.734  0.73  6.43           O 0
+ATOM   1206    O ASN A  82       6.798  73.513  99.937  0.00  0.00           O 0
+ATOM   1555   CB TRP A 105      11.131  72.848 101.173  0.00  0.00           C 0
+ATOM   1577    C GLY A 106      10.548  67.023  99.581  0.00  0.00           C 0
+ATOM   1578    O GLY A 106      10.048  66.239  98.780  0.59  5.36           O 0
+ATOM   1221   CB ALA A  83       7.992  72.235  97.224  0.00  0.00           C 0
+ATOM   1576   CA GLY A 106      11.028  68.387  99.102  0.00  0.00           C 0
+ATOM   2483  CE1 HIE A 165       8.044  63.160  98.769  0.00  0.00           C 0
+ATOM   2643  CE1 HIP A 177       4.041  64.731  97.299  0.00  0.00           C 0
+ATOM   2610  OG1 THR A 175       5.973  63.104 101.677  0.83  5.36           O 0
+ATOM   2644  NE2 HIP A 177       3.369  64.413  98.394  0.69  7.66           N 0
+ATOM   1592    N GLY A 108       9.028  66.396 103.070  0.00  0.00           N 0
+ATOM   1554    O TRP A 105      10.456  71.071  99.167  0.77  1.07           O 0
+ATOM   1582    N ALA A 107      10.687  66.718 100.874  0.00  0.00           N 0
+ATOM   1593   CA GLY A 108       8.413  66.500 104.396  0.00  0.00           C 0
+ATOM   1599    N PRO A 109       9.016  67.226 106.651  0.55  1.09           N 0
+ATOM   1594    C GLY A 108       9.466  66.870 105.437  0.00  0.00           C 0
+ATOM   1605   CD PRO A 109       7.621  67.146 107.122  0.00  0.00           C 0
+ATOM   1600   CA PRO A 109       9.919  67.796 107.661  0.00  0.00           C 0
+ATOM   1603   CB PRO A 109       9.003  68.027 108.867  0.00  0.00           C 0
+ATOM   1553    C TRP A 105      11.246  70.623 100.006  0.00  0.00           C 0
+ATOM   1575    N GLY A 106      11.558  69.333 100.084  0.00  0.00           N 0
+TER
+END

@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    17:
+HEADER 0  - Pocket Score                      : -0.0673
+HEADER 1  - Drug Score                        : 0.0162
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 3.7681
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4481
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 41.5556
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 5.2222
+HEADER 9  - Pocket volume (Monte Carlo)       : 371.5469
+HEADER 10 - Pocket volume (convex hull)       : 29.5304
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 13.0000
+HEADER 13 - Number of apolar alpha sphere     :    14
+HEADER 14 - Proportion of apolar alpha sphere : 0.5600
+ATOM   1805   CG GLU A 238      55.306 -12.489  14.065  0.00  0.00           C 0
+ATOM   1769   CG LYS A 234      50.185 -11.192  11.627  0.00  0.00           C 0
+ATOM   1795  CD2 TYR A 237      52.242  -9.686  17.065  0.00  0.00           C 0
+ATOM   1768   CB LYS A 234      51.608 -10.926  11.198  0.00  0.00           C 0
+ATOM   4787    O TRP A 606      54.758 -19.862  18.640  0.00  0.00           O 0
+ATOM   4784    N TRP A 606      56.398 -17.667  18.244  0.00  0.00           N 0
+ATOM   1807  OE1 GLU A 238      55.540 -14.837  13.721  0.00  0.00           O 0
+ATOM   4792  NE1 TRP A 606      51.940 -16.666  18.862  0.48  3.28           N 0
+ATOM   4797  CH2 TRP A 606      52.676 -13.284  17.628  0.00  0.00           C 0
+ATOM   4781   CA GLY A 605      57.622 -16.451  16.541  0.00  0.00           C 0
+ATOM   4772   CZ PHE A 603      60.031 -19.920  16.596  0.00  0.00           C 0
+ATOM   4794  CE2 TRP A 606      52.471 -15.449  18.522  0.00  0.00           C 0
+ATOM   4796  CZ2 TRP A 606      51.903 -14.394  17.827  0.00  0.00           C 0
+ATOM   1806   CD GLU A 238      55.439 -13.717  13.173  0.00  0.00           C 0
+ATOM   1770   CD LYS A 234      49.805 -12.637  11.442  0.00  0.00           C 0
+ATOM   1771   CE LYS A 234      48.493 -12.922  12.131  0.00  0.00           C 0
+ATOM   1808  OE2 GLU A 238      55.458 -13.558  11.928  0.00  0.00           O 0
+ATOM   1772   NZ LYS A 234      48.220 -14.383  12.290  0.00  0.00           N 0
+ATOM   3797    O ILE A 484      49.010 -12.699  18.072  0.00  0.00           O 0
+ATOM   1737   CZ PHE A 230      47.024  -9.837  14.369  0.00  0.00           C 0
+ATOM   3788    O GLU A 483      49.393 -15.986  17.884  0.67  4.29           O 0
+TER
+END

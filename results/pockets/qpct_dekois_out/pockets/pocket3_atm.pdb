@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     3:
+HEADER 0  - Pocket Score                      : 0.2047
+HEADER 1  - Drug Score                        : 0.1690
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 3.6387
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4329
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 95.7000
+HEADER 7  - Polarity Score                    :     0
+HEADER 8  - Amino Acid based volume Score     : 5.2000
+HEADER 9  - Pocket volume (Monte Carlo)       : 122.2585
+HEADER 10 - Pocket volume (convex hull)       : 3.8336
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 23.0000
+HEADER 13 - Number of apolar alpha sphere     :    24
+HEADER 14 - Proportion of apolar alpha sphere : 0.9600
+ATOM   2265  CD1 LEU A 320     -17.828 -10.038  14.853  0.00  0.00           C 0
+ATOM   2517   CB LEU A 351     -22.916 -12.539  13.201  0.00  0.00           C 0
+ATOM   2519  CD1 LEU A 351     -21.352 -12.817  15.169  0.00  0.00           C 0
+ATOM   2520  CD2 LEU A 351     -23.552 -11.538  15.426  0.00  0.00           C 0
+ATOM   1078   CE MET A 166     -24.233  -7.471  13.229  0.00  0.00           C 0
+ATOM   1685  CD1 ILE A 250     -20.524  -5.325  14.502  0.00  0.00           C 0
+ATOM   1659   CG LEU A 247     -21.120  -8.030  17.469  0.00  0.00           C 0
+ATOM   2487  CD2 LEU A 347     -20.262  -7.812   9.135  0.00  0.00           C 0
+ATOM   2484   CB LEU A 347     -22.765  -7.687   9.750  0.00  0.00           C 0
+ATOM   2483    O LEU A 347     -23.562 -10.765  10.464  0.63  1.07           O 0
+ATOM   2513    N LEU A 351     -22.592 -13.430  10.938  0.00  0.00           N 0
+ATOM   2511  CG2 ILE A 350     -19.807 -13.129   8.784  0.00  0.00           C 0
+ATOM   2054   CZ PHE A 294     -16.894  -9.592  10.045  0.00  0.00           C 0
+ATOM   1661  CD2 LEU A 247     -22.635  -8.087  17.153  0.00  0.00           C 0
+ATOM   1861  CD2 LEU A 271     -17.455 -13.959  11.540  0.00  0.00           C 0
+ATOM   2514   CA LEU A 351     -22.468 -13.741  12.358  0.00  0.00           C 0
+ATOM   1734   CZ PHE A 257     -17.711  -4.937  11.468  0.00  0.00           C 0
+TER
+END

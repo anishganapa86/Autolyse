@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     3:
+HEADER 0  - Pocket Score                      : 0.0169
+HEADER 1  - Drug Score                        : 0.0005
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 3.9832
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6481
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : -5.5000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 5.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 312.2696
+HEADER 10 - Pocket volume (convex hull)       : 16.2963
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.3636
+ATOM   1570  OE1 GLN A 231      30.880  57.433  30.288  0.00  0.00           O 0
+ATOM   1606  NH1 ARG A 235      34.526  55.970  28.771  0.00  0.00           N 0
+ATOM   1567   CB GLN A 231      32.237  55.025  31.514  0.00  0.00           C 0
+ATOM   1568   CG GLN A 231      30.762  55.390  31.542  0.00  0.00           C 0
+ATOM   1556    C GLU A 230      32.076  51.955  33.576  0.00  0.00           C 0
+ATOM   1558   CB GLU A 230      30.145  51.727  35.180  0.00  0.00           C 0
+ATOM   1563    N GLN A 231      32.123  53.217  33.168  0.00  0.00           N 0
+ATOM   3414   OH TYR A 462      32.065  46.701  31.415  0.47  3.21           O 0
+ATOM   3445  OE1 GLN A 466      28.713  45.479  34.318  0.00  0.00           O 0
+ATOM   1561  OE1 GLU A 230      27.602  50.607  35.509  0.00  0.00           O 0
+ATOM   1595  OE1 GLU A 234      31.108  47.246  29.205  0.00  0.00           O 0
+ATOM   1593   CG GLU A 234      31.919  49.328  28.374  0.00  0.00           C 0
+ATOM   1566    O GLN A 231      34.392  52.748  30.535  0.54  1.07           O 0
+ATOM   1592   CB GLU A 234      32.581  49.709  29.696  0.00  0.00           C 0
+ATOM   1564   CA GLN A 231      32.513  53.546  31.803  0.00  0.00           C 0
+ATOM   1557    O GLU A 230      32.349  51.006  32.838  0.70  5.36           O 0
+ATOM   3446  NE2 GLN A 466      30.943  45.469  34.565  0.67  1.09           N 0
+ATOM   1602   CG ARG A 235      35.999  53.346  27.377  0.00  0.00           C 0
+TER
+END

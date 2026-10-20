@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    19:
+HEADER 0  - Pocket Score                      : -0.0198
+HEADER 1  - Drug Score                        : 0.0005
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.8942
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6383
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 28.1250
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.7500
+HEADER 9  - Pocket volume (Monte Carlo)       : 241.9641
+HEADER 10 - Pocket volume (convex hull)       : 4.8762
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.2381
+ATOM   2103   CA GLY A 300      -1.039  -3.602  16.189  0.00  0.00           C 0
+ATOM   2088   CB SER A 298      -2.885  -7.417  11.949  0.00  0.00           C 0
+ATOM   2102    N GLY A 300      -1.949  -3.405  15.076  0.60  3.28           N 0
+ATOM   2089   OG SER A 298      -1.633  -7.054  11.383  0.00  0.00           O 0
+ATOM   1745    O ASN A 259      -5.437  -8.874  13.576  0.00  0.00           O 0
+ATOM   1773   CA PRO A 262      -3.056 -14.006  16.928  0.00  0.00           C 0
+ATOM   1797   CB ALA A 265      -5.363 -15.209  13.585  0.00  0.00           C 0
+ATOM   1748  OD1 ASN A 259      -6.397 -12.420  11.322  0.00  0.00           O 0
+ATOM   1777   CG PRO A 262      -1.160 -12.688  17.495  0.00  0.00           C 0
+ATOM   2093    O TYR A 299      -3.588  -4.698  15.967  0.23  1.07           O 0
+ATOM   1778   CD PRO A 262      -2.372 -11.914  17.982  0.00  0.00           C 0
+ATOM   1753    O PHE A 260      -4.410  -8.430  17.106  0.00  0.00           O 0
+ATOM   1749  ND2 ASN A 259      -7.080 -11.727  13.369  0.00  0.00           N 0
+ATOM   1747   CG ASN A 259      -6.800 -11.518  12.085  0.00  0.00           C 0
+ATOM   1763    C PHE A 261      -4.763 -12.313  17.280  0.00  0.00           C 0
+ATOM   1772    N PRO A 262      -3.499 -12.721  17.458  0.00  0.00           N 0
+ATOM   1764    O PHE A 261      -5.600 -13.013  16.750  0.00  0.00           O 0
+TER
+END

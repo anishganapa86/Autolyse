@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    23:
+HEADER 0  - Pocket Score                      : -0.1387
+HEADER 1  - Drug Score                        : 0.0098
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.9538
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5926
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 16.6250
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.3750
+HEADER 9  - Pocket volume (Monte Carlo)       : 262.9739
+HEADER 10 - Pocket volume (convex hull)       : 7.5817
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 16.0000
+HEADER 13 - Number of apolar alpha sphere     :    17
+HEADER 14 - Proportion of apolar alpha sphere : 1.0000
+ATOM   2652   CD LYS A 363      55.017  43.758  65.578  0.00  0.00           C 0
+ATOM   2396   CB PRO A 332      56.637  38.722  61.470  0.00  0.00           C 0
+ATOM   2651   CG LYS A 363      54.633  42.326  65.922  0.00  0.00           C 0
+ATOM   2397   CG PRO A 332      56.096  39.773  60.552  0.00  0.00           C 0
+ATOM   2895   SD MET A 392      55.459  41.743  56.797  0.00  0.00           S 0
+ATOM   2376  CD1 LEU A 329      57.553  46.103  55.660  0.00  0.00           C 0
+ATOM   2893   CB MET A 392      54.297  44.257  56.433  0.00  0.00           C 0
+ATOM   2925   CE LYS A 395      55.337  47.407  61.003  0.00  0.00           C 0
+ATOM   2894   CG MET A 392      54.001  42.816  56.820  0.00  0.00           C 0
+ATOM   2377  CD2 LEU A 329      60.013  45.803  56.081  0.00  0.00           C 0
+ATOM   2671  CE1 PHE A 365      52.533  42.332  60.225  0.00  0.00           C 0
+ATOM   2924   CD LYS A 395      53.893  47.017  60.711  0.00  0.00           C 0
+ATOM   2381    O PRO A 330      58.763  40.346  56.832  0.63  5.36           O 0
+ATOM   2384   CD PRO A 330      61.432  41.684  55.709  0.00  0.00           C 0
+ATOM   2383   CG PRO A 330      61.795  40.460  56.537  0.00  0.00           C 0
+ATOM   2645    O GLY A 362      53.303  44.639  63.108  0.50  3.21           O 0
+ATOM   2374   CB LEU A 329      58.727  44.048  54.861  0.00  0.00           C 0
+TER
+END

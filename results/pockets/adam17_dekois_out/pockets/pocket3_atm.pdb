@@ -1,0 +1,109 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     3:
+HEADER 0  - Pocket Score                      : 0.0022
+HEADER 1  - Drug Score                        : 0.3216
+HEADER 2  - Number of alpha spheres           :   169
+HEADER 3  - Mean alpha-sphere radius          : 3.9644
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4739
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 23.0667
+HEADER 7  - Polarity Score                    :    14
+HEADER 8  - Amino Acid based volume Score     : 3.7000
+HEADER 9  - Pocket volume (Monte Carlo)       : 1373.6079
+HEADER 10 - Pocket volume (convex hull)       : 649.9877
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 37.0164
+HEADER 13 - Number of apolar alpha sphere     :    61
+HEADER 14 - Proportion of apolar alpha sphere : 0.3609
+ATOM   1722    O PRO A 437      52.122  29.536  40.145  0.00  0.00           O 0
+ATOM   1738   CB ALA A 439      47.669  28.206  43.964  0.00  0.00           C 0
+ATOM   1483  NE2 HIS A 405      51.585  34.522  43.098  0.00  0.00           N 0
+ATOM   1492  OE2 GLU A 406      47.262  36.191  42.574  0.65  3.21           O 0
+HETATM 2022   ZN ZN  A   2      51.839  35.181  41.136  0.00  0.00          ZN 0
+ATOM   1482  CE1 HIS A 405      52.325  33.732  43.853  0.00  0.00           C 0
+ATOM   1729    O ILE A 438      51.569  27.247  44.054  0.70  6.43           O 0
+ATOM   1797  ND2 ASN A 447      53.882  25.908  51.429  0.62  3.28           N 0
+ATOM   1711   CB TYR A 436      55.454  28.650  45.444  0.00  0.00           C 0
+ATOM   1683    O TYR A 433      55.495  30.000  48.404  0.61  2.14           O 0
+ATOM   1695    O VAL A 434      53.082  32.596  47.224  0.00  0.00           O 0
+ATOM   1046    O GLY A 346      43.707  28.465  39.726  0.53  7.50           O 0
+ATOM   1038    O MET A 345      44.188  26.977  36.053  0.73  8.57           O 0
+ATOM   1053  OG1 THR A 347      44.492  31.341  36.136  0.00  0.00           O 0
+ATOM   1732  CG2 ILE A 438      50.941  24.847  41.382  0.00  0.00           C 0
+ATOM   1737    O ALA A 439      47.186  25.409  43.561  0.00  0.00           O 0
+ATOM   1733  CD1 ILE A 438      52.404  26.277  38.911  0.00  0.00           C 0
+ATOM   1431  OE2 GLU A 398      43.155  24.567  49.718  0.00  0.00           O 0
+ATOM   1429   CD GLU A 398      42.685  25.727  49.683  0.00  0.00           C 0
+ATOM   1428   CG GLU A 398      43.565  26.848  50.264  0.00  0.00           C 0
+ATOM   1065    O GLY A 349      45.504  35.919  39.653  0.44  6.43           O 0
+ATOM   1058   CB LEU A 348      43.407  31.816  42.870  0.00  0.00           C 0
+ATOM   1459  CG2 VAL A 402      44.536  32.334  46.486  0.00  0.00           C 0
+ATOM   1370   OH TYR A 390      42.267  23.589  37.631  0.56  8.57           O 0
+ATOM   1716  CE2 TYR A 436      55.571  25.520  43.234  0.00  0.00           C 0
+ATOM   1676   CG LYS A 432      56.916  24.898  47.167  0.00  0.00           C 0
+ATOM   1744  CG1 VAL A 440      50.143  22.272  44.241  0.00  0.00           C 0
+ATOM   1678   CE LYS A 432      58.628  23.278  46.254  0.00  0.00           C 0
+ATOM   1481  ND1 HIS A 405      51.905  33.832  45.102  0.57  1.09           N 0
+ATOM   1796   CG ASN A 447      52.639  26.104  51.840  0.00  0.00           C 0
+ATOM   1795   CB ASN A 447      52.288  27.479  52.339  0.00  0.00           C 0
+ATOM   1451  CD1 LEU A 401      48.008  28.873  51.117  0.00  0.00           C 0
+ATOM   1427   CB GLU A 398      43.068  28.274  50.020  0.00  0.00           C 0
+ATOM   1772  CE1 HIS A 444      52.436  20.601  51.416  0.00  0.00           C 0
+ATOM   1671    N LYS A 432      57.208  25.069  50.146  0.00  0.00           N 0
+ATOM   1668   CA GLY A 431      57.738  23.417  51.832  0.00  0.00           C 0
+ATOM   1734    N ALA A 439      49.648  27.212  42.871  0.00  0.00           N 0
+ATOM   1426    O GLU A 398      44.431  31.315  49.708  0.78  1.07           O 0
+ATOM   1368  CE2 TYR A 390      41.172  23.825  39.740  0.00  0.00           C 0
+ATOM   1637    N GLU A 427      59.926  19.551  51.231  0.34  5.47           N 0
+ATOM   1625    O PRO A 425      60.736  23.058  49.191  0.00  0.00           O 0
+ATOM   1769   CG HIS A 444      53.561  21.765  52.915  0.00  0.00           C 0
+ATOM   1773  NE2 HIS A 444      53.181  19.757  52.108  0.00  0.00           N 0
+ATOM   1710    O TYR A 436      53.604  30.662  43.732  0.52  1.07           O 0
+ATOM   1742    O VAL A 440      49.996  23.431  47.034  0.54  7.50           O 0
+ATOM   1749    O SER A 441      50.113  23.021  50.148  0.48  1.07           O 0
+ATOM   1714  CD2 TYR A 436      55.101  26.619  43.977  0.00  0.00           C 0
+ATOM   1449   CB LEU A 401      47.729  31.302  50.473  0.00  0.00           C 0
+ATOM   1693   CA VAL A 434      54.077  32.180  49.390  0.00  0.00           C 0
+ATOM   1794    O ASN A 447      52.633  30.539  51.798  0.00  0.00           O 0
+ATOM   1644  OE1 GLU A 427      55.623  17.119  50.637  0.00  0.00           O 0
+ATOM   1638   CA GLU A 427      58.886  19.311  52.229  0.00  0.00           C 0
+ATOM   1641   CB GLU A 427      58.130  18.024  51.890  0.00  0.00           C 0
+ATOM   1771  ND1 HIS A 444      52.637  21.819  51.890  0.72  3.28           N 0
+ATOM   1052  CG2 THR A 347      44.022  33.162  37.625  0.00  0.00           C 0
+ATOM   1560  CE1 HIS A 415      53.708  33.668  39.201  0.00  0.00           C 0
+ATOM   1054    N LEU A 348      43.454  31.927  40.437  0.60  3.28           N 0
+ATOM   1357  ND2 ASN A 389      41.389  26.777  42.020  0.61  5.47           N 0
+ATOM   1430  OE1 GLU A 398      41.510  25.965  49.320  0.00  0.00           O 0
+ATOM   1736    C ALA A 439      48.184  25.757  44.204  0.00  0.00           C 0
+ATOM   1739    N VAL A 440      48.804  24.955  45.063  0.56  4.37           N 0
+ATOM   1740   CA VAL A 440      48.314  23.608  45.346  0.00  0.00           C 0
+ATOM   1745  CG2 VAL A 440      47.834  21.328  44.367  0.00  0.00           C 0
+ATOM   1746    N SER A 441      47.994  22.514  47.494  0.66  2.19           N 0
+ATOM   1752    N GLY A 442      48.206  24.185  49.923  0.54  2.19           N 0
+ATOM   1727   CA ILE A 438      51.737  27.219  41.669  0.00  0.00           C 0
+ATOM   1458  CG1 VAL A 402      44.452  34.670  45.527  0.00  0.00           C 0
+ATOM   1675   CB LYS A 432      56.636  26.173  48.018  0.00  0.00           C 0
+ATOM   1770  CD2 HIS A 444      53.891  20.458  53.055  0.00  0.00           C 0
+ATOM   1642   CG GLU A 427      56.777  17.905  52.573  0.00  0.00           C 0
+ATOM   1728    C ILE A 438      50.972  27.251  42.976  0.00  0.00           C 0
+ATOM   1480  CD2 HIS A 405      50.676  35.180  43.892  0.00  0.00           C 0
+ATOM   1453    N VAL A 402      46.267  33.443  48.728  0.00  0.00           N 0
+ATOM   1698  CG2 VAL A 434      52.011  33.476  50.000  0.00  0.00           C 0
+ATOM   1048   CA THR A 347      43.579  30.792  38.296  0.00  0.00           C 0
+ATOM   1062    N GLY A 349      43.877  34.605  41.245  0.51  1.09           N 0
+ATOM   1060  CD1 LEU A 348      44.215  29.725  43.940  0.00  0.00           C 0
+ATOM   1397  CG2 ILE A 394      39.390  28.198  46.327  0.00  0.00           C 0
+ATOM   1735   CA ALA A 439      48.782  27.157  44.047  0.00  0.00           C 0
+ATOM   1753   CA GLY A 442      48.702  25.285  50.739  0.00  0.00           C 0
+ATOM   1798  OD1 ASN A 447      51.803  25.199  51.891  0.00  0.00           O 0
+ATOM   1479   CG HIS A 405      50.880  34.752  45.166  0.00  0.00           C 0
+ATOM   1478   CB HIS A 405      50.151  35.054  46.440  0.00  0.00           C 0
+ATOM   1448    O LEU A 401      48.390  34.104  48.965  0.00  0.00           O 0
+ATOM   1044   CA GLY A 346      42.430  27.167  38.165  0.00  0.00           C 0
+ATOM   1454   CA VAL A 402      46.090  34.108  47.432  0.00  0.00           C 0
+ATOM   1447    C LEU A 401      47.408  33.524  49.400  0.00  0.00           C 0
+TER
+END

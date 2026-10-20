@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    22:
+HEADER 0  - Pocket Score                      : -0.1206
+HEADER 1  - Drug Score                        : 0.0027
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 4.0844
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7111
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 7.0000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.1667
+HEADER 9  - Pocket volume (Monte Carlo)       : 286.7809
+HEADER 10 - Pocket volume (convex hull)       : 10.4847
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 9.0000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.4545
+ATOM    142   CA VAL A  57      41.615  45.981  70.055  0.00  0.00           C 0
+ATOM   2638   CB ASN A 361      48.281  43.601  66.805  0.00  0.00           C 0
+ATOM    135    O GLN A  56      42.580  45.577  67.489  0.00  0.00           O 0
+ATOM    147  CG2 VAL A  57      42.410  47.390  71.984  0.00  0.00           C 0
+ATOM    175  OD1 ASN A  60      43.836  40.663  68.923  0.00  0.00           O 0
+ATOM    146  CG1 VAL A  57      40.840  45.483  72.400  0.00  0.00           C 0
+ATOM    182   CG GLU A  61      39.624  40.735  71.192  0.00  0.00           C 0
+ATOM    185  OE2 GLU A  61      39.191  42.311  72.922  0.90  7.50           O 0
+ATOM    174   CG ASN A  60      44.127  41.351  67.943  0.00  0.00           C 0
+ATOM   2635   CA ASN A 361      48.261  44.718  65.745  0.00  0.00           C 0
+ATOM    139  OE1 GLN A  56      46.832  49.467  67.310  0.00  0.00           O 0
+ATOM   2625    O TYR A 360      45.834  45.831  65.189  0.66  1.07           O 0
+ATOM   2637    O ASN A 361      50.600  45.199  66.030  0.66  9.64           O 0
+ATOM    173   CB ASN A  60      43.236  42.499  67.507  0.00  0.00           C 0
+ATOM    144    O VAL A  57      40.601  43.872  69.528  0.00  0.00           O 0
+ATOM    176  ND2 ASN A  60      45.208  41.124  67.203  0.40  5.47           N 0
+ATOM   2641  ND2 ASN A 361      48.982  41.326  67.194  0.35  7.66           N 0
+ATOM    141    N VAL A  57      41.940  47.023  69.089  0.00  0.00           N 0
+ATOM    134    C GLN A  56      42.402  46.730  67.879  0.00  0.00           C 0
+ATOM    136   CB GLN A  56      44.025  48.566  67.403  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     2:
+HEADER 0  - Pocket Score                      : 0.0621
+HEADER 1  - Drug Score                        : 0.0017
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 4.0060
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6595
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : -26.0000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 5.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 315.3899
+HEADER 10 - Pocket volume (convex hull)       : 7.2490
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.3750
+ATOM   2330  OD2 ASP A 303      50.699  22.144  36.182  0.00  0.00           O 0
+ATOM   2341   CG GLN A 305      46.292  24.629  34.065  0.00  0.00           C 0
+ATOM   2329  OD1 ASP A 303      49.573  22.773  37.964  0.62  7.50           O 0
+ATOM   2344  NE2 GLN A 305      45.926  26.761  35.180  0.00  0.00           N 0
+ATOM   2346   CA ARG A 306      50.009  22.770  32.577  0.00  0.00           C 0
+ATOM   2349   CB ARG A 306      51.297  22.578  33.371  0.00  0.00           C 0
+ATOM   2351   CD ARG A 306      52.868  23.935  31.995  0.00  0.00           C 0
+ATOM   2345    N ARG A 306      48.851  22.577  33.444  0.76  1.09           N 0
+ATOM   2392  OE2 GLU A 310      53.797  24.140  25.786  0.00  0.00           O 0
+ATOM   2412   CG LYS A 313      50.742  25.864  22.871  0.00  0.00           C 0
+ATOM   2391  OE1 GLU A 310      53.444  23.964  27.946  0.00  0.00           O 0
+ATOM   2413   CD LYS A 313      50.324  27.278  22.463  0.00  0.00           C 0
+ATOM   2411   CB LYS A 313      49.636  25.146  23.643  0.00  0.00           C 0
+ATOM   2378    O LYS A 309      48.265  24.308  26.480  0.55  3.21           O 0
+ATOM   2380   CG LYS A 309      47.433  26.023  29.527  0.00  0.00           C 0
+ATOM   2379   CB LYS A 309      47.793  24.558  29.696  0.00  0.00           C 0
+ATOM   2377    C LYS A 309      48.352  23.601  27.478  0.00  0.00           C 0
+TER
+END

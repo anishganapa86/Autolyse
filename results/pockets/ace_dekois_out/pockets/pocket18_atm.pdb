@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    18:
+HEADER 0  - Pocket Score                      : -0.0950
+HEADER 1  - Drug Score                        : 0.0013
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.8456
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4096
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 57.5000
+HEADER 7  - Polarity Score                    :     1
+HEADER 8  - Amino Acid based volume Score     : 3.6250
+HEADER 9  - Pocket volume (Monte Carlo)       : 172.7252
+HEADER 10 - Pocket volume (convex hull)       : 3.4689
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.5625
+ATOM    447  CD2 LEU A  93      24.136  50.480  67.217  0.00  0.00           C 0
+ATOM    765  CD2 LEU A 132      24.582  43.820  64.088  0.00  0.00           C 0
+ATOM    739   CB ALA A 129      19.572  44.310  67.252  0.00  0.00           C 0
+ATOM    736   CA ALA A 129      19.780  44.215  65.737  0.00  0.00           C 0
+ATOM    735    N ALA A 129      19.234  45.409  65.088  0.57  5.47           N 0
+ATOM    421  OD1 ASN A  90      26.116  46.317  70.215  0.45  5.36           O 0
+ATOM    392   CE MET A  86      23.489  41.016  66.007  0.00  0.00           C 0
+ATOM    390   CG MET A  86      25.300  40.540  68.054  0.00  0.00           C 0
+ATOM    388    O MET A  86      28.072  43.609  68.632  0.65  1.07           O 0
+ATOM    414   CB ALA A  89      27.747  44.946  65.247  0.00  0.00           C 0
+ATOM    723    O LEU A 127      21.194  46.956  62.738  0.33  3.21           O 0
+ATOM    713    O ALA A 125      24.441  48.868  62.703  0.57  2.14           O 0
+ATOM    413    O ALA A  89      28.396  48.040  66.153  0.00  0.00           O 0
+ATOM    412    C ALA A  89      28.667  46.898  66.521  0.00  0.00           C 0
+TER
+END

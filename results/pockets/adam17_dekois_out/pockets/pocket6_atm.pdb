@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     6:
+HEADER 0  - Pocket Score                      : -0.0394
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.1359
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6310
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 27.1429
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.7143
+HEADER 9  - Pocket volume (Monte Carlo)       : 281.6890
+HEADER 10 - Pocket volume (convex hull)       : 10.7554
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM   1387    O THR A 393      35.951  26.221  48.688  0.00  0.00           O 0
+ATOM   1399    N LEU A 395      39.198  27.188  50.721  0.00  0.00           N 0
+ATOM   1404   CG LEU A 395      39.996  24.808  52.416  0.00  0.00           C 0
+ATOM   1430  OE1 GLU A 398      41.510  25.965  49.320  0.00  0.00           O 0
+ATOM   1382   CE LYS A 392      35.616  21.698  44.621  0.00  0.00           C 0
+ATOM   1383   NZ LYS A 392      36.303  20.381  44.634  0.00  0.00           N 0
+ATOM   1381   CD LYS A 392      34.354  21.666  45.465  0.00  0.00           C 0
+ATOM   1363   CB TYR A 390      37.518  23.380  40.718  0.00  0.00           C 0
+ATOM   1366  CD2 TYR A 390      40.007  23.770  40.491  0.00  0.00           C 0
+ATOM   1397  CG2 ILE A 394      39.390  28.198  46.327  0.00  0.00           C 0
+ATOM   1392   CA ILE A 394      38.257  27.645  48.539  0.00  0.00           C 0
+ATOM   1379   CB LYS A 392      34.180  24.153  45.671  0.00  0.00           C 0
+ATOM   1354    O ASN A 389      36.712  25.559  42.916  0.69  5.36           O 0
+ATOM   1357  ND2 ASN A 389      41.389  26.777  42.020  0.61  5.47           N 0
+ATOM   1355   CB ASN A 389      39.195  27.494  42.722  0.00  0.00           C 0
+TER
+END

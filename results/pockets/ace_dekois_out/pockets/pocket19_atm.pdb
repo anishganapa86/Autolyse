@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    19:
+HEADER 0  - Pocket Score                      : -0.1013
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 4.1002
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6061
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 8.1250
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.3750
+HEADER 9  - Pocket volume (Monte Carlo)       : 306.4400
+HEADER 10 - Pocket volume (convex hull)       : 10.5736
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM   2510  CG2 THR A 345      46.546  15.946  56.543  0.00  0.00           C 0
+ATOM   2485   CD GLU A 342      51.894  21.031  54.739  0.00  0.00           C 0
+ATOM   2486  OE1 GLU A 342      52.259  21.102  55.931  0.00  0.00           O 0
+ATOM   2487  OE2 GLU A 342      52.245  20.108  53.975  0.55  7.50           O 0
+ATOM   2509  OG1 THR A 345      47.227  15.656  58.837  0.00  0.00           O 0
+ATOM   2491    O LYS A 343      46.114  19.497  55.538  0.60  5.36           O 0
+ATOM   2498   CA PRO A 344      44.914  19.967  57.993  0.00  0.00           C 0
+ATOM   2504    N THR A 345      45.151  17.617  58.541  0.58  1.09           N 0
+ATOM   2483   CB GLU A 342      49.576  22.001  54.775  0.00  0.00           C 0
+ATOM   2482    O GLU A 342      46.785  23.151  55.869  0.76  4.29           O 0
+ATOM   2479    N GLU A 342      48.961  24.380  54.777  0.00  0.00           N 0
+ATOM   2471    N LEU A 341      49.465  26.710  56.049  0.35  2.19           N 0
+ATOM   2464   CA MET A 340      47.970  27.312  57.867  0.00  0.00           C 0
+ATOM   2460    O SER A 339      50.083  27.961  59.564  0.00  0.00           O 0
+ATOM   2468   CG MET A 340      45.960  25.731  57.831  0.00  0.00           C 0
+ATOM   2502   CG PRO A 344      44.084  22.087  58.606  0.00  0.00           C 0
+ATOM   2533  NH2 ARG A 348      45.246  22.637  62.177  0.00  0.00           N 0
+TER
+END

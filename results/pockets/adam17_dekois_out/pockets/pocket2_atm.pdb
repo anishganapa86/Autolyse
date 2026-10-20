@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     2:
+HEADER 0  - Pocket Score                      : 0.0036
+HEADER 1  - Drug Score                        : 0.0012
+HEADER 2  - Number of alpha spheres           :    24
+HEADER 3  - Mean alpha-sphere radius          : 3.8225
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4935
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 6.7143
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.4286
+HEADER 9  - Pocket volume (Monte Carlo)       : 282.2097
+HEADER 10 - Pocket volume (convex hull)       : 17.8369
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 9.2727
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.4583
+ATOM    920   CB LYS A 331      42.688  58.816  47.244  0.00  0.00           C 0
+ATOM    930  CG1 VAL A 332      43.126  54.579  49.523  0.00  0.00           C 0
+ATOM    919    O LYS A 331      44.795  57.610  48.902  0.35  5.36           O 0
+ATOM    503  OE2 GLU A 280      43.745  56.144  53.889  0.54  2.14           O 0
+ATOM    500   CG GLU A 280      41.820  54.763  53.764  0.00  0.00           C 0
+ATOM    511  NE2 GLN A 281      36.529  55.405  51.456  0.00  0.00           N 0
+ATOM    897   CA GLU A 328      39.356  56.137  44.354  0.00  0.00           C 0
+ATOM    901   CG GLU A 328      36.876  55.554  44.555  0.00  0.00           C 0
+ATOM    924   NZ LYS A 331      38.784  61.726  46.289  0.00  0.00           N 0
+ATOM    896    N GLU A 328      39.084  56.542  42.975  0.00  0.00           N 0
+ATOM    922   CD LYS A 331      40.613  60.061  46.602  0.00  0.00           C 0
+ATOM    889    C GLU A 327      39.671  57.612  42.457  0.00  0.00           C 0
+ATOM    891   CB GLU A 327      37.949  58.567  40.854  0.00  0.00           C 0
+ATOM    900   CB GLU A 328      38.315  55.135  44.831  0.00  0.00           C 0
+ATOM     67   CB LEU A 228      40.630  51.199  48.151  0.00  0.00           C 0
+ATOM    899    O GLU A 328      41.414  55.795  45.529  0.69  2.14           O 0
+ATOM     69  CD1 LEU A 228      38.147  51.437  48.530  0.00  0.00           C 0
+ATOM    508   CB GLN A 281      37.847  53.063  52.003  0.00  0.00           C 0
+ATOM    903  OE1 GLU A 328      36.102  54.769  46.672  0.48  4.29           O 0
+TER
+END
