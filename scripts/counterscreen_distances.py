@@ -73,16 +73,24 @@ def main():
             print("%-16s no ZN" % target)
             continue
         pattern = os.path.join(args.root, target, "poses", "*.sdf.gz")
+        skipped = 0
         for f in sorted(glob.glob(pattern)):
             mols = poses(f)
             if not mols:
                 continue
             name = os.path.basename(f).replace(".sdf.gz", "")
-            tp = min(closest(mols, z, True) for z in zs)
-            ap_ = min(closest(mols, z, False) for z in zs)
+            tops = [c for c in (closest(mols, z, True) for z in zs) if c]
+            alls = [c for c in (closest(mols, z, False) for z in zs) if c]
+            if not tops or not alls:
+                skipped += 1
+                continue
+            tp = min(tops)
+            ap_ = min(alls)
             print("%-16s %-24s %8.3f %9.3f %6s %5d" %
                   (target, name[:24], tp[0], ap_[0], ap_[1], len(zs)))
             rows.append((target, name, tp[0], ap_[0], ap_[1], len(zs)))
+        if skipped:
+            print("%-16s skipped %d ligand(s) with no N/O/S donor atom" % (target, skipped))
 
     if rows:
         os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)

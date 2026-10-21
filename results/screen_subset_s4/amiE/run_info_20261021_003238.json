@@ -1,0 +1,20 @@
+{
+  "started": "2026-10-21T00:32:38",
+  "gnina_version": "gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.",
+  "receptor": "structures/rec_primary_nowat_h.pdb",
+  "ligands": "library/screen_subset_3d.sdf",
+  "box": {
+    "center_x": "9.082",
+    "center_y": "62.821",
+    "center_z": "95.887",
+    "size_x": "26.0",
+    "size_y": "26.0",
+    "size_z": "26.0"
+  },
+  "cnn_scoring": "rescore",
+  "exhaustiveness": 8,
+  "num_modes": 9,
+  "seed": 4,
+  "no_gpu": false,
+  "n_ligands": 409
+}

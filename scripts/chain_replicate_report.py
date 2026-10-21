@@ -64,7 +64,7 @@ def show(vals, label, seeds):
         my = sum(ys) / len(ys)
         num = sum((a - mx) * (b - my) for a, b in zip(xs, ys))
         den = (sum((a - mx) ** 2 for a in xs) * sum((b - my) ** 2 for b in ys)) ** 0.5
-        print("chain-length vs amiE rank correlation: %+.3f (negative = short chains favour amiE)"
+        print("chain-length vs amiE rank correlation: %+.3f (negative = LONG chains favour amiE)"
               % (num / den if den else 0.0))
         print()
 

@@ -1,5 +1,9 @@
 # Counter-screen and protonation stratification — 2026-10-19
 
+> **Partly superseded.** The top-pose AUC and the protonation claim in
+> this document are amended by `2026-10-21_seed_variance_and_pockets.md`.
+> The counter-screen result is unaffected.
+
 ## Summary
 
 Two results. First, the gallate leads are not selective for AmiE: they reach
