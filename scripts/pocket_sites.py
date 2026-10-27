@@ -8,8 +8,11 @@ DEFAULT_SRC = "structures/rec_primary_nowat_h.pdb"
 DEFAULT_OUT = "results/pockets/amiE_out"
 DEFAULT_NAME = "amiE"
 KEY_RESIDUES = [
-    ("105", "TRP"), ("112", "ASN"), ("119", "GLU"), ("177", "HIS"),
-    ("60", "HIS"), ("165", "HIS"), ("179", "ASP"),
+    ("105", ("TRP",)), ("112", ("ASN",)), ("119", ("GLU",)),
+    ("177", ("HIS", "HIE", "HID", "HIP")),
+    ("60", ("HIS", "HIE", "HID", "HIP")),
+    ("165", ("HIS", "HIE", "HID", "HIP")),
+    ("179", ("ASP",)),
 ]
 
 
@@ -76,13 +79,15 @@ def main():
 
     print("pockets containing key catalytic / substrate residues")
     print("%-12s %-9s %8s" % ("residue", "pocket", "zn_dist"))
-    for seq, rn in KEY_RESIDUES:
-        hits = [pid for pid, p in pockets.items() if (seq, rn) in p["res"]]
+    for seq, names in KEY_RESIDUES:
+        hits = [pid for pid, p in pockets.items()
+                if any((seq, n) in p["res"] for n in names)]
+        label = names[0] + seq
         if hits:
             for pid in sorted(hits):
-                print("%-12s P%-8d %8.2f" % (rn + seq, pid, pockets[pid]["zn"]))
+                print("%-12s P%-8d %8.2f" % (label, pid, pockets[pid]["zn"]))
         else:
-            print("%-12s %-9s" % (rn + seq, "none"))
+            print("%-12s %-9s" % (label, "none"))
 
     print()
     print("burial check for pockets near the zinc")

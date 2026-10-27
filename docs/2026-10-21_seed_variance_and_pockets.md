@@ -147,8 +147,10 @@ selectivity strategy.
   would tighten the intervals; it will not change the direction.
 - 11 variants present in the distance table did not join to `ligand_map.csv` and
   are absent from the AUC. Worth checking the title matching.
-- H60 and H165, the zinc-coordinating histidines, do not appear in any fpocket
-  pocket's lining atoms, while H177 and D179 do. Unexplained.
+- RESOLVED 2026-10-27: H60/H165 appeared absent from fpocket pockets only
+  because `pocket_sites.py` matched residue name HIS while protonated files use
+  HIE. Both coordinate the zinc normally. See
+  `2026-10-27_substrate_mapping.md`.
 
 ## Next
 
