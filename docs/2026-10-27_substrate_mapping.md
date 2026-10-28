@@ -61,10 +61,15 @@ Minimum distance from each substrate residue to each fpocket cavity, angstroms:
 
 Pocket assignments:
 
-- **P9 is the sugar subsite.** The MurNAc ring overlaps it (0.55 A). This
-  explains P9's aromatic/hydrophobic lining (F75, F84, F88, M76, V85, A63, A83):
-  aromatic stacking against a sugar ring is standard carbohydrate recognition,
-  not an incidental greasy patch.
+- **P9's proximal zone is the sugar subsite.** The MurNAc ring overlaps it
+  (0.55 A). The residues actually in contact are A63 (1.43 A from the sugar
+  ring), E72 (2.78 A), the catalytic E119 (3.20 A) and T62 (4.39 A).
+- **P9's distal zone is unexplained.** The aromatic cluster F75, F84, F88 and
+  M76 lies 5.2-7.9 A beyond the MurNAc and is not contacted by this substrate.
+  It is not a +1 glycan subsite either: projected onto the glycan exit vector
+  from the sugar ring centroid, those residues sit 8-12 A off axis with
+  projections of only 1-2 A. Most of P9's apolar character (apolar alpha-sphere
+  proportion 0.774) comes from this zone, whose function is unknown.
 - **P8 is the stem-peptide groove.** It is the only pocket contacting L-Lys
   (2.74 A) and the closest to D-gamma-Glu (2.48 A), consistent with Heinrich et
   al. placing W105 and N112 on the stem peptide.
@@ -76,15 +81,33 @@ Pocket assignments:
 
 1. Occupying P9 is substrate-competitive, which is a stated mechanism rather
    than an inferred one.
-2. P9 offers a selectivity handle. HDAC8, ADAM17, ACE, ACE2 and QPCT do not
-   recognise peptidoglycan carbohydrate. A sugar-mimetic or aromatic
-   stacking group directed at P9 has no counterpart in the counter-screen panel.
+2. P9's proximal zone offers a selectivity handle. HDAC8, ADAM17, ACE, ACE2 and
+   QPCT do not recognise peptidoglycan carbohydrate, so a group occupying the
+   MurNAc position has no counterpart in the counter-screen panel. Reaching the
+   distal aromatic zone is a separate and weaker hypothesis, since nothing is
+   known about what binds there.
    This is the subsite-exploitation route described for bacterial zinc
    metalloenzymes (Molecules 28:4378).
 3. The design brief becomes: a zinc-binding group positioned like the scissile
-   carbonyl, plus a rigid group into P9, optionally extended toward P8. Long
+   carbonyl, plus a ring occupying the MurNAc position. Measured geometry: the
+   sugar ring centroid sits 7.5 A from the zinc, so roughly 5-6 A from the
+   zinc-binding donor atom. Optionally extended toward P8. Long
    flexible lipophilic chains are explicitly out — they suit HDAC8's tunnel and
    drive the membrane activity documented for alkyl gallates.
+
+## Cross-check with a sugar-free ligand
+
+PDB 4M6G (M. tuberculosis Rv3717 with the peptide-only product
+L-Ala-iso-D-Gln) was superposed onto AmiE by the same route. The superposition
+is markedly worse — CE 5.28 A over 72 residues, expected since Rv3717 is a
+different Pfam family from AmiE while AmiD is the same one — so it is
+corroboration, not primary evidence.
+
+Its ligand carries no sugar. It contacts P17 (1.09 A) and P8 (1.85 A) but not
+P9 (3.56 A minimum, one atom within 4.5 A). A ligand lacking the sugar does not
+reach the sugar subsite, which is the assignment 3D2Y gives independently.
+
+Output: `results/4m6g_product_on_amiE.pdb`, script `scripts/superpose_4m6g.py`.
 
 ## Caveats
 

@@ -78,9 +78,10 @@ Every design through the same seven-target panel used for the gallates. This is
 what earns the word "selective" and is the step absent from comparable published
 work.
 
-**Success criteria, to be fixed in writing before any design is docked.**
-Proposed: AmiE top-pose donor–zinc distance below 2.5 Å, AmiE ranked first of
-seven, holding across at least three seeds.
+**Success criteria, fixed 2026-10-28, before any design was docked.**
+A design passes if its AmiE top-pose donor–zinc distance is <= 2.5 Å, AmiE ranks
+first of the seven targets, and both hold in at least 3 of 5 random seeds.
+Designs failing any criterion are reported, not discarded.
 
 ### C. MD on survivors
 
