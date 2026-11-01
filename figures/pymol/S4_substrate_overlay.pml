@@ -17,7 +17,7 @@ set stick_radius, 0.13
 set valence, 0
 load structures/rec_primary_nowat_h.pdb, rec
 load figures/pymol/inputs/thp_diol_hydroxamate__anion_amiE.sdf, pose
-load results/4m6g_product_on_amiE.pdb, subs
+load results/substrate_on_amiE.pdb, subs
 
 hide everything
 show cartoon, rec
