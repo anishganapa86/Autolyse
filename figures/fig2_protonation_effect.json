@@ -1,0 +1,6 @@
+{
+  "n_pairs": 31,
+  "improved_on_deprotonation": 18,
+  "worsened": 12,
+  "metric": "mean top_pose_dist rank of amiE across seeds"
+}

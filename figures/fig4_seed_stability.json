@@ -1,0 +1,12 @@
+{
+  "n_designs_shown": 14,
+  "seeds": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "metric": "top_pose_dist",
+  "missing_rendered_as": "grey"
+}

@@ -18,7 +18,7 @@ __pycache__/
 benchmark/*/*.sdf
 benchmark/*/*.sdf.gz
 structures/*.pqr
-figures/*.pse
+figures/**/*.pse
 
 # Third-party downloads — re-fetchable, not ours to redistribute
 external/
@@ -31,3 +31,10 @@ external/
 results/dock_*/ligands/
 results/dock_*/poses/
 *.bak
+
+# Per-seed docking outputs; distances.csv is force-added
+results/*_s[0-9]/*/
+
+# Working docs, not published
+docs/HANDOFF_*.md
+docs/next_steps_*.md
