@@ -1,0 +1,571 @@
+2026-10-08 19:55:18,613 INFO:main.py:240:print_splash_screen:PDB2PQR v3.6.1: biomolecular structure conversion software.
+2026-10-08 19:55:18,614 INFO:main.py:242:print_splash_screen:Please cite:  Jurrus E, et al.  Improvements to the APBS biomolecular solvation software suite.  Protein Sci 27 112-128 (2018).
+2026-10-08 19:55:18,614 INFO:main.py:242:print_splash_screen:Please cite:  Dolinsky TJ, et al.  PDB2PQR: expanding and upgrading automated preparation of biomolecular structures for molecular simulations. Nucleic Acids Res 35 W522-W525 (2007).
+2026-10-08 19:55:18,614 INFO:main.py:759:main_driver:Checking and transforming input arguments.
+2026-10-08 19:55:18,614 INFO:main.py:763:main_driver:Loading topology files.
+2026-10-08 19:55:18,636 INFO:main.py:765:main_driver:Loading molecule: structures/rec_amiB_activated_deposited.pdb
+2026-10-08 19:55:18,639 INFO:main.py:770:main_driver:Setting up molecule.
+2026-10-08 19:55:18,642 WARNING:biomolecule.py:992:create_residue:Unable to find amino or nucleic acid definition for ZN.  Parsing as new residue.
+2026-10-08 19:55:18,642 WARNING:biomolecule.py:992:create_residue:Unable to find amino or nucleic acid definition for PO4.  Parsing as new residue.
+2026-10-08 19:55:18,642 WARNING:biomolecule.py:992:create_residue:Unable to find amino or nucleic acid definition for ZN.  Parsing as new residue.
+2026-10-08 19:55:18,642 WARNING:biomolecule.py:992:create_residue:Unable to find amino or nucleic acid definition for PO4.  Parsing as new residue.
+2026-10-08 19:55:18,642 INFO:main.py:408:setup_molecule:Created biomolecule object with 204 residues and 1551 atoms.
+2026-10-08 19:55:18,642 INFO:main.py:774:main_driver:Setting termini states for biomolecule chains.
+2026-10-08 19:55:18,644 WARNING:biomolecule.py:615:update_bonds:Gap in backbone detected between ASN A 288 and ASP A 322!
+2026-10-08 19:55:18,644 INFO:main.py:604:non_trivial:Loading forcefield.
+2026-10-08 19:55:18,647 INFO:main.py:608:non_trivial:Loading hydrogen topology definitions.
+2026-10-08 19:55:18,648 INFO:main.py:459:is_repairable:This biomolecule is clean.  No repair needed.
+2026-10-08 19:55:18,648 INFO:main.py:623:non_trivial:Updating disulfide bridges.
+2026-10-08 19:55:18,648 INFO:main.py:626:non_trivial:Debumping biomolecule.
+2026-10-08 19:55:18,665 INFO:main.py:633:non_trivial:Assigning titration states with PROPKA.
+2026-10-08 19:57:57,031 INFO:main.py:240:print_splash_screen:PDB2PQR v3.6.1: biomolecular structure conversion software.
+2026-10-08 19:57:57,031 INFO:main.py:242:print_splash_screen:Please cite:  Jurrus E, et al.  Improvements to the APBS biomolecular solvation software suite.  Protein Sci 27 112-128 (2018).
+2026-10-08 19:57:57,031 INFO:main.py:242:print_splash_screen:Please cite:  Dolinsky TJ, et al.  PDB2PQR: expanding and upgrading automated preparation of biomolecular structures for molecular simulations. Nucleic Acids Res 35 W522-W525 (2007).
+2026-10-08 19:57:57,031 INFO:main.py:759:main_driver:Checking and transforming input arguments.
+2026-10-08 19:57:57,031 INFO:main.py:763:main_driver:Loading topology files.
+2026-10-08 19:57:57,056 INFO:main.py:765:main_driver:Loading molecule: structures/rec_amiB_clean.pdb
+2026-10-08 19:57:57,060 INFO:main.py:770:main_driver:Setting up molecule.
+2026-10-08 19:57:57,064 WARNING:biomolecule.py:992:create_residue:Unable to find amino or nucleic acid definition for ZN.  Parsing as new residue.
+2026-10-08 19:57:57,064 WARNING:biomolecule.py:992:create_residue:Unable to find amino or nucleic acid definition for ZN.  Parsing as new residue.
+2026-10-08 19:57:57,064 INFO:main.py:408:setup_molecule:Created biomolecule object with 202 residues and 1541 atoms.
+2026-10-08 19:57:57,064 INFO:main.py:774:main_driver:Setting termini states for biomolecule chains.
+2026-10-08 19:57:57,066 WARNING:biomolecule.py:615:update_bonds:Gap in backbone detected between ASN A 288 and ASP A 322!
+2026-10-08 19:57:57,066 INFO:main.py:604:non_trivial:Loading forcefield.
+2026-10-08 19:57:57,070 INFO:main.py:608:non_trivial:Loading hydrogen topology definitions.
+2026-10-08 19:57:57,072 INFO:main.py:459:is_repairable:This biomolecule is clean.  No repair needed.
+2026-10-08 19:57:57,072 INFO:main.py:623:non_trivial:Updating disulfide bridges.
+2026-10-08 19:57:57,072 INFO:main.py:626:non_trivial:Debumping biomolecule.
+2026-10-08 19:57:57,092 INFO:main.py:633:non_trivial:Assigning titration states with PROPKA.
+2026-10-08 19:57:57,096 INFO:output.py:74:print_header:
+propka3.5.1                                                                                  2026-10-08
+
+-------------------------------------------------------------------------------
+--                                                                           --
+--  PROPKA: A PROTEIN PKA PREDICTOR                                          --
+--                                                                           --
+--  VERSION 1.0,  04/25/2004,  IOWA CITY                                     --
+--  BY HUI LI                                                                --
+--                                                                           --
+--  VERSION 2.0,  11/05/2007, IOWA CITY/COPENHAGEN                           --
+--  BY DELPHINE C. BAS AND DAVID M. ROGERS                                   --
+--                                                                           --
+--  VERSION 3.0,  01/06/2011, COPENHAGEN                                     --
+--  BY MATS H.M. OLSSON AND CHRESTEN R. SONDERGARD                           --
+--                                                                           --
+--  VERSION 3.1,  07/01/2011, COPENHAGEN                                     --
+--  BY CHRESTEN R. SONDERGARD AND MATS H.M. OLSSON                           --
+--                                                                           --
+--  VERSION 3.2,  06/17/2020, PLANET EARTH                                   --
+--  SEE ABOVE FOR AUTHORS                                                    --
+--                                                                           --
+-------------------------------------------------------------------------------
+
+
+-------------------------------------------------------------------------------
+References:
+
+Very Fast Empirical Prediction and Rationalization of Protein pKa Values.
+Hui Li, Andrew D. Robertson and Jan H. Jensen. PROTEINS: Structure, Function,
+and Bioinformatics. 61:704-721 (2005)
+
+Very Fast Prediction and Rationalization of pKa Values for Protein-Ligand
+Complexes.  Delphine C. Bas, David M. Rogers and Jan H. Jensen.  PROTEINS:
+Structure, Function, and Bioinformatics 73:765-783 (2008)
+
+PROPKA3: Consistent Treatment of Internal and Surface Residues in Empirical
+pKa predictions.  Mats H.M. Olsson, Chresten R. Sondergard, Michal Rostkowski,
+and Jan H. Jensen.  Journal of Chemical Theory and Computation, 7(2):525-537
+(2011)
+
+Improved Treatment of Ligands and Coupling Effects in Empirical Calculation
+and Rationalization of pKa Values.  Chresten R. Sondergaard, Mats H.M. Olsson,
+Michal Rostkowski, and Jan H. Jensen.  Journal of Chemical Theory and
+Computation, (2011)
+-------------------------------------------------------------------------------
+
+
+
+2026-10-08 19:57:57,124 WARNING:group.py:385:set_interaction_atoms:Missing atoms or failed protonation for HIS 200 A (HIS) -- please check the structure
+2026-10-08 19:57:57,124 WARNING:group.py:386:set_interaction_atoms:Group (HIS) for    76-  CG   200-HIS (A) [  24.208   11.707   30.751] C
+2026-10-08 19:57:57,124 WARNING:group.py:393:set_interaction_atoms:Expected 4 interaction atoms for acids, found:
+2026-10-08 19:57:57,124 WARNING:group.py:397:set_interaction_atoms:                 0- HD1   200-HIS (A) [  26.037   12.768   31.023] H
+2026-10-08 19:57:57,124 WARNING:group.py:397:set_interaction_atoms:                80- NE2   200-HIS (A) [  24.605   10.430   32.511] N
+2026-10-08 19:57:57,124 WARNING:group.py:397:set_interaction_atoms:                78- ND1   200-HIS (A) [  25.412   12.043   31.345] N
+2026-10-08 19:57:57,124 WARNING:group.py:400:set_interaction_atoms:Expected 2 interaction atoms for bases, found:
+2026-10-08 19:57:57,124 WARNING:group.py:404:set_interaction_atoms:                80- NE2   200-HIS (A) [  24.605   10.430   32.511] N
+2026-10-08 19:57:57,124 WARNING:group.py:404:set_interaction_atoms:                78- ND1   200-HIS (A) [  25.412   12.043   31.345] N
+2026-10-08 19:57:57,129 WARNING:group.py:385:set_interaction_atoms:Missing atoms or failed protonation for ASP 322 A (BBN) -- please check the structure
+2026-10-08 19:57:57,129 WARNING:group.py:386:set_interaction_atoms:Group (BBN) for   733-   N   322-ASP (A) [  13.059   34.735   60.246] N
+2026-10-08 19:57:57,130 WARNING:group.py:393:set_interaction_atoms:Expected 2 interaction atoms for acids, found:
+2026-10-08 19:57:57,130 WARNING:group.py:397:set_interaction_atoms:                 0-  H1   322-ASP (A) [  12.742   34.121   59.509] H
+2026-10-08 19:57:57,130 WARNING:group.py:397:set_interaction_atoms:                 0-  H2   322-ASP (A) [  13.808   35.318   59.900] H
+2026-10-08 19:57:57,130 WARNING:group.py:397:set_interaction_atoms:               733-   N   322-ASP (A) [  13.059   34.735   60.246] N
+2026-10-08 19:57:57,130 WARNING:group.py:400:set_interaction_atoms:Expected 2 interaction atoms for bases, found:
+2026-10-08 19:57:57,130 WARNING:group.py:404:set_interaction_atoms:                 0-  H1   322-ASP (A) [  12.742   34.121   59.509] H
+2026-10-08 19:57:57,130 WARNING:group.py:404:set_interaction_atoms:                 0-  H2   322-ASP (A) [  13.808   35.318   59.900] H
+2026-10-08 19:57:57,130 WARNING:group.py:404:set_interaction_atoms:               733-   N   322-ASP (A) [  13.059   34.735   60.246] N
+2026-10-08 19:57:57,136 INFO:group.py:1185:__init__:Found ion group:  1540-  ZN   501-ZN  (A) [  24.425    9.067   33.800] Z
+2026-10-08 19:57:57,136 INFO:group.py:1185:__init__:Found ion group:  1541-  ZN   501-ZN  (C) [ -13.941   -2.531   10.837] Z
+2026-10-08 19:57:57,137 INFO:conformation_container.py:124:find_covalently_coupled_groups:Coupling map:
+Covalent coupling map for Conformation container 1A with 1875 atoms and 490 groups
+            N+  190 A | ASP 190 A | 
+N+  190 A             |     X     | 
+ASP 190 A       X     |           | 
+2026-10-08 19:57:57,137 INFO:conformation_container.py:213:calculate_pka:Calculating pKas for Conformation container 1A with 1875 atoms and 490 groups
+2026-10-08 19:57:57,209 INFO:conformation_container.py:235:calculate_pka:Removing penalised groups!!!
+2026-10-08 19:57:57,215 INFO:output.py:225:print_pka_section:pKa determinants:
+
+---------  -----   ------   ---------------------    --------------    --------------    --------------
+                            DESOLVATION  EFFECTS       SIDECHAIN          BACKBONE        COULOMBIC
+ RESIDUE    pKa    BURIED     REGULAR      RE        HYDROGEN BOND     HYDROGEN BOND      INTERACTION
+---------  -----   ------   ---------   ---------    --------------    --------------    --------------
+
+ASP 197 A   2.37*  100 %    3.14  587   0.17    0   -0.85 THR 241 A    0.00 XXX   0 X   -0.21 ZN   ZN A
+ASP 197 A                                           -0.72 SER 267 A    0.00 XXX   0 X   -0.17 ARG 242 A
+ASP 197 A                                           -0.67 ARG 253 A    0.00 XXX   0 X   -0.11 HIS 200 A
+ASP 197 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -1.25 ARG 253 A
+ASP 197 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.76 HIS 269 A
+
+ASP 204 A   2.46    13 %    0.84  318   0.03    0   -0.52 HIS 200 A   -0.68 GLY 206 A   -0.37 ZN   ZN A
+ASP 204 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.05 LYS 216 A
+ASP 204 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.05 ARG 242 A
+ASP 204 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.11 ARG 253 A
+ASP 204 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.17 GLU 215 A
+ASP 204 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.08 HIS 269 A
+ASP 204 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.52 HIS 200 A
+
+ASP 233 A   3.01    15 %    1.12  324   0.03    0   -0.66 TYR 409 A   -0.82 MET 235 A   -0.05 LYS 191 A
+ASP 233 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.41 ARG 413 A
+
+ASP 243 A   3.07     1 %    0.30  284   0.00    0   -0.85 TYR 246 A   -0.06 ASP 243 A   -0.08 ARG 224 A
+ASP 243 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.02 ARG 227 A
+ASP 243 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.02 ARG 242 A
+
+ASP 245 A   2.58     0 %    0.49  268   0.00    0   -0.76 LYS 216 A   -0.32 GLY 202 A   -0.03 ARG 214 A
+ASP 245 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.02 ARG 224 A
+ASP 245 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.20 ARG 242 A
+ASP 245 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.38 LYS 216 A
+
+ASP 255 A   4.02     0 %    0.32  237   0.00    0    0.00 XXX   0 X   -0.02 ASP 255 A   -0.08 ARG 258 A
+
+ASP 271 A   5.00    54 %    1.95  433   0.23    0   -0.33 SER 282 A   -0.19 ALA 272 A   -0.29 ZN   ZN A
+ASP 271 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.03 LYS 360 A
+ASP 271 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.12 GLU 215 A
+ASP 271 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.27 HIS 359 A
+
+ASP 322 A   3.90     0 %    0.18   70   0.00    0    0.00 XXX   0 X   -0.08 TYR 324 A    0.00 XXX   0 X
+
+ASP 331 A   4.04     0 %    0.24  187   0.00    0   -0.00 GLN 327 A    0.00 XXX   0 X    0.00 XXX   0 X
+
+ASP 343 A   4.12    13 %    0.58  319   0.12    0    0.00 XXX   0 X   -0.11 ASP 343 A   -0.08 ARG 339 A
+ASP 343 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.02 HIS 336 A
+ASP 343 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.16 HIS 419 A
+
+ASP 375 A   3.32    23 %    0.93  346   0.05    0   -0.48 ARG 258 A   -0.51 ASP 375 A   -0.00 ARG 372 A
+ASP 375 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.47 ARG 258 A
+
+ASP 398 A   3.47     0 %    0.22  243   0.00    0   -0.24 LYS 225 A    0.00 XXX   0 X   -0.31 LYS 225 A
+
+GLU 215 A  -0.16    78 %    3.17  501   0.84    0   -1.60 HIS 200 A   -0.78 ALA 207 A   -2.24 ZN   ZN A
+GLU 215 A                                           -1.60 HIS 269 A   -0.67 ALA 270 A   -0.00 ARG 242 A
+GLU 215 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.01 ARG 253 A
+GLU 215 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.85 HIS 200 A
+GLU 215 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.92 HIS 269 A
+
+GLU 353 A   4.03     0 %    0.34  267   0.00    0   -0.42 ARG 361 A    0.00 XXX   0 X   -0.05 ARG 354 A
+GLU 353 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.03 ARG 362 A
+GLU 353 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.31 ARG 361 A
+
+GLU 364 A   5.52    20 %    1.23  337   0.06    0    0.00 XXX   0 X    0.00 XXX   0 X   -0.27 LYS 360 A
+GLU 364 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.13 ASP 271 A
+GLU 364 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.14 HIS 359 A
+
+GLU 382 A   6.64    84 %    2.52  517   0.00    0    0.00 XXX   0 X    0.00 XXX   0 X   -1.76 ZN   ZN A
+GLU 382 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.06 GLU 364 A
+GLU 382 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.56 GLU 215 A
+GLU 382 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.77 ASP 271 A
+
+GLU 391 A   6.06    63 %    2.13  459   0.45    0    0.00 XXX   0 X   -0.20 GLY 280 A    0.06 ASP 271 A
+GLU 391 A                                            0.00 XXX   0 X   -0.82 PHE 385 A   -0.06 HIS 359 A
+
+GLU 392 A   3.92     6 %    0.79  299   0.05    0   -0.30 THR 213 A   -0.79 GLY 211 A   -0.05 ARG 276 A
+GLU 392 A                                            0.00 XXX   0 X   -0.13 THR 213 A   -0.05 ARG 393 A
+GLU 392 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.10 HIS 389 A
+
+GLU 399 A   4.41     0 %    0.24  204   0.00    0   -0.11 ARG 403 A    0.00 XXX   0 X   -0.22 ARG 403 A
+
+GLU 406 A   4.36     6 %    0.33  297   0.02    0   -0.43 GLN 402 A    0.00 XXX   0 X   -0.02 LYS 225 A
+GLU 406 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.05 ARG 403 A
+
+C-  422 A   3.33     0 %    0.13  132   0.00    0    0.00 XXX   0 X    0.00 XXX   0 X    0.00 XXX   0 X
+
+HIS 200 A   6.28    57 %   -1.77  440   0.00    0    0.52 ASP 204 A    0.00 XXX   0 X   -1.77 ZN   ZN A
+HIS 200 A                                            1.60 GLU 215 A    0.00 XXX   0 X   -0.08 ARG 242 A
+HIS 200 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.20 ARG 253 A
+HIS 200 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.11 ASP 197 A
+HIS 200 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.52 ASP 204 A
+HIS 200 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.85 GLU 215 A
+
+HIS 269 A   3.27*   97 %   -2.68  552   0.00    0    1.60 GLU 215 A    0.00 XXX   0 X   -2.85 ZN   ZN A
+HIS 269 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.02 ARG 242 A
+HIS 269 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.27 ARG 253 A
+HIS 269 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.77 HIS 200 A
+HIS 269 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.08 ASP 204 A
+HIS 269 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.76 ASP 197 A
+HIS 269 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.92 GLU 215 A
+
+HIS 336 A   5.94    16 %   -0.46  327   0.00    0    0.00 XXX   0 X    0.00 XXX   0 X   -0.11 ARG 339 A
+HIS 336 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.02 ASP 343 A
+HIS 336 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.01 HIS 419 A
+
+HIS 359 A   6.26     9 %   -0.64  307   0.00    0    0.00 XXX   0 X    0.17 THR 279 A   -0.24 LYS 360 A
+HIS 359 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.27 ASP 271 A
+HIS 359 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.14 GLU 364 A
+HIS 359 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.06 GLU 391 A
+
+HIS 365 A   5.92    15 %   -0.58  322   0.00    0    0.00 XXX   0 X    0.00 XXX   0 X    0.00 XXX   0 X
+
+HIS 389 A   6.03     0 %   -0.28  193   0.00    0    0.00 XXX   0 X    0.00 XXX   0 X   -0.25 ARG 276 A
+HIS 389 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.03 ARG 393 A
+HIS 389 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.10 GLU 392 A
+
+HIS 419 A   6.72     0 %   -0.44  264   0.00    0    0.00 XXX   0 X    0.50 TYR 415 A    0.16 ASP 343 A
+
+TYR 246 A  11.16    15 %    0.95  323   0.00    0    0.85 ASP 243 A   -0.83 ASP 243 A   -0.05 ARG 224 A
+TYR 246 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.12 ARG 242 A
+TYR 246 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.05 ARG 253 A
+TYR 246 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.41 ASP 243 A
+
+TYR 324 A  10.04     0 %    0.04   56   0.00    0    0.00 XXX   0 X    0.00 XXX   0 X    0.00 XXX   0 X
+
+TYR 342 A  10.25     0 %    0.31  264   0.00    0   -0.04 THR 346 A    0.00 XXX   0 X    0.06 ASP 343 A
+TYR 342 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.08 ARG 362 A
+
+TYR 400 A  11.94    65 %    1.64  464   0.00    0    0.00 XXX   0 X    0.00 XXX   0 X    0.41 GLU 391 A
+TYR 400 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.02 GLU 399 A
+TYR 400 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.13 ARG 403 A
+
+TYR 409 A  11.74    22 %    1.12  343   0.00    0   -0.07 ARG 413 A    0.00 XXX   0 X    0.00 GLU 406 A
+TYR 409 A                                            0.66 ASP 233 A    0.00 XXX   0 X   -0.42 ARG 413 A
+TYR 409 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.45 ASP 233 A
+
+TYR 415 A  11.45    29 %    1.24  363   0.00    0    0.00 XXX   0 X    0.00 XXX   0 X   -0.02 ARG 339 A
+TYR 415 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.23 ASP 343 A
+
+LYS 191 A  10.22     0 %   -0.27  209   0.00    0    0.00 XXX   0 X    0.00 XXX   0 X    0.05 ASP 233 A
+LYS 191 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.05 LYS 237 A
+
+LYS 216 A  10.92     0 %   -0.56  256   0.00    0    0.76 ASP 245 A    0.00 XXX   0 X    0.05 ASP 204 A
+LYS 216 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.11 ARG 214 A
+LYS 216 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.11 ARG 242 A
+LYS 216 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.38 ASP 245 A
+
+LYS 225 A  10.60     2 %   -0.47  287   0.00    0    0.24 ASP 398 A    0.00 XXX   0 X    0.02 GLU 406 A
+LYS 225 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.31 ASP 398 A
+
+LYS 237 A  10.31     0 %   -0.19  254   0.00    0    0.00 XXX   0 X    0.00 XXX   0 X    0.00 XXX   0 X
+
+LYS 259 A  10.44     0 %   -0.06  107   0.00    0    0.00 XXX   0 X    0.00 XXX   0 X    0.00 XXX   0 X
+
+LYS 360 A  10.60     0 %   -0.20  231   0.00    0    0.00 XXX   0 X    0.00 XXX   0 X    0.03 ASP 271 A
+LYS 360 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.27 GLU 364 A
+
+ARG 214 A  12.35     0 %   -0.18  202   0.00    0    0.00 XXX   0 X    0.00 XXX   0 X    0.03 ASP 245 A
+
+ARG 224 A  12.04    17 %   -0.61  328   0.00    0    0.00 XXX   0 X    0.00 XXX   0 X    0.08 ASP 243 A
+ARG 224 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.02 ASP 245 A
+ARG 224 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.05 TYR 246 A
+
+ARG 227 A  11.78    20 %   -0.62  338   0.00    0    0.00 XXX   0 X    0.00 XXX   0 X    0.02 ASP 243 A
+ARG 227 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.12 ARG 224 A
+
+ARG 242 A  10.66    51 %   -2.00  423   0.00    0    0.00 XXX   0 X    0.00 XXX   0 X    0.17 ASP 197 A
+ARG 242 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.05 ASP 204 A
+ARG 242 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.00 GLU 215 A
+ARG 242 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.02 ASP 243 A
+ARG 242 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.20 ASP 245 A
+ARG 242 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.12 TYR 246 A
+ARG 242 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.12 ARG 224 A
+ARG 242 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.29 ARG 253 A
+
+ARG 253 A  12.52    61 %   -1.91  452   0.00    0    0.67 ASP 197 A    0.00 XXX   0 X   -0.17 ZN   ZN A
+ARG 253 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.11 ASP 204 A
+ARG 253 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.01 GLU 215 A
+ARG 253 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.05 TYR 246 A
+ARG 253 A                                            0.00 XXX   0 X    0.00 XXX   0 X    1.25 ASP 197 A
+
+ARG 258 A  12.77    22 %   -0.77  344   0.00    0    0.48 ASP 375 A    0.00 XXX   0 X    0.08 ASP 255 A
+ARG 258 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.47 ASP 375 A
+
+ARG 276 A  12.22     0 %   -0.34  214   0.00    0    0.00 XXX   0 X    0.00 XXX   0 X    0.05 GLU 392 A
+
+ARG 339 A  12.43     0 %   -0.17  221   0.00    0    0.00 XXX   0 X    0.00 XXX   0 X    0.08 ASP 343 A
+ARG 339 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.02 TYR 415 A
+
+ARG 354 A  12.34     0 %   -0.20  230   0.00    0    0.00 XXX   0 X    0.00 XXX   0 X    0.05 GLU 353 A
+
+ARG 361 A  13.04     0 %   -0.19  192   0.00    0    0.42 GLU 353 A    0.00 XXX   0 X    0.31 GLU 353 A
+
+ARG 362 A  12.24     0 %   -0.14  181   0.00    0    0.00 XXX   0 X    0.00 XXX   0 X    0.08 TYR 342 A
+ARG 362 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.03 GLU 353 A
+ARG 362 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.22 ARG 361 A
+
+ARG 372 A  12.35     0 %   -0.11  205   0.00    0    0.00 XXX   0 X    0.00 XXX   0 X    0.00 ASP 375 A
+ARG 372 A                                            0.00 XXX   0 X    0.00 XXX   0 X   -0.04 ARG 258 A
+
+ARG 393 A  12.44     0 %   -0.11  168   0.00    0    0.00 XXX   0 X    0.00 XXX   0 X    0.05 GLU 392 A
+
+ARG 403 A  12.72     0 %   -0.30  265   0.00    0    0.11 GLU 399 A    0.00 XXX   0 X    0.22 GLU 399 A
+ARG 403 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.13 TYR 400 A
+ARG 403 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.05 GLU 406 A
+
+ARG 413 A  12.96     2 %   -0.44  286   0.00    0    0.07 TYR 409 A    0.00 XXX   0 X    0.41 ASP 233 A
+ARG 413 A                                            0.00 XXX   0 X    0.00 XXX   0 X    0.42 TYR 409 A
+
+N+  190 A   7.75     0 %   -0.17  174   0.00    0    0.00 XXX   0 X    0.00 XXX   0 X   -0.08 LYS 191 A
+
+Coupled residues (marked *) were detected.Please rerun PropKa with the --display-coupled-residues 
+or -d option for detailed information.
+
+2026-10-08 19:57:57,215 INFO:output.py:227:print_pka_section:pKa summary:
+--------------------------------------------------------------------------------------------------------
+SUMMARY OF THIS PREDICTION
+       Group      pKa  model-pKa   ligand atom-type
+   ASP 197 A     2.37       3.80                      
+   ASP 204 A     2.46       3.80                      
+   ASP 233 A     3.01       3.80                      
+   ASP 243 A     3.07       3.80                      
+   ASP 245 A     2.58       3.80                      
+   ASP 255 A     4.02       3.80                      
+   ASP 271 A     5.00       3.80                      
+   ASP 322 A     3.90       3.80                      
+   ASP 331 A     4.04       3.80                      
+   ASP 343 A     4.12       3.80                      
+   ASP 375 A     3.32       3.80                      
+   ASP 398 A     3.47       3.80                      
+   GLU 215 A    -0.16       4.50                      
+   GLU 353 A     4.03       4.50                      
+   GLU 364 A     5.52       4.50                      
+   GLU 382 A     6.64       4.50                      
+   GLU 391 A     6.06       4.50                      
+   GLU 392 A     3.92       4.50                      
+   GLU 399 A     4.41       4.50                      
+   GLU 406 A     4.36       4.50                      
+   C-  422 A     3.33       3.20                      
+   HIS 200 A     6.28       6.50                      
+   HIS 269 A     3.27       6.50                      
+   HIS 336 A     5.94       6.50                      
+   HIS 359 A     6.26       6.50                      
+   HIS 365 A     5.92       6.50                      
+   HIS 389 A     6.03       6.50                      
+   HIS 419 A     6.72       6.50                      
+   TYR 246 A    11.16      10.00                      
+   TYR 324 A    10.04      10.00                      
+   TYR 342 A    10.25      10.00                      
+   TYR 400 A    11.94      10.00                      
+   TYR 409 A    11.74      10.00                      
+   TYR 415 A    11.45      10.00                      
+   LYS 191 A    10.22      10.50                      
+   LYS 216 A    10.92      10.50                      
+   LYS 225 A    10.60      10.50                      
+   LYS 237 A    10.31      10.50                      
+   LYS 259 A    10.44      10.50                      
+   LYS 360 A    10.60      10.50                      
+   ARG 214 A    12.35      12.50                      
+   ARG 224 A    12.04      12.50                      
+   ARG 227 A    11.78      12.50                      
+   ARG 242 A    10.66      12.50                      
+   ARG 253 A    12.52      12.50                      
+   ARG 258 A    12.77      12.50                      
+   ARG 276 A    12.22      12.50                      
+   ARG 339 A    12.43      12.50                      
+   ARG 354 A    12.34      12.50                      
+   ARG 361 A    13.04      12.50                      
+   ARG 362 A    12.24      12.50                      
+   ARG 372 A    12.35      12.50                      
+   ARG 393 A    12.44      12.50                      
+   ARG 403 A    12.72      12.50                      
+   ARG 413 A    12.96      12.50                      
+   N+  190 A     7.75       8.00                      
+
+2026-10-08 19:57:57,221 INFO:main.py:636:non_trivial:PROPKA information:
+--------------------------------------------------------------------------------------------------------
+Free energy of   folding (kcal/mol) as a function of pH (using neutral reference)
+  0.00     23.47
+  1.00     22.32
+  2.00     20.45
+  3.00     16.53
+  4.00     11.64
+  5.00     10.50
+  6.00     10.88
+  7.00     10.21
+  8.00      9.87
+  9.00      9.93
+ 10.00     11.23
+ 11.00     14.24
+ 12.00     15.47
+ 13.00     15.03
+ 14.00     15.11
+
+The pH of optimum stability is  8.5 for which the free energy is    9.8 kcal/mol at 298K
+Could not determine pH values where the free energy is within 80 % of minimum
+Could not determine the pH-range where the free energy is negative
+
+
+Protein charge of folded and unfolded state as a function of pH
+    pH  unfolded  folded
+  0.00     29.00   28.39
+  0.10     29.00   28.34
+  0.20     29.00   28.28
+  0.30     28.99   28.23
+  0.40     28.99   28.18
+  0.50     28.99   28.13
+  0.60     28.99   28.09
+  0.70     28.99   28.05
+  0.80     28.98   28.01
+  0.90     28.98   27.96
+  1.00     28.97   27.92
+  1.10     28.96   27.87
+  1.20     28.95   27.82
+  1.30     28.94   27.75
+  1.40     28.93   27.68
+  1.50     28.91   27.59
+  1.60     28.88   27.48
+  1.70     28.85   27.36
+  1.80     28.82   27.20
+  1.90     28.77   27.03
+  2.00     28.71   26.82
+  2.10     28.64   26.58
+  2.20     28.55   26.30
+  2.30     28.44   25.99
+  2.40     28.30   25.64
+  2.50     28.13   25.25
+  2.60     27.93   24.82
+  2.70     27.68   24.36
+  2.80     27.38   23.85
+  2.90     27.01   23.31
+  3.00     26.59   22.74
+  3.10     26.09   22.14
+  3.20     25.50   21.50
+  3.30     24.84   20.83
+  3.40     24.09   20.14
+  3.50     23.26   19.43
+  3.60     22.35   18.71
+  3.70     21.38   17.97
+  3.80     20.36   17.22
+  3.90     19.30   16.47
+  4.00     18.22   15.74
+  4.10     17.15   15.01
+  4.20     16.09   14.31
+  4.30     15.06   13.64
+  4.40     14.07   13.00
+  4.50     13.14   12.40
+  4.60     12.27   11.84
+  4.70     11.47   11.31
+  4.80     10.74   10.81
+  4.90     10.08   10.34
+  5.00      9.49    9.89
+  5.10      8.97    9.46
+  5.20      8.50    9.03
+  5.30      8.08    8.60
+  5.40      7.70    8.18
+  5.50      7.35    7.74
+  5.60      7.01    7.29
+  5.70      6.68    6.83
+  5.80      6.34    6.35
+  5.90      6.00    5.87
+  6.00      5.64    5.37
+  6.10      5.26    4.88
+  6.20      4.86    4.39
+  6.30      4.44    3.91
+  6.40      4.01    3.44
+  6.50      3.57    3.00
+  6.60      3.14    2.58
+  6.70      2.72    2.20
+  6.80      2.33    1.84
+  6.90      1.96    1.51
+  7.00      1.62    1.22
+  7.10      1.31    0.96
+  7.20      1.04    0.72
+  7.30      0.79    0.51
+  7.40      0.58    0.31
+  7.50      0.38    0.14
+  7.60      0.21   -0.01
+  7.70      0.05   -0.15
+  7.80     -0.10   -0.28
+  7.90     -0.23   -0.40
+  8.00     -0.36   -0.50
+  8.10     -0.48   -0.60
+  8.20     -0.60   -0.69
+  8.30     -0.71   -0.77
+  8.40     -0.82   -0.84
+  8.50     -0.93   -0.92
+  8.60     -1.05   -0.99
+  8.70     -1.17   -1.06
+  8.80     -1.30   -1.13
+  8.90     -1.45   -1.21
+  9.00     -1.62   -1.31
+  9.10     -1.82   -1.41
+  9.20     -2.04   -1.54
+  9.30     -2.30   -1.68
+  9.40     -2.61   -1.86
+  9.50     -2.96   -2.06
+  9.60     -3.37   -2.30
+  9.70     -3.82   -2.58
+  9.80     -4.33   -2.90
+  9.90     -4.88   -3.27
+ 10.00     -5.48   -3.69
+ 10.10     -6.10   -4.14
+ 10.20     -6.75   -4.64
+ 10.30     -7.41   -5.18
+ 10.40     -8.06   -5.74
+ 10.50     -8.70   -6.33
+ 10.60     -9.32   -6.94
+ 10.70     -9.91   -7.55
+ 10.80    -10.47   -8.18
+ 10.90    -10.99   -8.81
+ 11.00    -11.47   -9.44
+ 11.10    -11.93  -10.08
+ 11.20    -12.36  -10.72
+ 11.30    -12.78  -11.38
+ 11.40    -13.20  -12.05
+ 11.50    -13.63  -12.74
+ 11.60    -14.09  -13.45
+ 11.70    -14.58  -14.19
+ 11.80    -15.11  -14.96
+ 11.90    -15.71  -15.76
+ 12.00    -16.36  -16.58
+ 12.10    -17.08  -17.42
+ 12.20    -17.85  -18.28
+ 12.30    -18.68  -19.14
+ 12.40    -19.54  -20.00
+ 12.50    -20.42  -20.84
+ 12.60    -21.30  -21.65
+ 12.70    -22.15  -22.42
+ 12.80    -22.95  -23.14
+ 12.90    -23.70  -23.81
+ 13.00    -24.37  -24.42
+ 13.10    -24.97  -24.96
+ 13.20    -25.49  -25.45
+ 13.30    -25.94  -25.87
+ 13.40    -26.31  -26.24
+ 13.50    -26.63  -26.55
+ 13.60    -26.89  -26.81
+ 13.70    -27.10  -27.03
+ 13.80    -27.28  -27.22
+ 13.90    -27.42  -27.37
+ 14.00    -27.54  -27.49
+The pI is  7.59 (folded) and  7.73 (unfolded)
+
+--------------------------------------------------------------------------------------------------------
+2026-10-08 19:57:57,221 INFO:biomolecule.py:794:apply_pka_values:Applying pKa values at a pH of 7.00:
+2026-10-08 19:57:57,221 INFO:main.py:649:non_trivial:Adding hydrogens to biomolecule.
+2026-10-08 19:57:57,293 INFO:main.py:652:non_trivial:Debumping biomolecule (again).
+2026-10-08 19:57:57,376 INFO:main.py:654:non_trivial:Optimizing hydrogen bonds
+2026-10-08 19:57:57,491 INFO:main.py:666:non_trivial:Applying force field to biomolecule states.
+2026-10-08 19:57:57,492 INFO:main.py:713:non_trivial:Regenerating headers.
+2026-10-08 19:57:57,493 INFO:main.py:738:non_trivial:Regenerating PDB lines.
+2026-10-08 19:57:57,499 WARNING:main.py:311:print_pqr:Ignoring 897 header lines in output.
+2026-10-08 19:57:57,500 WARNING:main.py:315:print_pqr:Ignoring 2 missing lines in output.
+2026-10-08 19:57:57,507 WARNING:main.py:354:print_pdb:Ignoring 897 header lines in output.
+2026-10-08 19:57:57,507 WARNING:main.py:358:print_pdb:Ignoring 2 missing lines in output.

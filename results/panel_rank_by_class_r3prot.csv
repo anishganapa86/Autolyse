@@ -1,0 +1,16 @@
+core,class,n_structures,median_amiE_rank
+deoxy_murnac,n_acyl,4,3.2000
+galnac_o3,n_acyl,4,4.4000
+glcnac_c6,n_acyl,4,5.2000
+glcnac_o3,n_acyl,4,3.4000
+glcnformyl_o3,n_acyl,4,3.9000
+glcnpropanoyl_o3,n_acyl,4,4.0000
+mannac_o3,n_acyl,4,2.3000
+murnac_lactyl,n_acyl,4,4.3000
+thio_glcnac_o3,n_acyl,4,3.8000
+chx_triol,no_n_acyl,4,4.5000
+deoxy_murnac_deN,no_n_acyl,4,3.6000
+glc_c6,no_n_acyl,4,4.6000
+glc_o3,no_n_acyl,4,4.1000
+murnac_lactyl_deN,no_n_acyl,4,3.6000
+thp_diol,no_n_acyl,4,4.0000

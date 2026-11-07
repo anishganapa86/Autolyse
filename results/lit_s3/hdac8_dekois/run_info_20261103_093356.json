@@ -1,0 +1,20 @@
+{
+  "started": "2026-11-03T09:33:56",
+  "gnina_version": "gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.",
+  "receptor": "benchmark/hdac8_dekois/receptor_clean.pdb",
+  "ligands": "library/designs_lit_3d.sdf",
+  "box": {
+    "center_x": "4.534",
+    "center_y": "14.911",
+    "center_z": "-25.542",
+    "size_x": "26.0",
+    "size_y": "26.0",
+    "size_z": "26.0"
+  },
+  "cnn_scoring": "rescore",
+  "exhaustiveness": 8,
+  "num_modes": 9,
+  "seed": 3,
+  "no_gpu": false,
+  "n_ligands": 20
+}

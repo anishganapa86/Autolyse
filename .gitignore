@@ -1,40 +1,16 @@
-# Large or regenerable outputs — don't version these
-results/raw/
-results/*.pdbqt
-results/*.dlg
-*.trr
-*.xtc
-*.tpr
-*.gro
-*.log
-docking_output/
-
-# Environment / OS cruft
-.DS_Store
 __pycache__/
 *.pyc
-.ipynb_checkpoints/
-.env
-benchmark/*/*.sdf
-benchmark/*/*.sdf.gz
-structures/*.pqr
-figures/**/*.pse
-
-# Third-party downloads — re-fetchable, not ours to redistribute
+*.pdbqt
+*.sdf
+*.sdf.gz
+*.tar.gz
+*.tgz
+*.zip
+benchmark/
+docking_output/
 external/
-
-# Third-party downloads — re-fetchable, not ours to redistribute
-external/
-
-# Per-ligand docking intermediates. Input SDFs regenerate by splitting
-# subset_stage1.sdf; poses are archived per target as results/poses_<target>.tar
-results/dock_*/ligands/
-results/dock_*/poses/
-*.bak
-
-# Per-seed docking outputs; distances.csv is force-added
-results/*_s[0-9]/*/
-
-# Working docs, not published
-docs/HANDOFF_*.md
-docs/next_steps_*.md
+results/p2rank_*/visualizations/
+rdock/*.as
+rdock/*.mol2
+!results/consensus/*.sdf
+results/**/*.log

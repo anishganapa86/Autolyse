@@ -1,0 +1,1242 @@
+nohup: ignoring input
+Wrote 82 molecules to library/designs_3d.sdf
+gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+receptor: structures/rec_primary_nowat_h.pdb
+ligands: 82 total, 0 already done, 82 to run
+[1/82] hydroxamate_direct_thiophene_none ok           4.0s  cnn_aff 5.1554656029  (eta 0:05:22)
+[2/82] hydroxamate_direct_thiophene_oh ok           3.1s  cnn_aff 4.5880432129  (eta 0:04:44)
+[3/82] hydroxamate_direct_thiophene_ch2oh ok           3.4s  cnn_aff 3.9714820385  (eta 0:04:37)
+[4/82] hydroxamate_direct_thiophene_cooh ok           3.5s  cnn_aff 5.51720047  (eta 0:04:34)
+[5/82] hydroxamate_direct_thiophene_nhac ok           3.5s  cnn_aff 5.4157519341  (eta 0:04:30)
+[6/82] hydroxamate_direct_thiophene_conh2 ok           3.3s  cnn_aff 5.4600157738  (eta 0:04:24)
+[7/82] hydroxamate_ch2_thiophene_none ok           3.3s  cnn_aff 4.6700034142  (eta 0:04:18)
+[8/82] hydroxamate_ch2_thiophene_conh2 ok           4.0s  cnn_aff 5.9337954521  (eta 0:04:21)
+[9/82] hydroxamate_ch2ch2_thiophene_nhac ok           4.3s  cnn_aff 5.7575545311  (eta 0:04:23)
+[10/82] hydroxamate_direct_pyridin4_nhac ok           3.9s  cnn_aff 4.7711234093  (eta 0:04:22)
+[11/82] hydroxamate_direct_pyridin4_oh ok           3.5s  cnn_aff 4.5002813339  (eta 0:04:17)
+[12/82] hydroxamate_direct_phenyl_none ok           3.0s  cnn_aff 3.8979365826  (eta 0:04:09)
+[13/82] hydroxamate_direct_phenyl_oh ok           3.1s  cnn_aff 3.639115572  (eta 0:04:03)
+[14/82] hydroxamate_direct_pyridin4_none ok           3.2s  cnn_aff 4.3784666061  (eta 0:03:58)
+[15/82] hydroxamate_direct_pyridin4_ch2oh ok           3.5s  cnn_aff 4.3932042122  (eta 0:03:55)
+[16/82] hydroxamate_ch2_thiophene_oh ok           3.8s  cnn_aff 5.1493434906  (eta 0:03:52)
+[17/82] hydroxamate_direct_phenyl_nhac ok           3.6s  cnn_aff 4.9809889793  (eta 0:03:49)
+[18/82] hydroxamate_direct_phenyl_ch2oh ok           3.1s  cnn_aff 4.0094571114  (eta 0:03:44)
+[19/82] hydroxamate_direct_phenyl_cooh ok           3.2s  cnn_aff 4.1152062416  (eta 0:03:40)
+[20/82] hydroxamate_direct_phenyl_conh2 ok           3.3s  cnn_aff 4.664126873  (eta 0:03:36)
+[21/82] hydroxamate_direct_pyridin4_cooh ok           3.5s  cnn_aff 4.6496548653  (eta 0:03:32)
+[22/82] hydroxamate_direct_pyridin4_conh2 ok           3.7s  cnn_aff 5.6266479492  (eta 0:03:29)
+[23/82] hydroxamate_ch2ch2_phenyl_ch2oh ok           3.9s  cnn_aff 6.0092658997  (eta 0:03:27)
+[24/82] hydroxamate_ch2_phenyl_none  ok           3.3s  cnn_aff 5.0700674057  (eta 0:03:23)
+[25/82] hydroxamate_ch2_phenyl_oh    ok           3.6s  cnn_aff 5.5833535194  (eta 0:03:19)
+[26/82] hydroxamate_ch2_phenyl_nhac  ok           3.7s  cnn_aff 6.4518051147  (eta 0:03:16)
+[27/82] hydroxamate_ch2_pyridin4_ch2oh ok           3.5s  cnn_aff 4.1882367134  (eta 0:03:13)
+[28/82] thiol_och2_thiophene_ch2oh   ok           3.1s  cnn_aff 4.2224850655  (eta 0:03:08)
+[29/82] hydroxamate_ch2_thiophene_ch2oh ok           3.5s  cnn_aff 5.8749089241  (eta 0:03:05)
+[30/82] hydroxamate_ch2_thiophene_cooh ok           3.6s  cnn_aff 5.2269515991  (eta 0:03:02)
+[31/82] thiol_och2_thiophene_oh      ok           3.1s  cnn_aff 4.9211673737  (eta 0:02:57)
+[32/82] hydroxamate_ch2_phenyl_ch2oh ok           3.6s  cnn_aff 5.6749129295  (eta 0:02:54)
+[33/82] hydroxamate_ch2_phenyl_cooh  ok           3.8s  cnn_aff 4.8740534782  (eta 0:02:51)
+[34/82] hydroxamate_ch2_thiophene_nhac ok           4.0s  cnn_aff 5.5449528694  (eta 0:02:48)
+[35/82] thiol_amide_thiophene_oh     ok           3.1s  cnn_aff 4.2956695557  (eta 0:02:44)
+[36/82] thiol_amide_thiophene_conh2  ok           3.3s  cnn_aff 5.0284895897  (eta 0:02:40)
+[37/82] thiol_amide_thiophene_none   ok           3.0s  cnn_aff 3.4360096455  (eta 0:02:36)
+[38/82] thiol_amide_thiophene_nhac   ok           3.4s  cnn_aff 5.1270680428  (eta 0:02:33)
+[39/82] thiol_amide_thiophene_ch2oh  ok           3.3s  cnn_aff 3.2656986713  (eta 0:02:29)
+[40/82] thiol_amide_thiophene_cooh   ok           3.4s  cnn_aff 4.8259563446  (eta 0:02:25)
+[41/82] hydroxamate_ch2_phenyl_conh2 ok           3.6s  cnn_aff 5.3785128593  (eta 0:02:22)
+[42/82] thiol_och2_phenyl_none       ok           2.8s  cnn_aff 4.3113193512  (eta 0:02:18)
+[43/82] thiol_och2_phenyl_ch2oh      ok           3.1s  cnn_aff 4.5298113823  (eta 0:02:14)
+[44/82] thiol_och2_phenyl_oh         ok           3.1s  cnn_aff 4.00689888  (eta 0:02:10)
+[45/82] thiol_och2_pyridin4_nhac     ok           3.7s  cnn_aff 5.3438420296  (eta 0:02:07)
+[46/82] thiol_och2_phenyl_nhac       ok           3.5s  cnn_aff 3.1102466583  (eta 0:02:04)
+[47/82] thiol_ch2ch2_thiophene_conh2 ok           3.5s  cnn_aff 5.4176292419  (eta 0:02:00)
+[48/82] thiol_amide_phenyl_none      ok           3.0s  cnn_aff 4.6397833824  (eta 0:01:57)
+[49/82] thiol_amide_phenyl_oh        ok           3.3s  cnn_aff 4.1511740685  (eta 0:01:53)
+[50/82] thiol_amide_phenyl_cooh      ok           3.4s  cnn_aff 4.703245163  (eta 0:01:50)
+[51/82] thiol_amide_phenyl_conh2     ok           3.4s  cnn_aff 5.553384304  (eta 0:01:46)
+[52/82] thiol_amide_pyridin4_none    ok           3.1s  cnn_aff 4.669878006  (eta 0:01:42)
+[53/82] thiol_amide_pyridin4_oh      ok           3.3s  cnn_aff 4.1796097755  (eta 0:01:39)
+[54/82] thiol_amide_pyridin4_nhac    ok           3.7s  cnn_aff 5.0541729927  (eta 0:01:36)
+[55/82] thiol_amide_pyridin4_ch2oh   ok           3.6s  cnn_aff 4.7811799049  (eta 0:01:32)
+[56/82] thiol_amide_pyridin4_cooh    ok           4.3s  cnn_aff 4.2580304146  (eta 0:01:29)
+[57/82] thiol_amide_pyridin4_conh2   ok           4.3s  cnn_aff 4.9720921516  (eta 0:01:26)
+[58/82] thiol_amide_phenyl_nhac      ok           3.6s  cnn_aff 5.0047059059  (eta 0:01:23)
+[59/82] thiol_amide_phenyl_ch2oh     ok           3.5s  cnn_aff 4.4637951851  (eta 0:01:19)
+[60/82] hydroxamate_ch2_pyridin4_conh2 ok           4.0s  cnn_aff 4.1661162376  (eta 0:01:16)
+[61/82] thiol_ch2ch2_phenyl_nhac     ok           3.7s  cnn_aff 4.906897068  (eta 0:01:13)
+[62/82] thiol_ch2ch2_pyridin4_none   ok           3.2s  cnn_aff 3.3194189072  (eta 0:01:09)
+[63/82] thiol_ch2ch2_pyridin4_nhac   ok           3.7s  cnn_aff 5.3504376411  (eta 0:01:06)
+[64/82] thiol_ch2ch2_pyridin4_cooh   ok           3.7s  cnn_aff 4.7760462761  (eta 0:01:02)
+[65/82] hydroxamate_ch2_pyridin4_none ok           3.7s  cnn_aff 4.1523399353  (eta 0:00:59)
+[66/82] hydroxamate_ch2_pyridin4_oh  ok           3.7s  cnn_aff 5.3918938637  (eta 0:00:55)
+[67/82] hydroxamate_ch2_pyridin4_nhac ok           4.1s  cnn_aff 6.0801925659  (eta 0:00:52)
+[68/82] hydroxamate_ch2_pyridin4_cooh ok           4.0s  cnn_aff 5.8425426483  (eta 0:00:49)
+[69/82] hydroxamate_ch2ch2_pyridin4_conh2 ok           4.2s  cnn_aff 5.8491768837  (eta 0:00:45)
+[70/82] hydroxamate_ch2ch2_thiophene_none ok           3.6s  cnn_aff 5.6558775902  (eta 0:00:42)
+[71/82] hydroxamate_ch2ch2_phenyl_conh2 ok           3.9s  cnn_aff 6.2762789726  (eta 0:00:38)
+[72/82] hydroxamate_ch2ch2_phenyl_cooh ok           4.0s  cnn_aff 5.9316592216  (eta 0:00:35)
+[73/82] hydroxamate_och2_thiophene_none ok           3.5s  cnn_aff 5.3254203796  (eta 0:00:31)
+[74/82] hydroxamate_och2_pyridin4_conh2 ok           4.1s  cnn_aff 5.6752891541  (eta 0:00:28)
+[75/82] hydroxamate_och2_pyridin4_none ok           3.6s  cnn_aff 4.9700078964  (eta 0:00:24)
+[76/82] hydroxamate_och2_pyridin4_ch2oh ok           4.1s  cnn_aff 4.7707018852  (eta 0:00:21)
+[77/82] hydroxamate_och2_phenyl_none ok           3.5s  cnn_aff 4.8879122734  (eta 0:00:17)
+[78/82] hydroxamate_och2_thiophene_oh ok           3.7s  cnn_aff 5.1358799934  (eta 0:00:14)
+[79/82] hydroxamate_och2_thiophene_nhac ok           4.6s  cnn_aff 6.2054276466  (eta 0:00:10)
+[80/82] hydroxamate_och2_thiophene_ch2oh ok           3.8s  cnn_aff 5.1931509972  (eta 0:00:07)
+[81/82] hydroxamate_och2_thiophene_cooh ok           3.9s  cnn_aff 4.0496683121  (eta 0:00:03)
+[82/82] hydroxamate_och2_thiophene_conh2 ok           4.1s  cnn_aff 6.0831332207  (eta 0:00:00)
+
+this session: 82 ligands in 0:04:53
+mean 3.6s per ligand, about 1007 ligands per hour
+results.csv: 82 ok, 0 not ok
+wrote results/designs_s0/amiE/results.csv
+gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+receptor: benchmark/ace_dekois/receptor_clean.pdb
+ligands: 82 total, 0 already done, 82 to run
+[1/82] hydroxamate_direct_thiophene_none ok           3.7s  cnn_aff 5.0204510689  (eta 0:04:58)
+[2/82] hydroxamate_direct_thiophene_oh ok           3.7s  cnn_aff 5.3339829445  (eta 0:04:54)
+[3/82] hydroxamate_direct_thiophene_ch2oh ok           3.9s  cnn_aff 5.1453528404  (eta 0:04:57)
+[4/82] hydroxamate_direct_thiophene_cooh ok           4.0s  cnn_aff 5.1779580116  (eta 0:04:57)
+[5/82] hydroxamate_direct_thiophene_nhac ok           4.3s  cnn_aff 5.6005206108  (eta 0:05:01)
+[6/82] hydroxamate_direct_thiophene_conh2 ok           4.2s  cnn_aff 5.1797261238  (eta 0:05:02)
+[7/82] hydroxamate_ch2_thiophene_none ok           4.1s  cnn_aff 5.1349663734  (eta 0:04:59)
+[8/82] hydroxamate_ch2_thiophene_conh2 ok           4.6s  cnn_aff 5.8235945702  (eta 0:05:00)
+[9/82] hydroxamate_ch2ch2_thiophene_nhac ok           5.3s  cnn_aff 6.1149544716  (eta 0:05:06)
+[10/82] hydroxamate_direct_pyridin4_nhac ok           4.2s  cnn_aff 5.7206892967  (eta 0:05:02)
+[11/82] hydroxamate_direct_pyridin4_oh ok           3.8s  cnn_aff 5.2790579796  (eta 0:04:55)
+[12/82] hydroxamate_direct_phenyl_none ok           3.4s  cnn_aff 4.5829262733  (eta 0:04:47)
+[13/82] hydroxamate_direct_phenyl_oh ok           3.5s  cnn_aff 5.2461090088  (eta 0:04:40)
+[14/82] hydroxamate_direct_pyridin4_none ok           3.6s  cnn_aff 4.3479418755  (eta 0:04:33)
+[15/82] hydroxamate_direct_pyridin4_ch2oh ok           3.8s  cnn_aff 5.049226284  (eta 0:04:28)
+[16/82] hydroxamate_ch2_thiophene_oh ok           4.0s  cnn_aff 5.2195911407  (eta 0:04:24)
+[17/82] hydroxamate_direct_phenyl_nhac ok           4.0s  cnn_aff 5.4585661888  (eta 0:04:20)
+[18/82] hydroxamate_direct_phenyl_ch2oh ok           3.6s  cnn_aff 4.4994907379  (eta 0:04:15)
+[19/82] hydroxamate_direct_phenyl_cooh ok           3.7s  cnn_aff 3.8789951801  (eta 0:04:10)
+[20/82] hydroxamate_direct_phenyl_conh2 ok           3.8s  cnn_aff 5.2146053314  (eta 0:04:06)
+[21/82] hydroxamate_direct_pyridin4_cooh ok           3.8s  cnn_aff 5.2497820854  (eta 0:04:01)
+[22/82] hydroxamate_direct_pyridin4_conh2 ok           4.0s  cnn_aff 5.1541676521  (eta 0:03:57)
+[23/82] hydroxamate_ch2ch2_phenyl_ch2oh ok           4.1s  cnn_aff 4.9357094765  (eta 0:03:54)
+[24/82] hydroxamate_ch2_phenyl_none  ok           3.8s  cnn_aff 4.5589241982  (eta 0:03:49)
+[25/82] hydroxamate_ch2_phenyl_oh    ok           3.9s  cnn_aff 5.2124767303  (eta 0:03:45)
+[26/82] hydroxamate_ch2_phenyl_nhac  ok           4.3s  cnn_aff 5.6376881599  (eta 0:03:42)
+[27/82] hydroxamate_ch2_pyridin4_ch2oh ok           4.2s  cnn_aff 5.1369452477  (eta 0:03:38)
+[28/82] thiol_och2_thiophene_ch2oh   ok           3.7s  cnn_aff 4.8517284393  (eta 0:03:34)
+[29/82] hydroxamate_ch2_thiophene_ch2oh ok           4.3s  cnn_aff 4.59801054  (eta 0:03:30)
+[30/82] hydroxamate_ch2_thiophene_cooh ok           4.2s  cnn_aff 5.3789639473  (eta 0:03:27)
+[31/82] thiol_och2_thiophene_oh      ok           3.5s  cnn_aff 3.5583794117  (eta 0:03:22)
+[32/82] hydroxamate_ch2_phenyl_ch2oh ok           3.9s  cnn_aff 5.2290005684  (eta 0:03:18)
+[33/82] hydroxamate_ch2_phenyl_cooh  ok           4.1s  cnn_aff 5.3464827538  (eta 0:03:14)
+[34/82] hydroxamate_ch2_thiophene_nhac ok           4.4s  cnn_aff 5.8796448708  (eta 0:03:11)
+[35/82] thiol_amide_thiophene_oh     ok           3.8s  cnn_aff 4.085252285  (eta 0:03:07)
+[36/82] thiol_amide_thiophene_conh2  ok           3.9s  cnn_aff 5.2671670914  (eta 0:03:02)
+[37/82] thiol_amide_thiophene_none   ok           3.5s  cnn_aff 5.0633254051  (eta 0:02:58)
+[38/82] thiol_amide_thiophene_nhac   ok           4.0s  cnn_aff 5.7278695107  (eta 0:02:54)
+[39/82] thiol_amide_thiophene_ch2oh  ok           3.9s  cnn_aff 4.5133719444  (eta 0:02:50)
+[40/82] thiol_amide_thiophene_cooh   ok           4.0s  cnn_aff 4.7367100716  (eta 0:02:46)
+[41/82] hydroxamate_ch2_phenyl_conh2 ok           4.2s  cnn_aff 5.6166262627  (eta 0:02:42)
+[42/82] thiol_och2_phenyl_none       ok           3.2s  cnn_aff 3.5501739979  (eta 0:02:38)
+[43/82] thiol_och2_phenyl_ch2oh      ok           3.6s  cnn_aff 4.207883358  (eta 0:02:33)
+[44/82] thiol_och2_phenyl_oh         ok           3.6s  cnn_aff 3.5987091064  (eta 0:02:29)
+[45/82] thiol_och2_pyridin4_nhac     ok           4.2s  cnn_aff 5.1628551483  (eta 0:02:25)
+[46/82] thiol_och2_phenyl_nhac       ok           4.0s  cnn_aff 4.4353423119  (eta 0:02:21)
+[47/82] thiol_ch2ch2_thiophene_conh2 ok           3.9s  cnn_aff 5.4866223335  (eta 0:02:17)
+[48/82] thiol_amide_phenyl_none      ok           3.5s  cnn_aff 5.2042546272  (eta 0:02:13)
+[49/82] thiol_amide_phenyl_oh        ok           3.8s  cnn_aff 5.0309562683  (eta 0:02:09)
+[50/82] thiol_amide_phenyl_cooh      ok           4.0s  cnn_aff 5.2937321663  (eta 0:02:05)
+[51/82] thiol_amide_phenyl_conh2     ok           4.0s  cnn_aff 5.5046577454  (eta 0:02:01)
+[52/82] thiol_amide_pyridin4_none    ok           3.8s  cnn_aff 3.4717280865  (eta 0:01:57)
+[53/82] thiol_amide_pyridin4_oh      ok           4.0s  cnn_aff 4.7976613045  (eta 0:01:53)
+[54/82] thiol_amide_pyridin4_nhac    ok           4.5s  cnn_aff 5.5998973846  (eta 0:01:50)
+[55/82] thiol_amide_pyridin4_ch2oh   ok           4.2s  cnn_aff 5.4457573891  (eta 0:01:46)
+[56/82] thiol_amide_pyridin4_cooh    ok           4.1s  cnn_aff 5.5653395653  (eta 0:01:42)
+[57/82] thiol_amide_pyridin4_conh2   ok           3.9s  cnn_aff 5.7441902161  (eta 0:01:38)
+[58/82] thiol_amide_phenyl_nhac      ok           4.0s  cnn_aff 5.2271027565  (eta 0:01:34)
+[59/82] thiol_amide_phenyl_ch2oh     ok           3.8s  cnn_aff 5.3461990356  (eta 0:01:30)
+[60/82] hydroxamate_ch2_pyridin4_conh2 ok           4.2s  cnn_aff 4.818590641  (eta 0:01:26)
+[61/82] thiol_ch2ch2_phenyl_nhac     ok           4.0s  cnn_aff 5.3309226036  (eta 0:01:22)
+[62/82] thiol_ch2ch2_pyridin4_none   ok           3.4s  cnn_aff 4.5204939842  (eta 0:01:18)
+[63/82] thiol_ch2ch2_pyridin4_nhac   ok           4.0s  cnn_aff 4.5033974648  (eta 0:01:14)
+[64/82] thiol_ch2ch2_pyridin4_cooh   ok           4.0s  cnn_aff 4.6964912415  (eta 0:01:10)
+[65/82] hydroxamate_ch2_pyridin4_none ok           3.8s  cnn_aff 4.6041674614  (eta 0:01:07)
+[66/82] hydroxamate_ch2_pyridin4_oh  ok           4.0s  cnn_aff 5.0053172112  (eta 0:01:03)
+[67/82] hydroxamate_ch2_pyridin4_nhac ok           4.4s  cnn_aff 5.9469914436  (eta 0:00:59)
+[68/82] hydroxamate_ch2_pyridin4_cooh ok           4.3s  cnn_aff 5.4239087105  (eta 0:00:55)
+[69/82] hydroxamate_ch2ch2_pyridin4_conh2 ok           4.4s  cnn_aff 5.6751799583  (eta 0:00:51)
+[70/82] hydroxamate_ch2ch2_thiophene_none ok           3.9s  cnn_aff 5.2165198326  (eta 0:00:47)
+[71/82] hydroxamate_ch2ch2_phenyl_conh2 ok           4.2s  cnn_aff 4.8673267365  (eta 0:00:43)
+[72/82] hydroxamate_ch2ch2_phenyl_cooh ok           4.1s  cnn_aff 5.5520305634  (eta 0:00:39)
+[73/82] hydroxamate_och2_thiophene_none ok           3.8s  cnn_aff 5.0592842102  (eta 0:00:35)
+[74/82] hydroxamate_och2_pyridin4_conh2 ok           4.4s  cnn_aff 5.6193070412  (eta 0:00:31)
+[75/82] hydroxamate_och2_pyridin4_none ok           3.9s  cnn_aff 4.9273161888  (eta 0:00:27)
+[76/82] hydroxamate_och2_pyridin4_ch2oh ok           4.3s  cnn_aff 5.4474539757  (eta 0:00:23)
+[77/82] hydroxamate_och2_phenyl_none ok           3.6s  cnn_aff 5.2341690063  (eta 0:00:19)
+[78/82] hydroxamate_och2_thiophene_oh ok           3.9s  cnn_aff 5.1658916473  (eta 0:00:15)
+[79/82] hydroxamate_och2_thiophene_nhac ok           4.5s  cnn_aff 6.0523171425  (eta 0:00:11)
+[80/82] hydroxamate_och2_thiophene_ch2oh ok           4.0s  cnn_aff 5.1274609566  (eta 0:00:07)
+[81/82] hydroxamate_och2_thiophene_cooh ok           4.3s  cnn_aff 4.7564544678  (eta 0:00:03)
+[82/82] hydroxamate_och2_thiophene_conh2 ok           4.3s  cnn_aff 5.6799025536  (eta 0:00:00)
+
+this session: 82 ligands in 0:05:26
+mean 4.0s per ligand, about 904 ligands per hour
+results.csv: 82 ok, 0 not ok
+wrote results/designs_s0/ace_dekois/results.csv
+gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+receptor: benchmark/ace2_dekois/receptor_clean.pdb
+ligands: 82 total, 0 already done, 82 to run
+[1/82] hydroxamate_direct_thiophene_none ok           3.6s  cnn_aff 5.4414582253  (eta 0:04:51)
+[2/82] hydroxamate_direct_thiophene_oh ok           3.6s  cnn_aff 4.8907842636  (eta 0:04:50)
+[3/82] hydroxamate_direct_thiophene_ch2oh ok           3.8s  cnn_aff 5.6376137733  (eta 0:04:51)
+[4/82] hydroxamate_direct_thiophene_cooh ok           3.8s  cnn_aff 4.6875004768  (eta 0:04:50)
+[5/82] hydroxamate_direct_thiophene_nhac ok           4.1s  cnn_aff 6.2845416069  (eta 0:04:52)
+[6/82] hydroxamate_direct_thiophene_conh2 ok           4.0s  cnn_aff 5.8586120605  (eta 0:04:51)
+[7/82] hydroxamate_ch2_thiophene_none ok           3.9s  cnn_aff 5.6200766563  (eta 0:04:48)
+[8/82] hydroxamate_ch2_thiophene_conh2 ok           4.2s  cnn_aff 5.9173741341  (eta 0:04:48)
+[9/82] hydroxamate_ch2ch2_thiophene_nhac ok           4.5s  cnn_aff 5.948720932  (eta 0:04:49)
+[10/82] hydroxamate_direct_pyridin4_nhac ok           4.2s  cnn_aff 5.8920855522  (eta 0:04:47)
+[11/82] hydroxamate_direct_pyridin4_oh ok           3.6s  cnn_aff 4.8559341431  (eta 0:04:40)
+[12/82] hydroxamate_direct_phenyl_none ok           3.4s  cnn_aff 4.9404120445  (eta 0:04:33)
+[13/82] hydroxamate_direct_phenyl_oh ok           3.7s  cnn_aff 5.4639720917  (eta 0:04:28)
+[14/82] hydroxamate_direct_pyridin4_none ok           3.6s  cnn_aff 5.1949710846  (eta 0:04:23)
+[15/82] hydroxamate_direct_pyridin4_ch2oh ok           3.9s  cnn_aff 5.5563111305  (eta 0:04:19)
+[16/82] hydroxamate_ch2_thiophene_oh ok           4.0s  cnn_aff 5.0325312614  (eta 0:04:15)
+[17/82] hydroxamate_direct_phenyl_nhac ok           4.2s  cnn_aff 5.722383976  (eta 0:04:13)
+[18/82] hydroxamate_direct_phenyl_ch2oh ok           3.6s  cnn_aff 5.4952907562  (eta 0:04:08)
+[19/82] hydroxamate_direct_phenyl_cooh ok           3.6s  cnn_aff 5.6292586327  (eta 0:04:03)
+[20/82] hydroxamate_direct_phenyl_conh2 ok           3.7s  cnn_aff 5.7831130028  (eta 0:03:59)
+[21/82] hydroxamate_direct_pyridin4_cooh ok           3.9s  cnn_aff 5.5717625618  (eta 0:03:55)
+[22/82] hydroxamate_direct_pyridin4_conh2 ok           3.9s  cnn_aff 4.1386394501  (eta 0:03:51)
+[23/82] hydroxamate_ch2ch2_phenyl_ch2oh ok           4.0s  cnn_aff 4.861661911  (eta 0:03:48)
+[24/82] hydroxamate_ch2_phenyl_none  ok           3.5s  cnn_aff 5.3129234314  (eta 0:03:43)
+[25/82] hydroxamate_ch2_phenyl_oh    ok           3.8s  cnn_aff 5.8946213722  (eta 0:03:39)
+[26/82] hydroxamate_ch2_phenyl_nhac  ok           4.2s  cnn_aff 5.3067550659  (eta 0:03:36)
+[27/82] hydroxamate_ch2_pyridin4_ch2oh ok           4.4s  cnn_aff 5.7804646492  (eta 0:03:33)
+[28/82] thiol_och2_thiophene_ch2oh   ok           3.7s  cnn_aff 3.6442286968  (eta 0:03:29)
+[29/82] hydroxamate_ch2_thiophene_ch2oh ok           4.1s  cnn_aff 5.5904307365  (eta 0:03:26)
+[30/82] hydroxamate_ch2_thiophene_cooh ok           4.2s  cnn_aff 5.6323018074  (eta 0:03:22)
+[31/82] thiol_och2_thiophene_oh      ok           3.5s  cnn_aff 4.9303135872  (eta 0:03:18)
+[32/82] hydroxamate_ch2_phenyl_ch2oh ok           3.8s  cnn_aff 5.8287291527  (eta 0:03:14)
+[33/82] hydroxamate_ch2_phenyl_cooh  ok           3.9s  cnn_aff 5.2692046165  (eta 0:03:10)
+[34/82] hydroxamate_ch2_thiophene_nhac ok           4.3s  cnn_aff 5.8910541534  (eta 0:03:07)
+[35/82] thiol_amide_thiophene_oh     ok           3.6s  cnn_aff 5.0016636848  (eta 0:03:02)
+[36/82] thiol_amide_thiophene_conh2  ok           3.7s  cnn_aff 5.3879814148  (eta 0:02:58)
+[37/82] thiol_amide_thiophene_none   ok           3.5s  cnn_aff 5.3114948273  (eta 0:02:54)
+[38/82] thiol_amide_thiophene_nhac   ok           3.9s  cnn_aff 5.2679991722  (eta 0:02:50)
+[39/82] thiol_amide_thiophene_ch2oh  ok           3.7s  cnn_aff 5.277408123  (eta 0:02:46)
+[40/82] thiol_amide_thiophene_cooh   ok           3.8s  cnn_aff 5.185792923  (eta 0:02:42)
+[41/82] hydroxamate_ch2_phenyl_conh2 ok           4.0s  cnn_aff 5.248980999  (eta 0:02:38)
+[42/82] thiol_och2_phenyl_none       ok           3.2s  cnn_aff 4.1826786995  (eta 0:02:34)
+[43/82] thiol_och2_phenyl_ch2oh      ok           3.5s  cnn_aff 3.4320995808  (eta 0:02:29)
+[44/82] thiol_och2_phenyl_oh         ok           3.6s  cnn_aff 3.9956161976  (eta 0:02:25)
+[45/82] thiol_och2_pyridin4_nhac     ok           4.1s  cnn_aff 4.9092621803  (eta 0:02:22)
+[46/82] thiol_och2_phenyl_nhac       ok           3.9s  cnn_aff 3.9299900532  (eta 0:02:18)
+[47/82] thiol_ch2ch2_thiophene_conh2 ok           3.8s  cnn_aff 4.7220516205  (eta 0:02:14)
+[48/82] thiol_amide_phenyl_none      ok           3.4s  cnn_aff 5.115776062  (eta 0:02:10)
+[49/82] thiol_amide_phenyl_oh        ok           3.6s  cnn_aff 5.1302700043  (eta 0:02:06)
+[50/82] thiol_amide_phenyl_cooh      ok           3.9s  cnn_aff 4.8810372353  (eta 0:02:02)
+[51/82] thiol_amide_phenyl_conh2     ok           3.8s  cnn_aff 4.0955767632  (eta 0:01:58)
+[52/82] thiol_amide_pyridin4_none    ok           3.6s  cnn_aff 5.3760094643  (eta 0:01:54)
+[53/82] thiol_amide_pyridin4_oh      ok           3.8s  cnn_aff 5.1274466515  (eta 0:01:50)
+[54/82] thiol_amide_pyridin4_nhac    ok           4.2s  cnn_aff 4.0627059937  (eta 0:01:47)
+[55/82] thiol_amide_pyridin4_ch2oh   ok           4.1s  cnn_aff 5.378578186  (eta 0:01:43)
+[56/82] thiol_amide_pyridin4_cooh    ok           3.9s  cnn_aff 4.9786691666  (eta 0:01:39)
+[57/82] thiol_amide_pyridin4_conh2   ok           3.8s  cnn_aff 5.3283581734  (eta 0:01:35)
+[58/82] thiol_amide_phenyl_nhac      ok           3.9s  cnn_aff 5.2592129707  (eta 0:01:32)
+[59/82] thiol_amide_phenyl_ch2oh     ok           3.8s  cnn_aff 5.0409283638  (eta 0:01:28)
+[60/82] hydroxamate_ch2_pyridin4_conh2 ok           4.3s  cnn_aff 5.3809070587  (eta 0:01:24)
+[61/82] thiol_ch2ch2_phenyl_nhac     ok           3.9s  cnn_aff 5.2656168938  (eta 0:01:20)
+[62/82] thiol_ch2ch2_pyridin4_none   ok           3.5s  cnn_aff 5.3809809685  (eta 0:01:16)
+[63/82] thiol_ch2ch2_pyridin4_nhac   ok           4.1s  cnn_aff 4.608297348  (eta 0:01:13)
+[64/82] thiol_ch2ch2_pyridin4_cooh   ok           4.0s  cnn_aff 5.1142373085  (eta 0:01:09)
+[65/82] hydroxamate_ch2_pyridin4_none ok           3.8s  cnn_aff 5.3744091988  (eta 0:01:05)
+[66/82] hydroxamate_ch2_pyridin4_oh  ok           3.9s  cnn_aff 5.6581420898  (eta 0:01:01)
+[67/82] hydroxamate_ch2_pyridin4_nhac ok           4.4s  cnn_aff 5.938806057  (eta 0:00:57)
+[68/82] hydroxamate_ch2_pyridin4_cooh ok           4.4s  cnn_aff 5.8802847862  (eta 0:00:54)
+[69/82] hydroxamate_ch2ch2_pyridin4_conh2 ok           4.7s  cnn_aff 5.5007023811  (eta 0:00:50)
+[70/82] hydroxamate_ch2ch2_thiophene_none ok           4.1s  cnn_aff 5.5914206505  (eta 0:00:46)
+[71/82] hydroxamate_ch2ch2_phenyl_conh2 ok           4.1s  cnn_aff 5.8812766075  (eta 0:00:42)
+[72/82] hydroxamate_ch2ch2_phenyl_cooh ok           4.0s  cnn_aff 4.9003748894  (eta 0:00:38)
+[73/82] hydroxamate_och2_thiophene_none ok           3.7s  cnn_aff 5.2287111282  (eta 0:00:34)
+[74/82] hydroxamate_och2_pyridin4_conh2 ok           4.3s  cnn_aff 4.9194641113  (eta 0:00:31)
+[75/82] hydroxamate_och2_pyridin4_none ok           4.1s  cnn_aff 5.3514442444  (eta 0:00:27)
+[76/82] hydroxamate_och2_pyridin4_ch2oh ok           4.3s  cnn_aff 4.6927466393  (eta 0:00:23)
+[77/82] hydroxamate_och2_phenyl_none ok           3.8s  cnn_aff 5.3911018372  (eta 0:00:19)
+[78/82] hydroxamate_och2_thiophene_oh ok           4.0s  cnn_aff 5.8546710014  (eta 0:00:15)
+[79/82] hydroxamate_och2_thiophene_nhac ok           4.5s  cnn_aff 6.2610812187  (eta 0:00:11)
+[80/82] hydroxamate_och2_thiophene_ch2oh ok           4.1s  cnn_aff 4.5238051414  (eta 0:00:07)
+[81/82] hydroxamate_och2_thiophene_cooh ok           4.3s  cnn_aff 5.7603001595  (eta 0:00:03)
+[82/82] hydroxamate_och2_thiophene_conh2 ok           4.7s  cnn_aff 6.0506720543  (eta 0:00:00)
+
+this session: 82 ligands in 0:05:21
+mean 3.9s per ligand, about 918 ligands per hour
+results.csv: 82 ok, 0 not ok
+wrote results/designs_s0/ace2_dekois/results.csv
+gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+receptor: benchmark/adam17_dekois/receptor_clean.pdb
+ligands: 82 total, 0 already done, 82 to run
+[1/82] hydroxamate_direct_thiophene_none ok           3.6s  cnn_aff 4.6689996719  (eta 0:04:51)
+[2/82] hydroxamate_direct_thiophene_oh ok           3.2s  cnn_aff 4.4146442413  (eta 0:04:34)
+[3/82] hydroxamate_direct_thiophene_ch2oh ok           3.3s  cnn_aff 5.2796168327  (eta 0:04:27)
+[4/82] hydroxamate_direct_thiophene_cooh ok           3.5s  cnn_aff 4.9876723289  (eta 0:04:27)
+[5/82] hydroxamate_direct_thiophene_nhac ok           3.8s  cnn_aff 5.5763320923  (eta 0:04:29)
+[6/82] hydroxamate_direct_thiophene_conh2 ok           3.5s  cnn_aff 5.3060231209  (eta 0:04:26)
+[7/82] hydroxamate_ch2_thiophene_none ok           3.5s  cnn_aff 5.2099761963  (eta 0:04:22)
+[8/82] hydroxamate_ch2_thiophene_conh2 ok           4.0s  cnn_aff 5.8944549561  (eta 0:04:23)
+[9/82] hydroxamate_ch2ch2_thiophene_nhac ok           4.2s  cnn_aff 6.453371048  (eta 0:04:24)
+[10/82] hydroxamate_direct_pyridin4_nhac ok           3.8s  cnn_aff 4.9721283913  (eta 0:04:22)
+[11/82] hydroxamate_direct_pyridin4_oh ok           3.2s  cnn_aff 4.9636130333  (eta 0:04:15)
+[12/82] hydroxamate_direct_phenyl_none ok           3.0s  cnn_aff 4.3498535156  (eta 0:04:08)
+[13/82] hydroxamate_direct_phenyl_oh ok           3.1s  cnn_aff 4.7336483002  (eta 0:04:03)
+[14/82] hydroxamate_direct_pyridin4_none ok           3.2s  cnn_aff 4.6990065575  (eta 0:03:57)
+[15/82] hydroxamate_direct_pyridin4_ch2oh ok           3.5s  cnn_aff 4.5477733612  (eta 0:03:54)
+[16/82] hydroxamate_ch2_thiophene_oh ok           3.4s  cnn_aff 5.3707461357  (eta 0:03:50)
+[17/82] hydroxamate_direct_phenyl_nhac ok           3.5s  cnn_aff 5.2196679115  (eta 0:03:46)
+[18/82] hydroxamate_direct_phenyl_ch2oh ok           3.2s  cnn_aff 5.5955166817  (eta 0:03:42)
+[19/82] hydroxamate_direct_phenyl_cooh ok           3.2s  cnn_aff 4.9588570595  (eta 0:03:38)
+[20/82] hydroxamate_direct_phenyl_conh2 ok           3.4s  cnn_aff 5.2158932686  (eta 0:03:34)
+[21/82] hydroxamate_direct_pyridin4_cooh ok           3.8s  cnn_aff 5.2138953209  (eta 0:03:32)
+[22/82] hydroxamate_direct_pyridin4_conh2 ok           3.7s  cnn_aff 5.478533268  (eta 0:03:29)
+[23/82] hydroxamate_ch2ch2_phenyl_ch2oh ok           3.9s  cnn_aff 5.8959441185  (eta 0:03:26)
+[24/82] hydroxamate_ch2_phenyl_none  ok           3.2s  cnn_aff 5.4447436333  (eta 0:03:22)
+[25/82] hydroxamate_ch2_phenyl_oh    ok           3.5s  cnn_aff 5.5302848816  (eta 0:03:18)
+[26/82] hydroxamate_ch2_phenyl_nhac  ok           3.7s  cnn_aff 5.4492764473  (eta 0:03:15)
+[27/82] hydroxamate_ch2_pyridin4_ch2oh ok           3.7s  cnn_aff 5.552134037  (eta 0:03:12)
+[28/82] thiol_och2_thiophene_ch2oh   ok           3.4s  cnn_aff 3.4381611347  (eta 0:03:08)
+[29/82] hydroxamate_ch2_thiophene_ch2oh ok           3.6s  cnn_aff 5.8029360771  (eta 0:03:05)
+[30/82] hydroxamate_ch2_thiophene_cooh ok           3.7s  cnn_aff 5.5027289391  (eta 0:03:02)
+[31/82] thiol_och2_thiophene_oh      ok           3.1s  cnn_aff 4.7043099403  (eta 0:02:58)
+[32/82] hydroxamate_ch2_phenyl_ch2oh ok           3.3s  cnn_aff 5.4387664795  (eta 0:02:54)
+[33/82] hydroxamate_ch2_phenyl_cooh  ok           3.5s  cnn_aff 5.8202118874  (eta 0:02:51)
+[34/82] hydroxamate_ch2_thiophene_nhac ok           3.8s  cnn_aff 6.0919704437  (eta 0:02:48)
+[35/82] thiol_amide_thiophene_oh     ok           3.3s  cnn_aff 5.415169239  (eta 0:02:44)
+[36/82] thiol_amide_thiophene_conh2  ok           3.4s  cnn_aff 5.4675889015  (eta 0:02:40)
+[37/82] thiol_amide_thiophene_none   ok           3.0s  cnn_aff 5.2971243858  (eta 0:02:36)
+[38/82] thiol_amide_thiophene_nhac   ok           3.4s  cnn_aff 5.6185765266  (eta 0:02:33)
+[39/82] thiol_amide_thiophene_ch2oh  ok           3.2s  cnn_aff 3.8766891956  (eta 0:02:29)
+[40/82] thiol_amide_thiophene_cooh   ok           3.3s  cnn_aff 3.913244009  (eta 0:02:25)
+[41/82] hydroxamate_ch2_phenyl_conh2 ok           3.5s  cnn_aff 6.102449894  (eta 0:02:22)
+[42/82] thiol_och2_phenyl_none       ok           2.9s  cnn_aff 4.7108063698  (eta 0:02:18)
+[43/82] thiol_och2_phenyl_ch2oh      ok           3.4s  cnn_aff 4.0910563469  (eta 0:02:14)
+[44/82] thiol_och2_phenyl_oh         ok           3.4s  cnn_aff 5.0694642067  (eta 0:02:11)
+[45/82] thiol_och2_pyridin4_nhac     ok           3.6s  cnn_aff 5.9415249825  (eta 0:02:07)
+[46/82] thiol_och2_phenyl_nhac       ok           3.4s  cnn_aff 5.4978051186  (eta 0:02:04)
+[47/82] thiol_ch2ch2_thiophene_conh2 ok           3.4s  cnn_aff 5.3904628754  (eta 0:02:00)
+[48/82] thiol_amide_phenyl_none      ok           3.0s  cnn_aff 4.711253643  (eta 0:01:57)
+[49/82] thiol_amide_phenyl_oh        ok           3.1s  cnn_aff 4.826145649  (eta 0:01:53)
+[50/82] thiol_amide_phenyl_cooh      ok           3.3s  cnn_aff 3.8679990768  (eta 0:01:49)
+[51/82] thiol_amide_phenyl_conh2     ok           3.3s  cnn_aff 4.7802333832  (eta 0:01:46)
+[52/82] thiol_amide_pyridin4_none    ok           3.1s  cnn_aff 5.4419884682  (eta 0:01:42)
+[53/82] thiol_amide_pyridin4_oh      ok           3.2s  cnn_aff 5.1010861397  (eta 0:01:39)
+[54/82] thiol_amide_pyridin4_nhac    ok           3.5s  cnn_aff 3.9305999279  (eta 0:01:35)
+[55/82] thiol_amide_pyridin4_ch2oh   ok           3.4s  cnn_aff 5.0725331306  (eta 0:01:32)
+[56/82] thiol_amide_pyridin4_cooh    ok           3.6s  cnn_aff 4.2502746582  (eta 0:01:29)
+[57/82] thiol_amide_pyridin4_conh2   ok           3.5s  cnn_aff 5.9633369446  (eta 0:01:25)
+[58/82] thiol_amide_phenyl_nhac      ok           3.6s  cnn_aff 4.853541851  (eta 0:01:22)
+[59/82] thiol_amide_phenyl_ch2oh     ok           3.5s  cnn_aff 4.490524292  (eta 0:01:18)
+[60/82] hydroxamate_ch2_pyridin4_conh2 ok           3.8s  cnn_aff 5.110490799  (eta 0:01:15)
+[61/82] thiol_ch2ch2_phenyl_nhac     ok           3.6s  cnn_aff 4.3920655251  (eta 0:01:12)
+[62/82] thiol_ch2ch2_pyridin4_none   ok           3.1s  cnn_aff 4.3377985954  (eta 0:01:08)
+[63/82] thiol_ch2ch2_pyridin4_nhac   ok           3.5s  cnn_aff 4.7529091835  (eta 0:01:05)
+[64/82] thiol_ch2ch2_pyridin4_cooh   ok           3.5s  cnn_aff 4.4067611694  (eta 0:01:01)
+[65/82] hydroxamate_ch2_pyridin4_none ok           3.3s  cnn_aff 4.9195780754  (eta 0:00:58)
+[66/82] hydroxamate_ch2_pyridin4_oh  ok           3.5s  cnn_aff 4.2484002113  (eta 0:00:54)
+[67/82] hydroxamate_ch2_pyridin4_nhac ok           3.9s  cnn_aff 6.2475528717  (eta 0:00:51)
+[68/82] hydroxamate_ch2_pyridin4_cooh ok           3.8s  cnn_aff 4.8109631538  (eta 0:00:48)
+[69/82] hydroxamate_ch2ch2_pyridin4_conh2 ok           3.9s  cnn_aff 6.3775215149  (eta 0:00:44)
+[70/82] hydroxamate_ch2ch2_thiophene_none ok           3.4s  cnn_aff 5.2569570541  (eta 0:00:41)
+[71/82] hydroxamate_ch2ch2_phenyl_conh2 ok           3.6s  cnn_aff 6.1957888603  (eta 0:00:38)
+[72/82] hydroxamate_ch2ch2_phenyl_cooh ok           3.5s  cnn_aff 5.9935717583  (eta 0:00:34)
+[73/82] hydroxamate_och2_thiophene_none ok           3.4s  cnn_aff 5.4289588928  (eta 0:00:31)
+[74/82] hydroxamate_och2_pyridin4_conh2 ok           3.8s  cnn_aff 6.0736374855  (eta 0:00:27)
+[75/82] hydroxamate_och2_pyridin4_none ok           3.8s  cnn_aff 5.2006626129  (eta 0:00:24)
+[76/82] hydroxamate_och2_pyridin4_ch2oh ok           4.2s  cnn_aff 5.4999985695  (eta 0:00:20)
+[77/82] hydroxamate_och2_phenyl_none ok           3.5s  cnn_aff 5.2550845146  (eta 0:00:17)
+[78/82] hydroxamate_och2_thiophene_oh ok           3.6s  cnn_aff 5.6561484337  (eta 0:00:13)
+[79/82] hydroxamate_och2_thiophene_nhac ok           4.1s  cnn_aff 5.53276968  (eta 0:00:10)
+[80/82] hydroxamate_och2_thiophene_ch2oh ok           3.7s  cnn_aff 5.6022210121  (eta 0:00:06)
+[81/82] hydroxamate_och2_thiophene_cooh ok           3.9s  cnn_aff 5.8013710976  (eta 0:00:03)
+[82/82] hydroxamate_och2_thiophene_conh2 ok           4.0s  cnn_aff 6.1768507957  (eta 0:00:00)
+
+this session: 82 ligands in 0:04:46
+mean 3.5s per ligand, about 1029 ligands per hour
+results.csv: 82 ok, 0 not ok
+wrote results/designs_s0/adam17_dekois/results.csv
+gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+receptor: benchmark/hdac8/receptor_clean.pdb
+ligands: 82 total, 0 already done, 82 to run
+[1/82] hydroxamate_direct_thiophene_none ok           3.4s  cnn_aff 4.7715435028  (eta 0:04:38)
+[2/82] hydroxamate_direct_thiophene_oh ok           3.7s  cnn_aff 4.7223758698  (eta 0:04:44)
+[3/82] hydroxamate_direct_thiophene_ch2oh ok           3.8s  cnn_aff 5.4158329964  (eta 0:04:46)
+[4/82] hydroxamate_direct_thiophene_cooh ok           3.7s  cnn_aff 5.4898638725  (eta 0:04:44)
+[5/82] hydroxamate_direct_thiophene_nhac ok           3.8s  cnn_aff 5.3209891319  (eta 0:04:43)
+[6/82] hydroxamate_direct_thiophene_conh2 ok           3.5s  cnn_aff 5.6101517677  (eta 0:04:38)
+[7/82] hydroxamate_ch2_thiophene_none ok           3.5s  cnn_aff 5.1109509468  (eta 0:04:32)
+[8/82] hydroxamate_ch2_thiophene_conh2 ok           4.0s  cnn_aff 6.3518638611  (eta 0:04:32)
+[9/82] hydroxamate_ch2ch2_thiophene_nhac ok           4.3s  cnn_aff 6.5403690338  (eta 0:04:33)
+[10/82] hydroxamate_direct_pyridin4_nhac ok           4.0s  cnn_aff 4.7478260994  (eta 0:04:31)
+[11/82] hydroxamate_direct_pyridin4_oh ok           3.6s  cnn_aff 4.037252903  (eta 0:04:25)
+[12/82] hydroxamate_direct_phenyl_none ok           3.2s  cnn_aff 4.9467368126  (eta 0:04:19)
+[13/82] hydroxamate_direct_phenyl_oh ok           3.4s  cnn_aff 5.0994648933  (eta 0:04:13)
+[14/82] hydroxamate_direct_pyridin4_none ok           3.6s  cnn_aff 4.83959198  (eta 0:04:09)
+[15/82] hydroxamate_direct_pyridin4_ch2oh ok           3.6s  cnn_aff 4.9748873711  (eta 0:04:05)
+[16/82] hydroxamate_ch2_thiophene_oh ok           3.6s  cnn_aff 5.5358519554  (eta 0:04:01)
+[17/82] hydroxamate_direct_phenyl_nhac ok           3.9s  cnn_aff 5.5698075294  (eta 0:03:58)
+[18/82] hydroxamate_direct_phenyl_ch2oh ok           3.5s  cnn_aff 5.3389344215  (eta 0:03:54)
+[19/82] hydroxamate_direct_phenyl_cooh ok           3.5s  cnn_aff 5.5490093231  (eta 0:03:50)
+[20/82] hydroxamate_direct_phenyl_conh2 ok           3.4s  cnn_aff 3.9513905048  (eta 0:03:45)
+[21/82] hydroxamate_direct_pyridin4_cooh ok           3.8s  cnn_aff 5.2242188454  (eta 0:03:42)
+[22/82] hydroxamate_direct_pyridin4_conh2 ok           3.7s  cnn_aff 5.1283664703  (eta 0:03:39)
+[23/82] hydroxamate_ch2ch2_phenyl_ch2oh ok           3.8s  cnn_aff 5.9394516945  (eta 0:03:35)
+[24/82] hydroxamate_ch2_phenyl_none  ok           3.2s  cnn_aff 5.0816402435  (eta 0:03:31)
+[25/82] hydroxamate_ch2_phenyl_oh    ok           3.5s  cnn_aff 5.6195654869  (eta 0:03:27)
+[26/82] hydroxamate_ch2_phenyl_nhac  ok           3.9s  cnn_aff 6.4471321106  (eta 0:03:24)
+[27/82] hydroxamate_ch2_pyridin4_ch2oh ok           4.0s  cnn_aff 5.9975204468  (eta 0:03:21)
+[28/82] thiol_och2_thiophene_ch2oh   ok           3.5s  cnn_aff 4.8891472816  (eta 0:03:17)
+[29/82] hydroxamate_ch2_thiophene_ch2oh ok           4.0s  cnn_aff 6.0917339325  (eta 0:03:14)
+[30/82] hydroxamate_ch2_thiophene_cooh ok           4.0s  cnn_aff 6.2295193672  (eta 0:03:11)
+[31/82] thiol_och2_thiophene_oh      ok           3.3s  cnn_aff 3.608915329  (eta 0:03:06)
+[32/82] hydroxamate_ch2_phenyl_ch2oh ok           3.7s  cnn_aff 5.4811253548  (eta 0:03:03)
+[33/82] hydroxamate_ch2_phenyl_cooh  ok           3.8s  cnn_aff 6.0100460052  (eta 0:02:59)
+[34/82] hydroxamate_ch2_thiophene_nhac ok           4.1s  cnn_aff 5.9045162201  (eta 0:02:56)
+[35/82] thiol_amide_thiophene_oh     ok           3.4s  cnn_aff 5.3445811272  (eta 0:02:52)
+[36/82] thiol_amide_thiophene_conh2  ok           3.6s  cnn_aff 5.0307402611  (eta 0:02:48)
+[37/82] thiol_amide_thiophene_none   ok           3.4s  cnn_aff 4.9191226959  (eta 0:02:44)
+[38/82] thiol_amide_thiophene_nhac   ok           3.8s  cnn_aff 5.4633812904  (eta 0:02:41)
+[39/82] thiol_amide_thiophene_ch2oh  ok           3.7s  cnn_aff 5.203037262  (eta 0:02:37)
+[40/82] thiol_amide_thiophene_cooh   ok           3.7s  cnn_aff 5.0208034515  (eta 0:02:34)
+[41/82] hydroxamate_ch2_phenyl_conh2 ok           4.0s  cnn_aff 5.834915638  (eta 0:02:30)
+[42/82] thiol_och2_phenyl_none       ok           3.8s  cnn_aff 5.199025631  (eta 0:02:27)
+[43/82] thiol_och2_phenyl_ch2oh      ok           3.6s  cnn_aff 5.1000180244  (eta 0:02:23)
+[44/82] thiol_och2_phenyl_oh         ok           3.3s  cnn_aff 5.0948214531  (eta 0:02:19)
+[45/82] thiol_och2_pyridin4_nhac     ok           3.9s  cnn_aff 5.1991848946  (eta 0:02:15)
+[46/82] thiol_och2_phenyl_nhac       ok           3.8s  cnn_aff 5.4476380348  (eta 0:02:12)
+[47/82] thiol_ch2ch2_thiophene_conh2 ok           3.7s  cnn_aff 5.2823576927  (eta 0:02:08)
+[48/82] thiol_amide_phenyl_none      ok           3.2s  cnn_aff 5.0970573425  (eta 0:02:04)
+[49/82] thiol_amide_phenyl_oh        ok           3.4s  cnn_aff 4.7675223351  (eta 0:02:00)
+[50/82] thiol_amide_phenyl_cooh      ok           3.7s  cnn_aff 5.3355879784  (eta 0:01:57)
+[51/82] thiol_amide_phenyl_conh2     ok           3.6s  cnn_aff 5.5204739571  (eta 0:01:53)
+[52/82] thiol_amide_pyridin4_none    ok           3.5s  cnn_aff 4.7791571617  (eta 0:01:49)
+[53/82] thiol_amide_pyridin4_oh      ok           3.9s  cnn_aff 3.636920929  (eta 0:01:46)
+[54/82] thiol_amide_pyridin4_nhac    ok           4.0s  cnn_aff 5.21159935  (eta 0:01:42)
+[55/82] thiol_amide_pyridin4_ch2oh   ok           3.8s  cnn_aff 5.4100298882  (eta 0:01:39)
+[56/82] thiol_amide_pyridin4_cooh    ok           3.9s  cnn_aff 4.9347281456  (eta 0:01:35)
+[57/82] thiol_amide_pyridin4_conh2   ok           3.6s  cnn_aff 5.0743675232  (eta 0:01:31)
+[58/82] thiol_amide_phenyl_nhac      ok           3.7s  cnn_aff 5.4011206627  (eta 0:01:28)
+[59/82] thiol_amide_phenyl_ch2oh     ok           3.5s  cnn_aff 5.2005314827  (eta 0:01:24)
+[60/82] hydroxamate_ch2_pyridin4_conh2 ok           4.0s  cnn_aff 5.8328227997  (eta 0:01:20)
+[61/82] thiol_ch2ch2_phenyl_nhac     ok           3.8s  cnn_aff 5.9079494476  (eta 0:01:17)
+[62/82] thiol_ch2ch2_pyridin4_none   ok           3.3s  cnn_aff 4.9531292915  (eta 0:01:13)
+[63/82] thiol_ch2ch2_pyridin4_nhac   ok           3.9s  cnn_aff 5.465713501  (eta 0:01:09)
+[64/82] thiol_ch2ch2_pyridin4_cooh   ok           3.7s  cnn_aff 5.4587192535  (eta 0:01:06)
+[65/82] hydroxamate_ch2_pyridin4_none ok           3.5s  cnn_aff 5.3345799446  (eta 0:01:02)
+[66/82] hydroxamate_ch2_pyridin4_oh  ok           3.7s  cnn_aff 5.7974395752  (eta 0:00:58)
+[67/82] hydroxamate_ch2_pyridin4_nhac ok           4.2s  cnn_aff 6.0243110657  (eta 0:00:55)
+[68/82] hydroxamate_ch2_pyridin4_cooh ok           3.9s  cnn_aff 6.0988345146  (eta 0:00:51)
+[69/82] hydroxamate_ch2ch2_pyridin4_conh2 ok           4.1s  cnn_aff 6.291079998  (eta 0:00:47)
+[70/82] hydroxamate_ch2ch2_thiophene_none ok           3.7s  cnn_aff 5.6083698273  (eta 0:00:44)
+[71/82] hydroxamate_ch2ch2_phenyl_conh2 ok           4.0s  cnn_aff 6.1322731972  (eta 0:00:40)
+[72/82] hydroxamate_ch2ch2_phenyl_cooh ok           4.1s  cnn_aff 6.1328697205  (eta 0:00:37)
+[73/82] hydroxamate_och2_thiophene_none ok           3.7s  cnn_aff 5.9965415001  (eta 0:00:33)
+[74/82] hydroxamate_och2_pyridin4_conh2 ok           4.3s  cnn_aff 6.2819194794  (eta 0:00:29)
+[75/82] hydroxamate_och2_pyridin4_none ok           3.8s  cnn_aff 5.6888699532  (eta 0:00:25)
+[76/82] hydroxamate_och2_pyridin4_ch2oh ok           4.1s  cnn_aff 6.0948863029  (eta 0:00:22)
+[77/82] hydroxamate_och2_phenyl_none ok           3.5s  cnn_aff 5.7562756538  (eta 0:00:18)
+[78/82] hydroxamate_och2_thiophene_oh ok           3.8s  cnn_aff 5.7538123131  (eta 0:00:14)
+[79/82] hydroxamate_och2_thiophene_nhac ok           4.4s  cnn_aff 6.326631546  (eta 0:00:11)
+[80/82] hydroxamate_och2_thiophene_ch2oh ok           4.0s  cnn_aff 5.8779640198  (eta 0:00:07)
+[81/82] hydroxamate_och2_thiophene_cooh ok           4.2s  cnn_aff 5.9855747223  (eta 0:00:03)
+[82/82] hydroxamate_och2_thiophene_conh2 ok           4.1s  cnn_aff 6.0767421722  (eta 0:00:00)
+
+this session: 82 ligands in 0:05:06
+mean 3.7s per ligand, about 964 ligands per hour
+results.csv: 82 ok, 0 not ok
+wrote results/designs_s0/hdac8/results.csv
+gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+receptor: benchmark/hdac8_dekois/receptor_clean.pdb
+ligands: 82 total, 0 already done, 82 to run
+[1/82] hydroxamate_direct_thiophene_none ok           3.3s  cnn_aff 5.3129315376  (eta 0:04:26)
+[2/82] hydroxamate_direct_thiophene_oh ok           3.4s  cnn_aff 5.3719935417  (eta 0:04:27)
+[3/82] hydroxamate_direct_thiophene_ch2oh ok           3.5s  cnn_aff 5.6663041115  (eta 0:04:27)
+[4/82] hydroxamate_direct_thiophene_cooh ok           3.5s  cnn_aff 5.6065936089  (eta 0:04:25)
+[5/82] hydroxamate_direct_thiophene_nhac ok           3.7s  cnn_aff 5.5704751015  (eta 0:04:27)
+[6/82] hydroxamate_direct_thiophene_conh2 ok           3.5s  cnn_aff 5.6177139282  (eta 0:04:24)
+[7/82] hydroxamate_ch2_thiophene_none ok           3.5s  cnn_aff 5.7714943886  (eta 0:04:21)
+[8/82] hydroxamate_ch2_thiophene_conh2 ok           3.9s  cnn_aff 6.0538582802  (eta 0:04:22)
+[9/82] hydroxamate_ch2ch2_thiophene_nhac ok           4.5s  cnn_aff 6.2055530548  (eta 0:04:26)
+[10/82] hydroxamate_direct_pyridin4_nhac ok           3.9s  cnn_aff 5.288424015  (eta 0:04:24)
+[11/82] hydroxamate_direct_pyridin4_oh ok           3.4s  cnn_aff 4.7276120186  (eta 0:04:18)
+[12/82] hydroxamate_direct_phenyl_none ok           3.0s  cnn_aff 5.1943936348  (eta 0:04:11)
+[13/82] hydroxamate_direct_phenyl_oh ok           3.2s  cnn_aff 5.4352049828  (eta 0:04:05)
+[14/82] hydroxamate_direct_pyridin4_none ok           3.3s  cnn_aff 5.430978775  (eta 0:04:00)
+[15/82] hydroxamate_direct_pyridin4_ch2oh ok           3.5s  cnn_aff 5.570142746  (eta 0:03:56)
+[16/82] hydroxamate_ch2_thiophene_oh ok           3.6s  cnn_aff 5.8039259911  (eta 0:03:53)
+[17/82] hydroxamate_direct_phenyl_nhac ok           3.6s  cnn_aff 5.7557258606  (eta 0:03:50)
+[18/82] hydroxamate_direct_phenyl_ch2oh ok           3.2s  cnn_aff 5.2946848869  (eta 0:03:45)
+[19/82] hydroxamate_direct_phenyl_cooh ok           3.3s  cnn_aff 5.5123710632  (eta 0:03:41)
+[20/82] hydroxamate_direct_phenyl_conh2 ok           3.4s  cnn_aff 5.6102747917  (eta 0:03:37)
+[21/82] hydroxamate_direct_pyridin4_cooh ok           3.6s  cnn_aff 5.5507626534  (eta 0:03:34)
+[22/82] hydroxamate_direct_pyridin4_conh2 ok           3.6s  cnn_aff 5.6328101158  (eta 0:03:30)
+[23/82] hydroxamate_ch2ch2_phenyl_ch2oh ok           3.7s  cnn_aff 6.014529705  (eta 0:03:27)
+[24/82] hydroxamate_ch2_phenyl_none  ok           3.3s  cnn_aff 5.4094557762  (eta 0:03:23)
+[25/82] hydroxamate_ch2_phenyl_oh    ok           3.5s  cnn_aff 5.8372421265  (eta 0:03:20)
+[26/82] hydroxamate_ch2_phenyl_nhac  ok           3.9s  cnn_aff 5.9973278046  (eta 0:03:17)
+[27/82] hydroxamate_ch2_pyridin4_ch2oh ok           3.8s  cnn_aff 6.1127171516  (eta 0:03:14)
+[28/82] thiol_och2_thiophene_ch2oh   ok           3.3s  cnn_aff 5.1148495674  (eta 0:03:10)
+[29/82] hydroxamate_ch2_thiophene_ch2oh ok           3.7s  cnn_aff 6.1101136208  (eta 0:03:07)
+[30/82] hydroxamate_ch2_thiophene_cooh ok           3.8s  cnn_aff 5.8438224792  (eta 0:03:04)
+[31/82] thiol_och2_thiophene_oh      ok           3.2s  cnn_aff 4.2683949471  (eta 0:03:00)
+[32/82] hydroxamate_ch2_phenyl_ch2oh ok           3.5s  cnn_aff 6.010623455  (eta 0:02:56)
+[33/82] hydroxamate_ch2_phenyl_cooh  ok           3.7s  cnn_aff 5.7491717339  (eta 0:02:53)
+[34/82] hydroxamate_ch2_thiophene_nhac ok           4.0s  cnn_aff 6.291454792  (eta 0:02:50)
+[35/82] thiol_amide_thiophene_oh     ok           3.4s  cnn_aff 5.2822422981  (eta 0:02:46)
+[36/82] thiol_amide_thiophene_conh2  ok           3.5s  cnn_aff 4.9522738457  (eta 0:02:42)
+[37/82] thiol_amide_thiophene_none   ok           3.3s  cnn_aff 4.5208926201  (eta 0:02:39)
+[38/82] thiol_amide_thiophene_nhac   ok           3.6s  cnn_aff 5.5059947968  (eta 0:02:35)
+[39/82] thiol_amide_thiophene_ch2oh  ok           3.5s  cnn_aff 5.1604599953  (eta 0:02:32)
+[40/82] thiol_amide_thiophene_cooh   ok           3.7s  cnn_aff 4.8075623512  (eta 0:02:28)
+[41/82] hydroxamate_ch2_phenyl_conh2 ok           3.7s  cnn_aff 6.1946310997  (eta 0:02:25)
+[42/82] thiol_och2_phenyl_none       ok           2.9s  cnn_aff 4.623922348  (eta 0:02:21)
+[43/82] thiol_och2_phenyl_ch2oh      ok           3.3s  cnn_aff 3.8697497845  (eta 0:02:17)
+[44/82] thiol_och2_phenyl_oh         ok           3.4s  cnn_aff 4.3950676918  (eta 0:02:13)
+[45/82] thiol_och2_pyridin4_nhac     ok           3.8s  cnn_aff 4.9257068634  (eta 0:02:10)
+[46/82] thiol_och2_phenyl_nhac       ok           3.6s  cnn_aff 4.9265918732  (eta 0:02:06)
+[47/82] thiol_ch2ch2_thiophene_conh2 ok           3.4s  cnn_aff 5.297557354  (eta 0:02:03)
+[48/82] thiol_amide_phenyl_none      ok           3.1s  cnn_aff 5.0794334412  (eta 0:01:59)
+[49/82] thiol_amide_phenyl_oh        ok           3.3s  cnn_aff 5.2248630524  (eta 0:01:55)
+[50/82] thiol_amide_phenyl_cooh      ok           3.5s  cnn_aff 5.199760437  (eta 0:01:52)
+[51/82] thiol_amide_phenyl_conh2     ok           3.5s  cnn_aff 5.1936411858  (eta 0:01:48)
+[52/82] thiol_amide_pyridin4_none    ok           3.4s  cnn_aff 5.3826594353  (eta 0:01:45)
+[53/82] thiol_amide_pyridin4_oh      ok           3.5s  cnn_aff 5.2116436958  (eta 0:01:41)
+[54/82] thiol_amide_pyridin4_nhac    ok           3.8s  cnn_aff 5.6485543251  (eta 0:01:38)
+[55/82] thiol_amide_pyridin4_ch2oh   ok           3.6s  cnn_aff 5.6428170204  (eta 0:01:35)
+[56/82] thiol_amide_pyridin4_cooh    ok           3.7s  cnn_aff 5.13316679  (eta 0:01:31)
+[57/82] thiol_amide_pyridin4_conh2   ok           3.6s  cnn_aff 4.8859519958  (eta 0:01:28)
+[58/82] thiol_amide_phenyl_nhac      ok           3.6s  cnn_aff 5.4818768501  (eta 0:01:24)
+[59/82] thiol_amide_phenyl_ch2oh     ok           3.5s  cnn_aff 5.252289772  (eta 0:01:21)
+[60/82] hydroxamate_ch2_pyridin4_conh2 ok           3.9s  cnn_aff 5.7322735786  (eta 0:01:17)
+[61/82] thiol_ch2ch2_phenyl_nhac     ok           3.6s  cnn_aff 4.9673967361  (eta 0:01:14)
+[62/82] thiol_ch2ch2_pyridin4_none   ok           3.2s  cnn_aff 5.4017691612  (eta 0:01:10)
+[63/82] thiol_ch2ch2_pyridin4_nhac   ok           3.8s  cnn_aff 5.2763462067  (eta 0:01:07)
+[64/82] thiol_ch2ch2_pyridin4_cooh   ok           3.7s  cnn_aff 5.4613518715  (eta 0:01:03)
+[65/82] hydroxamate_ch2_pyridin4_none ok           3.6s  cnn_aff 5.6170458794  (eta 0:01:00)
+[66/82] hydroxamate_ch2_pyridin4_oh  ok           3.6s  cnn_aff 5.201169014  (eta 0:00:56)
+[67/82] hydroxamate_ch2_pyridin4_nhac ok           4.0s  cnn_aff 6.1986427307  (eta 0:00:53)
+[68/82] hydroxamate_ch2_pyridin4_cooh ok           3.8s  cnn_aff 5.8679771423  (eta 0:00:49)
+[69/82] hydroxamate_ch2ch2_pyridin4_conh2 ok           4.2s  cnn_aff 5.9339680672  (eta 0:00:46)
+[70/82] hydroxamate_ch2ch2_thiophene_none ok           3.6s  cnn_aff 6.0432200432  (eta 0:00:42)
+[71/82] hydroxamate_ch2ch2_phenyl_conh2 ok           3.8s  cnn_aff 6.1105999947  (eta 0:00:39)
+[72/82] hydroxamate_ch2ch2_phenyl_cooh ok           4.0s  cnn_aff 5.7467360497  (eta 0:00:35)
+[73/82] hydroxamate_och2_thiophene_none ok           3.5s  cnn_aff 5.698369503  (eta 0:00:32)
+[74/82] hydroxamate_och2_pyridin4_conh2 ok           3.9s  cnn_aff 6.0743231773  (eta 0:00:28)
+[75/82] hydroxamate_och2_pyridin4_none ok           3.5s  cnn_aff 5.8888053894  (eta 0:00:24)
+[76/82] hydroxamate_och2_pyridin4_ch2oh ok           3.9s  cnn_aff 5.8310685158  (eta 0:00:21)
+[77/82] hydroxamate_och2_phenyl_none ok           3.3s  cnn_aff 5.4792823792  (eta 0:00:17)
+[78/82] hydroxamate_och2_thiophene_oh ok           3.6s  cnn_aff 5.7129740715  (eta 0:00:14)
+[79/82] hydroxamate_och2_thiophene_nhac ok           4.4s  cnn_aff 5.7661380768  (eta 0:00:10)
+[80/82] hydroxamate_och2_thiophene_ch2oh ok           3.9s  cnn_aff 5.8574147224  (eta 0:00:07)
+[81/82] hydroxamate_och2_thiophene_cooh ok           4.0s  cnn_aff 5.793692112  (eta 0:00:03)
+[82/82] hydroxamate_och2_thiophene_conh2 ok           4.0s  cnn_aff 5.5795006752  (eta 0:00:00)
+
+this session: 82 ligands in 0:04:54
+mean 3.6s per ligand, about 1002 ligands per hour
+results.csv: 82 ok, 0 not ok
+wrote results/designs_s0/hdac8_dekois/results.csv
+gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+receptor: benchmark/qpct_dekois/receptor_clean.pdb
+ligands: 82 total, 0 already done, 82 to run
+[1/82] hydroxamate_direct_thiophene_none ok           3.2s  cnn_aff 5.0740399361  (eta 0:04:23)
+[2/82] hydroxamate_direct_thiophene_oh ok           3.2s  cnn_aff 5.2913346291  (eta 0:04:20)
+[3/82] hydroxamate_direct_thiophene_ch2oh ok           3.4s  cnn_aff 4.9568157196  (eta 0:04:20)
+[4/82] hydroxamate_direct_thiophene_cooh ok           3.4s  cnn_aff 5.0243163109  (eta 0:04:19)
+[5/82] hydroxamate_direct_thiophene_nhac ok           3.7s  cnn_aff 5.5576248169  (eta 0:04:21)
+[6/82] hydroxamate_direct_thiophene_conh2 ok           3.5s  cnn_aff 5.1540751457  (eta 0:04:19)
+[7/82] hydroxamate_ch2_thiophene_none ok           3.5s  cnn_aff 5.1722922325  (eta 0:04:17)
+[8/82] hydroxamate_ch2_thiophene_conh2 ok           3.9s  cnn_aff 5.4727864265  (eta 0:04:17)
+[9/82] hydroxamate_ch2ch2_thiophene_nhac ok           4.1s  cnn_aff 6.0659632683  (eta 0:04:19)
+[10/82] hydroxamate_direct_pyridin4_nhac ok           3.7s  cnn_aff 5.2625865936  (eta 0:04:16)
+[11/82] hydroxamate_direct_pyridin4_oh ok           3.2s  cnn_aff 4.0953826904  (eta 0:04:11)
+[12/82] hydroxamate_direct_phenyl_none ok           3.0s  cnn_aff 4.874941349  (eta 0:04:04)
+[13/82] hydroxamate_direct_phenyl_oh ok           3.2s  cnn_aff 5.135573864  (eta 0:03:59)
+[14/82] hydroxamate_direct_pyridin4_none ok           3.2s  cnn_aff 5.0684037209  (eta 0:03:54)
+[15/82] hydroxamate_direct_pyridin4_ch2oh ok           3.4s  cnn_aff 5.1805071831  (eta 0:03:51)
+[16/82] hydroxamate_ch2_thiophene_oh ok           3.5s  cnn_aff 5.2720541954  (eta 0:03:48)
+[17/82] hydroxamate_direct_phenyl_nhac ok           3.6s  cnn_aff 5.158557415  (eta 0:03:45)
+[18/82] hydroxamate_direct_phenyl_ch2oh ok           3.2s  cnn_aff 4.956758976  (eta 0:03:40)
+[19/82] hydroxamate_direct_phenyl_cooh ok           3.3s  cnn_aff 4.9814434052  (eta 0:03:37)
+[20/82] hydroxamate_direct_phenyl_conh2 ok           3.3s  cnn_aff 5.0792922974  (eta 0:03:33)
+[21/82] hydroxamate_direct_pyridin4_cooh ok           3.5s  cnn_aff 5.4928526878  (eta 0:03:29)
+[22/82] hydroxamate_direct_pyridin4_conh2 ok           3.6s  cnn_aff 5.2266993523  (eta 0:03:26)
+[23/82] hydroxamate_ch2ch2_phenyl_ch2oh ok           3.7s  cnn_aff 5.36683321  (eta 0:03:23)
+[24/82] hydroxamate_ch2_phenyl_none  ok           3.3s  cnn_aff 5.0321531296  (eta 0:03:20)
+[25/82] hydroxamate_ch2_phenyl_oh    ok           3.5s  cnn_aff 5.0422706604  (eta 0:03:16)
+[26/82] hydroxamate_ch2_phenyl_nhac  ok           3.9s  cnn_aff 5.4662508965  (eta 0:03:14)
+[27/82] hydroxamate_ch2_pyridin4_ch2oh ok           3.8s  cnn_aff 5.2467703819  (eta 0:03:11)
+[28/82] thiol_och2_thiophene_ch2oh   ok           3.4s  cnn_aff 3.2620944977  (eta 0:03:07)
+[29/82] hydroxamate_ch2_thiophene_ch2oh ok           3.7s  cnn_aff 5.3653030396  (eta 0:03:04)
+[30/82] hydroxamate_ch2_thiophene_cooh ok           3.7s  cnn_aff 5.3930435181  (eta 0:03:01)
+[31/82] thiol_och2_thiophene_oh      ok           3.1s  cnn_aff 4.0557441711  (eta 0:02:57)
+[32/82] hydroxamate_ch2_phenyl_ch2oh ok           3.4s  cnn_aff 5.1070728302  (eta 0:02:53)
+[33/82] hydroxamate_ch2_phenyl_cooh  ok           3.6s  cnn_aff 5.2964510918  (eta 0:02:50)
+[34/82] hydroxamate_ch2_thiophene_nhac ok           4.0s  cnn_aff 5.6984848976  (eta 0:02:47)
+[35/82] thiol_amide_thiophene_oh     ok           3.3s  cnn_aff 5.4116559029  (eta 0:02:43)
+[36/82] thiol_amide_thiophene_conh2  ok           3.5s  cnn_aff 3.8147785664  (eta 0:02:40)
+[37/82] thiol_amide_thiophene_none   ok           3.2s  cnn_aff 5.1662011147  (eta 0:02:36)
+[38/82] thiol_amide_thiophene_nhac   ok           3.6s  cnn_aff 5.7178039551  (eta 0:02:33)
+[39/82] thiol_amide_thiophene_ch2oh  ok           3.4s  cnn_aff 3.6077127457  (eta 0:02:29)
+[40/82] thiol_amide_thiophene_cooh   ok           3.4s  cnn_aff 4.0825572014  (eta 0:02:25)
+[41/82] hydroxamate_ch2_phenyl_conh2 ok           3.5s  cnn_aff 5.4381194115  (eta 0:02:22)
+[42/82] thiol_och2_phenyl_none       ok           2.9s  cnn_aff 4.9426555634  (eta 0:02:18)
+[43/82] thiol_och2_phenyl_ch2oh      ok           3.3s  cnn_aff 3.7913939953  (eta 0:02:14)
+[44/82] thiol_och2_phenyl_oh         ok           3.2s  cnn_aff 5.49883461  (eta 0:02:11)
+[45/82] thiol_och2_pyridin4_nhac     ok           3.7s  cnn_aff 3.5153744221  (eta 0:02:08)
+[46/82] thiol_och2_phenyl_nhac       ok           3.6s  cnn_aff 5.6325984001  (eta 0:02:04)
+[47/82] thiol_ch2ch2_thiophene_conh2 ok           3.5s  cnn_aff 3.8259570599  (eta 0:02:01)
+[48/82] thiol_amide_phenyl_none      ok           3.1s  cnn_aff 3.2979147434  (eta 0:01:57)
+[49/82] thiol_amide_phenyl_oh        ok           3.3s  cnn_aff 5.3598780632  (eta 0:01:53)
+[50/82] thiol_amide_phenyl_cooh      ok           3.5s  cnn_aff 5.0159029961  (eta 0:01:50)
+[51/82] thiol_amide_phenyl_conh2     ok           3.4s  cnn_aff 4.8932571411  (eta 0:01:47)
+[52/82] thiol_amide_pyridin4_none    ok           3.2s  cnn_aff 5.4288883209  (eta 0:01:43)
+[53/82] thiol_amide_pyridin4_oh      ok           3.4s  cnn_aff 4.9922270775  (eta 0:01:39)
+[54/82] thiol_amide_pyridin4_nhac    ok           3.7s  cnn_aff 5.8097958565  (eta 0:01:36)
+[55/82] thiol_amide_pyridin4_ch2oh   ok           3.6s  cnn_aff 5.556620121  (eta 0:01:33)
+[56/82] thiol_amide_pyridin4_cooh    ok           3.7s  cnn_aff 5.8196845055  (eta 0:01:29)
+[57/82] thiol_amide_pyridin4_conh2   ok           3.5s  cnn_aff 5.1869940758  (eta 0:01:26)
+[58/82] thiol_amide_phenyl_nhac      ok           3.5s  cnn_aff 5.1475901604  (eta 0:01:23)
+[59/82] thiol_amide_phenyl_ch2oh     ok           3.4s  cnn_aff 5.5090203285  (eta 0:01:19)
+[60/82] hydroxamate_ch2_pyridin4_conh2 ok           3.9s  cnn_aff 5.9392056465  (eta 0:01:16)
+[61/82] thiol_ch2ch2_phenyl_nhac     ok           3.6s  cnn_aff 5.7243638039  (eta 0:01:12)
+[62/82] thiol_ch2ch2_pyridin4_none   ok           3.1s  cnn_aff 5.1791472435  (eta 0:01:09)
+[63/82] thiol_ch2ch2_pyridin4_nhac   ok           3.8s  cnn_aff 5.7528939247  (eta 0:01:05)
+[64/82] thiol_ch2ch2_pyridin4_cooh   ok           3.6s  cnn_aff 5.8359103203  (eta 0:01:02)
+[65/82] hydroxamate_ch2_pyridin4_none ok           3.5s  cnn_aff 5.3040924072  (eta 0:00:59)
+[66/82] hydroxamate_ch2_pyridin4_oh  ok           3.6s  cnn_aff 5.8616623878  (eta 0:00:55)
+[67/82] hydroxamate_ch2_pyridin4_nhac ok           4.1s  cnn_aff 5.5189189911  (eta 0:00:52)
+[68/82] hydroxamate_ch2_pyridin4_cooh ok           3.8s  cnn_aff 5.4778008461  (eta 0:00:48)
+[69/82] hydroxamate_ch2ch2_pyridin4_conh2 ok           4.0s  cnn_aff 6.3147125244  (eta 0:00:45)
+[70/82] hydroxamate_ch2ch2_thiophene_none ok           3.5s  cnn_aff 5.5180130005  (eta 0:00:41)
+[71/82] hydroxamate_ch2ch2_phenyl_conh2 ok           3.9s  cnn_aff 5.7771811485  (eta 0:00:38)
+[72/82] hydroxamate_ch2ch2_phenyl_cooh ok           3.8s  cnn_aff 6.1162228584  (eta 0:00:35)
+[73/82] hydroxamate_och2_thiophene_none ok           3.5s  cnn_aff 5.2645568848  (eta 0:00:31)
+[74/82] hydroxamate_och2_pyridin4_conh2 ok           4.0s  cnn_aff 5.7053189278  (eta 0:00:28)
+[75/82] hydroxamate_och2_pyridin4_none ok           3.6s  cnn_aff 5.1904258728  (eta 0:00:24)
+[76/82] hydroxamate_och2_pyridin4_ch2oh ok           3.9s  cnn_aff 5.5820879936  (eta 0:00:21)
+[77/82] hydroxamate_och2_phenyl_none ok           3.3s  cnn_aff 4.9721488953  (eta 0:00:17)
+[78/82] hydroxamate_och2_thiophene_oh ok           3.6s  cnn_aff 5.461909771  (eta 0:00:14)
+[79/82] hydroxamate_och2_thiophene_nhac ok           4.2s  cnn_aff 5.7567820549  (eta 0:00:10)
+[80/82] hydroxamate_och2_thiophene_ch2oh ok           3.8s  cnn_aff 5.2427144051  (eta 0:00:07)
+[81/82] hydroxamate_och2_thiophene_cooh ok           4.0s  cnn_aff 6.1307625771  (eta 0:00:03)
+[82/82] hydroxamate_och2_thiophene_conh2 ok           4.0s  cnn_aff 5.838201046  (eta 0:00:00)
+
+this session: 82 ligands in 0:04:50
+mean 3.5s per ligand, about 1018 ligands per hour
+results.csv: 82 ok, 0 not ok
+wrote results/designs_s0/qpct_dekois/results.csv
+target           ligand                        top   allpose   elem   nZn
+amiE             00001_hydroxamate_direct    2.434     2.425      O     1
+amiE             00002_hydroxamate_direct    3.099     2.336      O     1
+amiE             00003_hydroxamate_direct    6.411     2.355      O     1
+amiE             00004_hydroxamate_direct    2.542     2.542      O     1
+amiE             00005_hydroxamate_direct    2.415     2.415      O     1
+amiE             00006_hydroxamate_direct    2.403     2.403      O     1
+amiE             00007_hydroxamate_ch2_th    2.438     2.399      O     1
+amiE             00008_hydroxamate_ch2_th    2.633     2.464      O     1
+amiE             00009_hydroxamate_ch2ch2    2.564     2.422      O     1
+amiE             00010_hydroxamate_direct    2.547     2.484      O     1
+amiE             00011_hydroxamate_direct    2.409     2.409      O     1
+amiE             00012_hydroxamate_direct    7.171     2.486      O     1
+amiE             00013_hydroxamate_direct    5.210     2.603      O     1
+amiE             00014_hydroxamate_direct    2.645     2.468      N     1
+amiE             00015_hydroxamate_direct    2.597     2.335      O     1
+amiE             00016_hydroxamate_ch2_th    2.468     2.468      O     1
+amiE             00017_hydroxamate_direct    2.592     2.483      O     1
+amiE             00018_hydroxamate_direct    2.677     2.414      O     1
+amiE             00019_hydroxamate_direct    3.712     2.516      O     1
+amiE             00020_hydroxamate_direct    2.923     2.303      O     1
+amiE             00021_hydroxamate_direct    2.744     2.423      O     1
+amiE             00022_hydroxamate_direct    2.618     2.618      O     1
+amiE             00023_hydroxamate_ch2ch2    2.597     2.595      O     1
+amiE             00024_hydroxamate_ch2_ph    2.592     2.530      O     1
+amiE             00025_hydroxamate_ch2_ph    3.440     2.402      O     1
+amiE             00026_hydroxamate_ch2_ph    2.494     2.395      O     1
+amiE             00027_hydroxamate_ch2_py    3.766     2.391      O     1
+amiE             00028_thiol_och2_thiophe    3.134     2.520      O     1
+amiE             00029_hydroxamate_ch2_th    2.563     2.393      O     1
+amiE             00030_hydroxamate_ch2_th    2.583     2.511      O     1
+amiE             00031_thiol_och2_thiophe    3.204     2.292      O     1
+amiE             00032_hydroxamate_ch2_ph    2.528     2.491      O     1
+amiE             00033_hydroxamate_ch2_ph    2.614     2.549      O     1
+amiE             00034_hydroxamate_ch2_th    2.467     2.413      O     1
+amiE             00035_thiol_amide_thioph    3.238     2.310      O     1
+amiE             00036_thiol_amide_thioph    3.193     2.672      O     1
+amiE             00037_thiol_amide_thioph    9.215     3.868      S     1
+amiE             00038_thiol_amide_thioph    2.552     2.326      O     1
+amiE             00039_thiol_amide_thioph    7.673     3.295      S     1
+amiE             00040_thiol_amide_thioph    2.885     2.362      O     1
+amiE             00041_hydroxamate_ch2_ph    2.721     2.228      O     1
+amiE             00042_thiol_och2_phenyl_    3.127     3.127      S     1
+amiE             00043_thiol_och2_phenyl_    2.937     2.937      S     1
+amiE             00044_thiol_och2_phenyl_    4.513     3.178      S     1
+amiE             00045_thiol_och2_pyridin    3.008     2.724      O     1
+amiE             00046_thiol_och2_phenyl_    8.803     2.357      O     1
+amiE             00047_thiol_ch2ch2_thiop    3.514     2.482      O     1
+amiE             00048_thiol_amide_phenyl    3.142     3.142      S     1
+amiE             00049_thiol_amide_phenyl    3.533     3.533      S     1
+amiE             00050_thiol_amide_phenyl    2.491     2.491      O     1
+amiE             00051_thiol_amide_phenyl    2.802     2.479      O     1
+amiE             00052_thiol_amide_pyridi    3.396     2.471      N     1
+amiE             00053_thiol_amide_pyridi    3.209     2.616      N     1
+amiE             00054_thiol_amide_pyridi    2.913     2.510      O     1
+amiE             00055_thiol_amide_pyridi    2.516     2.385      O     1
+amiE             00056_thiol_amide_pyridi    2.525     2.476      O     1
+amiE             00057_thiol_amide_pyridi    3.525     2.436      O     1
+amiE             00058_thiol_amide_phenyl    2.427     2.427      O     1
+amiE             00059_thiol_amide_phenyl    2.508     2.508      O     1
+amiE             00060_hydroxamate_ch2_py    8.466     2.482      O     1
+amiE             00061_thiol_ch2ch2_pheny    3.402     2.679      O     1
+amiE             00062_thiol_ch2ch2_pyrid    9.119     2.478      N     1
+amiE             00063_thiol_ch2ch2_pyrid    3.046     2.606      N     1
+amiE             00064_thiol_ch2ch2_pyrid    3.316     2.428      O     1
+amiE             00065_hydroxamate_ch2_py    3.258     2.452      O     1
+amiE             00066_hydroxamate_ch2_py    2.458     2.458      O     1
+amiE             00067_hydroxamate_ch2_py    2.544     2.544      O     1
+amiE             00068_hydroxamate_ch2_py    2.576     2.447      O     1
+amiE             00069_hydroxamate_ch2ch2    2.544     2.435      O     1
+amiE             00070_hydroxamate_ch2ch2    2.509     2.509      O     1
+amiE             00071_hydroxamate_ch2ch2    2.551     2.445      O     1
+amiE             00072_hydroxamate_ch2ch2    2.618     2.409      O     1
+amiE             00073_hydroxamate_och2_t    2.508     2.323      O     1
+amiE             00074_hydroxamate_och2_p    2.388     2.363      O     1
+amiE             00075_hydroxamate_och2_p    2.427     2.363      O     1
+amiE             00076_hydroxamate_och2_p    2.459     2.459      O     1
+amiE             00077_hydroxamate_och2_p    2.453     2.396      O     1
+amiE             00078_hydroxamate_och2_t    2.592     2.341      O     1
+amiE             00079_hydroxamate_och2_t    2.597     2.365      O     1
+amiE             00080_hydroxamate_och2_t    2.534     2.331      O     1
+amiE             00081_hydroxamate_och2_t    8.362     2.380      O     1
+amiE             00082_hydroxamate_och2_t    2.540     2.203      O     1
+ace_dekois       00001_hydroxamate_direct    2.474     2.282      O     1
+ace_dekois       00002_hydroxamate_direct    2.277     2.277      O     1
+ace_dekois       00003_hydroxamate_direct    3.618     2.204      O     1
+ace_dekois       00004_hydroxamate_direct    2.480     2.196      O     1
+ace_dekois       00005_hydroxamate_direct    2.296     2.163      O     1
+ace_dekois       00006_hydroxamate_direct    2.360     2.266      O     1
+ace_dekois       00007_hydroxamate_ch2_th    2.381     2.203      O     1
+ace_dekois       00008_hydroxamate_ch2_th    2.237     2.199      O     1
+ace_dekois       00009_hydroxamate_ch2ch2    2.245     2.194      O     1
+ace_dekois       00010_hydroxamate_direct    2.790     2.284      O     1
+ace_dekois       00011_hydroxamate_direct    2.455     2.455      O     1
+ace_dekois       00012_hydroxamate_direct    3.346     2.199      O     1
+ace_dekois       00013_hydroxamate_direct    2.470     2.305      O     1
+ace_dekois       00014_hydroxamate_direct    2.310     2.186      O     1
+ace_dekois       00015_hydroxamate_direct    2.492     2.336      O     1
+ace_dekois       00016_hydroxamate_ch2_th    2.574     2.353      O     1
+ace_dekois       00017_hydroxamate_direct    2.199     2.199      O     1
+ace_dekois       00018_hydroxamate_direct    2.367     2.123      O     1
+ace_dekois       00019_hydroxamate_direct    3.350     2.317      O     1
+ace_dekois       00020_hydroxamate_direct    5.482     2.195      O     1
+ace_dekois       00021_hydroxamate_direct    2.400     2.191      O     1
+ace_dekois       00022_hydroxamate_direct    2.619     2.214      O     1
+ace_dekois       00023_hydroxamate_ch2ch2    2.488     2.248      O     1
+ace_dekois       00024_hydroxamate_ch2_ph    2.270     2.208      O     1
+ace_dekois       00025_hydroxamate_ch2_ph    2.473     2.473      O     1
+ace_dekois       00026_hydroxamate_ch2_ph    2.211     2.184      O     1
+ace_dekois       00027_hydroxamate_ch2_py    7.172     2.246      O     1
+ace_dekois       00028_thiol_och2_thiophe    3.548     2.767      O     1
+ace_dekois       00029_hydroxamate_ch2_th    2.431     2.334      O     1
+ace_dekois       00030_hydroxamate_ch2_th    2.533     2.352      O     1
+ace_dekois       00031_thiol_och2_thiophe   14.688     2.335      O     1
+ace_dekois       00032_hydroxamate_ch2_ph    5.668     2.177      O     1
+ace_dekois       00033_hydroxamate_ch2_ph    2.520     2.213      O     1
+ace_dekois       00034_hydroxamate_ch2_th    2.288     2.288      O     1
+ace_dekois       00035_thiol_amide_thioph   15.571     3.480      S     1
+ace_dekois       00036_thiol_amide_thioph    5.652     2.205      O     1
+ace_dekois       00037_thiol_amide_thioph    2.547     2.516      O     1
+ace_dekois       00038_thiol_amide_thioph    2.869     2.265      O     1
+ace_dekois       00039_thiol_amide_thioph    3.412     2.367      O     1
+ace_dekois       00040_thiol_amide_thioph    2.603     2.569      O     1
+ace_dekois       00041_hydroxamate_ch2_ph    5.585     2.595      O     1
+ace_dekois       00042_thiol_och2_phenyl_    3.731     2.687      O     1
+ace_dekois       00043_thiol_och2_phenyl_    3.595     3.054      S     1
+ace_dekois       00044_thiol_och2_phenyl_    5.290     3.720      S     1
+ace_dekois       00045_thiol_och2_pyridin    2.654     2.611      N     1
+ace_dekois       00046_thiol_och2_phenyl_    5.692     2.574      O     1
+ace_dekois       00047_thiol_ch2ch2_thiop    5.023     2.296      O     1
+ace_dekois       00048_thiol_amide_phenyl    3.179     3.162      N     1
+ace_dekois       00049_thiol_amide_phenyl    3.563     2.551      O     1
+ace_dekois       00050_thiol_amide_phenyl    3.249     2.620      O     1
+ace_dekois       00051_thiol_amide_phenyl    2.554     2.214      O     1
+ace_dekois       00052_thiol_amide_pyridi    8.520     2.481      O     1
+ace_dekois       00053_thiol_amide_pyridi    3.348     2.373      O     1
+ace_dekois       00054_thiol_amide_pyridi    3.037     2.225      O     1
+ace_dekois       00055_thiol_amide_pyridi    2.226     2.226      O     1
+ace_dekois       00056_thiol_amide_pyridi    2.581     2.201      O     1
+ace_dekois       00057_thiol_amide_pyridi    3.054     2.358      O     1
+ace_dekois       00058_thiol_amide_phenyl    3.189     2.203      O     1
+ace_dekois       00059_thiol_amide_phenyl    3.201     2.504      O     1
+ace_dekois       00060_hydroxamate_ch2_py    2.462     2.099      O     1
+ace_dekois       00061_thiol_ch2ch2_pheny    3.401     3.401      S     1
+ace_dekois       00062_thiol_ch2ch2_pyrid    3.442     3.442      S     1
+ace_dekois       00063_thiol_ch2ch2_pyrid   12.174     2.230      O     1
+ace_dekois       00064_thiol_ch2ch2_pyrid    2.222     2.222      O     1
+ace_dekois       00065_hydroxamate_ch2_py    2.295     2.275      O     1
+ace_dekois       00066_hydroxamate_ch2_py    2.708     2.373      O     1
+ace_dekois       00067_hydroxamate_ch2_py    2.379     2.211      O     1
+ace_dekois       00068_hydroxamate_ch2_py    2.295     2.239      O     1
+ace_dekois       00069_hydroxamate_ch2ch2    2.505     2.308      O     1
+ace_dekois       00070_hydroxamate_ch2ch2    2.373     2.265      O     1
+ace_dekois       00071_hydroxamate_ch2ch2    2.607     2.202      O     1
+ace_dekois       00072_hydroxamate_ch2ch2    2.450     2.197      O     1
+ace_dekois       00073_hydroxamate_och2_t    2.353     2.353      O     1
+ace_dekois       00074_hydroxamate_och2_p    5.855     2.509      O     1
+ace_dekois       00075_hydroxamate_och2_p    2.368     2.206      O     1
+ace_dekois       00076_hydroxamate_och2_p    5.718     2.314      O     1
+ace_dekois       00077_hydroxamate_och2_p    2.517     2.207      O     1
+ace_dekois       00078_hydroxamate_och2_t    2.234     2.205      O     1
+ace_dekois       00079_hydroxamate_och2_t    2.465     2.289      O     1
+ace_dekois       00080_hydroxamate_och2_t    2.310     2.286      O     1
+ace_dekois       00081_hydroxamate_och2_t    2.385     2.206      O     1
+ace_dekois       00082_hydroxamate_och2_t    2.286     2.202      O     1
+ace2_dekois      00001_hydroxamate_direct    2.520     2.216      O     1
+ace2_dekois      00002_hydroxamate_direct    2.475     2.207      O     1
+ace2_dekois      00003_hydroxamate_direct    2.366     2.200      O     1
+ace2_dekois      00004_hydroxamate_direct    2.166     2.166      O     1
+ace2_dekois      00005_hydroxamate_direct    2.544     2.259      O     1
+ace2_dekois      00006_hydroxamate_direct    3.801     2.427      O     1
+ace2_dekois      00007_hydroxamate_ch2_th    2.450     2.201      O     1
+ace2_dekois      00008_hydroxamate_ch2_th    2.622     2.199      O     1
+ace2_dekois      00009_hydroxamate_ch2ch2    2.408     2.196      O     1
+ace2_dekois      00010_hydroxamate_direct    2.197     2.197      O     1
+ace2_dekois      00011_hydroxamate_direct    2.568     2.279      O     1
+ace2_dekois      00012_hydroxamate_direct    2.519     2.204      O     1
+ace2_dekois      00013_hydroxamate_direct    2.551     2.276      O     1
+ace2_dekois      00014_hydroxamate_direct    2.548     2.195      O     1
+ace2_dekois      00015_hydroxamate_direct    2.540     2.205      O     1
+ace2_dekois      00016_hydroxamate_ch2_th    2.377     2.236      O     1
+ace2_dekois      00017_hydroxamate_direct    2.294     2.091      O     1
+ace2_dekois      00018_hydroxamate_direct    2.427     2.197      O     1
+ace2_dekois      00019_hydroxamate_direct    3.747     2.285      O     1
+ace2_dekois      00020_hydroxamate_direct    2.602     2.202      O     1
+ace2_dekois      00021_hydroxamate_direct    2.550     2.397      O     1
+ace2_dekois      00022_hydroxamate_direct    5.626     2.218      O     1
+ace2_dekois      00023_hydroxamate_ch2ch2    2.553     2.199      O     1
+ace2_dekois      00024_hydroxamate_ch2_ph    2.201     2.198      O     1
+ace2_dekois      00025_hydroxamate_ch2_ph    2.191     2.191      O     1
+ace2_dekois      00026_hydroxamate_ch2_ph    2.249     2.202      O     1
+ace2_dekois      00027_hydroxamate_ch2_py    3.759     2.265      O     1
+ace2_dekois      00028_thiol_och2_thiophe    6.470     2.458      O     1
+ace2_dekois      00029_hydroxamate_ch2_th    2.317     2.196      O     1
+ace2_dekois      00030_hydroxamate_ch2_th    2.573     2.201      O     1
+ace2_dekois      00031_thiol_och2_thiophe    3.930     2.334      O     1
+ace2_dekois      00032_hydroxamate_ch2_ph    2.361     2.200      O     1
+ace2_dekois      00033_hydroxamate_ch2_ph    2.482     2.190      O     1
+ace2_dekois      00034_hydroxamate_ch2_th    2.275     2.201      O     1
+ace2_dekois      00035_thiol_amide_thioph    2.535     2.240      O     1
+ace2_dekois      00036_thiol_amide_thioph    2.336     2.336      O     1
+ace2_dekois      00037_thiol_amide_thioph    2.466     2.382      O     1
+ace2_dekois      00038_thiol_amide_thioph    2.446     2.446      O     1
+ace2_dekois      00039_thiol_amide_thioph    2.350     2.293      O     1
+ace2_dekois      00040_thiol_amide_thioph    2.352     2.268      O     1
+ace2_dekois      00041_hydroxamate_ch2_ph    4.711     2.206      O     1
+ace2_dekois      00042_thiol_och2_phenyl_    4.112     2.487      O     1
+ace2_dekois      00043_thiol_och2_phenyl_    8.253     2.813      O     1
+ace2_dekois      00044_thiol_och2_phenyl_   12.185     4.156      S     1
+ace2_dekois      00045_thiol_och2_pyridin    4.050     2.385      O     1
+ace2_dekois      00046_thiol_och2_phenyl_    8.696     2.706      O     1
+ace2_dekois      00047_thiol_ch2ch2_thiop    5.945     2.568      O     1
+ace2_dekois      00048_thiol_amide_phenyl    3.424     2.445      O     1
+ace2_dekois      00049_thiol_amide_phenyl    2.476     2.476      O     1
+ace2_dekois      00050_thiol_amide_phenyl    3.357     2.319      O     1
+ace2_dekois      00051_thiol_amide_phenyl    4.448     2.673      O     1
+ace2_dekois      00052_thiol_amide_pyridi    2.406     2.384      O     1
+ace2_dekois      00053_thiol_amide_pyridi    2.740     2.223      O     1
+ace2_dekois      00054_thiol_amide_pyridi   10.552     2.492      O     1
+ace2_dekois      00055_thiol_amide_pyridi    2.363     2.363      O     1
+ace2_dekois      00056_thiol_amide_pyridi    3.225     2.367      O     1
+ace2_dekois      00057_thiol_amide_pyridi    2.708     2.473      O     1
+ace2_dekois      00058_thiol_amide_phenyl    3.049     2.511      O     1
+ace2_dekois      00059_thiol_amide_phenyl    3.552     2.625      O     1
+ace2_dekois      00060_hydroxamate_ch2_py    2.600     2.228      O     1
+ace2_dekois      00061_thiol_ch2ch2_pheny    3.140     3.140      S     1
+ace2_dekois      00062_thiol_ch2ch2_pyrid    3.983     3.557      S     1
+ace2_dekois      00063_thiol_ch2ch2_pyrid    6.932     2.462      O     1
+ace2_dekois      00064_thiol_ch2ch2_pyrid    2.326     2.219      O     1
+ace2_dekois      00065_hydroxamate_ch2_py    2.278     2.201      O     1
+ace2_dekois      00066_hydroxamate_ch2_py    3.400     2.232      O     1
+ace2_dekois      00067_hydroxamate_ch2_py    2.344     2.207      O     1
+ace2_dekois      00068_hydroxamate_ch2_py    2.521     2.266      O     1
+ace2_dekois      00069_hydroxamate_ch2ch2    2.500     2.223      O     1
+ace2_dekois      00070_hydroxamate_ch2ch2    2.422     2.173      O     1
+ace2_dekois      00071_hydroxamate_ch2ch2    2.418     2.210      O     1
+ace2_dekois      00072_hydroxamate_ch2ch2    2.559     2.270      O     1
+ace2_dekois      00073_hydroxamate_och2_t    2.468     2.127      O     1
+ace2_dekois      00074_hydroxamate_och2_p    6.082     2.192      O     1
+ace2_dekois      00075_hydroxamate_och2_p    2.628     2.343      O     1
+ace2_dekois      00076_hydroxamate_och2_p    2.536     2.204      O     1
+ace2_dekois      00077_hydroxamate_och2_p    2.168     2.168      O     1
+ace2_dekois      00078_hydroxamate_och2_t    2.624     2.200      O     1
+ace2_dekois      00079_hydroxamate_och2_t    3.181     2.204      O     1
+ace2_dekois      00080_hydroxamate_och2_t    4.516     2.201      O     1
+ace2_dekois      00081_hydroxamate_och2_t    2.852     2.206      O     1
+ace2_dekois      00082_hydroxamate_och2_t    3.967     2.220      O     1
+adam17_dekois    00001_hydroxamate_direct    3.230     2.265      O     1
+adam17_dekois    00002_hydroxamate_direct    3.555     2.337      O     1
+adam17_dekois    00003_hydroxamate_direct    2.598     2.496      O     1
+adam17_dekois    00004_hydroxamate_direct    2.543     2.428      O     1
+adam17_dekois    00005_hydroxamate_direct    2.523     2.287      O     1
+adam17_dekois    00006_hydroxamate_direct    3.444     2.471      O     1
+adam17_dekois    00007_hydroxamate_ch2_th    2.355     2.289      O     1
+adam17_dekois    00008_hydroxamate_ch2_th    2.203     2.203      O     1
+adam17_dekois    00009_hydroxamate_ch2ch2    2.474     2.436      O     1
+adam17_dekois    00010_hydroxamate_direct    3.060     2.283      O     1
+adam17_dekois    00011_hydroxamate_direct    2.677     2.409      O     1
+adam17_dekois    00012_hydroxamate_direct    4.268     2.431      O     1
+adam17_dekois    00013_hydroxamate_direct    3.589     2.330      O     1
+adam17_dekois    00014_hydroxamate_direct    2.788     2.553      N     1
+adam17_dekois    00015_hydroxamate_direct    3.545     2.357      O     1
+adam17_dekois    00016_hydroxamate_ch2_th    2.280     2.280      O     1
+adam17_dekois    00017_hydroxamate_direct    2.481     2.338      O     1
+adam17_dekois    00018_hydroxamate_direct    2.392     2.392      O     1
+adam17_dekois    00019_hydroxamate_direct    2.667     2.398      O     1
+adam17_dekois    00020_hydroxamate_direct    4.260     2.443      O     1
+adam17_dekois    00021_hydroxamate_direct    2.504     2.273      O     1
+adam17_dekois    00022_hydroxamate_direct    3.178     2.564      O     1
+adam17_dekois    00023_hydroxamate_ch2ch2    2.515     2.373      O     1
+adam17_dekois    00024_hydroxamate_ch2_ph    2.374     2.374      O     1
+adam17_dekois    00025_hydroxamate_ch2_ph    2.383     2.222      O     1
+adam17_dekois    00026_hydroxamate_ch2_ph    2.517     2.247      O     1
+adam17_dekois    00027_hydroxamate_ch2_py    2.341     2.341      O     1
+adam17_dekois    00028_thiol_och2_thiophe    3.336     2.486      O     1
+adam17_dekois    00029_hydroxamate_ch2_th    2.202     2.202      O     1
+adam17_dekois    00030_hydroxamate_ch2_th    2.195     2.195      O     1
+adam17_dekois    00031_thiol_och2_thiophe    3.104     2.282      O     1
+adam17_dekois    00032_hydroxamate_ch2_ph    3.269     2.340      O     1
+adam17_dekois    00033_hydroxamate_ch2_ph    2.230     2.230      O     1
+adam17_dekois    00034_hydroxamate_ch2_th    2.498     2.083      O     1
+adam17_dekois    00035_thiol_amide_thioph    2.556     2.523      O     1
+adam17_dekois    00036_thiol_amide_thioph    2.564     2.383      O     1
+adam17_dekois    00037_thiol_amide_thioph    2.657     2.415      O     1
+adam17_dekois    00038_thiol_amide_thioph    3.212     2.232      O     1
+adam17_dekois    00039_thiol_amide_thioph    4.594     2.495      O     1
+adam17_dekois    00040_thiol_amide_thioph    3.585     2.301      O     1
+adam17_dekois    00041_hydroxamate_ch2_ph    2.275     2.275      O     1
+adam17_dekois    00042_thiol_och2_phenyl_    3.312     2.385      O     1
+adam17_dekois    00043_thiol_och2_phenyl_    7.407     2.648      O     1
+adam17_dekois    00044_thiol_och2_phenyl_    3.063     2.483      O     1
+adam17_dekois    00045_thiol_och2_pyridin    3.083     2.640      N     1
+adam17_dekois    00046_thiol_och2_phenyl_    3.173     2.663      O     1
+adam17_dekois    00047_thiol_ch2ch2_thiop    3.186     3.067      N     1
+adam17_dekois    00048_thiol_amide_phenyl    3.134     2.444      O     1
+adam17_dekois    00049_thiol_amide_phenyl    2.882     2.454      O     1
+adam17_dekois    00050_thiol_amide_phenyl    5.311     3.042      N     1
+adam17_dekois    00051_thiol_amide_phenyl    4.066     2.266      O     1
+adam17_dekois    00052_thiol_amide_pyridi    2.619     2.161      O     1
+adam17_dekois    00053_thiol_amide_pyridi    2.628     2.330      O     1
+adam17_dekois    00054_thiol_amide_pyridi    9.995     2.323      O     1
+adam17_dekois    00055_thiol_amide_pyridi    2.467     2.310      O     1
+adam17_dekois    00056_thiol_amide_pyridi    3.581     2.382      O     1
+adam17_dekois    00057_thiol_amide_pyridi    3.447     2.424      O     1
+adam17_dekois    00058_thiol_amide_phenyl    2.438     2.438      O     1
+adam17_dekois    00059_thiol_amide_phenyl    4.364     3.149      S     1
+adam17_dekois    00060_hydroxamate_ch2_py    4.399     2.320      O     1
+adam17_dekois    00061_thiol_ch2ch2_pheny    4.212     3.165      S     1
+adam17_dekois    00062_thiol_ch2ch2_pyrid    4.354     3.135      S     1
+adam17_dekois    00063_thiol_ch2ch2_pyrid    4.072     2.223      O     1
+adam17_dekois    00064_thiol_ch2ch2_pyrid    2.743     2.311      O     1
+adam17_dekois    00065_hydroxamate_ch2_py    2.199     2.199      O     1
+adam17_dekois    00066_hydroxamate_ch2_py   10.971     2.499      O     1
+adam17_dekois    00067_hydroxamate_ch2_py    2.320     2.320      O     1
+adam17_dekois    00068_hydroxamate_ch2_py    4.364     2.303      O     1
+adam17_dekois    00069_hydroxamate_ch2ch2    2.594     2.318      O     1
+adam17_dekois    00070_hydroxamate_ch2ch2    2.950     2.352      O     1
+adam17_dekois    00071_hydroxamate_ch2ch2    2.295     2.205      O     1
+adam17_dekois    00072_hydroxamate_ch2ch2    2.474     2.334      O     1
+adam17_dekois    00073_hydroxamate_och2_t    2.853     2.229      O     1
+adam17_dekois    00074_hydroxamate_och2_p    2.834     2.192      O     1
+adam17_dekois    00075_hydroxamate_och2_p    2.725     2.333      O     1
+adam17_dekois    00076_hydroxamate_och2_p    3.406     2.492      O     1
+adam17_dekois    00077_hydroxamate_och2_p    3.136     2.198      O     1
+adam17_dekois    00078_hydroxamate_och2_t    2.431     2.315      O     1
+adam17_dekois    00079_hydroxamate_och2_t    2.208     2.208      O     1
+adam17_dekois    00080_hydroxamate_och2_t    2.422     2.243      O     1
+adam17_dekois    00081_hydroxamate_och2_t    2.448     2.209      O     1
+adam17_dekois    00082_hydroxamate_och2_t    2.502     2.205      O     1
+hdac8            00001_hydroxamate_direct    2.265     2.265      O     1
+hdac8            00002_hydroxamate_direct    3.260     3.260      O     1
+hdac8            00003_hydroxamate_direct    2.846     2.846      O     1
+hdac8            00004_hydroxamate_direct    2.822     2.804      O     1
+hdac8            00005_hydroxamate_direct    3.466     3.466      O     1
+hdac8            00006_hydroxamate_direct    2.825     2.572      O     1
+hdac8            00007_hydroxamate_ch2_th    2.695     2.547      O     1
+hdac8            00008_hydroxamate_ch2_th    2.570     2.570      O     1
+hdac8            00009_hydroxamate_ch2ch2    2.499     2.381      N     1
+hdac8            00010_hydroxamate_direct    7.022     2.325      O     1
+hdac8            00011_hydroxamate_direct   10.689     3.279      O     1
+hdac8            00012_hydroxamate_direct    2.500     2.500      O     1
+hdac8            00013_hydroxamate_direct    2.308     2.308      O     1
+hdac8            00014_hydroxamate_direct    2.330     2.330      O     1
+hdac8            00015_hydroxamate_direct    3.636     3.636      O     1
+hdac8            00016_hydroxamate_ch2_th    2.699     2.639      O     1
+hdac8            00017_hydroxamate_direct    2.541     2.312      O     1
+hdac8            00018_hydroxamate_direct    2.284     2.284      O     1
+hdac8            00019_hydroxamate_direct    2.732     2.732      O     1
+hdac8            00020_hydroxamate_direct   14.069     3.928      O     1
+hdac8            00021_hydroxamate_direct    4.007     3.534      O     1
+hdac8            00022_hydroxamate_direct    3.972     3.972      O     1
+hdac8            00023_hydroxamate_ch2ch2    2.412     2.321      N     1
+hdac8            00024_hydroxamate_ch2_ph    2.561     2.558      O     1
+hdac8            00025_hydroxamate_ch2_ph    2.202     2.202      O     1
+hdac8            00026_hydroxamate_ch2_ph    2.234     2.234      O     1
+hdac8            00027_hydroxamate_ch2_py    2.275     2.275      O     1
+hdac8            00028_thiol_och2_thiophe    3.227     2.846      S     1
+hdac8            00029_hydroxamate_ch2_th    2.737     2.737      O     1
+hdac8            00030_hydroxamate_ch2_th    2.560     2.560      O     1
+hdac8            00031_thiol_och2_thiophe    4.557     3.902      S     1
+hdac8            00032_hydroxamate_ch2_ph    2.597     2.597      O     1
+hdac8            00033_hydroxamate_ch2_ph    2.583     2.477      O     1
+hdac8            00034_hydroxamate_ch2_th    2.579     2.315      O     1
+hdac8            00035_thiol_amide_thioph    3.370     2.943      S     1
+hdac8            00036_thiol_amide_thioph    2.766     2.221      O     1
+hdac8            00037_thiol_amide_thioph    2.613     2.613      O     1
+hdac8            00038_thiol_amide_thioph    2.600     2.284      O     1
+hdac8            00039_thiol_amide_thioph    2.603     2.603      O     1
+hdac8            00040_thiol_amide_thioph    2.607     2.244      O     1
+hdac8            00041_hydroxamate_ch2_ph    2.491     2.491      O     1
+hdac8            00042_thiol_och2_phenyl_    3.032     3.032      S     1
+hdac8            00043_thiol_och2_phenyl_    3.103     3.053      S     1
+hdac8            00044_thiol_och2_phenyl_    3.155     3.155      S     1
+hdac8            00045_thiol_och2_pyridin    2.991     2.991      S     1
+hdac8            00046_thiol_och2_phenyl_    3.165     2.481      O     1
+hdac8            00047_thiol_ch2ch2_thiop    3.643     2.674      O     1
+hdac8            00048_thiol_amide_phenyl    2.271     2.271      O     1
+hdac8            00049_thiol_amide_phenyl    2.262     2.262      O     1
+hdac8            00050_thiol_amide_phenyl    2.250     2.250      O     1
+hdac8            00051_thiol_amide_phenyl    2.283     2.283      O     1
+hdac8            00052_thiol_amide_pyridi    2.272     2.272      O     1
+hdac8            00053_thiol_amide_pyridi   11.446     2.589      O     1
+hdac8            00054_thiol_amide_pyridi    2.308     2.308      O     1
+hdac8            00055_thiol_amide_pyridi    2.348     2.348      O     1
+hdac8            00056_thiol_amide_pyridi    3.135     2.659      S     1
+hdac8            00057_thiol_amide_pyridi    2.328     2.328      O     1
+hdac8            00058_thiol_amide_phenyl    2.307     2.307      O     1
+hdac8            00059_thiol_amide_phenyl    2.255     2.255      O     1
+hdac8            00060_hydroxamate_ch2_py    2.528     2.528      O     1
+hdac8            00061_thiol_ch2ch2_pheny    2.996     2.498      O     1
+hdac8            00062_thiol_ch2ch2_pyrid    3.668     2.485      N     1
+hdac8            00063_thiol_ch2ch2_pyrid    2.942     2.942      S     1
+hdac8            00064_thiol_ch2ch2_pyrid    3.735     2.831      O     1
+hdac8            00065_hydroxamate_ch2_py    2.681     2.376      N     1
+hdac8            00066_hydroxamate_ch2_py    2.436     2.436      O     1
+hdac8            00067_hydroxamate_ch2_py    2.420     2.201      O     1
+hdac8            00068_hydroxamate_ch2_py    2.325     2.325      O     1
+hdac8            00069_hydroxamate_ch2ch2    2.475     2.475      N     1
+hdac8            00070_hydroxamate_ch2ch2    2.300     2.300      O     1
+hdac8            00071_hydroxamate_ch2ch2    2.401     2.349      N     1
+hdac8            00072_hydroxamate_ch2ch2    2.157     2.157      O     1
+hdac8            00073_hydroxamate_och2_t    2.513     2.317      O     1
+hdac8            00074_hydroxamate_och2_p    2.316     2.316      N     1
+hdac8            00075_hydroxamate_och2_p    2.414     2.414      O     1
+hdac8            00076_hydroxamate_och2_p    2.348     2.322      O     1
+hdac8            00077_hydroxamate_och2_p    2.527     2.527      O     1
+hdac8            00078_hydroxamate_och2_t    2.331     2.148      O     1
+hdac8            00079_hydroxamate_och2_t    2.372     2.342      O     1
+hdac8            00080_hydroxamate_och2_t    2.361     2.344      O     1
+hdac8            00081_hydroxamate_och2_t    2.481     2.481      N     1
+hdac8            00082_hydroxamate_och2_t    2.453     2.317      O     1
+hdac8_dekois     00001_hydroxamate_direct    2.516     2.378      O     1
+hdac8_dekois     00002_hydroxamate_direct    2.598     2.283      N     1
+hdac8_dekois     00003_hydroxamate_direct    2.440     2.440      O     1
+hdac8_dekois     00004_hydroxamate_direct    2.458     2.458      O     1
+hdac8_dekois     00005_hydroxamate_direct    2.555     2.507      O     1
+hdac8_dekois     00006_hydroxamate_direct    2.430     2.208      O     1
+hdac8_dekois     00007_hydroxamate_ch2_th    2.202     2.202      O     1
+hdac8_dekois     00008_hydroxamate_ch2_th    2.210     2.199      O     1
+hdac8_dekois     00009_hydroxamate_ch2ch2    2.600     2.375      O     1
+hdac8_dekois     00010_hydroxamate_direct    2.368     2.368      O     1
+hdac8_dekois     00011_hydroxamate_direct    2.522     2.307      O     1
+hdac8_dekois     00012_hydroxamate_direct    2.622     2.517      O     1
+hdac8_dekois     00013_hydroxamate_direct    2.723     2.283      N     1
+hdac8_dekois     00014_hydroxamate_direct    2.392     2.277      O     1
+hdac8_dekois     00015_hydroxamate_direct    2.549     2.388      O     1
+hdac8_dekois     00016_hydroxamate_ch2_th    2.532     2.203      O     1
+hdac8_dekois     00017_hydroxamate_direct    2.597     2.597      O     1
+hdac8_dekois     00018_hydroxamate_direct    2.587     2.338      O     1
+hdac8_dekois     00019_hydroxamate_direct    2.928     2.749      O     1
+hdac8_dekois     00020_hydroxamate_direct    2.937     2.937      O     1
+hdac8_dekois     00021_hydroxamate_direct    2.562     2.397      O     1
+hdac8_dekois     00022_hydroxamate_direct    2.406     2.215      O     1
+hdac8_dekois     00023_hydroxamate_ch2ch2    2.396     2.202      O     1
+hdac8_dekois     00024_hydroxamate_ch2_ph    2.652     2.207      O     1
+hdac8_dekois     00025_hydroxamate_ch2_ph    2.790     2.202      O     1
+hdac8_dekois     00026_hydroxamate_ch2_ph    2.209     2.194      O     1
+hdac8_dekois     00027_hydroxamate_ch2_py    2.206     2.206      O     1
+hdac8_dekois     00028_thiol_och2_thiophe    3.138     2.670      S     1
+hdac8_dekois     00029_hydroxamate_ch2_th    2.447     2.260      O     1
+hdac8_dekois     00030_hydroxamate_ch2_th    2.406     2.207      O     1
+hdac8_dekois     00031_thiol_och2_thiophe    2.562     2.562      O     1
+hdac8_dekois     00032_hydroxamate_ch2_ph    2.271     2.203      O     1
+hdac8_dekois     00033_hydroxamate_ch2_ph    2.207     2.206      O     1
+hdac8_dekois     00034_hydroxamate_ch2_th    2.200     2.200      O     1
+hdac8_dekois     00035_thiol_amide_thioph    2.367     2.361      O     1
+hdac8_dekois     00036_thiol_amide_thioph    4.701     2.367      O     1
+hdac8_dekois     00037_thiol_amide_thioph    2.624     2.444      O     1
+hdac8_dekois     00038_thiol_amide_thioph    2.449     2.449      O     1
+hdac8_dekois     00039_thiol_amide_thioph    2.459     2.459      O     1
+hdac8_dekois     00040_thiol_amide_thioph    3.269     2.494      O     1
+hdac8_dekois     00041_hydroxamate_ch2_ph    2.227     2.183      O     1
+hdac8_dekois     00042_thiol_och2_phenyl_    2.776     2.513      O     1
+hdac8_dekois     00043_thiol_och2_phenyl_    5.072     2.586      O     1
+hdac8_dekois     00044_thiol_och2_phenyl_    3.511     3.029      S     1
+hdac8_dekois     00045_thiol_och2_pyridin    3.064     2.379      O     1
+hdac8_dekois     00046_thiol_och2_phenyl_    2.690     2.267      O     1
+hdac8_dekois     00047_thiol_ch2ch2_thiop    3.105     2.943      S     1
+hdac8_dekois     00048_thiol_amide_phenyl    2.546     2.219      O     1
+hdac8_dekois     00049_thiol_amide_phenyl    2.274     2.209      O     1
+hdac8_dekois     00050_thiol_amide_phenyl    2.288     2.288      O     1
+hdac8_dekois     00051_thiol_amide_phenyl    2.265     2.209      O     1
+hdac8_dekois     00052_thiol_amide_pyridi    2.214     2.214      O     1
+hdac8_dekois     00053_thiol_amide_pyridi    2.716     2.527      O     1
+hdac8_dekois     00054_thiol_amide_pyridi    3.160     2.450      O     1
+hdac8_dekois     00055_thiol_amide_pyridi    2.363     2.363      O     1
+hdac8_dekois     00056_thiol_amide_pyridi    3.343     2.206      O     1
+hdac8_dekois     00057_thiol_amide_pyridi    4.695     2.528      N     1
+hdac8_dekois     00058_thiol_amide_phenyl    2.307     2.307      O     1
+hdac8_dekois     00059_thiol_amide_phenyl    2.308     2.298      O     1
+hdac8_dekois     00060_hydroxamate_ch2_py    2.593     2.259      O     1
+hdac8_dekois     00061_thiol_ch2ch2_pheny    4.375     3.579      S     1
+hdac8_dekois     00062_thiol_ch2ch2_pyrid    3.657     2.467      N     1
+hdac8_dekois     00063_thiol_ch2ch2_pyrid    3.734     3.190      S     1
+hdac8_dekois     00064_thiol_ch2ch2_pyrid    2.543     2.239      O     1
+hdac8_dekois     00065_hydroxamate_ch2_py    2.530     2.210      O     1
+hdac8_dekois     00066_hydroxamate_ch2_py    2.789     2.199      O     1
+hdac8_dekois     00067_hydroxamate_ch2_py    2.438     2.205      O     1
+hdac8_dekois     00068_hydroxamate_ch2_py    2.254     2.254      O     1
+hdac8_dekois     00069_hydroxamate_ch2ch2    2.915     2.465      O     1
+hdac8_dekois     00070_hydroxamate_ch2ch2    2.515     2.217      O     1
+hdac8_dekois     00071_hydroxamate_ch2ch2    2.274     2.201      O     1
+hdac8_dekois     00072_hydroxamate_ch2ch2    2.314     2.314      O     1
+hdac8_dekois     00073_hydroxamate_och2_t    2.380     2.176      O     1
+hdac8_dekois     00074_hydroxamate_och2_p    2.340     2.340      O     1
+hdac8_dekois     00075_hydroxamate_och2_p    2.520     2.089      O     1
+hdac8_dekois     00076_hydroxamate_och2_p    2.190     2.143      O     1
+hdac8_dekois     00077_hydroxamate_och2_p    2.536     2.301      O     1
+hdac8_dekois     00078_hydroxamate_och2_t    2.073     2.073      O     1
+hdac8_dekois     00079_hydroxamate_och2_t    2.676     2.315      O     1
+hdac8_dekois     00080_hydroxamate_och2_t    2.474     2.185      O     1
+hdac8_dekois     00081_hydroxamate_och2_t    2.549     2.313      O     1
+hdac8_dekois     00082_hydroxamate_och2_t    2.683     2.234      O     1
+qpct_dekois      00001_hydroxamate_direct    2.523     2.329      O     1
+qpct_dekois      00002_hydroxamate_direct    2.203     2.203      O     1
+qpct_dekois      00003_hydroxamate_direct    2.427     2.312      O     1
+qpct_dekois      00004_hydroxamate_direct    2.399     2.201      O     1
+qpct_dekois      00005_hydroxamate_direct    2.202     2.199      O     1
+qpct_dekois      00006_hydroxamate_direct    2.328     2.328      O     1
+qpct_dekois      00007_hydroxamate_ch2_th    2.412     2.255      O     1
+qpct_dekois      00008_hydroxamate_ch2_th    2.342     2.198      O     1
+qpct_dekois      00009_hydroxamate_ch2ch2    2.230     2.212      O     1
+qpct_dekois      00010_hydroxamate_direct    2.432     2.292      O     1
+qpct_dekois      00011_hydroxamate_direct   10.012     2.273      O     1
+qpct_dekois      00012_hydroxamate_direct    2.239     2.239      O     1
+qpct_dekois      00013_hydroxamate_direct    2.394     2.313      O     1
+qpct_dekois      00014_hydroxamate_direct    2.530     2.199      O     1
+qpct_dekois      00015_hydroxamate_direct    2.983     2.283      O     1
+qpct_dekois      00016_hydroxamate_ch2_th    2.354     2.199      O     1
+qpct_dekois      00017_hydroxamate_direct    2.409     2.409      O     1
+qpct_dekois      00018_hydroxamate_direct    2.486     2.206      O     1
+qpct_dekois      00019_hydroxamate_direct    2.231     2.231      O     1
+qpct_dekois      00020_hydroxamate_direct    2.386     2.363      O     1
+qpct_dekois      00021_hydroxamate_direct    2.574     2.200      O     1
+qpct_dekois      00022_hydroxamate_direct    2.376     2.287      O     1
+qpct_dekois      00023_hydroxamate_ch2ch2    2.337     2.198      O     1
+qpct_dekois      00024_hydroxamate_ch2_ph    2.250     2.250      O     1
+qpct_dekois      00025_hydroxamate_ch2_ph    2.447     2.230      O     1
+qpct_dekois      00026_hydroxamate_ch2_ph    2.486     2.320      O     1
+qpct_dekois      00027_hydroxamate_ch2_py    2.442     2.246      O     1
+qpct_dekois      00028_thiol_och2_thiophe    9.436     3.631      O     1
+qpct_dekois      00029_hydroxamate_ch2_th    2.273     2.271      O     1
+qpct_dekois      00030_hydroxamate_ch2_th    2.413     2.131      O     1
+qpct_dekois      00031_thiol_och2_thiophe   10.237     2.458      O     1
+qpct_dekois      00032_hydroxamate_ch2_ph    2.478     2.198      O     1
+qpct_dekois      00033_hydroxamate_ch2_ph    2.412     2.194      O     1
+qpct_dekois      00034_hydroxamate_ch2_th    2.503     2.203      O     1
+qpct_dekois      00035_thiol_amide_thioph    2.992     2.337      O     1
+qpct_dekois      00036_thiol_amide_thioph   10.932     2.608      O     1
+qpct_dekois      00037_thiol_amide_thioph    3.033     2.909      S     1
+qpct_dekois      00038_thiol_amide_thioph    2.991     2.620      O     1
+qpct_dekois      00039_thiol_amide_thioph   10.010     3.110      S     1
+qpct_dekois      00040_thiol_amide_thioph    9.949     2.587      O     1
+qpct_dekois      00041_hydroxamate_ch2_ph    2.358     2.218      O     1
+qpct_dekois      00042_thiol_och2_phenyl_    3.009     3.009      O     1
+qpct_dekois      00043_thiol_och2_phenyl_   10.378     3.050      S     1
+qpct_dekois      00044_thiol_och2_phenyl_    2.610     2.610      O     1
+qpct_dekois      00045_thiol_och2_pyridin    9.894     2.646      O     1
+qpct_dekois      00046_thiol_och2_phenyl_    2.738     2.738      O     1
+qpct_dekois      00047_thiol_ch2ch2_thiop   10.108     2.304      O     1
+qpct_dekois      00048_thiol_amide_phenyl   13.865     3.035      S     1
+qpct_dekois      00049_thiol_amide_phenyl    2.730     2.730      S     1
+qpct_dekois      00050_thiol_amide_phenyl    3.123     2.357      O     1
+qpct_dekois      00051_thiol_amide_phenyl    2.528     2.507      O     1
+qpct_dekois      00052_thiol_amide_pyridi    2.818     2.818      N     1
+qpct_dekois      00053_thiol_amide_pyridi    2.303     2.203      O     1
+qpct_dekois      00054_thiol_amide_pyridi    2.622     2.622      S     1
+qpct_dekois      00055_thiol_amide_pyridi    2.500     2.237      O     1
+qpct_dekois      00056_thiol_amide_pyridi    2.461     2.304      O     1
+qpct_dekois      00057_thiol_amide_pyridi    2.575     2.420      O     1
+qpct_dekois      00058_thiol_amide_phenyl    3.230     3.015      S     1
+qpct_dekois      00059_thiol_amide_phenyl    3.304     2.754      S     1
+qpct_dekois      00060_hydroxamate_ch2_py    2.283     2.198      O     1
+qpct_dekois      00061_thiol_ch2ch2_pheny    3.147     3.098      S     1
+qpct_dekois      00062_thiol_ch2ch2_pyrid    2.599     2.599      N     1
+qpct_dekois      00063_thiol_ch2ch2_pyrid    3.194     3.157      S     1
+qpct_dekois      00064_thiol_ch2ch2_pyrid    3.098     2.329      O     1
+qpct_dekois      00065_hydroxamate_ch2_py    2.235     2.235      O     1
+qpct_dekois      00066_hydroxamate_ch2_py    2.320     2.206      O     1
+qpct_dekois      00067_hydroxamate_ch2_py    2.284     2.276      O     1
+qpct_dekois      00068_hydroxamate_ch2_py    2.484     2.183      O     1
+qpct_dekois      00069_hydroxamate_ch2ch2    2.257     2.207      O     1
+qpct_dekois      00070_hydroxamate_ch2ch2    2.299     2.251      O     1
+qpct_dekois      00071_hydroxamate_ch2ch2    2.236     2.236      O     1
+qpct_dekois      00072_hydroxamate_ch2ch2    2.499     2.210      O     1
+qpct_dekois      00073_hydroxamate_och2_t    2.205     2.198      O     1
+qpct_dekois      00074_hydroxamate_och2_p    2.208     2.208      O     1
+qpct_dekois      00075_hydroxamate_och2_p    2.201     2.201      O     1
+qpct_dekois      00076_hydroxamate_och2_p    2.557     2.299      O     1
+qpct_dekois      00077_hydroxamate_och2_p    2.393     2.204      O     1
+qpct_dekois      00078_hydroxamate_och2_t    2.487     2.233      O     1
+qpct_dekois      00079_hydroxamate_och2_t    2.398     2.207      O     1
+qpct_dekois      00080_hydroxamate_och2_t    2.268     2.268      O     1
+qpct_dekois      00081_hydroxamate_och2_t    2.624     2.285      O     1
+qpct_dekois      00082_hydroxamate_och2_t    2.862     2.329      N     1
+
+wrote results/designs_s0/distances.csv
+designs scored: 82   seeds: 0   metric: top_pose_dist
+criteria: AmiE distance <= 2.50 A, AmiE rank == 1, in >= 3 seed(s)
+
+design                                    amiE_A    rank best_rank   passes
+hydroxamate_direct_pyridin4_oh             2.409     1.0         1    1/1  
+thiol_och2_phenyl_ch2oh                    2.937     1.0         1    0/1  
+thiol_och2_thiophene_ch2oh                 3.134     1.0         1    0/1  
+hydroxamate_direct_thiophene_none          2.434     2.0         2    0/1  
+thiol_amide_pyridin4_cooh                  2.525     2.0         2    0/1  
+thiol_ch2ch2_pyridin4_nhac                 3.046     2.0         2    0/1  
+hydroxamate_direct_thiophene_conh2         2.403     3.0         3    0/1  
+hydroxamate_direct_thiophene_nhac          2.415     3.0         3    0/1  
+thiol_amide_phenyl_nhac                    2.427     3.0         3    0/1  
+hydroxamate_och2_phenyl_none               2.453     3.0         3    0/1  
+hydroxamate_ch2_pyridin4_oh                2.458     3.0         3    0/1  
+hydroxamate_och2_pyridin4_ch2oh            2.459     3.0         3    0/1  
+thiol_amide_phenyl_cooh                    2.491     3.0         3    0/1  
+thiol_amide_phenyl_ch2oh                   2.508     3.0         3    0/1  
+thiol_amide_thiophene_nhac                 2.552     3.0         3    0/1  
+hydroxamate_direct_pyridin4_conh2          2.618     3.0         3    0/1  
+thiol_amide_pyridin4_nhac                  2.913     3.0         3    0/1  
+hydroxamate_direct_phenyl_conh2            2.923     3.0         3    0/1  
+thiol_och2_pyridin4_nhac                   3.008     3.0         3    0/1  
+thiol_och2_thiophene_oh                    3.204     3.0         3    0/1  
+thiol_ch2ch2_thiophene_conh2               3.514     3.0         3    0/1  
+hydroxamate_och2_pyridin4_conh2            2.388     4.0         4    0/1  
+hydroxamate_och2_pyridin4_none             2.427     4.0         4    0/1  
+hydroxamate_ch2_thiophene_nhac             2.467     4.0         4    0/1  
+hydroxamate_ch2_thiophene_oh               2.468     4.0         4    0/1  
+
+meeting all criteria: 0 of 82
+note: only 1 seed(s) run; criteria need 3. This pass is a filter, not a verdict.
+ranked first of seven in at least one seed: 3

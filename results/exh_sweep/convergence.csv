@@ -1,0 +1,13 @@
+ligand,exh,best,near_best,n_compared,tight_pairs,total_pairs
+mannac_o3_hydroxamate__anion,8,0.7363013862467547,0,7,3,28
+mannac_o3_hydroxamate__anion,32,2.457977311338639,0,7,2,28
+mannac_o3_hydroxamate__anion,64,2.457977311338639,0,7,4,28
+glcnac_o4_hydroxamate__neutral,8,1.4403445675717093,1,7,8,28
+glcnac_o4_hydroxamate__neutral,32,2.8343134005434174,2,7,3,28
+glcnac_o4_hydroxamate__neutral,64,1.8626470956827996,0,7,3,28
+glcnbutanoyl_o3_hydroxamate__neutral,8,1.062452828887516,0,7,1,28
+glcnbutanoyl_o3_hydroxamate__neutral,32,2.193969933578043,4,7,13,28
+glcnbutanoyl_o3_hydroxamate__neutral,64,2.193969933578043,4,7,13,28
+thio_glc_o3_hydroxamate__neutral,8,1.3393461574381869,1,7,2,28
+thio_glc_o3_hydroxamate__neutral,32,2.326467750033197,0,7,4,28
+thio_glc_o3_hydroxamate__neutral,64,3.427935065750215,1,7,4,28

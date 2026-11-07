@@ -1,0 +1,20 @@
+{
+  "started": "2026-11-01T10:38:09",
+  "gnina_version": "gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.",
+  "receptor": "benchmark/ace_dekois/receptor_clean.pdb",
+  "ligands": "results/designs_r2_protstates.sdf",
+  "box": {
+    "center_x": "43.763",
+    "center_y": "38.594",
+    "center_z": "46.590",
+    "size_x": "26.0",
+    "size_y": "26.0",
+    "size_z": "26.0"
+  },
+  "cnn_scoring": "rescore",
+  "exhaustiveness": 8,
+  "num_modes": 9,
+  "seed": 0,
+  "no_gpu": false,
+  "n_ligands": 62
+}
