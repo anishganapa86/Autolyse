@@ -1,4 +1,13 @@
 set -e
+if [ -z "$I_KNOW_THIS_USES_THE_OCTOBER_PROTOCOL" ]; then
+  echo "REFUSING: this script hardcodes the defective October protocol."
+  echo "  receptor rec_primary_nowat_h.pdb - sugar loop displaced up to 4.78 A"
+  echo "  box amiE_primary_box.txt - 26 A, zinc-centred"
+  echo "  cnn_scoring rescore, and anionic ligands"
+  echo "See CONTEXT.md section 4. Use run_subsite_full.sh or run_panel_corrected.sh."
+  exit 1
+fi
+
 cd "$(dirname "$0")/.."
 
 DESIGNS="${DESIGNS:-library/designs.csv}"

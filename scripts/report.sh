@@ -23,3 +23,4 @@ wc -l "$OUT"
 cp "$OUT" /mnt/c/Users/anish/autolyse-reports/ 2>/dev/null && echo "copied to C:\\Users\\anish\\autolyse-reports"
 run "neutral vs deprotonated hydroxamate" python scripts/anion_compare.py
 run "hydroxamate OH as a donor to active-site acids" python scripts/oh_donor.py
+run "round 5 designs vs existing library" python scripts/r5_compare.py

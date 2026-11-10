@@ -1,0 +1,9 @@
+name,smiles
+gal_C00_gallic,OC(=O)c1cc(O)c(O)c(O)c1
+gal_C01_methyl,COC(=O)c1cc(O)c(O)c(O)c1
+gal_C02_ethyl,CCOC(=O)c1cc(O)c(O)c(O)c1
+gal_C03_propyl,CCCOC(=O)c1cc(O)c(O)c(O)c1
+gal_C04_butyl,CCCCOC(=O)c1cc(O)c(O)c(O)c1
+gal_C06_hexyl,CCCCCCOC(=O)c1cc(O)c(O)c(O)c1
+gal_C08_octyl,CCCCCCCCOC(=O)c1cc(O)c(O)c(O)c1
+gal_C12_dodecyl,CCCCCCCCCCCCOC(=O)c1cc(O)c(O)c(O)c1

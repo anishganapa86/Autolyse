@@ -1,0 +1,10 @@
+id,name,status,seconds,n_poses,top_cnn_score,top_cnn_affinity,top_vina,best_cnn_affinity,best_vina,error
+00001_myricetin,myricetin,ok,3.53,9,,,,,-11.18199,
+00002_n_acetylcysteine,n_acetylcysteine,ok,2.65,9,,,,,-5.7801,
+00003_d_tyrosine,d_tyrosine,ok,3.04,9,,,,,-6.89464,
+00004_lipoic_acid,lipoic_acid,ok,2.76,9,,,,,-5.75851,
+00005_ellagic_acid,ellagic_acid,ok,2.51,9,,,,,-10.45119,
+00006_murnac,murnac,ok,3.91,9,,,,,-8.11453,
+00007_edta,edta,ok,5.48,9,,,,,-7.17868,
+00008_xylitol,xylitol,ok,2.29,9,,,,,-6.63483,
+00009_propyl_gallate_neutral,propyl_gallate_neutral,ok,3.13,9,,,,,-7.33797,

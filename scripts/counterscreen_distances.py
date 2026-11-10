@@ -8,7 +8,7 @@ from rdkit import Chem, RDLogger
 RDLogger.DisableLog("rdApp.*")
 
 RECEPTORS = {
-    "amiE": "structures/rec_primary_nowat_h.pdb",
+    "amiE": os.environ.get("AMIE_RECEPTOR", "structures/rec_primary_nowat_h.pdb"),
     "ace_dekois": "benchmark/ace_dekois/receptor_clean.pdb",
     "ace2_dekois": "benchmark/ace2_dekois/receptor_clean.pdb",
     "adam17_dekois": "benchmark/adam17_dekois/receptor_clean.pdb",

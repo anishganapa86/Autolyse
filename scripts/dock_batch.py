@@ -116,6 +116,8 @@ def build_command(args, box, ligand_path, pose_path):
     ]
     for key in BOX_KEYS:
         command += [f"--{key}", box[key]]
+    if args.custom_scoring:
+        command += ["--custom_scoring", str(args.custom_scoring)]
     if args.no_gpu:
         command.append("--no_gpu")
     return command
@@ -148,6 +150,7 @@ def main():
     parser.add_argument("--outdir", type=Path, required=True)
     parser.add_argument("--gnina", default="gnina")
     parser.add_argument("--cnn-scoring", default="rescore")
+    parser.add_argument("--custom-scoring", type=Path, default=None)
     parser.add_argument("--exhaustiveness", type=int, default=8)
     parser.add_argument("--num-modes", type=int, default=9)
     parser.add_argument("--seed", type=int, default=0)

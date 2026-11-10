@@ -1,0 +1,9 @@
+id,name,status,seconds,n_poses,top_cnn_score,top_cnn_affinity,top_vina,best_cnn_affinity,best_vina,error
+00001_gal_C00_gallic,gal_C00_gallic,ok,1.59,9,,,,,-5.98167,
+00002_gal_C01_methyl,gal_C01_methyl,ok,1.55,9,,,,,-5.77646,
+00003_gal_C02_ethyl,gal_C02_ethyl,ok,1.79,9,,,,,-5.98565,
+00004_gal_C03_propyl,gal_C03_propyl,ok,1.94,9,,,,,-6.211,
+00005_gal_C04_butyl,gal_C04_butyl,ok,2.15,9,,,,,-6.50913,
+00006_gal_C06_hexyl,gal_C06_hexyl,ok,2.92,9,,,,,-6.67997,
+00007_gal_C08_octyl,gal_C08_octyl,ok,3.79,9,,,,,-6.52108,
+00008_gal_C12_dodecyl,gal_C12_dodecyl,ok,6.23,9,,,,,-6.6659,

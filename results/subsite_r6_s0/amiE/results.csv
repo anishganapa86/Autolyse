@@ -1,0 +1,10 @@
+id,name,status,seconds,n_poses,top_cnn_score,top_cnn_affinity,top_vina,best_cnn_affinity,best_vina,error
+00001_mur_lactyl_hxm,mur_lactyl_hxm,ok,3.12,9,,,,,-8.33045,
+00002_mur_lactyl_hxm_homolog,mur_lactyl_hxm_homolog,ok,3.45,9,,,,,-7.98822,
+00003_mur_glycolyl_hxm,mur_glycolyl_hxm,ok,2.97,9,,,,,-7.46368,
+00004_mur_lactyl_retrohxm,mur_lactyl_retrohxm,ok,3.06,9,,,,,-7.71635,
+00005_mur_lactyl_Nhydroxy_ala,mur_lactyl_Nhydroxy_ala,ok,5.06,9,,,,,-7.90716,
+00006_mur_lactyl_Nhydroxy_alaiGln,mur_lactyl_Nhydroxy_alaiGln,ok,11.83,9,,,,,-8.51177,
+00007_mur_lactyl_hxm_bishomolog,mur_lactyl_hxm_bishomolog,ok,4.06,9,,,,,-7.8577,
+00008_mur_lactyl_hxm_trishomolog,mur_lactyl_hxm_trishomolog,ok,4.69,9,,,,,-7.74811,
+00009_mur_lactyl_hxm_tetrahomolog,mur_lactyl_hxm_tetrahomolog,ok,5.69,9,,,,,-7.91802,
