@@ -1,0 +1,7 @@
+id,name,status,seconds,n_poses,top_cnn_score,top_cnn_affinity,top_vina,best_cnn_affinity,best_vina,error
+00001_baicalein_s,baicalein_s,ok,2.63,9,,,,,-8.02095,
+00002_chrysin_s,chrysin_s,ok,2.54,9,,,,,-7.95406,
+00003_oroxylinA_s,oroxylinA_s,ok,2.86,9,,,,,-7.87421,
+00004_wogonin_s,wogonin_s,ok,2.84,9,,,,,-8.09463,
+00005_dhf67_s,dhf67_s,ok,2.34,9,,,,,-8.09665,
+00006_scutellarein_s,scutellarein_s,ok,2.72,9,,,,,-7.99944,
