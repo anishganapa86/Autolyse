@@ -1,0 +1,1440 @@
+set,name,MW,cLogP,HBD,HBA,TPSA,RotB,LipViol,nAlert,logP_flag,alerts
+library,Butylated Hydroxytoluene (BHT),220.4,4.3,1,1,20.2,0,0,0,1,-
+library,Propyl Paraben,180.2,1.96,1,3,46.5,3,0,0,0,-
+library,Methyl Paraben,152.1,1.18,1,3,46.5,1,0,0,0,-
+library,Propyl Gallate,212.2,1.37,3,5,87.0,3,0,2,0,catechol; catechol_A(92)
+library,p-Hydroxybenzyl isothiocyanate,165.2,1.99,1,3,32.6,2,0,3,0,Thiocarbonyl_group; carbodiimide_iso#thio#cyanate; imine_1
+library,Citric acid,192.1,-1.25,4,4,132.1,5,0,1,0,gte_3_COOH
+library,Sodium ferric EDTA,292.2,-2.07,4,6,155.7,11,0,1,0,gte_3_COOH
+library,L-Ascorbic acid,176.1,-1.41,4,6,107.2,2,0,0,0,-
+library,Aconitic Acid,174.1,-0.44,3,3,111.9,4,0,2,0,Michael_acceptor_1; gte_3_COOH
+library,Glycocholic acid,465.6,2.56,5,5,127.1,6,0,0,0,-
+library,Desoxycholic acid,392.6,4.48,3,3,77.8,4,0,0,1,-
+library,Cholic acid,408.6,3.45,4,4,98.0,4,0,0,1,-
+library,Sorbose (packaging),180.2,-3.38,5,6,118.2,5,0,0,0,-
+library,Corn Sugar (Dextrose),180.2,-3.22,5,6,110.4,1,0,0,0,-
+library,Butylated Hydroxyanisole (BHA),180.2,2.7,1,2,29.5,1,0,0,0,-
+library,Erythorbic acid (D-isoascorbic acid),176.1,-1.41,4,6,107.2,2,0,0,0,-
+library,Ascorbyl palmitate (palmitoyl L-ascorbic),414.5,4.62,3,7,113.3,17,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,Magnesium glycerophosphate (packaging),172.1,-1.55,4,4,107.2,4,0,1,0,phosphor
+library,Calcium glycerophosphate (packaging),172.1,-1.55,4,4,107.2,4,0,1,0,phosphor
+library,Thiodipropionic acid,178.2,0.67,2,3,74.6,6,0,1,0,Aliphatic_long_chain
+library,Triethyl citrate,276.3,0.19,1,7,99.1,8,0,1,0,>_2_ester_groups
+library,Isopropyl citrate,190.2,-0.74,3,4,111.9,5,0,0,0,-
+library,Caffeine,194.2,-1.03,0,3,61.8,0,0,0,0,-
+library,Biotin,244.3,0.8,3,3,78.4,5,0,2,0,Aliphatic_long_chain; biotin_analogue
+library,D- or DL- Sodium pantothenate,219.2,-1.04,4,4,106.9,6,0,0,0,-
+library,D-Pantothenyl alcohol,205.3,-1.14,4,4,89.8,6,0,1,0,Aliphatic_long_chain
+library,Pyridoxine,169.2,0.08,3,4,73.6,2,0,0,0,-
+library,L(+)-tartaric acid,150.1,-2.12,4,4,115.1,3,0,0,0,-
+library,Thiamine mononitrate,265.4,0.61,2,5,75.9,4,0,1,0,quaternary_nitrogen_1
+library,Riboflavin,376.4,-1.72,5,8,161.6,5,0,1,0,Polycyclic_aromatic_hydrocarbon_2
+library,ACESULFAME POTASSIUM,163.2,-0.72,1,4,72.5,0,0,1,0,activated_vinyl_sulfonate
+library,"ACETALDEHYDE, BUTYL PHENETHYL ACETAL",222.3,3.41,0,2,18.5,8,0,3,1,Aliphatic_long_chain; het-C-het_not_in_ring; non_ring_acetal
+library,ACETALDEHYDE DI-CIS-3-HEXENYL ACETAL,226.4,4.08,0,2,18.5,10,0,4,1,Aliphatic_long_chain; het-C-het_not_in_ring; isolated_alkene; non_ring_acetal
+library,ACETALDEHYDE DIISOAMYL ACETAL,202.3,3.46,0,2,18.5,8,0,2,1,het-C-het_not_in_ring; non_ring_acetal
+library,ACETALDEHYDE DI-ISOBUTYLACETAL,174.3,2.68,0,2,18.5,6,0,2,0,het-C-het_not_in_ring; non_ring_acetal
+library,ACETALDEHYDE ETHYL CIS-3-HEXENYL ACETAL,172.3,2.74,0,2,18.5,7,0,4,0,Aliphatic_long_chain; het-C-het_not_in_ring; isolated_alkene; non_ring_acetal
+library,ACETALDEHYDE HEXYL ISOAMYL ACETAL,216.4,3.99,0,2,18.5,10,0,3,1,Aliphatic_long_chain; het-C-het_not_in_ring; non_ring_acetal
+library,"ACETALDEHYDE 1,3-OCTANEDIOL ACETAL",172.3,2.72,0,2,18.5,4,0,1,0,Aliphatic_long_chain
+library,ACETALDEHYDE PHENETHYL PROPYL ACETAL,208.3,3.02,0,2,18.5,7,0,2,1,het-C-het_not_in_ring; non_ring_acetal
+library,ACETANISOLE,150.2,1.9,0,2,26.3,2,0,0,0,-
+library,6-ACETOXYDIHYDROTHEASPIRANE,254.4,3.46,0,3,35.5,1,0,0,1,-
+library,"4-ACETOXY-2,5-DIMETHYL-3(2H)-FURANONE",170.2,0.77,0,4,52.6,1,0,0,0,-
+library,4-(P-ACETOXYPHENYL)-2-BUTANONE,206.2,2.13,0,3,43.4,4,0,1,0,phenol_ester
+library,"4-ACETYL-2,5-DIMETHYL-3(2H)-FURANONE",154.2,0.84,0,3,43.4,1,0,1,0,Michael_acceptor_4
+library,2-ACETYL-3-ETHYLPYRAZINE,150.2,1.24,0,3,42.9,2,0,1,0,keto_def_heterocycle
+library,2-ACETYL-4-ISOPROPENYLPYRIDINE,161.2,2.32,0,2,30.0,2,0,1,0,keto_def_heterocycle
+library,4-ACETYL-2-ISOPROPENYLPYRIDINE,161.2,2.32,0,2,30.0,2,0,0,0,-
+library,2-ACETYL-4-ISOPROPYLPYRIDINE,163.2,2.41,0,2,30.0,2,0,1,0,keto_def_heterocycle
+library,3-ACETYLMERCAPTOHEXYL ACETATE,218.3,2.39,0,4,43.4,6,0,1,0,thioester
+library,N-ACETYL-L-METHIONINE,191.3,0.33,2,3,66.4,5,0,0,0,-
+library,"4-ACETYL-6-TERT-BUTYL-1,1-DIMETHYLINDANE",244.4,4.41,0,1,17.1,1,0,0,1,-
+library,3-(ACETYLTHIO)-2-METHYLFURAN,156.2,2.23,0,3,30.2,1,0,2,0,aryl_thiocarbonyl; thioester
+library,ADVANTAME,458.5,1.67,4,7,134.2,13,0,1,0,Aliphatic_long_chain
+library,L-ALANYL-L-GLUTAMINE,217.2,-1.83,4,4,135.5,6,0,0,0,-
+library,ALLYL ALPHA-IONONE,232.4,4.46,0,1,17.1,5,0,2,1,Michael_acceptor_1; isolated_alkene
+library,ALLYL ANTHRANILATE,177.2,1.61,1,3,52.3,3,0,2,0,aniline; isolated_alkene
+library,ALLYL CINNAMATE,188.2,2.43,0,2,26.3,4,0,2,0,Michael_acceptor_1; isolated_alkene
+library,ALLYL CYCLOHEXANEACETATE,182.3,2.69,0,2,26.3,4,0,1,0,isolated_alkene
+library,ALLYL CYCLOHEXANEBUTYRATE,210.3,3.47,0,2,26.3,6,0,1,1,isolated_alkene
+library,ALLYL CYCLOHEXANEHEXANOATE,238.4,4.25,0,2,26.3,8,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,ALLYL CYCLOHEXANEPROPIONATE,196.3,3.08,0,2,26.3,5,0,1,1,isolated_alkene
+library,ALLYL CYCLOHEXANEVALERATE,224.3,3.86,0,2,26.3,7,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,S-ALLYL-L-CYSTEINE,161.2,0.32,2,3,63.3,5,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,"4-ALLYL-2,6-DIMETHOXYPHENOL",194.2,2.14,1,3,38.7,4,0,1,0,isolated_alkene
+library,ALLYL 2-ETHYLBUTYRATE,156.2,2.15,0,2,26.3,5,0,1,0,isolated_alkene
+library,ALLYL 2-FUROATE,152.1,1.62,0,3,39.4,3,0,1,0,isolated_alkene
+library,ALLYL HEPTANOATE,170.3,2.69,0,2,26.3,7,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,ALLYL HEXANOATE,156.2,2.3,0,2,26.3,6,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,ALLYL HEXENOATE,154.2,2.07,0,2,26.3,5,0,2,0,Michael_acceptor_1; isolated_alkene
+library,ALLYL METHYL TRISULFIDE,152.3,2.83,0,3,0.0,4,0,5,0,Aliphatic_long_chain; disulfide_acyclic; disulphide; isolated_alkene; polysulfide
+library,ALLYL NONANOATE,198.3,3.47,0,2,26.3,9,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,ALLYL OCTANOATE,184.3,3.08,0,2,26.3,8,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,ALLYL PHENOXYACETATE,192.2,1.79,0,3,35.5,5,0,1,0,isolated_alkene
+library,ALLYL PHENYLACETATE,176.2,1.96,0,2,26.3,4,0,1,0,isolated_alkene
+library,ALLYL SORBATE,152.2,1.85,0,2,26.3,4,0,3,0,Michael_acceptor_1; isolated_alkene; polyene
+library,ALLYL THIOHEXANOATE,172.3,3.01,0,2,17.1,6,0,3,1,Aliphatic_long_chain; isolated_alkene; thioester
+library,ALLYL 10-UNDECENOATE,224.3,4.02,0,2,26.3,11,0,4,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2; isolated_alkene
+library,ALPHA-ETHYL BENZYL BUTYRATE,206.3,3.48,0,2,26.3,5,0,0,1,-
+library,ALPHA-ISOBUTYLPHENETHYL ALCOHOL,178.3,2.64,1,1,20.2,4,0,0,0,-
+library,ALPHA-METHYLBENZYL BUTYRATE,192.3,3.09,0,2,26.3,4,0,0,1,-
+library,ALPHA-METHYLBENZYL ISOBUTYRATE,192.3,2.95,0,2,26.3,3,0,0,0,-
+library,DECANOIC ACID,172.3,3.21,1,1,37.3,8,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,LAURIC ACID,200.3,3.99,1,1,37.3,10,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,MYRISTIC ACID,228.4,4.77,1,1,37.3,12,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,DL-(3-AMINO-3-CARBOXYPROPYL)DIMETHYLSULFONIUM CHLORIDE,164.2,-0.33,2,2,63.3,4,0,2,0,charged_oxygen_or_sulfur_atoms; sulfonium
+library,"4-AMINO-5,6-DIMETHYLTHIENO[2,3-D]PYRIMIDIN-2(1H)-ONE",195.2,1.18,2,4,71.8,0,0,0,0,-
+library,"3-[(4-AMINO-2,2-DIOXIDO-1H-2,1,3-BENZOTHIADIAZIN-5-YL)OXY]-2,2-DIMETHYL-N-PROPYLPROPANAMIDE",354.4,0.99,3,5,122.9,6,0,0,0,-
+library,AMYL BUTYRATE,158.2,2.52,0,2,26.3,6,0,1,0,Aliphatic_long_chain
+library,ALPHA-AMYLCINNAMALDEHYDE,202.3,3.85,0,1,17.1,6,0,3,1,Aliphatic_long_chain; Michael_acceptor_1; aldehyde
+library,ALPHA-AMYLCINNAMALDEHYDE DIMETHYL ACETAL,248.4,4.27,0,2,18.5,8,0,3,1,Aliphatic_long_chain; het-C-het_not_in_ring; non_ring_acetal
+library,ALPHA-AMYLCINNAMYL ACETATE,246.3,4.21,0,2,26.3,7,0,1,1,Aliphatic_long_chain
+library,ALPHA-AMYLCINNAMYL ALCOHOL,204.3,3.64,1,1,20.2,6,0,1,1,Aliphatic_long_chain
+library,ALPHA-AMYLCINNAMYL FORMATE,232.3,3.82,0,2,26.3,8,0,2,1,Aliphatic_long_chain; aldehyde
+library,AMYL DECANOATE,242.4,4.86,0,2,26.3,12,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,AMYL 2-FUROATE,182.2,2.63,0,3,39.4,5,0,1,0,Aliphatic_long_chain
+library,AMYL HEPTANOATE,200.3,3.69,0,2,26.3,9,0,1,1,Aliphatic_long_chain
+library,AMYL HEXANOATE,186.3,3.3,0,2,26.3,8,0,1,1,Aliphatic_long_chain
+library,AMYL METHYL DISULFIDE,150.3,3.19,0,2,0.0,5,0,3,1,Aliphatic_long_chain; disulfide_acyclic; disulphide
+library,AMYL OCTANOATE,214.3,4.08,0,2,26.3,10,0,1,1,Aliphatic_long_chain
+library,AMYL SALICYLATE,208.3,2.74,1,3,46.5,5,0,1,0,Aliphatic_long_chain
+library,ANISALDEHYDE PROPYLENEGLYCOL ACETAL,194.2,2.13,0,3,27.7,2,0,0,0,-
+library,ANISIC ACID,152.1,1.39,1,2,46.5,2,0,0,0,-
+library,ANISYL ACETATE,180.2,1.76,0,3,35.5,3,0,0,0,-
+library,ANISYL BUTYRATE,208.3,2.54,0,3,35.5,5,0,0,0,-
+library,ANISYL FORMATE,166.2,1.37,0,3,35.5,4,0,1,0,aldehyde
+library,ANISYL PHENYLACETATE,256.3,2.98,0,3,35.5,5,0,0,0,-
+library,ANISYL PROPIONATE,194.2,2.15,0,3,35.5,4,0,0,0,-
+library,L-ARABINOSE,150.1,-2.58,4,5,90.2,0,0,0,0,-
+library,L-ARGININE,174.2,-1.55,4,3,127.7,5,0,3,0,Aliphatic_long_chain; imine_1; imine_2
+library,ASPARTAME,294.3,-0.31,3,5,118.7,7,0,0,0,-
+library,BENZALDEHYDE DIMETHYL ACETAL,152.2,1.98,0,2,18.5,3,0,2,0,het-C-het_not_in_ring; non_ring_acetal
+library,BENZALDEHYDE GLYCERYL ACETAL,180.2,0.94,3,3,60.7,3,0,1,0,acyclic_C=C-O
+library,BENZALDEHYDE PROPYLENE GLYCOL ACETAL,164.2,2.12,0,2,18.5,1,0,0,0,-
+library,BENZOIN,212.2,2.6,1,2,37.3,3,0,0,0,-
+library,N-BENZOYLANTHRANILIC ACID,241.2,2.64,2,2,66.4,3,0,0,0,-
+library,BENZOYL PEROXIDE,242.2,2.62,0,4,52.6,2,0,2,0,Oxygen-nitrogen_single_bond; peroxide
+library,BENZYL ACETATE,150.2,1.75,0,2,26.3,2,0,0,0,-
+library,BENZYL ACETOACETATE,192.2,1.71,0,3,43.4,4,0,1,0,beta-keto/anhydride
+library,BENZYL BENZOATE,212.2,3.04,0,2,26.3,3,0,0,1,-
+library,BENZYL BUTYL ETHER,164.2,3.0,0,1,9.2,5,0,1,1,Aliphatic_long_chain
+library,BENZYL BUTYRATE,178.2,2.53,0,2,26.3,4,0,0,0,-
+library,BENZYL CINNAMATE,238.3,3.44,0,2,26.3,4,0,1,1,Michael_acceptor_1
+library,"BENZYL 2,3-DIMETHYLCROTONATE",204.3,3.09,0,2,26.3,3,0,1,1,Michael_acceptor_1
+library,BENZYL DISULFIDE,246.4,4.77,0,2,0.0,5,0,3,1,Aliphatic_long_chain; disulfide_acyclic; disulphide
+library,3-BENZYL-4-HEPTANONE,204.3,3.62,0,1,17.1,6,0,0,1,-
+library,BENZYL HEXANOATE,206.3,3.31,0,2,26.3,6,0,1,1,Aliphatic_long_chain
+library,BENZYL ISOBUTYRATE,178.2,2.39,0,2,26.3,3,0,0,0,-
+library,BENZYL ISOVALERATE,192.3,2.78,0,2,26.3,4,0,0,0,-
+library,BENZYL LEVULINATE,206.2,2.1,0,3,43.4,5,0,0,0,-
+library,BENZYL METHOXYETHYL ACETAL,210.3,2.21,0,3,27.7,7,0,3,0,Aliphatic_long_chain; het-C-het_not_in_ring; non_ring_acetal
+library,BENZYL TRANS-2-METHYL-2-BUTENOATE,190.2,2.7,0,2,26.3,3,0,1,0,Michael_acceptor_1
+library,BENZYL NONANOATE,248.4,4.48,0,2,26.3,9,0,1,1,Aliphatic_long_chain
+library,BENZYL PHENYLACETATE,226.3,2.97,0,2,26.3,4,0,0,0,-
+library,BENZYL PROPIONATE,164.2,2.14,0,2,26.3,3,0,0,0,-
+library,BENZYL SALICYLATE,228.2,2.75,1,3,46.5,3,0,0,0,-
+library,BIPHENYL,154.2,3.35,0,0,0.0,1,0,0,1,-
+library,"BIS(2,5-DIMETHYL-3-FURYL) DISULFIDE",254.4,4.91,0,4,26.3,3,0,2,1,disulfide_acyclic; disulphide
+library,BIS(1-MERCAPTOPROPYL)SULFIDE,182.4,3.05,2,3,0.0,4,0,3,1,het-C-het_not_in_ring; non_ring_acetal; thiol_2
+library,BIS(2-METHYL-3-FURYL) DISULFIDE,226.3,4.29,0,4,26.3,3,0,2,1,disulfide_acyclic; disulphide
+library,BORNEOL,154.3,2.19,1,1,20.2,0,0,0,0,-
+library,BORNYL ACETATE,196.3,2.76,0,2,26.3,1,0,0,0,-
+library,BORNYL BUTYRATE,224.3,3.54,0,2,26.3,3,0,0,1,-
+library,BORNYL FORMATE,182.3,2.37,0,2,26.3,2,0,1,0,aldehyde
+library,BORNYL ISOVALERATE,238.4,3.79,0,2,26.3,3,0,0,1,-
+library,BORNYL VALERATE,238.4,3.93,0,2,26.3,4,0,0,1,-
+library,BETA-BOURBONENE,204.4,4.27,0,0,0.0,1,0,1,1,isolated_alkene
+library,BUTAN-3-ONE-2-YL BUTANOATE,158.2,1.31,0,3,43.4,4,0,0,0,-
+library,"4-(2-BUTENYLIDENE)-3,5,5-TRIMETHYLCYCLOHEX-2-EN-1-ONE",190.3,3.43,0,1,17.1,1,0,0,1,-
+library,BUTYL ACETOACETATE,158.2,1.31,0,3,43.4,5,0,2,0,Aliphatic_long_chain; beta-keto/anhydride
+library,BUTYL ANTHRANILATE,193.2,2.23,1,3,52.3,4,0,2,0,Aliphatic_long_chain; aniline
+library,BUTYL BUTYRYLLACTATE,216.3,2.06,0,4,52.6,7,0,1,0,Aliphatic_long_chain
+library,ALPHA-BUTYLCINNAMALDEHYDE,188.3,3.46,0,1,17.1,5,0,2,1,Michael_acceptor_1; aldehyde
+library,BUTYL CINNAMATE,204.3,3.04,0,2,26.3,5,0,2,1,Aliphatic_long_chain; Michael_acceptor_1
+library,BUTYL 2-DECENOATE,226.4,4.25,0,2,26.3,10,0,2,1,Aliphatic_long_chain; Michael_acceptor_1
+library,BUTYL ETHYL DISULFIDE,150.3,3.19,0,2,0.0,5,0,3,1,Aliphatic_long_chain; disulfide_acyclic; disulphide
+library,BUTYL ETHYL MALONATE,188.2,1.28,0,4,52.6,6,0,2,0,Aliphatic_long_chain; beta-keto/anhydride
+library,BUTYL HEPTANOATE,186.3,3.3,0,2,26.3,8,0,1,1,Aliphatic_long_chain
+library,BUTYL HEXANOATE,172.3,2.91,0,2,26.3,7,0,1,0,Aliphatic_long_chain
+library,BUTYL P-HYDROXYBENZOATE,194.2,2.35,1,3,46.5,4,0,1,0,Aliphatic_long_chain
+library,3-BUTYLIDENEPHTHALIDE,188.2,3.0,0,2,26.3,2,0,0,0,-
+library,BUTYL ISOVALERATE,158.2,2.38,0,2,26.3,5,0,1,0,Aliphatic_long_chain
+library,BUTYL LEVULINATE,172.2,1.7,0,3,43.4,6,0,1,0,Aliphatic_long_chain
+library,N-BUTYL 2-METHYLBUTYRATE,158.2,2.38,0,2,26.3,5,0,1,0,Aliphatic_long_chain
+library,BUTYL BETA-(METHYLTHIO)ACRYLATE,174.3,2.21,0,3,26.3,5,0,2,0,Aliphatic_long_chain; Michael_acceptor_1
+library,BUTYL BETA-NAPHTHYL ETHER,200.3,4.02,0,1,9.2,4,0,1,1,Aliphatic_long_chain
+library,BUTYL PHENYLACETATE,192.3,2.57,0,2,26.3,5,0,1,0,Aliphatic_long_chain
+library,3-N-BUTYLPHTHALIDE,190.2,3.09,0,2,26.3,3,0,0,1,-
+library,BUTYL SALICYLATE,194.2,2.35,1,3,46.5,4,0,1,0,Aliphatic_long_chain
+library,BUTYL 10-UNDECENOATE,240.4,4.64,0,2,26.3,12,0,4,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2; isolated_alkene
+library,BUTYL VALERATE,158.2,2.52,0,2,26.3,6,0,1,0,Aliphatic_long_chain
+library,CADINENE,206.4,4.66,0,0,0.0,1,0,1,1,isolated_alkene
+library,LIGNOSULFONIC ACID,490.6,2.11,3,8,156.7,12,0,2,0,Sulfonic_acid_2; gte_2_sulfonic_acid
+library,"CALCIUM PANTOTHENATE, CALCIUM CHLORIDE DOUBLE SALT",219.2,-1.04,4,4,106.9,6,0,0,0,-
+library,CAMPHOLENE ACETATE,196.3,2.93,0,2,26.3,3,0,1,0,isolated_alkene
+library,ALPHA-CAMPHOLENIC ALCOHOL,154.3,2.36,1,1,20.2,2,0,1,0,isolated_alkene
+library,D-CAMPHOR,152.2,2.4,0,1,17.1,0,0,0,0,-
+library,L-CARNITINE,161.2,-1.81,1,3,60.4,4,0,1,0,quaternary_nitrogen_2
+library,CARVACROL,150.2,2.82,1,1,20.2,1,0,0,0,-
+library,CARVACRYL ETHYL ETHER,178.3,3.52,0,1,9.2,3,0,0,1,-
+library,CARVEOL,152.2,2.28,1,1,20.2,1,0,1,0,isolated_alkene
+library,4-CARVOMENTHENOL,154.3,2.5,1,1,20.2,1,0,1,0,isolated_alkene
+library,CARVOMENTHOL,156.3,2.44,1,1,20.2,1,0,0,0,-
+library,CARVONE,150.2,2.49,0,1,17.1,1,0,1,0,isolated_alkene
+library,CIS-CARVONE OXIDE,166.2,1.7,0,2,29.6,1,0,2,0,Three-membered_heterocycle; isolated_alkene
+library,CARVYL ACETATE,194.3,2.85,0,2,26.3,2,0,1,0,isolated_alkene
+library,CARVYL PROPIONATE,208.3,3.24,0,2,26.3,3,0,1,1,isolated_alkene
+library,BETA-CARYOPHYLLENE,204.4,4.73,0,0,0.0,0,0,1,1,isolated_alkene
+library,CARYOPHYLLENE ALCOHOL,222.4,3.61,1,1,20.2,0,0,0,1,-
+library,CARYOPHYLLENE ALCOHOL ACETATE,264.4,4.18,0,2,26.3,1,0,0,1,-
+library,BETA-CARYOPHYLLENE ALCOHOL ACETATE,264.4,4.32,0,2,26.3,1,0,0,1,-
+library,BETA-CARYOPHYLLENE ALCOHOL,222.4,3.75,1,1,20.2,0,0,0,1,-
+library,BETA-CARYOPHYLLENE OXIDE,220.4,3.94,0,1,12.5,0,0,2,1,Three-membered_heterocycle; isolated_alkene
+library,(+)-CEDROL,222.4,3.61,1,1,20.2,0,0,0,1,-
+library,CEDRYL ACETATE,264.4,4.18,0,2,26.3,1,0,0,1,-
+library,CHLOROFLUOROCARBON 113,187.4,2.92,0,0,0.0,1,0,1,0,alkyl_halide
+library,CHLOROPENTAFLUOROETHANE,154.5,2.38,0,0,0.0,0,0,2,0,Perfluorinated_chain; alkyl_halide
+library,"1,4-CINEOLE",154.3,2.74,0,1,9.2,1,0,0,0,-
+library,CINNAMALDEHYDE ETHYLENE GLYCOL ACETAL,176.2,2.07,0,2,18.5,2,0,0,0,-
+library,CINNAMALDEHYDE PROPYLENEGLYCOL ACETAL,190.2,2.46,0,2,18.5,2,0,0,0,-
+library,CINNAMYL ACETATE,176.2,2.26,0,2,26.3,3,0,0,0,-
+library,CINNAMYL BENZOATE,238.3,3.56,0,2,26.3,4,0,0,1,-
+library,CINNAMYL BUTYRATE,204.3,3.04,0,2,26.3,5,0,0,1,-
+library,CINNAMYL CINNAMATE,264.3,3.96,0,2,26.3,5,0,1,1,Michael_acceptor_1
+library,CINNAMYL FORMATE,162.2,1.87,0,2,26.3,4,0,2,0,Aliphatic_long_chain; aldehyde
+library,CINNAMYL ISOBUTYRATE,204.3,2.9,0,2,26.3,4,0,0,0,-
+library,CINNAMYL ISOVALERATE,218.3,3.29,0,2,26.3,5,0,0,1,-
+library,CINNAMYL PHENYLACETATE,252.3,3.49,0,2,26.3,5,0,0,1,-
+library,CINNAMYL PROPIONATE,190.2,2.65,0,2,26.3,4,0,0,0,-
+library,"CIS- AND TRANS-ETHYL 2,4-DIMETHYL-1,3-DIOXOLANE-2-ACETATE",188.2,1.09,0,4,44.8,3,0,0,0,-
+library,CIS- AND TRANS-5-ETHYL-4-METHYL-2-(2-BUTYL)-THIAZOLINE,185.3,3.34,0,2,12.4,3,0,0,1,-
+library,CIS AND TRANS-5-ETHYL-4-METHYL-2-(2-METHYLPROPYL)-THIAZOLINE,185.3,3.34,0,2,12.4,3,0,0,1,-
+library,CIS- AND TRANS-L-MERCAPTO-P-MENTHAN-3-ONE,186.3,2.7,1,2,17.1,1,0,1,0,thiol_2
+library,(+/-)-CIS- AND TRANS-2-METHYL-2-(4-METHYL-3-PENTENYL)CYCLOPROPANECARBALDEHYDE,166.3,2.96,0,1,17.1,4,0,2,0,aldehyde; isolated_alkene
+library,"(+/-)CIS- AND TRANS-2-PENTYL-4-PROPYL-1,3-OXATHIANE",216.4,4.22,0,2,9.2,6,0,1,1,Aliphatic_long_chain
+library,CIS-4-DECENOL,156.3,2.9,1,1,20.2,7,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,CIS-3-HEXENYL ACETOACETATE,184.2,1.86,0,3,43.4,6,0,3,0,Aliphatic_long_chain; beta-keto/anhydride; isolated_alkene
+library,CIS-3-HEXENYL BUTYRATE,170.3,2.69,0,2,26.3,6,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,CIS-3-HEXENYL CIS-3-HEXENOATE,196.3,3.24,0,2,26.3,7,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,CIS-3-HEXENYL HEXANOATE,198.3,3.47,0,2,26.3,8,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,CIS-5-ISOPROPENYL-CIS-2-METHYLCYCLOPENTAN-1-CARBOXALDEHYDE,152.2,2.42,0,1,17.1,2,0,2,0,aldehyde; isolated_alkene
+library,CITRAL,152.2,2.88,0,1,17.1,4,0,3,0,Michael_acceptor_1; aldehyde; isolated_alkene
+library,CITRAL DIETHYL ACETAL,226.4,4.08,0,2,18.5,8,0,3,1,het-C-het_not_in_ring; isolated_alkene; non_ring_acetal
+library,CITRAL DIMETHYL ACETAL,198.3,3.3,0,2,18.5,6,0,3,1,het-C-het_not_in_ring; isolated_alkene; non_ring_acetal
+library,CITRAL GLYCERYL ACETAL,226.3,2.41,1,3,38.7,5,0,1,0,isolated_alkene
+library,CITRAL PROPYLENE GLYCOL ACETAL,210.3,3.44,0,2,18.5,4,0,1,1,isolated_alkene
+library,CITRONELLAL,154.3,2.96,0,1,17.1,5,0,2,0,aldehyde; isolated_alkene
+library,DL-CITRONELLOL,156.3,2.75,1,1,20.2,5,0,1,0,isolated_alkene
+library,CITRONELLOXYACETALDEHYDE,198.3,2.97,0,2,26.3,8,0,3,0,Aliphatic_long_chain; aldehyde; isolated_alkene
+library,CITRONELLYL ACETATE,198.3,3.32,0,2,26.3,6,0,1,1,isolated_alkene
+library,CITRONELLYL ANTHRANILATE,275.4,4.2,1,3,52.3,7,0,2,1,aniline; isolated_alkene
+library,CITRONELLYL BUTYRATE,226.4,4.1,0,2,26.3,8,0,1,1,isolated_alkene
+library,CITRONELLYL FORMATE,184.3,2.93,0,2,26.3,7,0,3,0,Aliphatic_long_chain; aldehyde; isolated_alkene
+library,CITRONELLYL ISOBUTYRATE,226.4,3.96,0,2,26.3,7,0,1,1,isolated_alkene
+library,CITRONELLYL PHENYLACETATE,274.4,4.54,0,2,26.3,8,0,1,1,isolated_alkene
+library,CITRONELLYL PROPIONATE,212.3,3.71,0,2,26.3,7,0,1,1,isolated_alkene
+library,CITRONELLYL TRANS-2-METHYL-2-BUTENOATE,238.4,4.27,0,2,26.3,7,0,2,1,Michael_acceptor_1; isolated_alkene
+library,CITRONELLYL VALERATE,240.4,4.49,0,2,26.3,9,0,1,1,isolated_alkene
+library,CUBEBOL,222.4,3.47,1,1,20.2,1,0,0,1,-
+library,CYCLOHEXANEETHYL ACETATE,170.3,2.52,0,2,26.3,3,0,0,0,-
+library,CYCLOHEXANONE DIETHYL KETAL,172.3,2.72,0,2,18.5,4,0,2,0,het-C-het_not_in_ring; non_ring_ketal
+library,CYCLOHEXYL ANTHRANILATE,219.3,2.76,1,3,52.3,2,0,1,0,aniline
+library,CYCLOHEXYL BUTYRATE,170.3,2.66,0,2,26.3,3,0,0,0,-
+library,CYCLOHEXYL CINNAMATE,230.3,3.58,0,2,26.3,3,0,1,1,Michael_acceptor_1
+library,CYCLOHEXYL ISOVALERATE,184.3,2.91,0,2,26.3,3,0,0,0,-
+library,CYCLOHEXYLMETHYL PYRAZINE,176.3,2.6,0,2,25.8,2,0,0,0,-
+library,CYCLOHEXYL PROPIONATE,156.2,2.27,0,2,26.3,2,0,0,0,-
+library,CYCLOIONONE,192.3,3.82,0,1,9.2,0,0,0,1,-
+library,2-CYCLOPENTYLCYCLOPENTANONE,152.2,2.55,0,1,17.1,1,0,0,0,-
+library,N-CYCLOPROPYL-5-METHYL-2-ISOPROPYLCYCLOHEXANECARBOXAMIDE,223.4,2.97,1,1,29.1,3,0,0,0,-
+library,N-CYCLOPROPYL-TRANS-2-CIS-6-NONADIENAMIDE,193.3,2.57,1,1,29.1,6,0,3,0,Aliphatic_long_chain; Michael_acceptor_1; isolated_alkene
+library,CYCLOTENE BUTYRATE,182.2,1.97,0,3,43.4,3,0,0,0,-
+library,CYCLOTENE PROPIONATE,168.2,1.58,0,3,43.4,2,0,0,0,-
+library,DL-CYSTINE,240.3,-0.81,4,6,126.6,7,0,3,0,Aliphatic_long_chain; disulfide_acyclic; disulphide
+library,L-CYSTINE,240.3,-0.81,4,6,126.6,7,0,3,0,Aliphatic_long_chain; disulfide_acyclic; disulphide
+library,ALPHA-DAMASCONE,192.3,3.51,0,1,17.1,3,0,1,1,isolated_alkene
+library,TRANS-ALPHA-DAMASCONE,192.3,3.51,0,1,17.1,2,0,2,1,Michael_acceptor_1; isolated_alkene
+library,DELTA-DAMASCONE,192.3,3.37,0,1,17.1,2,0,2,1,Michael_acceptor_1; isolated_alkene
+library,"2-TRANS,4-TRANS-DECADIENAL",152.2,2.88,0,1,17.1,6,0,4,0,Aliphatic_long_chain; Michael_acceptor_1; aldehyde; polyene
+library,"(E,E)-2,4-DECADIEN-1-OL",154.3,2.67,1,1,20.2,6,0,2,0,Aliphatic_long_chain; polyene
+library,DELTA-DECALACTONE,170.3,2.66,0,2,26.3,4,0,1,0,Aliphatic_long_chain
+library,GAMMA-DECALACTONE,170.3,2.66,0,2,26.3,5,0,1,0,Aliphatic_long_chain
+library,DECANAL,156.3,3.33,0,1,17.1,8,0,4,1,Aliphatic_long_chain; aldehyde; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,DECANAL DIMETHYL ACETAL,202.3,3.75,0,2,18.5,10,0,5,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2; het-C-het_not_in_ring; non_ring_acetal
+library,DECANAL PROPYLENEGLYCOL ACETAL,214.3,3.89,0,2,18.5,8,0,2,1,Aliphatic_long_chain; gte_8_CF2_or_CH2
+library,3-DECANOL,158.3,3.12,1,1,20.2,7,0,2,1,Aliphatic_long_chain; gte_10_carbon_sb_chain
+library,1-DECANOL,158.3,3.12,1,1,20.2,8,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,2-DECANONE,156.3,3.33,0,1,17.1,7,0,2,1,Aliphatic_long_chain; gte_10_carbon_sb_chain
+library,3-DECANONE,156.3,3.33,0,1,17.1,7,0,2,1,Aliphatic_long_chain; gte_10_carbon_sb_chain
+library,2-TRANS-4-TRANS-7-CIS-DECATRIENAL,150.2,2.65,0,1,17.1,5,0,4,0,Michael_acceptor_1; aldehyde; isolated_alkene; polyene
+library,9-DECENAL,154.3,3.1,0,1,17.1,8,0,3,1,Aliphatic_long_chain; aldehyde; isolated_alkene
+library,2-DECENAL,154.3,3.1,0,1,17.1,7,0,3,1,Aliphatic_long_chain; Michael_acceptor_1; aldehyde
+library,4-DECENAL,154.3,3.1,0,1,17.1,7,0,3,1,Aliphatic_long_chain; aldehyde; isolated_alkene
+library,(E)-2-DECENOIC ACID,170.3,2.99,1,1,37.3,7,0,2,0,Aliphatic_long_chain; Michael_acceptor_1
+library,4-DECENOIC ACID,170.3,2.99,1,1,37.3,7,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,5-DECENOIC ACID,170.3,2.99,1,1,37.3,7,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,6-DECENOIC ACID,170.3,2.99,1,1,37.3,7,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,9-DECENOIC ACID,170.3,2.99,1,1,37.3,8,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,1-DECEN-3-OL,156.3,2.89,1,1,20.2,7,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,8-DECEN-5-OLIDE,168.2,2.44,0,2,26.3,3,0,1,0,isolated_alkene
+library,9-DECEN-5-OLIDE,168.2,2.44,0,2,26.3,4,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,3-DECEN-2-ONE,154.3,3.1,0,1,17.1,6,0,2,1,Aliphatic_long_chain; Michael_acceptor_1
+library,9-DECEN-2-ONE,154.3,3.1,0,1,17.1,7,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,"4-DECENYL ACETATE, CIS-",198.3,3.47,0,2,26.3,8,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,DECYL ACETATE,200.3,3.69,0,2,26.3,9,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,DECYL BUTYRATE,228.4,4.47,0,2,26.3,11,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,2-DECYLFURAN,208.3,4.96,0,1,13.1,9,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,DECYL PROPIONATE,214.3,4.08,0,2,26.3,10,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,DEHYDROACETIC ACID,168.1,0.22,0,4,60.4,1,0,2,0,activated_vinyl_ester; beta-keto/anhydride
+library,DEHYDRODIHYDROIONOL,194.3,3.45,1,1,20.2,3,0,0,1,-
+library,DEHYDRODIHYDROIONONE,192.3,3.66,0,1,17.1,3,0,0,1,-
+library,DEHYDROMENTHOFUROLACTONE,164.2,2.17,0,2,26.3,0,0,0,0,-
+library,DEHYDRONOOTKATONE,216.3,3.68,0,1,17.1,1,0,1,1,isolated_alkene
+library,"8,9-DEHYDROTHEASPIRONE",206.3,2.99,0,2,26.3,0,0,0,0,-
+library,DIALLYL TRISULFIDE,178.3,3.39,0,3,0.0,6,0,5,1,Aliphatic_long_chain; disulfide_acyclic; disulphide; isolated_alkene; polysulfide
+library,DIAMYL KETONE,170.3,3.72,0,1,17.1,8,0,2,1,Aliphatic_long_chain; gte_10_carbon_sb_chain
+library,DIBENZYL ETHER,198.3,3.4,0,1,9.2,4,0,0,1,-
+library,"4,4-DIBUTYL-GAMMA-BUTYROLACTONE",198.3,3.44,0,2,26.3,6,0,0,1,-
+library,DIBUTYL SEBACATE,314.5,4.79,0,4,52.6,15,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,"1,2-(DI(1'-ETHOXY)ETHOXY)PROPANE",220.3,2.17,0,4,36.9,9,0,2,0,het-C-het_not_in_ring; non_ring_acetal
+library,DIETHYLENETRIAMINE CROSSLINKED WITH EPICHLOROHYDRIN,255.8,2.83,1,2,23.5,5,0,0,0,-
+library,DIETHYL MALATE,190.2,-0.14,1,5,72.8,5,0,0,0,-
+library,DIETHYL MALONATE,160.2,0.5,0,4,52.6,4,0,1,0,beta-keto/anhydride
+library,"2,3-DIETHYL-5-METHYLPYRAZINE",150.2,1.91,0,2,25.8,2,0,0,0,-
+library,"2,5-DIETHYL-3-METHYLPYRAZINE",150.2,1.91,0,2,25.8,2,0,0,0,-
+library,"3,5-DIETHYL-2-METHYLPYRAZINE",150.2,1.91,0,2,25.8,2,0,0,0,-
+library,DIETHYL SEBACATE,258.4,3.23,0,4,52.6,11,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,DIETHYL SUCCINATE,174.2,0.89,0,4,52.6,5,0,0,0,-
+library,DIETHYL TARTRATE,206.2,-1.17,2,6,93.1,5,0,0,0,-
+library,DIETHYL TRISULFIDE,154.3,3.06,0,3,0.0,4,0,4,1,Aliphatic_long_chain; disulfide_acyclic; disulphide; polysulfide
+library,"(+/-)-CIS- AND TRANS-3,5-DIETHYL-1,2,4-TRITHIOLANE",180.4,3.59,0,3,0.0,2,0,1,1,disulphide
+library,DIFURFURYL ETHER,178.2,2.59,0,3,35.5,4,0,0,0,-
+library,"2,4-DIFURFURYLFURAN",228.2,3.65,0,3,39.4,4,0,0,1,-
+library,DIHYDRO-ALPHA-IONONE,194.3,3.74,0,1,17.1,3,0,1,1,isolated_alkene
+library,DIHYDROCARVEOL,154.3,2.36,1,1,20.2,1,0,1,0,isolated_alkene
+library,CIS-DIHYDROCARVONE,152.2,2.57,0,1,17.1,1,0,1,0,isolated_alkene
+library,DIHYDROCARVYL ACETATE,196.3,2.93,0,2,26.3,2,0,1,0,isolated_alkene
+library,"4,5-DIHYDRO-2,5-DIMETHYL-4-OXO-3-FURANYL BUTYRATE",198.2,1.55,0,4,52.6,3,0,0,0,-
+library,(+/-)-DIHYDROFARNESOL,224.4,4.48,1,1,20.2,8,0,1,1,isolated_alkene
+library,DIHYDROGALANGAL ACETATE,236.3,2.63,0,4,52.6,4,0,1,0,phenol_ester
+library,DIHYDRO-BETA-IONOL,196.3,3.67,1,1,20.2,3,0,1,1,isolated_alkene
+library,DIHYDRO-BETA-IONONE,194.3,3.88,0,1,17.1,3,0,1,1,isolated_alkene
+library,"3,6-DIHYDRO-4-METHYL-2(2-METHYLPROPEN-1-YL)-2H-PYRAN",152.2,2.69,0,1,9.2,1,0,1,0,isolated_alkene
+library,"5,7-DIHYDRO-2-METHYLTHIENO(3,4-D)PYRIMIDINE",152.2,1.53,0,3,25.8,0,0,0,0,-
+library,(+/-)-DIHYDROMINTLACTONE,168.2,1.98,0,2,26.3,0,0,0,0,-
+library,DIHYDRONOOTKATONE,220.4,3.98,0,1,17.1,1,0,1,1,isolated_alkene
+library,"(+/-)-CIS- AND TRANS-1,2-DIHYDROPERILLALDEHYDE",152.2,2.57,0,1,17.1,2,0,2,0,aldehyde; isolated_alkene
+library,"DIHYDRO-2,4,6-TRIMETHYL-4H-1,3,5-DITHIAZINE",163.3,2.09,1,3,12.0,0,0,0,0,-
+library,DIHYDROXYACETONE (DIMER),180.2,-2.6,4,6,99.4,2,0,0,0,-
+library,DIHYDROXYACETOPHENONE,152.1,1.3,2,3,57.5,1,0,3,0,catechol; catechol_A(92); ortho_hydroquinone
+library,"2,4-DIHYDROXYBENZOIC ACID",154.1,0.8,3,3,77.8,1,0,0,0,-
+library,"3,4-DIHYDROXYBENZOIC ACID",154.1,0.8,3,3,77.8,1,0,2,0,catechol; catechol_A(92)
+library,"2,5-DIHYDROXY-1,4-DITHIANE",152.2,0.1,2,4,40.5,0,0,0,0,-
+library,"5,7-DIHYDROXY-2-(3-HYDROXY-4-METHXY-PHENYL)-CHROMAN-4-ONE",302.3,2.52,3,6,96.2,2,0,1,0,flavanoid
+library,"3',7-DIHYDROXY-4'-METHOXYFLAVAN",272.3,3.17,2,4,58.9,2,0,0,1,-
+library,DIISOAMYL DISULFIDE,206.4,4.46,0,2,0.0,7,0,3,1,Aliphatic_long_chain; disulfide_acyclic; disulphide
+library,DIISOBUTYL ADIPATE,258.4,2.95,0,4,52.6,9,0,1,0,Aliphatic_long_chain
+library,DIISOPENTYL THIOMALATE,290.4,2.85,1,5,52.6,9,0,1,0,thiol_2
+library,DIISOPROPYL ADIPATE,230.3,2.45,0,4,52.6,7,0,1,0,Aliphatic_long_chain
+library,DIISOPROPYL DISULFIDE,150.3,3.18,0,2,0.0,3,0,2,1,disulfide_acyclic; disulphide
+library,DIISOPROPYL TRISULFIDE,182.4,3.83,0,3,0.0,4,0,3,1,disulfide_acyclic; disulphide; polysulfide
+library,"N1-(2,4-DIMETHOXYBENZYL)-N2-(2-(PYRIDIN-2-YL) ETHYL)OXALAMIDE",343.4,1.07,2,5,89.5,7,0,2,0,alpha_dicarbonyl; diketo_group
+library,"2,6-DIMETHOXYPHENOL",154.2,1.41,1,3,38.7,2,0,0,0,-
+library,"N-[2-(3,4-DIMETHOXYPHENYL)ETHYL]-3,4-DIMETHOXYCINNAMIC ACID AMIDE",371.4,3.09,1,5,66.0,9,0,1,1,Michael_acceptor_1
+library,"3,4-DIMETHOXY-1-VINYLBENZENE",164.2,2.35,0,2,18.5,3,0,0,0,-
+library,"3,6-DIMETHYL-2,3,3A,4,5,7A-HEXAHYDROBENZOFURAN",152.2,2.38,0,1,9.2,0,0,1,0,isolated_alkene
+library,"1,4-DIMETHYL-4-ACETYL-1-CYCLOHEXENE",152.2,2.71,0,1,17.1,1,0,1,0,isolated_alkene
+library,"2,4-DIMETHYL-5-ACETYLTHIAZOLE",155.2,1.96,0,3,30.0,1,0,0,0,-
+library,DIMETHYL ADIPATE,174.2,0.89,0,4,52.6,5,0,1,0,Aliphatic_long_chain
+library,DIMETHYLBENZYL CARBINYL CROTONATE,218.3,3.13,0,2,26.3,4,0,1,1,Michael_acceptor_1
+library,DIMETHYLBENZYL CARBINYL HEXANOATE,248.4,4.13,0,2,26.3,7,0,1,1,Aliphatic_long_chain
+library,"ALPHA,ALPHA-DIMETHYLBENZYL ISOBUTYRATE",206.3,3.12,0,2,26.3,3,0,0,1,-
+library,"(+/-)-TRANS- AND CIS-5-(2,2-DIMETHYLCYCLOPROPYL)-3-METHYL-2-PENTENAL",166.3,2.96,0,1,17.1,4,0,2,0,Michael_acceptor_1; aldehyde
+library,"2,5-DIMETHYL-2,5-DIHYDROXY-1,4-DITHIANE",180.3,0.88,2,4,40.5,0,0,0,0,-
+library,"2,5-DIMETHYL-4-ETHOXY-3(2H)-FURANONE",156.2,1.24,0,3,35.5,2,0,0,0,-
+library,"4-(1,1-DIMETHYLETHYL)PHENOL",150.2,2.69,1,1,20.2,0,0,0,0,-
+library,"2,5-DIMETHYL-3-FURANTHIOL ACETATE",170.2,2.54,0,3,30.2,1,0,2,0,aryl_thiocarbonyl; thioester
+library,"2,6-DIMETHYL-3-((2-METHYL-3-FURYL)THIO)-4-HEPTANONE",254.4,4.32,0,3,30.2,6,0,0,1,-
+library,"2,6-DIMETHYL-5-HEPTENAL PROPYLENEGLYCOL ACETAL",198.3,3.13,0,2,18.5,4,0,1,1,isolated_alkene
+library,"3,5-DIMETHYL-2-ISOBUTYLPYRAZINE",164.3,2.29,0,2,25.8,2,0,0,0,-
+library,"3,6-DIMETHYL-2-ISOBUTYLPYRAZINE",164.3,2.29,0,2,25.8,2,0,0,0,-
+library,"4,5-DIMETHYL-2-ISOBUTYLTHIAZOLE",169.3,2.96,0,2,12.9,2,0,0,0,-
+library,"4,5-DIMETHYL-2-ISOBUTYL-3-THIAZOLINE",171.3,2.95,0,2,12.4,2,0,0,0,-
+library,"3-(1-((3,5-DIMETHYLISOXAZOL-4-YL)METHYL)-1H-PYRAZOL-4-YL)-1-(3- HYDROXYBENZYL)-5,5-DIMETHYLIMIDAZOLIDINE-2,4-DIONE",409.4,2.99,1,6,104.7,5,0,1,0,hydantoin
+library,"3-(1-((3,5-DIMETHYLISOXAZOL-4-YL)METHYL)-1H-PYRAZOL-4-YL)-1-(3- HYDROXYBENZYL)IMIDAZOLIDINE-2,4-DIONE",381.4,2.21,1,6,104.7,5,0,1,0,hydantoin
+library,"(+/-)-N,N-DIMETHYL MENTHYL SUCCINAMIDE",283.4,2.86,0,3,46.6,5,0,0,0,-
+library,"2,6-DIMETHYL-10-METHYLENE-2,6,11-DODECATRIENAL",218.3,4.38,0,1,17.1,8,0,4,1,Michael_acceptor_1; aldehyde; isolated_alkene; polyene
+library,"3,9-DIMETHYL-6-(1-METHYLETHYL)-1,4-DIOXASPIRO[4.5]_x005FDECAN-2-ONE",226.3,2.74,0,3,35.5,1,0,0,0,-
+library,"2,2-DIMETHYL-5-(1-METHYLPROPEN-1-YL) TETRAHYDROFURAN",154.3,2.91,0,1,9.2,1,0,1,0,isolated_alkene
+library,"(+/-)-TRANS- AND CIS-4,8-DIMETHYL-3,7-NONADIEN-2-OL",168.3,3.06,1,1,20.2,4,0,1,1,isolated_alkene
+library,"4,8-DIMETHYL-3,7-NONADIEN-2-ONE",166.3,3.27,0,1,17.1,4,0,2,1,Michael_acceptor_1; isolated_alkene
+library,"4,8-DIMETHYL-3,7-NONADIEN-2-ONE, CIS-",166.3,3.27,0,1,17.1,4,0,2,1,Michael_acceptor_1; isolated_alkene
+library,"(+/-)-TRANS- AND CIS-4,8-DIMETHYL-3,7-NONADIEN-2-YL ACETATE",210.3,3.63,0,2,26.3,5,0,1,1,isolated_alkene
+library,"2,4-DIMETHYL-4-NONANOL",172.3,3.36,1,1,20.2,6,0,1,1,Aliphatic_long_chain
+library,"(E)-2-(3,7-DIMETHYL-2,6-OCTADIENYL)CYCLOPENTANONE",220.4,4.44,0,1,17.1,5,0,1,1,isolated_alkene
+library,"N-3,7-DIMETHYL-2,6-OCTADIENYLCYCLOPROPYLCARBOXAMIDE",221.3,3.21,1,1,29.1,6,0,1,1,isolated_alkene
+library,"2-TRANS-3,7-DIMETHYLOCTA-2,6-DIENYL 2-ETHYLBUTANOATE",252.4,4.66,0,2,26.3,8,0,1,1,isolated_alkene
+library,"2,6-DIMETHYLOCTANAL",156.3,3.04,0,1,17.1,6,0,1,1,aldehyde
+library,"3,7-DIMETHYLOCTANAL",156.3,3.04,0,1,17.1,6,0,1,1,aldehyde
+library,"3,7-DIMETHYL-1-OCTANOL",158.3,2.83,1,1,20.2,6,0,0,0,-
+library,"(E)-3,7-DIMETHYL-1,5,7-OCTATRIEN-3-OL",152.2,2.12,1,1,20.2,3,0,2,0,isolated_alkene; triple_bond
+library,"3,7-DIMETHYL-6-OCTENOIC ACID",170.3,2.84,1,1,37.3,5,0,1,0,isolated_alkene
+library,"ALPHA,ALPHA-DIMETHYLPHENETHYL ACETATE",192.3,2.57,0,2,26.3,3,0,0,0,-
+library,"ALPHA,ALPHA-DIMETHYLPHENETHYL ALCOHOL",150.2,2.0,1,1,20.2,2,0,0,0,-
+library,"ALPHA,ALPHA-DIMETHYLPHENETHYL BUTYRATE",220.3,3.35,0,2,26.3,5,0,0,1,-
+library,"ALPHA,ALPHA-DIMETHYLPHENETHYL FORMATE",178.2,2.18,0,2,26.3,4,0,1,0,aldehyde
+library,"2-(2-BUTYL)-4,5-DIMETHYL-3-THIAZOLINE",171.3,2.95,0,2,12.4,2,0,0,0,-
+library,"2,5-DIMETHYL-3-THIOISOVALERYLFURAN",212.3,3.56,0,3,30.2,3,0,2,1,aryl_thiocarbonyl; thioester
+library,"3,5-DIMETHYL-1,2,4-TRITHIOLANE",152.3,2.81,0,3,0.0,0,0,1,0,disulphide
+library,DIPHENYL ETHER,170.2,3.48,0,1,9.2,2,0,0,1,-
+library,"1,3-DIPHENYL-2-PROPANONE",210.3,3.04,0,1,17.1,4,0,0,1,-
+library,DIPROPYL ADIPATE,230.3,2.45,0,4,52.6,9,0,1,0,Aliphatic_long_chain
+library,DIPROPYL TRISULFIDE,182.4,3.84,0,3,0.0,6,0,4,1,Aliphatic_long_chain; disulfide_acyclic; disulphide; polysulfide
+library,DI-SEC-BUTYL DISULFIDE,178.4,3.96,0,2,0.0,5,0,2,1,disulfide_acyclic; disulphide
+library,DISODIUM ETHYLENEBISDITHIOCARBAMATE,212.4,0.59,4,2,24.1,3,0,3,0,Aliphatic_long_chain; Thiocarbonyl_group; thiol_2
+library,DISODIUM INOSINATE,348.2,-2.15,5,8,180.0,4,0,1,0,phosphor
+library,DI-(BUTAN-3-ONE-1-YL) SULFIDE,174.3,1.68,0,3,34.1,6,0,1,0,Aliphatic_long_chain
+library,"2,8-DITHIANON-4-EN-4-CARBOXALDEHYDE",190.3,2.23,0,3,17.1,6,0,3,0,Aliphatic_long_chain; Michael_acceptor_1; aldehyde
+library,"2,2'-(DITHIODIMETHYLENE) DIFURAN",226.3,3.95,0,4,26.3,5,0,3,1,Aliphatic_long_chain; disulfide_acyclic; disulphide
+library,DIVANILLIN,302.3,2.41,2,6,93.1,5,0,1,0,aldehyde
+library,DL-CAMPHOR,152.2,2.4,0,1,17.1,0,0,0,0,-
+library,D-LIMONEN-10-OL,152.2,2.28,1,1,20.2,2,0,1,0,isolated_alkene
+library,DL-ISOMENTHONE,154.3,2.65,0,1,17.1,1,0,0,0,-
+library,DELTA-DODECALACTONE,198.3,3.44,0,2,26.3,6,0,1,1,Aliphatic_long_chain
+library,EPSILON-DODECALACTONE,198.3,3.44,0,2,26.3,5,0,1,1,Aliphatic_long_chain
+library,GAMMA-DODECALACTONE,198.3,3.44,0,2,26.3,7,0,1,1,Aliphatic_long_chain
+library,DODECANAL DIMETHYL ACETAL,230.4,4.53,0,2,18.5,12,0,5,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2; het-C-het_not_in_ring; non_ring_acetal
+library,2-DODECENAL,182.3,3.88,0,1,17.1,9,0,5,1,Aliphatic_long_chain; Michael_acceptor_1; aldehyde; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,(Z)-4-DODECENAL,182.3,3.88,0,1,17.1,9,0,3,1,Aliphatic_long_chain; aldehyde; isolated_alkene
+library,11-DODECENOIC ACID,198.3,3.77,1,1,37.3,10,0,4,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2; isolated_alkene
+library,9-DODECEN-5-OLIDE,196.3,3.22,0,2,26.3,5,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,DODECYL GALLATE,338.4,4.88,3,5,87.0,12,0,5,1,Aliphatic_long_chain; catechol; catechol_A(92); gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,DODECYL LACTATE,258.4,3.83,1,3,46.5,12,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,N-DODECYLMERCAPTAN,202.4,4.84,1,1,0.0,10,0,4,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2; thiol_2
+library,DODECYL PROPIONATE,242.4,4.86,0,2,26.3,12,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,"D-8-P-MENTHENE-1,2-EPOXIDE",152.2,2.52,0,1,12.5,1,0,2,0,Three-membered_heterocycle; isolated_alkene
+library,"(+/-)-2,8-EPITHIO-CIS-P-MENTHANE",170.3,3.32,0,1,0.0,0,0,0,1,-
+library,"2,3-EPOXYDECANAL",170.3,2.31,0,2,29.6,7,0,3,0,Aliphatic_long_chain; Three-membered_heterocycle; aldehyde
+library,"4,5-EPOXY-(E)-2-DECENAL",168.2,2.09,0,2,29.6,6,0,4,0,Aliphatic_long_chain; Michael_acceptor_1; Three-membered_heterocycle; aldehyde
+library,EPOXYOXOPHORONE,168.2,0.71,0,3,46.7,0,0,1,0,Three-membered_heterocycle
+library,EPSILON-DECALACTONE,170.3,2.66,0,2,26.3,3,0,0,0,-
+library,(+/-)-ERIODICTYOL,288.3,2.22,4,6,107.2,1,0,3,0,catechol; catechol_A(92); flavanoid
+library,P-ETHOXYBENZALDEHYDE,150.2,1.9,0,2,26.3,3,0,1,0,aldehyde
+library,N-[(ETHOXYCARBONYL)METHYL)-P-MENTHANE-3-CARBOXAMIDE,269.4,2.37,1,3,55.4,5,0,0,0,-
+library,2-ETHOXY-3-ETHYLPYRAZINE,152.2,1.44,0,3,35.0,3,0,0,0,-
+library,2-ETHOXY-3-ISOPROPYLPYRAZINE,166.2,2.0,0,3,35.0,3,0,0,0,-
+library,O-(ETHOXYMETHYL)PHENOL,152.2,1.93,1,2,29.5,3,0,0,0,-
+library,ETHOXYQUIN,217.3,3.69,1,2,21.3,2,0,1,1,anil_di_alk_C(246)
+library,ETHYL ACETOACETATE ETHYLENEGLYCOL KETAL,174.2,0.7,0,4,44.8,3,0,0,0,-
+library,(+/-)-ETHYL 3-ACETOXY-2-METHYLBUTYRATE,188.2,1.14,0,4,52.6,4,0,0,0,-
+library,ETHYL 5-ACETOXYOCTANOATE,230.3,2.45,0,4,52.6,8,0,0,0,-
+library,S-ETHYL 2-ACETYLAMINOETHANETHIOATE,161.2,0.4,1,3,46.2,3,0,1,0,thioester
+library,ETHYL ALPHA-ACETYLCINNAMATE,218.3,2.22,0,3,43.4,4,0,4,0,Michael_acceptor_1; Michael_acceptor_4; beta-keto/anhydride; trisub_bis_act_olefin
+library,ETHYL 2-ACETYLHEXANOATE,186.3,1.94,0,3,43.4,6,0,1,0,beta-keto/anhydride
+library,ETHYL 2-ACETYLOCTANOATE,214.3,2.73,0,3,43.4,8,0,2,0,Aliphatic_long_chain; beta-keto/anhydride
+library,ETHYL 2-ACETYL-3-PHENYLPROPIONATE,220.3,2.0,0,3,43.4,5,0,1,0,beta-keto/anhydride
+library,ETHYL 4-(ACETYLTHIO)BUTYRATE,190.3,1.61,0,4,43.4,5,0,2,0,Aliphatic_long_chain; thioester
+library,ETHYL ACONITATE (MIXED ESTERS),202.2,0.04,2,4,100.9,5,0,1,0,Michael_acceptor_1
+library,ETHYL P-ANISATE,180.2,1.87,0,3,35.5,3,0,0,0,-
+library,ETHYL ANTHRANILATE,165.2,1.45,1,3,52.3,2,0,1,0,aniline
+library,ETHYL BENZOATE,150.2,1.86,0,2,26.3,2,0,0,0,-
+library,ETHYL BENZOYLACETATE,192.2,1.82,0,3,43.4,4,0,1,0,beta-keto/anhydride
+library,ETHYL BRASSYLATE,270.4,3.38,0,4,52.6,0,0,0,1,-
+library,ETHYL CINNAMATE,176.2,2.26,0,2,26.3,3,0,1,0,Michael_acceptor_1
+library,ETHYL CYCLOHEXANECARBOXYLATE,156.2,2.13,0,2,26.3,2,0,0,0,-
+library,ETHYL CYCLOHEXANEPROPIONATE,184.3,2.91,0,2,26.3,4,0,0,0,-
+library,"ETHYL TRANS-2,CIS-4-DECADIENOATE",196.3,3.24,0,2,26.3,7,0,3,1,Aliphatic_long_chain; Michael_acceptor_1; polyene
+library,ETHYL DECANOATE,200.3,3.69,0,2,26.3,9,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,"ETHYL 2,4,7-DECATRIENOATE",194.3,3.02,0,2,26.3,6,0,3,1,Michael_acceptor_1; isolated_alkene; polyene
+library,ETHYL TRANS-2-DECENOATE,198.3,3.47,0,2,26.3,8,0,2,1,Aliphatic_long_chain; Michael_acceptor_1
+library,ETHYL TRANS-4-DECENOATE,198.3,3.47,0,2,26.3,8,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,"ETHYL 4,5-DIHYDRO-2,5-DIMETHYL-4-OXO-3-FURANCARBOXYLATE",200.2,1.38,0,5,61.8,2,0,0,0,-
+library,"4-ETHYL-2,6-DIMETHOXYPHENOL",182.2,1.97,1,3,38.7,3,0,0,0,-
+library,"ETHYL 2,4-DIOXOHEXANOATE",172.2,0.49,0,4,60.4,5,0,3,0,alpha_dicarbonyl; beta-keto/anhydride; diketo_group
+library,ETHYL N-ETHYLANTHRANILATE,193.2,2.3,1,3,38.3,4,0,0,0,-
+library,ETHYL 2-ETHYLHEXANOATE,172.3,2.77,0,2,26.3,6,0,0,0,-
+library,ETHYL ALPHA-ETHYL-BETA-METHYL-BETA-PHENYLGLYCIDATE,234.3,2.64,0,3,38.8,4,0,2,0,Three-membered_heterocycle; activated_S#O_3_ring
+library,ETHYL 2-ETHYL-3-PHENYLPROPANOATE,206.3,2.82,0,2,26.3,5,0,0,0,-
+library,ETHYL 3-(ETHYLTHIO)BUTYRATE,176.3,2.08,0,3,26.3,5,0,0,0,-
+library,ETHYL 2-FURANPROPIONATE,168.2,1.78,0,3,39.4,4,0,0,0,-
+library,ETHYL 3-(FURFURYLTHIO) PROPIONATE,214.3,2.47,0,4,39.4,6,0,1,0,Aliphatic_long_chain
+library,(E)-ETHYL 3-(2-FURYL)ACRYLATE,166.2,1.86,0,3,39.4,3,0,1,0,Michael_acceptor_1
+library,4-ETHYLGUAIACOL,152.2,1.96,1,2,29.5,2,0,0,0,-
+library,ETHYL HEPTANOATE,158.2,2.52,0,2,26.3,6,0,1,0,Aliphatic_long_chain
+library,"ETHYL 4-HEPTENOATE, CIS-",156.2,2.3,0,2,26.3,5,0,1,0,isolated_alkene
+library,2-ETHYLHEXYL BENZOATE,234.3,4.06,0,2,26.3,7,0,0,1,-
+library,2-ETHYLHEXYL 3-MERCAPTOPROPIONATE,218.4,3.07,1,3,26.3,8,0,1,1,thiol_2
+library,1-ETHYLHEXYL TIGLATE,212.3,3.85,0,2,26.3,7,0,2,1,Aliphatic_long_chain; Michael_acceptor_1
+library,ETHYL 5-HYDROXYDECANOATE,216.3,2.66,1,3,46.5,9,0,2,0,Aliphatic_long_chain; gte_10_carbon_sb_chain
+library,ETHYL 3-HYDROXYHEXANOATE,160.2,1.1,1,3,46.5,5,0,0,0,-
+library,(+/-)-ETHYL 2-HYDROXY-3-METHYLVALERATE,160.2,0.96,1,3,46.5,4,0,0,0,-
+library,ETHYL 3-HYDROXYOCTANOATE,188.3,1.88,1,3,46.5,7,0,1,0,Aliphatic_long_chain
+library,ETHYL 5-HYDROXYOCTANOATE,188.3,1.88,1,3,46.5,7,0,0,0,-
+library,ETHYL 2-HYDROXY-3-PHENYLPROPIONATE,194.2,1.15,1,3,46.5,4,0,0,0,-
+library,N-ETHYL-2-ISOPROPYL-5-METHYLCYCLOHEXANE CARBOXAMIDE,211.3,2.83,1,1,29.1,3,0,0,0,-
+library,ETHYL LAURATE,228.4,4.47,0,2,26.3,11,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,ETHYL LEVULINATE PROPYLENEGLYCOL KETAL,202.2,1.48,0,4,44.8,4,0,0,0,-
+library,ETHYL LINALYL ETHER,182.3,3.71,0,1,9.2,6,0,1,1,isolated_alkene
+library,ETHYL MALTOL ISOBUTYRATE,210.2,1.76,0,4,56.5,3,0,0,0,-
+library,(+/-)-ETHYL 3-MERCAPTO-2-METHYLBUTANOATE,162.3,1.5,1,3,26.3,3,0,1,0,thiol_2
+library,ETHYL N-METHYLANTHRANILATE,179.2,1.91,1,3,38.3,3,0,0,0,-
+library,ETHYL 2-(METHYLDITHIO)PROPIONATE,180.3,1.95,0,4,26.3,4,0,2,0,disulfide_acyclic; disulphide
+library,ETHYL 3-(METHYLTHIO)BUTYRATE,162.3,1.69,0,3,26.3,4,0,0,0,-
+library,ETHYL 4-(METHYLTHIO) BUTYRATE,162.3,1.69,0,3,26.3,5,0,1,0,Aliphatic_long_chain
+library,2-ETHYL-3-METHYLTHIOPYRAZINE,154.2,1.76,0,3,25.8,2,0,0,0,-
+library,ETHYL 5-(METHYLTHIO)VALERATE,176.3,2.08,0,3,26.3,6,0,1,0,Aliphatic_long_chain
+library,ETHYL METHYL-P-TOLYLGLYCIDATE,220.3,2.17,0,3,38.8,3,0,2,0,Three-membered_heterocycle; activated_S#O_3_ring
+library,N-ETHYL TRANS-2-CIS-6-NONADIENAMIDE,181.3,2.43,1,1,29.1,6,0,3,0,Aliphatic_long_chain; Michael_acceptor_1; isolated_alkene
+library,ETHYL NONANOATE,186.3,3.3,0,2,26.3,8,0,1,1,Aliphatic_long_chain
+library,ETHYL 2-NONYNOATE,182.3,2.52,0,2,26.3,5,0,4,0,Aliphatic_long_chain; Michael_acceptor_5; activated_acetylene; triple_bond
+library,"ETHYL CIS-4,7-OCTADIENOATE",168.2,2.46,0,2,26.3,6,0,1,0,isolated_alkene
+library,(+/-)-4-ETHYLOCTANAL,156.3,3.18,0,1,17.1,7,0,1,1,aldehyde
+library,ETHYL OCTANOATE,172.3,2.91,0,2,26.3,7,0,1,0,Aliphatic_long_chain
+library,4-ETHYLOCTANOIC ACID,172.3,3.07,1,1,37.3,7,0,0,1,-
+library,ETHYL TRANS-2-OCTENOATE,170.3,2.69,0,2,26.3,6,0,2,0,Aliphatic_long_chain; Michael_acceptor_1
+library,ETHYL 3-OCTENOATE,170.3,2.69,0,2,26.3,6,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,ETHYL CIS-4-OCTENOATE,170.3,2.69,0,2,26.3,6,0,1,0,isolated_alkene
+library,ETHYL 5-OXODECANOATE,214.3,2.87,0,3,43.4,9,0,2,0,Aliphatic_long_chain; gte_10_carbon_sb_chain
+library,ETHYL 3-OXOHEXANOATE,158.2,1.31,0,3,43.4,5,0,1,0,beta-keto/anhydride
+library,ETHYL PHENYLACETATE,164.2,1.79,0,2,26.3,3,0,0,0,-
+library,ETHYL 4-PHENYLBUTYRATE,192.3,2.57,0,2,26.3,5,0,0,0,-
+library,ETHYL 3-PHENYLGLYCIDATE,192.2,1.69,0,3,38.8,3,0,2,0,Three-membered_heterocycle; activated_S#O_3_ring
+library,ETHYL 3-PHENYLPROPIONATE,178.2,2.18,0,2,26.3,4,0,0,0,-
+library,ETHYL PROPYL TRISULFIDE,168.4,3.45,0,3,0.0,5,0,4,1,Aliphatic_long_chain; disulfide_acyclic; disulphide; polysulfide
+library,ETHYL SALICYLATE,166.2,1.57,1,3,46.5,2,0,0,0,-
+library,"2-ETHYL-1,3,3-TRIMETHYL-2-NORBORNANOL",182.3,2.97,1,1,20.2,1,0,0,0,-
+library,ETHYL UNDECANOATE,214.3,4.08,0,2,26.3,10,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,ETHYL 10-UNDECENOATE,212.3,3.86,0,2,26.3,10,0,4,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2; isolated_alkene
+library,ETHYL VANILLIN,166.2,1.6,1,3,46.5,3,0,1,0,aldehyde
+library,ETHYL VANILLIN BETA-D-GLUCOPYRANOSIDE,328.3,-0.92,4,8,125.7,6,0,1,0,aldehyde
+library,ETHYL VANILLIN ISOBUTYRATE,236.3,2.46,0,4,52.6,5,0,2,0,aldehyde; phenol_ester
+library,ETHYL VANILLIN PROPYLENE GLYCOL ACETAL,224.3,2.22,1,4,47.9,3,0,0,0,-
+library,EUCALYPTOL,154.3,2.74,0,1,9.2,0,0,0,0,-
+library,EUGENOL,164.2,2.13,1,2,29.5,3,0,1,0,isolated_alkene
+library,EUGENYL ACETATE,206.2,2.35,0,3,35.5,4,0,2,0,isolated_alkene; phenol_ester
+library,EUGENYL BENZOATE,268.3,3.64,0,3,35.5,5,0,2,1,isolated_alkene; phenol_ester
+library,EUGENYL FORMATE,192.2,1.96,0,3,35.5,5,0,2,0,aldehyde; isolated_alkene
+library,EUGENYL ISOVALERATE,248.3,3.38,0,3,35.5,6,0,2,1,isolated_alkene; phenol_ester
+library,FARNESAL,220.4,4.6,0,1,17.1,7,0,3,1,Michael_acceptor_1; aldehyde; isolated_alkene
+library,FARNESOL,222.4,4.4,1,1,20.2,7,0,1,1,isolated_alkene
+library,FD&C BLUE NO. 2,422.4,1.68,4,7,174.2,3,0,2,0,Sulfonic_acid_2; gte_2_sulfonic_acid
+library,FD&C RED NO. 1--DELISTED,450.5,4.38,3,7,153.7,4,0,5,1,Sulfonic_acid_2; azo_A(324); azo_aryl; diazo_group; gte_2_sulfonic_acid
+library,FD&C RED NO. 4--DELISTED,436.5,4.07,3,7,153.7,4,0,5,1,Sulfonic_acid_2; azo_A(324); azo_aryl; diazo_group; gte_2_sulfonic_acid
+library,FD&C RED NO. 40,452.5,3.77,3,8,162.9,5,0,5,1,Sulfonic_acid_2; azo_A(324); azo_aryl; diazo_group; gte_2_sulfonic_acid
+library,FD&C YELLOW NO. 5,468.4,1.12,3,9,203.4,6,0,5,0,Sulfonic_acid_2; azo_A(324); diazo_group; gte_2_sulfonic_acid; het_5_A(7)
+library,FD&C YELLOW NO. 6,408.4,3.45,3,7,153.7,4,0,5,1,Sulfonic_acid_2; azo_A(324); azo_aryl; diazo_group; gte_2_sulfonic_acid
+library,D-FENCHONE,152.2,2.4,0,1,17.1,0,0,0,0,-
+library,FENCHYL ALCOHOL,154.3,2.19,1,1,20.2,0,0,0,0,-
+library,"2-FORMYL-6,6-DIMETHYLBICYCLO(3.1.1)HEPT-2-ENE",150.2,2.18,0,1,17.1,1,0,1,0,aldehyde
+library,4-FORMYL-2-METHOXYPHENYL 2-HYDROXYPROPANOATE,224.2,0.79,1,5,72.8,4,0,2,0,aldehyde; phenol_ester
+library,4-((FURANMETHYL)THIO)-2-PENTANONE,198.3,2.88,0,3,30.2,5,0,0,0,-
+library,FURFURAL PROPYLENEGLYCOL ACETAL,154.2,1.71,0,3,31.6,1,0,0,0,-
+library,FURFURYL BUTYRATE,168.2,2.12,0,3,39.4,4,0,0,0,-
+library,FURFURYL DECANOATE,252.4,4.46,0,3,39.4,10,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,2-FURFURYLIDENEBUTYRALDEHYDE,150.2,2.27,0,2,30.2,3,0,2,0,Michael_acceptor_1; aldehyde
+library,FURFURYL ISOPROPYL SULFIDE,156.2,2.92,0,2,13.1,3,0,0,0,-
+library,FURFURYL 3-METHYLBUTANOATE,182.2,2.37,0,3,39.4,4,0,0,0,-
+library,FURFURYL 2-METHYL-3-FURYL DISULFIDE,226.3,4.12,0,4,26.3,4,0,2,1,disulfide_acyclic; disulphide
+library,ALPHA-FURFURYL OCTANOATE,224.3,3.68,0,3,39.4,8,0,1,1,Aliphatic_long_chain
+library,ALPHA-FURFURYL PENTANOATE,182.2,2.51,0,3,39.4,5,0,0,0,-
+library,FURFURYL PROPIONATE,154.2,1.73,0,3,39.4,3,0,0,0,-
+library,FURFURYL PROPYL DISULFIDE,188.3,3.57,0,3,13.1,5,0,3,1,Aliphatic_long_chain; disulfide_acyclic; disulphide
+library,FURFURYL THIOACETATE,156.2,2.06,0,3,30.2,2,0,1,0,thioester
+library,1-(2-FURFURYLTHIO)PROPANONE,170.2,2.1,0,3,30.2,4,0,0,0,-
+library,FURFURYL THIOPROPIONATE,170.2,2.45,0,3,30.2,3,0,1,0,thioester
+library,"3-(2-FUROYLTHIO)-2,5-DIMETHYLFURAN",222.3,3.42,0,4,43.4,2,0,2,1,aryl_thiocarbonyl; thioester
+library,"1-(2-FURYL)-1,3-BUTANEDIONE",152.1,1.44,0,3,47.3,3,0,1,0,beta-keto/anhydride
+library,GERANIC ACID,168.2,2.76,1,1,37.3,4,0,2,0,Michael_acceptor_1; isolated_alkene
+library,GERANIOL,154.3,2.67,1,1,20.2,4,0,1,0,isolated_alkene
+library,GERANYL ACETATE,196.3,3.24,0,2,26.3,5,0,1,1,isolated_alkene
+library,GERANYL ACETOACETATE,238.3,3.2,0,3,43.4,7,0,2,1,beta-keto/anhydride; isolated_alkene
+library,GERANYL ACETONE,194.3,4.05,0,1,17.1,6,0,1,1,isolated_alkene
+library,GERANYL BENZOATE,258.4,4.54,0,2,26.3,6,0,1,1,isolated_alkene
+library,GERANYL BUTYRATE,224.3,4.02,0,2,26.3,7,0,1,1,isolated_alkene
+library,GERANYL FORMATE,182.3,2.85,0,2,26.3,6,0,3,0,Aliphatic_long_chain; aldehyde; isolated_alkene
+library,GERANYL HEXANOATE,252.4,4.8,0,2,26.3,9,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,GERANYL ISOBUTYRATE,224.3,3.88,0,2,26.3,6,0,1,1,isolated_alkene
+library,GERANYL ISOVALERATE,238.4,4.27,0,2,26.3,7,0,1,1,isolated_alkene
+library,GERANYL 2-METHYLBUTYRATE,238.4,4.27,0,2,26.3,7,0,1,1,isolated_alkene
+library,GERANYL PHENYLACETATE,272.4,4.47,0,2,26.3,7,0,1,1,isolated_alkene
+library,GERANYL PROPIONATE,210.3,3.63,0,2,26.3,6,0,1,1,isolated_alkene
+library,GERANYL TIGLATE,236.4,4.19,0,2,26.3,6,0,2,1,Michael_acceptor_1; isolated_alkene
+library,GERANYL VALERATE,238.4,4.41,0,2,26.3,8,0,1,1,isolated_alkene
+library,GLUCONO-DELTA LACTONE,178.1,-3.01,4,6,107.2,1,0,0,0,-
+library,GAMMA-GLUTAMYL-VALYL-GLYCINE,303.3,-1.48,5,5,158.8,9,0,0,0,-
+library,GLYCEROL TRIBUTYRATE,302.4,2.38,0,6,78.9,11,0,1,0,>_2_ester_groups
+library,GLYCERYL 5-HYDROXYDECANOATE,262.3,0.99,3,5,87.0,11,0,2,0,Aliphatic_long_chain; gte_10_carbon_sb_chain
+library,GLYCERYL 5-HYDROXYDODECANOATE,290.4,1.77,3,5,87.0,13,0,2,0,Aliphatic_long_chain; gte_10_carbon_sb_chain
+library,GLYCERYL MONOOLEATE,356.5,4.92,2,4,66.8,18,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,GLYCERYL TRIBENZOATE,404.4,3.93,0,6,78.9,8,0,1,1,>_2_ester_groups
+library,GLYCERYL TRIPROPANOATE,260.3,1.21,0,6,78.9,8,0,1,0,>_2_ester_groups
+library,GUAIACOL BUTYRATE,194.2,2.4,0,3,35.5,4,0,1,0,phenol_ester
+library,GUAIACOL PROPIONATE,180.2,2.01,0,3,35.5,3,0,1,0,phenol_ester
+library,GUAIACYL ACETATE,166.2,1.62,0,3,35.5,2,0,1,0,phenol_ester
+library,GUAIACYL ISOBUTYRATE,194.2,2.26,0,3,35.5,3,0,1,0,phenol_ester
+library,GUAIACYL PHENYLACETATE,242.3,2.84,0,3,35.5,4,0,1,0,phenol_ester
+library,GUAIENE,204.4,4.87,0,0,0.0,0,0,1,1,isolated_alkene
+library,GUAIOL ACETATE,264.4,4.49,0,2,26.3,2,0,1,1,isolated_alkene
+library,HEPTANAL DIMETHYL ACETAL,160.3,2.58,0,2,18.5,7,0,3,0,Aliphatic_long_chain; het-C-het_not_in_ring; non_ring_acetal
+library,HEPTANAL PROPYLENEGLYCOL ACETAL,172.3,2.72,0,2,18.5,5,0,1,0,Aliphatic_long_chain
+library,"N-(HEPTAN-4-YL)BENZO[D][1,3]DIOXOLE-5-CARBOXAMIDE",263.3,3.11,1,3,47.6,6,0,0,1,-
+library,4-HEPTENAL DIETHYL ACETAL,186.3,3.13,0,2,18.5,8,0,3,1,het-C-het_not_in_ring; isolated_alkene; non_ring_acetal
+library,HEPT-TRANS-2-EN-1-YL ACETATE,156.2,2.3,0,2,26.3,5,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,TRANS-3-HEPTENYL 2-METHYLPROPANOATE,184.3,2.93,0,2,26.3,6,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,HEPTYL ACETATE,158.2,2.52,0,2,26.3,6,0,1,0,Aliphatic_long_chain
+library,3-HEPTYL ACETATE,158.2,2.52,0,2,26.3,5,0,0,0,-
+library,HEPTYL BUTYRATE,186.3,3.3,0,2,26.3,8,0,1,1,Aliphatic_long_chain
+library,2-HEPTYL BUTYRATE,186.3,3.3,0,2,26.3,7,0,1,1,Aliphatic_long_chain
+library,HEPTYL CINNAMATE,246.4,4.21,0,2,26.3,8,0,2,1,Aliphatic_long_chain; Michael_acceptor_1
+library,3-HEPTYLDIHYDRO-5-METHYL-2(3H)-FURANONE,198.3,3.3,0,2,26.3,6,0,1,1,Aliphatic_long_chain
+library,2-HEPTYLFURAN,166.3,3.79,0,1,13.1,6,0,1,1,Aliphatic_long_chain
+library,HEPTYL HEPTANOATE,228.4,4.47,0,2,26.3,11,0,1,1,Aliphatic_long_chain
+library,HEPTYL ISOBUTYRATE,186.3,3.16,0,2,26.3,7,0,1,1,Aliphatic_long_chain
+library,HEPTYL OCTANOATE,242.4,4.86,0,2,26.3,12,0,1,1,Aliphatic_long_chain
+library,HEPTYLPARABEN,236.3,3.52,1,3,46.5,7,0,1,1,Aliphatic_long_chain
+library,OMEGA-6-HEXADECENLACTONE,252.4,4.78,0,2,26.3,0,0,1,1,isolated_alkene
+library,"2,4-HEXADIENYL BUTYRATE",168.2,2.46,0,2,26.3,5,0,1,0,polyene
+library,"2,4-HEXADIENYL ISOBUTYRATE",168.2,2.32,0,2,26.3,4,0,1,0,polyene
+library,"2,4-HEXADIENYL PROPIONATE",154.2,2.07,0,2,26.3,4,0,1,0,polyene
+library,"HEXANAL BUTANE-2,3-DIOL ACETAL",172.3,2.72,0,2,18.5,4,0,1,0,Aliphatic_long_chain
+library,"HEXANAL OCTANE-1,3-DIOL ACETAL",228.4,4.28,0,2,18.5,8,0,1,1,Aliphatic_long_chain
+library,"1,6-HEXANEDITHIOL",150.3,2.41,2,2,0.0,5,0,2,0,Aliphatic_long_chain; thiol_2
+library,(E)-2-HEXENAL DIETHYL ACETAL,172.3,2.74,0,2,18.5,7,0,3,0,het-C-het_not_in_ring; isolated_alkene; non_ring_acetal
+library,(Z)-3-HEXENYL (E)-2-HEXENOATE,196.3,3.24,0,2,26.3,7,0,3,1,Aliphatic_long_chain; Michael_acceptor_1; isolated_alkene
+library,(Z)-3-HEXENYL ANTHRANILATE,219.3,2.78,1,3,52.3,5,0,3,0,Aliphatic_long_chain; aniline; isolated_alkene
+library,CIS-3-HEXENYL BENZOATE,204.3,3.2,0,2,26.3,5,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,(E)-2-HEXENYL BUTYRATE,170.3,2.69,0,2,26.3,6,0,1,0,isolated_alkene
+library,"3-HEXENYL CROTONATE, CIS-",168.2,2.46,0,2,26.3,5,0,3,0,Aliphatic_long_chain; Michael_acceptor_1; isolated_alkene
+library,"2-HEXENYL HEXANOATE, TRANS-",198.3,3.47,0,2,26.3,8,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,(Z)-3-HEXENYL ISOBUTYRATE,170.3,2.54,0,2,26.3,5,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,(E)-2-HEXENYL ISOVALERATE,184.3,2.93,0,2,26.3,6,0,1,0,isolated_alkene
+library,3-HEXENYL ISOVALERATE,184.3,2.93,0,2,26.3,6,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,CIS-3-HEXENYL LACTATE,172.2,1.27,1,3,46.5,5,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,3-HEXENYL 2-METHYLBUTYRATE,184.3,2.93,0,2,26.3,6,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,2-HEXENYL OCTANOATE,226.4,4.25,0,2,26.3,10,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,3-HEXENYL PHENYLACETATE,218.3,3.13,0,2,26.3,6,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,(E)-2-HEXENYL PROPIONATE,156.2,2.3,0,2,26.3,5,0,1,0,isolated_alkene
+library,(Z)-3-HEXENYL PROPIONATE,156.2,2.3,0,2,26.3,5,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,(Z)-3-HEXENYL PYRUVATE,170.2,1.47,0,3,43.4,5,0,4,0,Aliphatic_long_chain; alpha_dicarbonyl; diketo_group; isolated_alkene
+library,(E)-2-HEXENYL VALERATE,184.3,3.08,0,2,26.3,7,0,1,1,isolated_alkene
+library,(Z)-3-HEXENYL VALERATE,184.3,3.08,0,2,26.3,7,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,2-HEXYL-4-ACETOXYTETRAHYDROFURAN,214.3,2.68,0,3,35.5,6,0,1,0,Aliphatic_long_chain
+library,HEXYL BENZOATE,206.3,3.42,0,2,26.3,6,0,1,1,Aliphatic_long_chain
+library,N-HEXYL 2-BUTENOATE,170.3,2.69,0,2,26.3,6,0,2,0,Aliphatic_long_chain; Michael_acceptor_1
+library,HEXYL BUTYRATE,172.3,2.91,0,2,26.3,7,0,1,0,Aliphatic_long_chain
+library,ALPHA-HEXYLCINNAMALDEHYDE,216.3,4.24,0,1,17.1,7,0,3,1,Aliphatic_long_chain; Michael_acceptor_1; aldehyde
+library,"2-HEXYL-4,5-DIMETHYL-1,3-DIOXOLANE",186.3,3.11,0,2,18.5,5,0,1,1,Aliphatic_long_chain
+library,HEXYL 2-FUROATE,196.2,3.02,0,3,39.4,6,0,1,1,Aliphatic_long_chain
+library,HEXYL HEPTANOATE,214.3,4.08,0,2,26.3,10,0,1,1,Aliphatic_long_chain
+library,HEXYL HEXANOATE,200.3,3.69,0,2,26.3,9,0,1,1,Aliphatic_long_chain
+library,HEXYL TRANS-2-HEXENOATE,198.3,3.47,0,2,26.3,8,0,2,1,Aliphatic_long_chain; Michael_acceptor_1
+library,2-HEXYLIDENE CYCLOPENTANONE,166.3,3.25,0,1,17.1,4,0,2,1,Aliphatic_long_chain; Michael_acceptor_1
+library,2-HEXYLIDENEHEXANAL,182.3,3.88,0,1,17.1,8,0,3,1,Aliphatic_long_chain; Michael_acceptor_1; aldehyde
+library,HEXYL ISOBUTYRATE,172.3,2.77,0,2,26.3,6,0,1,0,Aliphatic_long_chain
+library,HEXYL ISOVALERATE,186.3,3.16,0,2,26.3,7,0,1,1,Aliphatic_long_chain
+library,"2-HEXYL-5 OR 6-KETO-1,4-DIOXANE",186.3,1.9,0,3,35.5,5,0,1,0,Aliphatic_long_chain
+library,HEXYL 3-MERCAPTOBUTANOATE,204.3,2.82,1,3,26.3,7,0,2,0,Aliphatic_long_chain; thiol_2
+library,HEXYL 2-METHYLBUTYRATE,186.3,3.16,0,2,26.3,7,0,1,1,Aliphatic_long_chain
+library,HEXYL NONANOATE,242.4,4.86,0,2,26.3,12,0,1,1,Aliphatic_long_chain
+library,HEXYL OCTANOATE,228.4,4.47,0,2,26.3,11,0,1,1,Aliphatic_long_chain
+library,HEXYL PHENYLACETATE,220.3,3.35,0,2,26.3,7,0,1,1,Aliphatic_long_chain
+library,HEXYL PROPIONATE,158.2,2.52,0,2,26.3,6,0,1,0,Aliphatic_long_chain
+library,2-HEXYLTHIOPHENE,168.3,3.87,0,1,0.0,5,0,1,1,Aliphatic_long_chain
+library,L-HISTIDINE,155.2,-0.64,3,3,92.0,3,0,0,0,-
+library,"(-)-HOMOERIODICTYOL, SODIUM SALT",302.3,2.52,3,6,96.2,2,0,1,0,flavanoid
+library,HYDRATROPIC ALDEHYDE PROPYLENE GLYCOL ACETAL,192.3,2.55,0,2,18.5,2,0,0,0,-
+library,6-HYDROXYCARVONE,166.2,2.37,1,2,37.3,1,0,1,0,isolated_alkene
+library,HYDROXYCITRONELLAL,172.3,2.15,1,2,37.3,6,0,1,0,aldehyde
+library,HYDROXYCITRONELLAL DIETHYL ACETAL,246.4,3.35,1,3,38.7,10,0,2,1,het-C-het_not_in_ring; non_ring_acetal
+library,HYDROXYCITRONELLAL DIMETHYL ACETAL,218.3,2.57,1,3,38.7,8,0,2,0,het-C-het_not_in_ring; non_ring_acetal
+library,HYDROXYCITRONELLAL PROPYLENEGLYCOL ACETAL,230.3,2.72,1,3,38.7,6,0,0,0,-
+library,HYDROXYCITRONELLOL,174.3,1.95,2,2,40.5,6,0,0,0,-
+library,"5-HYDROXY-2,4-DECADIENOIC ACID DELTA-LACTONE",166.2,2.37,0,2,30.2,4,0,1,0,Aliphatic_long_chain
+library,5-HYDROXY-2-DECENOIC ACID DELTA-LACTONE,168.2,2.44,0,2,26.3,4,0,1,0,Aliphatic_long_chain
+library,5-HYDROXY-7-DECENOIC ACID DELTA-LACTONE,168.2,2.44,0,2,26.3,3,0,1,0,isolated_alkene
+library,6-HYDROXYDIHYDROTHEASPIRANE,212.3,2.89,1,2,29.5,0,0,0,0,-
+library,"4-HYDROXY-3,5-DIMETHOXYBENZALDEHYDE",182.2,1.22,1,4,55.8,3,0,1,0,aldehyde
+library,"4-HYDROXY-2,3-DIMETHYL-2,4-NONADIENOIC ACID GAMMA LACTONE",180.2,2.95,0,2,26.3,3,0,1,0,Aliphatic_long_chain
+library,"6-HYDROXY-3,7-DIMETHYLOCTANOIC ACID LACTONE",170.3,2.37,0,2,26.3,1,0,0,0,-
+library,(Z)-4-HYDROXY-6-DODECENOIC ACID LACTONE,196.3,3.22,0,2,26.3,6,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,5-HYDROXY-2-DODECENOIC ACID LACTONE,196.3,3.22,0,2,26.3,6,0,1,1,Aliphatic_long_chain
+library,"1-HYDROXYETHYLIDENE-1,1-DIPHOSPHONIC ACID",206.0,-0.99,5,3,135.3,2,0,2,0,gte_2_free_phos; phosphor
+library,"4-HYDROXY-4-(3-HYDROXY-1-BUTENYL)-3,5,5-TRIMETHYL-2-CYCLOHEXEN-1-ONE",224.3,1.6,2,3,57.5,2,0,1,0,isolated_alkene
+library,HYDROXY(4-HYDROXY-3-METHOXYPHENYL)ACETIC ACID,198.2,0.52,3,4,87.0,3,0,0,0,-
+library,1-(2-HYDROXY-4-ISOBUTOXYPHENYL)-3-(PYRIDIN-2-YL)PROPAN-1-ONE,299.4,3.64,1,4,59.4,7,0,0,1,-
+library,2-HYDROXY-4-METHOXYBENZALDEHYDE,152.1,1.21,1,3,46.5,2,0,1,0,aldehyde
+library,N-(4-HYDROXY-3-METHOXYBENZYL)-8-METHYL-6-NONENAMIDE,305.4,3.79,2,3,58.6,9,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,1-(4-HYDROXY-3-METHOXYPHENYL)DECAN-3-ONE,278.4,4.26,1,3,46.5,10,0,2,1,Aliphatic_long_chain; gte_10_carbon_sb_chain
+library,1-(2-HYDROXY-4-METHOXYPHENYL)-3-(PYRIDIN-2-YL)PROPAN-1-ONE,257.3,2.61,1,4,59.4,5,0,0,0,-
+library,2-HYDROXY-5-METHYLACETOPHENONE,150.2,1.9,1,2,37.3,1,0,0,0,-
+library,2-(2-HYDROXY-4-METHYL-3-CYCLOHEXENYL)PROPIONIC ACID GAMMA-LACTONE,166.2,1.9,0,2,26.3,0,0,1,0,isolated_alkene
+library,4-HYDROXY-4-METHYL-7-CIS-DECANOIC ACID GAMMA LACTONE,182.3,2.83,0,2,26.3,4,0,1,0,isolated_alkene
+library,"2-HYDROXYMETHYL-6,6-DIMETHYLBICYCLO(3.1.1)HEPT-2-ENYL FORMATE",180.2,2.15,0,2,26.3,3,0,2,0,aldehyde; isolated_alkene
+library,"4-HYDROXYMETHYL-2,6-DI-TERTBUTYLPHENOL",236.4,3.48,2,2,40.5,1,0,0,1,-
+library,10-HYDROXYMETHYLENE-2-PINENE,166.3,2.36,1,1,20.2,2,0,1,0,isolated_alkene
+library,"(+/-)-3-HYDROXY-3-METHYL-2,4-NONANEDIONE",186.3,1.48,1,3,54.4,6,0,2,0,Aliphatic_long_chain; beta-keto/anhydride
+library,4-HYDROXY-3-METHYLOCTANOIC ACID LACTONE,156.2,2.13,0,2,26.3,3,0,0,0,-
+library,3-(HYDROXYMETHYL)-2-OCTANONE,158.2,1.76,1,2,37.3,6,0,1,0,Aliphatic_long_chain
+library,1-(3-HYDROXY-5-METHYL-2-THIENYL)ETHANONE,156.2,1.96,1,3,37.3,1,0,1,0,thiophene_hydroxy(28)
+library,"HYDROXYNONANOIC ACID, DELTA-LACTONE",156.2,2.27,0,2,26.3,3,0,0,0,-
+library,3-HYDROXY-4-PHENYLBUTAN-2-ONE,164.2,1.18,1,2,37.3,3,0,0,0,-
+library,4-(P-HYDROXYPHENYL)-2-BUTANONE,164.2,1.91,1,2,37.3,3,0,0,0,-
+library,2-(2-HYDROXYPHENYL) CYCLOPROPANECARBOXYLIC ACID DELTA LACTONE,160.2,1.71,0,2,26.3,0,0,1,0,phenol_ester
+library,1-(2-HYDROXYPHENYL)-3-(PYRIDIN-4-YL)PROPAN-1-ONE,227.3,2.6,1,3,50.2,4,0,0,0,-
+library,(+/-)-2-HYDROXYPIPERITONE,168.2,2.45,1,2,37.3,1,0,0,0,-
+library,"2-HYDROXY-3,5,5-TRIMETHYL-2-CYCLOHEXENONE",154.2,2.21,1,2,37.3,0,0,0,0,-
+library,5-HYDROXYUNDECANOIC ACID LACTONE,184.3,3.05,0,2,26.3,5,0,1,1,Aliphatic_long_chain
+library,5-HYDROXY-8-UNDECENOIC ACID DELTA-LACTONE,182.3,2.83,0,2,26.3,4,0,1,0,isolated_alkene
+library,ALPHA-IONENE,174.3,3.61,0,0,0.0,0,0,0,1,-
+library,ALPHA-IONOL,194.3,3.31,1,1,20.2,2,0,1,1,isolated_alkene
+library,BETA-IONOL,194.3,3.45,1,1,20.2,2,0,0,1,-
+library,ALPHA-IONONE,192.3,3.51,0,1,17.1,2,0,2,1,Michael_acceptor_1; isolated_alkene
+library,BETA-IONONE,192.3,3.66,0,1,17.1,2,0,1,1,Michael_acceptor_1
+library,BETA-IONONE EPOXIDE,208.3,2.87,0,2,29.6,2,0,2,0,Michael_acceptor_1; Three-membered_heterocycle
+library,GAMMA-IONONE,192.3,3.51,0,1,17.1,2,0,2,1,Michael_acceptor_1; isolated_alkene
+library,BETA-IONYL ACETATE,236.4,4.02,0,2,26.3,3,0,0,1,-
+library,ALPHA-IRONE,206.3,3.76,0,1,17.1,2,0,2,1,Michael_acceptor_1; isolated_alkene
+library,ISOAMBRETTOLIDE,252.4,4.78,0,2,26.3,0,0,1,1,isolated_alkene
+library,ISOAMYL ACETOACETATE,172.2,1.55,0,3,43.4,5,0,1,0,beta-keto/anhydride
+library,ISOAMYL BENZOATE,192.3,2.89,0,2,26.3,4,0,0,0,-
+library,ISOAMYL BUTYRATE,158.2,2.38,0,2,26.3,5,0,0,0,-
+library,ISOAMYL CINNAMATE,218.3,3.29,0,2,26.3,5,0,1,1,Michael_acceptor_1
+library,ISOAMYL 4-(2-FURAN)BUTYRATE,224.3,3.19,0,3,39.4,7,0,0,1,-
+library,ISOAMYL 3-(2-FURAN)PROPIONATE,210.3,2.8,0,3,39.4,6,0,0,0,-
+library,ISOAMYL HEXANOATE,186.3,3.16,0,2,26.3,7,0,1,1,Aliphatic_long_chain
+library,ISOAMYL ISOBUTYRATE,158.2,2.23,0,2,26.3,4,0,0,0,-
+library,ISOAMYL ISOVALERATE,172.3,2.62,0,2,26.3,5,0,0,0,-
+library,ISOAMYL LEVULINATE,186.3,1.94,0,3,43.4,6,0,0,0,-
+library,ISOAMYL 2-METHYLBUTYRATE,172.3,2.62,0,2,26.3,5,0,0,0,-
+library,ISOAMYL NONANOATE,228.4,4.33,0,2,26.3,10,0,1,1,Aliphatic_long_chain
+library,ISOAMYL OCTANOATE,214.3,3.94,0,2,26.3,9,0,1,1,Aliphatic_long_chain
+library,ISOAMYL PHENETHYL ETHER,192.3,3.29,0,1,9.2,6,0,1,1,Aliphatic_long_chain
+library,ISOAMYL PHENYLACETATE,206.3,2.82,0,2,26.3,5,0,0,0,-
+library,ISOAMYL PYRUVATE,158.2,1.16,0,3,43.4,4,0,2,0,alpha_dicarbonyl; diketo_group
+library,ISOAMYL SALICYLATE,208.3,2.6,1,3,46.5,4,0,0,0,-
+library,ISOBORNEOL,154.3,2.19,1,1,20.2,0,0,0,0,-
+library,ISOBORNYL ACETATE,196.3,2.76,0,2,26.3,1,0,0,0,-
+library,ISOBORNYL FORMATE,182.3,2.37,0,2,26.3,2,0,1,0,aldehyde
+library,ISOBORNYL ISOBUTYRATE,224.3,3.4,0,2,26.3,2,0,0,1,-
+library,ISOBORNYL ISOVALERATE,238.4,3.79,0,2,26.3,3,0,0,1,-
+library,ISOBORNYL 2-METHYLBUTYRATE,238.4,3.79,0,2,26.3,3,0,0,1,-
+library,ISOBORNYL PROPIONATE,210.3,3.15,0,2,26.3,2,0,0,1,-
+library,ISOBUTYL ACETOACETATE,158.2,1.16,0,3,43.4,4,0,1,0,beta-keto/anhydride
+library,ISOBUTYL ANGELATE,156.2,2.15,0,2,26.3,3,0,1,0,Michael_acceptor_1
+library,ISOBUTYL ANTHRANILATE,193.2,2.08,1,3,52.3,3,0,1,0,aniline
+library,ISOBUTYL BENZOATE,178.2,2.5,0,2,26.3,3,0,0,0,-
+library,ISOBUTYL CINNAMATE,204.3,2.9,0,2,26.3,4,0,1,0,Michael_acceptor_1
+library,N-ISOBUTYLDECA-TRANS-2-TRANS-4-DIENAMIDE,223.4,3.45,1,1,29.1,8,0,3,1,Aliphatic_long_chain; Michael_acceptor_1; polyene
+library,"2-ISOBUTYL-4,5-DIMETHYLOXAZOLE",153.2,2.49,0,2,26.0,2,0,0,0,-
+library,ISOBUTYL 2-FURANPROPIONATE,196.2,2.41,0,3,39.4,5,0,0,0,-
+library,ISOBUTYL HEPTANOATE,186.3,3.16,0,2,26.3,7,0,1,1,Aliphatic_long_chain
+library,ISOBUTYL HEXANOATE,172.3,2.77,0,2,26.3,6,0,1,0,Aliphatic_long_chain
+library,2-ISOBUTYL-3-METHOXYPYRAZINE,166.2,1.68,0,3,35.0,3,0,0,0,-
+library,ISOBUTYL N-METHYLANTHRANILATE,207.3,2.54,1,3,38.3,4,0,0,0,-
+library,2-ISOBUTYL-3-METHYLPYRAZINE,150.2,1.98,0,2,25.8,2,0,0,0,-
+library,(+/-)-ISOBUTYL 3-METHYLTHIOBUTYRATE,190.3,2.33,0,3,26.3,5,0,0,0,-
+library,ISOBUTYL PHENYLACETATE,192.3,2.43,0,2,26.3,4,0,0,0,-
+library,ISOBUTYL SALICYLATE,194.2,2.21,1,3,46.5,3,0,0,0,-
+library,ISOBUTYL 10-UNDECENOATE,240.4,4.49,0,2,26.3,11,0,4,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2; isolated_alkene
+library,ISOEUGENOL,164.2,2.43,1,2,29.5,2,0,0,0,-
+library,ISOEUGENYL ACETATE,206.2,2.65,0,3,35.5,3,0,1,0,phenol_ester
+library,ISOEUGENYL BENZYL ETHER,254.3,4.31,0,2,18.5,5,0,0,1,-
+library,ISOEUGENYL ETHYL ETHER,192.3,3.13,0,2,18.5,4,0,0,1,-
+library,ISOEUGENYL FORMATE,192.2,2.26,0,3,35.5,4,0,1,0,aldehyde
+library,ISOEUGENYL METHYL ETHER,178.2,2.74,0,2,18.5,3,0,0,0,-
+library,ISOEUGENYL PHENYLACETATE,282.3,3.88,0,3,35.5,5,0,1,1,phenol_ester
+library,ISOJASMONE,164.2,3.02,0,1,17.1,3,0,1,1,isolated_alkene
+library,ALPHA-ISOMETHYLIONONE,206.3,3.9,0,1,17.1,2,0,2,1,Michael_acceptor_1; isolated_alkene
+library,BETA-ISOMETHYLIONONE,206.3,4.05,0,1,17.1,2,0,1,1,Michael_acceptor_1
+library,ALPHA-ISOMETHYLIONYL ACETATE,250.4,4.27,0,2,26.3,3,0,1,1,isolated_alkene
+library,ISOPENTYLIDENEISOPENTYLAMINE,155.3,3.15,0,1,12.4,5,0,1,1,imine_1
+library,3-ISOPROPENYL-6-OXOHEPTANOIC ACID,184.2,2.02,1,2,54.4,6,0,1,0,isolated_alkene
+library,3-ISOPROPENYLPENTANEDIOIC ACID,172.2,1.13,2,2,74.6,5,0,1,0,isolated_alkene
+library,P-ISOPROPYLACETOPHENONE,162.2,3.01,0,1,17.1,2,0,0,1,-
+library,ISOPROPYL BENZOATE,164.2,2.25,0,2,26.3,2,0,0,0,-
+library,P-ISOPROPYLBENZYL ALCOHOL,150.2,2.3,1,1,20.2,2,0,0,0,-
+library,ISOPROPYL CINNAMATE,190.2,2.65,0,2,26.3,3,0,1,0,Michael_acceptor_1
+library,"5-ISOPROPYL-2,6-DIETHYL-2-METHYLTETRAHYDRO-2H-PYRAN",198.3,4.02,0,1,9.2,3,0,0,1,-
+library,ISOPROPYL HEXANOATE,158.2,2.52,0,2,26.3,5,0,1,0,Aliphatic_long_chain
+library,ISOPROPYLIDENEGLYCERYL 5-HYDROXYDECANOATE,302.4,2.79,1,5,65.0,10,0,2,0,Aliphatic_long_chain; gte_10_carbon_sb_chain
+library,S-ISOPROPYL 3-METHYLBUT-2-ENETHIOATE,158.3,2.62,0,2,17.1,2,0,2,0,Michael_acceptor_1; thioester
+library,2-ISOPROPYL-5-METHYL-2-HEXENAL,154.3,2.81,0,1,17.1,4,0,2,0,Michael_acceptor_1; aldehyde
+library,"(+/-)-[R-(E)]-5-ISOPROPYL-8-METHYLNONA-6,8-DIEN-2-ONE",194.3,3.76,0,1,17.1,6,0,1,1,polyene
+library,P-ISOPROPYLPHENYLACETALDEHYDE,162.2,2.55,0,1,17.1,3,0,1,0,aldehyde
+library,ISOPROPYL PHENYLACETATE,178.2,2.18,0,2,26.3,3,0,0,0,-
+library,3-(P-ISOPROPYLPHENYL)PROPIONALDEHYDE,176.3,2.94,0,1,17.1,4,0,1,0,aldehyde
+library,"2-ISOPROPYL-N,2,3-TRIMETHYLBUTYRAMIDE",171.3,2.05,1,1,29.1,3,0,0,0,-
+library,ISOPULEGOL,154.3,2.36,1,1,20.2,1,0,1,0,isolated_alkene
+library,ISOPULEGONE,152.2,2.57,0,1,17.1,1,0,1,0,isolated_alkene
+library,ISOPULEGYL ACETATE,196.3,2.93,0,2,26.3,2,0,1,0,isolated_alkene
+library,ISOVALERALDEHYDE DIETHYL ACETAL,160.3,2.43,0,2,18.5,6,0,2,0,het-C-het_not_in_ring; non_ring_acetal
+library,ISOVALERALDEHYDE GLYCERYL ACETAL,160.2,0.77,1,3,38.7,3,0,0,0,-
+library,"JASMONE, CIS-",164.2,3.02,0,1,17.1,3,0,1,1,isolated_alkene
+library,N-LACTOYL ETHANOLAMINE PHOSPHATE,213.1,-1.41,4,4,116.1,5,0,2,0,Aliphatic_long_chain; phosphor
+library,LAURIC ALDEHYDE,184.3,4.11,0,1,17.1,10,0,4,1,Aliphatic_long_chain; aldehyde; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,LAUROYL DIETHANOLAMIDE,287.4,2.72,2,3,60.8,14,0,3,0,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,LAURYL ACETATE,228.4,4.47,0,2,26.3,11,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,LAURYL ALCOHOL,186.3,3.9,1,1,20.2,10,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,LEVULOSE,180.2,-3.22,5,6,110.4,1,0,0,0,-
+library,L-FENCHONE,152.2,2.4,0,1,17.1,0,0,0,0,-
+library,LIGNIN,465.5,3.41,4,8,182.8,5,0,5,1,Sulfonic_acid_2; azo_A(324); azo_aryl; diazo_group; gte_2_sulfonic_acid
+library,LINALOOL,154.3,2.67,1,1,20.2,4,0,1,0,isolated_alkene
+library,LINALOOL OXIDE,170.3,1.88,1,2,29.5,2,0,1,0,isolated_alkene
+library,LINALOOL OXIDE PYRANOID,170.3,1.88,1,2,29.5,1,0,1,0,isolated_alkene
+library,LINALYL ACETATE,196.3,3.24,0,2,26.3,5,0,1,1,isolated_alkene
+library,LINALYL ANTHRANILATE,273.4,4.12,1,3,52.3,6,0,2,1,aniline; isolated_alkene
+library,LINALYL BENZOATE,258.4,4.53,0,2,26.3,6,0,1,1,isolated_alkene
+library,LINALYL BUTYRATE,224.3,4.02,0,2,26.3,7,0,1,1,isolated_alkene
+library,LINALYL CINNAMATE,284.4,4.93,0,2,26.3,7,0,2,1,Michael_acceptor_1; isolated_alkene
+library,LINALYL FORMATE,182.3,2.85,0,2,26.3,6,0,2,0,aldehyde; isolated_alkene
+library,LINALYL HEXANOATE,252.4,4.8,0,2,26.3,9,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,LINALYL ISOBUTYRATE,224.3,3.88,0,2,26.3,6,0,1,1,isolated_alkene
+library,LINALYL ISOVALERATE,238.4,4.27,0,2,26.3,7,0,1,1,isolated_alkene
+library,LINALYL PHENYLACETATE,272.4,4.46,0,2,26.3,7,0,1,1,isolated_alkene
+library,LINALYL PROPIONATE,210.3,3.63,0,2,26.3,6,0,1,1,isolated_alkene
+library,L-MENTHYL BUTYRATE,226.4,3.79,0,2,26.3,4,0,0,1,-
+library,"L-8-P-MENTHENE-1,2-EPOXIDE",152.2,2.52,0,1,12.5,1,0,2,0,Three-membered_heterocycle; isolated_alkene
+library,MAGNOLOL,266.3,4.22,2,2,40.5,5,0,1,1,isolated_alkene
+library,MALTOL PROPIONATE,182.2,1.26,0,4,56.5,2,0,0,0,-
+library,MALTYL ISOBUTYRATE,196.2,1.51,0,4,56.5,2,0,0,0,-
+library,MENADIOL SODIUM DIPHOSPHATE,334.2,2.09,4,4,133.5,4,0,3,0,aryl_phosphonate; gte_2_free_phos; phosphor
+library,"P-MENTHA-1,8-DIEN-7-OL",152.2,2.28,1,1,20.2,2,0,1,0,isolated_alkene
+library,"CIS- AND TRANS-P-1(7),8-MENTHADIEN-2-YL ACETATE",194.3,2.85,0,2,26.3,3,0,1,0,isolated_alkene
+library,P-MENTHAN-2-ONE,154.3,2.65,0,1,17.1,1,0,0,0,-
+library,P-MENTHA-8-THIOL-3-ONE,186.3,2.7,1,2,17.1,1,0,1,0,thiol_2
+library,P-MENTH-1-ENE-9-AL,152.2,2.57,0,1,17.1,2,0,2,0,aldehyde; isolated_alkene
+library,"8-P-MENTHENE-1,2-DIOL",170.3,1.47,2,2,40.5,1,0,1,0,isolated_alkene
+library,1-P-MENTHENE-8-THIOL,170.3,3.44,1,1,0.0,1,0,2,1,isolated_alkene; thiol_2
+library,P-MENTH-1-EN-3-OL,356.4,3.2,1,6,66.4,3,0,0,1,-
+library,P-MENTH-3-EN-1-OL,154.3,2.5,1,1,20.2,1,0,1,0,isolated_alkene
+library,1-P-MENTHEN-9-YL ACETATE,196.3,2.93,0,2,26.3,3,0,1,0,isolated_alkene
+library,MENTHOL,156.3,2.44,1,1,20.2,1,0,0,0,-
+library,MENTHONE,154.3,2.65,0,1,17.1,1,0,0,0,-
+library,"MENTHONE 1,2-GLYCEROL KETAL",228.3,2.18,1,3,38.7,2,0,0,0,-
+library,MENTHONE-8-THIOACETATE,228.4,3.05,0,3,34.1,2,0,1,1,thioester
+library,2-(L-MENTHOXY)ETHANOL,200.3,2.46,1,2,29.5,4,0,0,0,-
+library,"3-(L-MENTHOXY)-2-METHYLPROPANE-1,2-DIOL",244.4,2.21,2,3,49.7,5,0,0,0,-
+library,"3-L-MENTHOXYPROPANE-1,2-DIOL",230.3,1.82,2,3,49.7,5,0,0,0,-
+library,MENTHYL ACETATE,198.3,3.01,0,2,26.3,2,0,0,1,-
+library,L-MENTHYL ACETOACETATE,240.3,2.97,0,3,43.4,4,0,1,0,beta-keto/anhydride
+library,L-MENTHYL ETHYLENE GLYCOL CARBONATE,244.3,2.59,1,4,55.8,4,0,0,0,-
+library,MENTHYL FORMATE,184.3,2.62,0,2,26.3,3,0,1,0,aldehyde
+library,"L-MENTHYL (R,S)-3-HYDROXYBUTYRATE",242.4,2.76,1,3,46.5,4,0,0,0,-
+library,MENTHYL ISOVALERATE,240.4,4.04,0,2,26.3,4,0,0,1,-
+library,L-MENTHYL LACTATE,228.3,2.37,1,3,46.5,3,0,0,0,-
+library,1-MENTHYL METHYL ETHER,170.3,3.09,0,1,9.2,2,0,0,1,-
+library,MENTHYL PROPIONATE,212.3,3.4,0,2,26.3,3,0,0,1,-
+library,MENTHYL PROPYLENE GLYCOL CARBONATE,258.4,2.98,1,4,55.8,4,0,0,0,-
+library,"L-MENTHYL 1,2-PROPYLENE GLYCOL CARBONATE",274.4,2.26,3,4,87.0,5,0,0,0,-
+library,MENTHYL PYRROLIDONECARBOXYLATE,267.4,2.27,1,3,55.4,3,0,0,0,-
+library,MENTHYL VALERATE,240.4,4.04,0,2,26.3,4,0,0,1,-
+library,3-MERCAPTOHEPTYL ACETATE,190.3,2.43,1,3,26.3,6,0,1,0,thiol_2
+library,3-MERCAPTOHEXYL ACETATE,176.3,2.04,1,3,26.3,5,0,1,0,thiol_2
+library,3-MERCAPTOHEXYL BUTYRATE,204.3,2.82,1,3,26.3,7,0,1,0,thiol_2
+library,3-MERCAPTOHEXYL HEXANOATE,232.4,3.6,1,3,26.3,9,0,2,1,Aliphatic_long_chain; thiol_2
+library,3-MERCAPTO-3-METHYL-1-BUTYL ACETATE,162.3,1.65,1,3,26.3,3,0,1,0,thiol_2
+library,3-MERCAPTO-3-METHYLBUTYL ISOVALERATE,204.3,2.67,1,3,26.3,5,0,1,0,thiol_2
+library,"2,3 OR 10-MERCAPTOPINANE",170.3,3.13,1,1,0.0,0,0,1,1,thiol_2
+library,METHIONAL DIETHYL ACETAL,178.3,2.14,0,3,18.5,7,0,2,0,het-C-het_not_in_ring; non_ring_acetal
+library,METHIONYL BUTYRATE,176.3,2.08,0,3,26.3,6,0,1,0,Aliphatic_long_chain
+library,L-METHIONYLGLYCINE,206.3,-0.73,3,4,92.4,6,0,0,0,-
+library,2-METHOXYACETOPHENONE,150.2,1.9,0,2,26.3,2,0,0,0,-
+library,P-METHOXY-ALPHA-METHYLCINNAMALDEHYDE,176.2,2.3,0,2,26.3,3,0,2,0,Michael_acceptor_1; aldehyde
+library,2-METHOXYBENZOIC ACID,152.1,1.39,1,2,46.5,2,0,0,0,-
+library,3-METHOXYBENZOIC ACID,152.1,1.39,1,2,46.5,2,0,0,0,-
+library,O-METHOXYCINNAMALDEHYDE,162.2,1.91,0,2,26.3,3,0,2,0,Michael_acceptor_1; aldehyde
+library,P-METHOXYCINNAMALDEHYDE,162.2,1.91,0,2,26.3,3,0,2,0,Michael_acceptor_1; aldehyde
+library,TRANS- AND CIS-1-METHOXY-1-DECENE,170.3,3.9,0,1,9.2,8,0,2,1,Aliphatic_long_chain; acyclic_C=C-O
+library,(S1)-METHOXY-3-HEPTANETHIOL,162.3,2.51,1,2,9.2,6,0,1,0,thiol_2
+library,2-METHOXY-(3 OR 5 OR 6)-ISOPROPYLPYRAZINE,152.2,1.51,0,3,35.0,3,0,0,0,-
+library,N1-(2-METHOXY-4-METHYLBENZYL)-N2-(2-(5-METHYLPYRIDIN-2-YL)ETHYL)OXALAMIDE,341.4,1.68,2,4,80.3,6,0,2,0,alpha_dicarbonyl; diketo_group
+library,N1-(2-METHOXY-4-METHYLBENZYL)-N2-(2-(PYRIDIN-2-YL) ETHYL)OXALAMIDE,327.4,1.37,2,4,80.3,6,0,2,0,alpha_dicarbonyl; diketo_group
+library,2-METHOXY-3-(1-METHYLPROPYL)PYRAZINE,166.2,2.0,0,3,35.0,3,0,0,0,-
+library,4-(P-METHOXYPHENYL)-2-BUTANONE,178.2,2.22,0,2,26.3,4,0,0,0,-
+library,1-(4-METHOXYPHENYL)-4-METHYL-1-PENTEN-3-ONE,204.3,2.93,0,2,26.3,4,0,1,0,Michael_acceptor_1
+library,1-(P-METHOXYPHENYL)-1-PENTEN-3-ONE,190.2,2.69,0,2,26.3,4,0,1,0,Michael_acceptor_1
+library,1-(P-METHOXYPHENYL)-2-PROPANONE,164.2,1.83,0,2,26.3,3,0,0,0,-
+library,2-METHOXY-6-(2-PROPENYL)PHENOL,164.2,2.13,1,2,29.5,3,0,1,0,isolated_alkene
+library,2-METHOXY-4-PROPYLPHENOL,166.2,2.35,1,2,29.5,3,0,0,0,-
+library,6-METHOXYQUINOLINE,159.2,2.24,0,2,22.1,1,0,0,0,-
+library,2-METHOXY-4-VINYLPHENOL,150.2,2.04,1,2,29.5,2,0,0,0,-
+library,METHYL 1-ACETOXYCYCLOHEXYL KETONE,184.2,1.84,0,3,43.4,2,0,0,0,-
+library,(+/-)-METHYL 5-ACETOXYHEXANOATE,188.2,1.28,0,4,52.6,5,0,0,0,-
+library,METHYL 3-ACETOXY-2-METHYLBUTYRATE,174.2,0.75,0,4,52.6,3,0,0,0,-
+library,METHYL 3-ACETOXYOCTANOATE,216.3,2.06,0,4,52.6,7,0,1,0,Aliphatic_long_chain
+library,METHYL N-ACETYLANTHRANILATE,193.2,1.43,1,3,55.4,2,0,0,0,-
+library,METHYL-ALPHA-IONONE,206.3,3.9,0,1,17.1,3,0,2,1,Michael_acceptor_1; isolated_alkene
+library,METHYL ANISATE,166.2,1.48,0,3,35.5,2,0,0,0,-
+library,METHYL ANTHRANILATE,151.2,1.06,1,3,52.3,1,0,1,0,aniline
+library,4-METHYLBENZALDEHYDE PROPYLENEGLYCOL ACETAL,178.2,2.43,0,2,18.5,1,0,0,0,-
+library,S-METHYL BENZOTHIOATE,152.2,2.19,0,2,17.1,1,0,1,0,thioester
+library,ALPHA-METHYLBENZYL ACETATE,164.2,2.31,0,2,26.3,2,0,0,0,-
+library,METHYL BENZYL DISULFIDE,170.3,3.2,0,2,0.0,3,0,2,1,disulfide_acyclic; disulphide
+library,ALPHA-METHYLBENZYL FORMATE,150.2,1.92,0,2,26.3,3,0,1,0,aldehyde
+library,ALPHA-METHYLBENZYL PROPIONATE,178.2,2.7,0,2,26.3,3,0,0,0,-
+library,4-METHYLBIPHENYL,168.2,3.66,0,0,0.0,1,0,0,1,-
+library,(Z)-3-HEXENYL(E)-2-METHYL-2-BUTENOATE,182.3,2.85,0,2,26.3,5,0,3,0,Aliphatic_long_chain; Michael_acceptor_1; isolated_alkene
+library,2-METHYLBUTYL ISOVALERATE,172.3,2.62,0,2,26.3,5,0,0,0,-
+library,2-METHYLBUTYL 3-METHYL-2-BUTENOATE,170.3,2.54,0,2,26.3,4,0,1,0,Michael_acceptor_1
+library,2-METHYLBUTYL 2-METHYLBUTYRATE,172.3,2.62,0,2,26.3,5,0,0,0,-
+library,METHYL CINNAMATE,162.2,1.87,0,2,26.3,2,0,1,0,Michael_acceptor_1
+library,6-METHYLCOUMARIN,160.2,2.1,0,2,30.2,0,0,1,0,cumarine
+library,"N-(2-METHYLCYCLOHEXYL)-2,3,4,5,6-PENTAFLUOROBENZAMIDE",307.3,3.69,1,1,29.1,2,0,2,1,halogenated_ring_1; halogenated_ring_2
+library,METHYL(E)-2-(Z)-4-DECADIENOATE,182.3,2.85,0,2,26.3,6,0,3,0,Aliphatic_long_chain; Michael_acceptor_1; polyene
+library,GAMMA-METHYLDECALACTONE,184.3,3.05,0,2,26.3,5,0,1,1,Aliphatic_long_chain
+library,3-METHYL-GAMMA-DECALACTONE,184.3,2.91,0,2,26.3,5,0,1,0,Aliphatic_long_chain
+library,METHYL 2-DECENOATE,184.3,3.08,0,2,26.3,7,0,2,1,Aliphatic_long_chain; Michael_acceptor_1
+library,METHYL-DELTA-IONONE,206.3,3.76,0,1,17.1,3,0,2,1,Michael_acceptor_1; isolated_alkene
+library,METHYL DIHYDROJASMONATE,226.3,2.73,0,3,43.4,6,0,1,0,Aliphatic_long_chain
+library,"4-METHYL-2,6-DIMETHOXYPHENOL",168.2,1.72,1,3,38.7,2,0,0,0,-
+library,"METHYL N,N-DIMETHYLANTHRANILATE",179.2,1.54,0,3,29.5,2,0,0,0,-
+library,"METHYL 3,7-DIMETHYL-6-OCTENOATE",184.3,2.93,0,2,26.3,5,0,1,0,isolated_alkene
+library,"4-(3,4-METHYLENEDIOXYPHENYL)-2-BUTANONE",192.2,1.94,0,3,35.5,3,0,0,0,-
+library,"3-(3,4-METHYLENEDIOXYPHENYL)-2-METHYLPROPANAL",192.2,1.79,0,3,35.5,3,0,1,0,aldehyde
+library,METHYL N-FORMYLANTHRANILATE,179.2,1.04,1,3,55.4,3,0,1,0,aldehyde
+library,METHYL FURFURACRYLATE,152.1,1.47,0,3,39.4,2,0,1,0,Michael_acceptor_1
+library,METHYL FURFURYL DISULFIDE,160.3,2.79,0,3,13.1,3,0,2,0,disulfide_acyclic; disulphide
+library,METHYL 3-(FURFURYLTHIO)PROPIONATE,200.3,2.08,0,4,39.4,5,0,1,0,Aliphatic_long_chain
+library,3-(5-METHYL-2-FURYL)-BUTANAL,152.2,2.28,0,2,30.2,3,0,1,0,aldehyde
+library,2-METHYL-3-FURYL 2-METHYL-3-TETRAHYDROFURYL DISULFIDE,230.4,3.51,0,4,22.4,3,0,2,1,disulfide_acyclic; disulphide
+library,2-METHYL-3-FURYL METHYLTHIOMETHYL DISULFIDE,206.4,3.65,0,4,13.1,4,0,5,1,Aliphatic_long_chain; disulfide_acyclic; disulphide; het-C-het_not_in_ring; non_ring_CH2O_acetal
+library,3-[(2-METHYL-3-FURYL)THIO]BUTANAL,184.3,2.66,0,3,30.2,4,0,1,0,aldehyde
+library,(+/-)-3-[(2-METHYL-3-FURYL)THIO]-2-BUTANONE,184.3,2.66,0,3,30.2,3,0,0,0,-
+library,3-((2-METHYL-3-FURYL)THIO)-4-HEPTANONE,226.3,3.83,0,3,30.2,6,0,0,1,-
+library,4-((2-METHYL-3-FURYL)THIO)-5-NONANONE,254.4,4.61,0,3,30.2,8,0,0,1,-
+library,6-METHYL-5-HEPTEN-2-YL ACETATE,170.3,2.68,0,2,26.3,4,0,1,0,isolated_alkene
+library,5-METHYLHEXYL ACETATE,158.2,2.38,0,2,26.3,5,0,1,0,Aliphatic_long_chain
+library,ALPHA-METHYL-BETA-HYDROXYPROPYL ALPHA-METHYL-BETA-MERCAPTOPROPYL SULFIDE,194.4,2.2,2,3,20.2,4,0,1,0,thiol_2
+library,METHYL-BETA-IONONE,206.3,4.05,0,1,17.1,3,0,1,1,Michael_acceptor_1
+library,METHYL ISOPENTYL DISULFIDE,150.3,3.04,0,2,0.0,4,0,3,1,Aliphatic_long_chain; disulfide_acyclic; disulphide
+library,METHYL JASMONATE,224.3,2.5,0,3,43.4,5,0,1,0,isolated_alkene
+library,METHYL LAURATE,214.3,4.08,0,2,26.3,10,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,METHYL O-METHOXYBENZOATE,166.2,1.48,0,3,35.5,2,0,0,0,-
+library,1-METHYL-3-METHOXY-4-ISOPROPYLBENZENE,164.2,3.13,0,1,9.2,2,0,0,1,-
+library,METHYL N-METHYLANTHRANILATE,165.2,1.51,1,3,38.3,2,0,0,0,-
+library,3-METHYL-2(3-METHYLBUT-2-EN-1-YL)FURAN,150.2,3.1,0,1,13.1,2,0,1,1,isolated_alkene
+library,METHYL 2-METHYL-3-FURYL DISULFIDE,160.3,2.96,0,3,13.1,2,0,2,0,disulfide_acyclic; disulphide
+library,METHYL 2-METHYLPHENYL DISULFIDE,170.3,3.37,0,2,0.0,2,0,2,1,disulfide_acyclic; disulphide
+library,4-METHYL-2-(METHYLTHIOMETHYL)-2-HEXENAL,172.3,2.52,0,2,17.1,5,0,2,0,Michael_acceptor_1; aldehyde
+library,5-METHYL-2-(METHYLTHIOMETHYL)-2-HEXENAL,172.3,2.52,0,2,17.1,5,0,2,0,Michael_acceptor_1; aldehyde
+library,4-METHYL-2-(METHYLTHIOMETHYL)-2-PENTENAL,158.3,2.13,0,2,17.1,4,0,2,0,Michael_acceptor_1; aldehyde
+library,METHYL MYRISTATE,242.4,4.86,0,2,26.3,12,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,METHYL BETA-NAPHTHYL KETONE,170.2,3.04,0,1,17.1,1,0,0,1,-
+library,"3-METHYL-2,4-NONANEDIONE",170.3,2.36,0,2,34.1,6,0,2,0,Aliphatic_long_chain; beta-keto/anhydride
+library,METHYL NONANOATE,172.3,2.91,0,2,26.3,7,0,1,0,Aliphatic_long_chain
+library,4-METHYLNONANOIC ACID,172.3,3.07,1,1,37.3,7,0,1,1,Aliphatic_long_chain
+library,METHYL 2-NONENOATE,170.3,2.69,0,2,26.3,6,0,2,0,Aliphatic_long_chain; Michael_acceptor_1
+library,METHYL 3-NONENOATE,170.3,2.69,0,2,26.3,6,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,METHYL 2-NONYNOATE,168.2,2.13,0,2,26.3,4,0,4,0,Aliphatic_long_chain; Michael_acceptor_5; activated_acetylene; triple_bond
+library,METHYL OCTANOATE,158.2,2.52,0,2,26.3,6,0,1,0,Aliphatic_long_chain
+library,4-METHYLOCTANOIC ACID,158.2,2.68,1,1,37.3,6,0,0,0,-
+library,METHYL 2-OCTENOATE,156.2,2.3,0,2,26.3,5,0,2,0,Aliphatic_long_chain; Michael_acceptor_1
+library,METHYL CIS-4-OCTENOATE,156.2,2.3,0,2,26.3,5,0,1,0,isolated_alkene
+library,METHYL CIS-5-OCTENOATE,156.2,2.3,0,2,26.3,5,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,METHYL OCTYL SULFIDE,160.3,3.71,0,1,0.0,7,0,1,1,Aliphatic_long_chain
+library,METHYL 2-OCTYNOATE,154.2,1.74,0,2,26.3,3,0,4,0,Aliphatic_long_chain; Michael_acceptor_5; activated_acetylene; triple_bond
+library,"4-METHYL-2-PENTYL-1,3-DIOXOLANE",158.2,2.33,0,2,18.5,4,0,1,0,Aliphatic_long_chain
+library,4-METHYLPENTYL ISOVALERATE,186.3,3.01,0,2,26.3,6,0,1,1,Aliphatic_long_chain
+library,ALPHA-METHYLPHENETHYL BUTYRATE,206.3,2.96,0,2,26.3,5,0,0,0,-
+library,METHYL PHENYLACETATE,150.2,1.4,0,2,26.3,2,0,0,0,-
+library,2-METHYL-4-PHENYL-2-BUTANOL,164.2,2.39,1,1,20.2,3,0,0,0,-
+library,3-METHYL-4-PHENYL-3-BUTENE-2-ONE,160.2,2.68,0,1,17.1,2,0,1,0,Michael_acceptor_1
+library,2-METHYL-4-PHENYL-2-BUTYL ACETATE,206.3,2.96,0,2,26.3,4,0,0,0,-
+library,2-METHYL-4-PHENYL-2-BUTYL ISOBUTYRATE,234.3,3.6,0,2,26.3,5,0,0,1,-
+library,2-METHYL-4-PHENYLBUTYRALDEHYDE,162.2,2.45,0,1,17.1,4,0,1,0,aldehyde
+library,3-METHYL-2-PHENYLBUTYRALDEHYDE,162.2,2.63,0,1,17.1,3,0,1,0,aldehyde
+library,METHYL 4-PHENYLBUTYRATE,178.2,2.18,0,2,26.3,4,0,0,0,-
+library,METHYL PHENYL DISULFIDE,156.3,3.06,0,2,0.0,2,0,2,1,disulfide_acyclic; disulphide
+library,METHYL BETA-PHENYLGLYCIDATE,178.2,1.3,0,3,38.8,2,0,2,0,Three-membered_heterocycle; activated_S#O_3_ring
+library,3-METHYL-3-PHENYL GLYCIDIC ACID ETHYL ESTER,206.2,1.86,0,3,38.8,3,0,2,0,Three-membered_heterocycle; activated_S#O_3_ring
+library,5-METHYL-2-PHENYL-2-HEXENAL,188.3,3.32,0,1,17.1,4,0,2,1,Michael_acceptor_1; aldehyde
+library,4-METHYL-1-PHENYL-2-PENTANONE,176.3,2.84,0,1,17.1,4,0,0,0,-
+library,4-METHYL-2-PHENYL-2-PENTENAL,174.2,2.92,0,1,17.1,3,0,2,0,Michael_acceptor_1; aldehyde
+library,METHYL 3-PHENYLPROPIONATE,164.2,1.79,0,2,26.3,3,0,0,0,-
+library,2-METHYL-2-(METHYLDITHIO)PROPANAL,150.3,1.98,0,3,17.1,3,0,3,0,aldehyde; disulfide_acyclic; disulphide
+library,2-METHYL-3-(P-ISOPROPYLPHENYL) PROPIONALDEHYDE,190.3,3.19,0,1,17.1,4,0,1,1,aldehyde
+library,3-METHYL-5-PROPYL-2-CYCLOHEXEN-1-ONE,152.2,2.71,0,1,17.1,2,0,0,0,-
+library,2-METHYLPROPYL-3-METHYLBUTYRATE,158.2,2.23,0,2,26.3,4,0,0,0,-
+library,"2-METHYL-4-PROPYL-1,3-OXATHIANE",160.3,2.65,0,2,9.2,2,0,0,0,-
+library,"(+/-)-4-METHYL-2-PROPYL-1,3-OXATHIANE",160.3,2.65,0,2,9.2,2,0,0,0,-
+library,METHYL PROPYL TRISULFIDE,154.3,3.06,0,3,0.0,4,0,4,1,Aliphatic_long_chain; disulfide_acyclic; disulphide; polysulfide
+library,METHYL SALICYLATE,152.1,1.18,1,3,46.5,1,0,0,0,-
+library,METHYL P-TERT-BUTYLPHENYLACETATE,206.3,2.7,0,2,26.3,2,0,0,0,-
+library,(+/-)-2-METHYLTETRAHYDROFURAN-3-THIOL ACETATE,160.2,1.44,0,3,26.3,1,0,1,0,thioester
+library,"7-METHYL-4,4A,5,6-TETRAHYDRO-2(3H)-NAPHTHALENONE",162.2,2.63,0,1,17.1,0,0,0,0,-
+library,4-METHYL-5-THIAZOLEETHANOL ACETATE,185.2,1.56,0,4,39.2,3,0,0,0,-
+library,2-(4-METHYL-5-THIAZOLYL)ETHYL BUTANOATE,213.3,2.34,0,4,39.2,5,0,0,0,-
+library,2-(4-METHYL-5-THIAZOLYL)ETHYL DECANOATE,297.5,4.68,0,4,39.2,11,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,2-(4-METHYL-5-THIAZOLYL)ETHYL FORMATE,171.2,1.17,0,4,39.2,4,0,2,0,Aliphatic_long_chain; aldehyde
+library,2-(4-METHYL-5-THIAZOLYL)ETHYL HEXANOATE,241.4,3.12,0,4,39.2,7,0,1,1,Aliphatic_long_chain
+library,2-(4-METHYL-5-THIAZOLYL)ETHYL ISOBUTYRATE,213.3,2.19,0,4,39.2,4,0,0,0,-
+library,2-(4-METHYL-5-THIAZOLYL)ETHYL OCTANOATE,269.4,3.9,0,4,39.2,9,0,1,1,Aliphatic_long_chain
+library,2-(4-METHYL-5-THIAZOLYL)ETHYL PROPIONATE,199.3,1.95,0,4,39.2,4,0,0,0,-
+library,"2-METHYL-3-THIOACETOXY-4,5-DIHYDROFURAN",158.2,1.92,0,3,26.3,1,0,1,0,thioester
+library,METHYLTHIO 2-(ACETYLOXY)PROPIONATE,162.2,0.83,0,4,43.4,2,0,1,0,thioester
+library,4-(METHYLTHIO)BUTYL ISOTHIOCYANATE,161.3,2.23,0,3,12.4,5,0,4,0,Aliphatic_long_chain; Thiocarbonyl_group; carbodiimide_iso#thio#cyanate; imine_1
+library,"1-(3-(METHYLTHIO)-BUTYRYL)-2,6,6-TRIMETHYLCYCLOHEXENE",240.4,4.22,0,2,17.1,4,0,0,1,-
+library,(+/-)-3-(METHYLTHIO)HEPTANAL,160.3,2.5,0,2,17.1,6,0,1,0,aldehyde
+library,3-(METHYLTHIO)HEXYL ACETATE,190.3,2.47,0,3,26.3,6,0,0,0,-
+library,6-(METHYLTHIO)HEXYL ISOTHIOCYANATE,189.3,3.01,0,3,12.4,7,0,4,1,Aliphatic_long_chain; Thiocarbonyl_group; carbodiimide_iso#thio#cyanate; imine_1
+library,METHYLTHIOMETHYL HEXANOATE,176.3,2.43,0,3,26.3,6,0,3,0,Aliphatic_long_chain; het-C-het_not_in_ring; non_ring_CH2O_acetal
+library,2-(METHYLTHIOMETHYL)-3-PHENYLPROPENAL,192.3,2.63,0,2,17.1,4,0,2,0,Michael_acceptor_1; aldehyde
+library,1-(METHYLTHIO)-3-OCTANONE,174.3,2.89,0,2,17.1,7,0,1,0,Aliphatic_long_chain
+library,5-(METHYLTHIO)PENTYL ISOTHIOCYANATE,175.3,2.62,0,3,12.4,6,0,4,0,Aliphatic_long_chain; Thiocarbonyl_group; carbodiimide_iso#thio#cyanate; imine_1
+library,3-(METHYLTHIO)PROPYL HEXANOATE,204.3,2.86,0,3,26.3,8,0,1,0,Aliphatic_long_chain
+library,3-(METHYLTHIO)PROPYL MERCAPTOACETATE,180.3,1.21,1,4,26.3,5,0,2,0,Aliphatic_long_chain; thiol_2
+library,12-METHYLTRIDECANAL,212.4,4.74,0,1,17.1,11,0,4,1,Aliphatic_long_chain; aldehyde; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,"3-METHYL-1,2,4-TRITHIANE",152.3,2.46,0,3,0.0,0,0,1,0,disulphide
+library,2-METHYLUNDECANAL,184.3,3.96,0,1,17.1,9,0,4,1,Aliphatic_long_chain; aldehyde; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,METHYL 10-UNDECENOATE,198.3,3.47,0,2,26.3,9,0,4,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2; isolated_alkene
+library,METHYL 9-UNDECENOATE,198.3,3.47,0,2,26.3,8,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,METHYL 2-UNDECYNOATE,196.3,2.91,0,2,26.3,6,0,4,0,Aliphatic_long_chain; Michael_acceptor_5; activated_acetylene; triple_bond
+library,(+/-)-2-(5-METHYL-5-VINYLTETRAHYDROFURAN-2-YL)PROPIONALDEHYDE,168.2,1.95,0,2,26.3,3,0,2,0,aldehyde; isolated_alkene
+library,MINTLACTONE,166.2,2.05,0,2,26.3,0,0,0,0,-
+library,MONOGLYCERIDE CITRATE,266.2,-2.44,5,7,161.6,8,0,0,0,-
+library,MONOISOPROPYL CITRATE,234.2,-0.38,3,5,121.1,6,0,0,0,-
+library,"MONOMENTHYL GLUTARATE, L-",270.4,3.25,1,3,63.6,6,0,0,1,-
+library,MONOMENTHYL SUCCINATE,256.3,2.86,1,3,63.6,5,0,0,0,-
+library,"MUSK, KETONE",294.3,3.62,0,5,103.3,3,0,2,1,Oxygen-nitrogen_single_bond; nitro_group
+library,MYRCENYL METHYL ETHER,168.3,3.32,0,1,9.2,6,0,1,1,polyene
+library,MYRISTALDEHYDE,212.4,4.89,0,1,17.1,12,0,4,1,Aliphatic_long_chain; aldehyde; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,MYRISTYL ALCOHOL,214.4,4.68,1,1,20.2,12,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,MYRTENOL,152.2,1.97,1,1,20.2,1,0,1,0,isolated_alkene
+library,MYRTENYL ACETATE,194.3,2.54,0,2,26.3,2,0,1,0,isolated_alkene
+library,2-NAPHTHALENTHIOL,160.2,3.13,1,1,0.0,0,0,1,1,thiol_2
+library,BETA-NAPHTHYL ANTHRANILATE,263.3,3.64,1,3,52.3,2,0,2,1,aniline; phenol_ester
+library,BETA-NAPHTHYL ETHYL ETHER,172.2,3.24,0,1,9.2,2,0,0,1,-
+library,BETA-NAPHTHYL ISOBUTYL ETHER,200.3,3.87,0,1,9.2,3,0,0,1,-
+library,BETA-NAPHTHYL METHYL ETHER,158.2,2.85,0,1,9.2,1,0,0,0,-
+library,"N-(1,1-DIMETHYL-2-HYDROXYETHYL)-2,2-DIETHYLBUTANAMIDE",215.3,2.09,2,2,49.3,6,0,0,0,-
+library,D-NEOMENTHOL,156.3,2.44,1,1,20.2,1,0,0,0,-
+library,NEOTAME,378.5,1.76,3,5,104.7,10,0,0,0,-
+library,NEROL,154.3,2.67,1,1,20.2,4,0,1,0,isolated_alkene
+library,NEROLIDOL,222.4,4.4,1,1,20.2,7,0,1,1,isolated_alkene
+library,NEROLIDOL OXIDE,238.4,3.61,1,2,32.8,7,0,3,1,CH2_S#O_3_ring; Three-membered_heterocycle; isolated_alkene
+library,NERYL ACETATE,196.3,3.24,0,2,26.3,5,0,1,1,isolated_alkene
+library,NERYL BUTYRATE,224.3,4.02,0,2,26.3,7,0,1,1,isolated_alkene
+library,NERYL FORMATE,182.3,2.85,0,2,26.3,6,0,3,0,Aliphatic_long_chain; aldehyde; isolated_alkene
+library,NERYL ISOBUTYRATE,224.3,3.88,0,2,26.3,6,0,1,1,isolated_alkene
+library,NERYL ISOVALERATE,238.4,4.27,0,2,26.3,7,0,1,1,isolated_alkene
+library,NERYL PROPIONATE,210.3,3.63,0,2,26.3,6,0,1,1,isolated_alkene
+library,"N-ETHYL-2,2-DIISOPROPYLBUTANAMIDE",199.3,2.83,1,1,29.1,5,0,0,0,-
+library,"N-(2-HYDROXYETHYL)-2,3-DIMETHYL-2-ISOPROPYLBUTANAMIDE",201.3,1.41,2,2,49.3,5,0,0,0,-
+library,(+/-)-N-LACTOYLTYRAMINE,209.2,0.43,3,3,69.6,4,0,0,0,-
+library,"2,6-NONADIENAL DIETHYL ACETAL",212.3,3.69,0,2,18.5,9,0,4,1,Aliphatic_long_chain; het-C-het_not_in_ring; isolated_alkene; non_ring_acetal
+library,"(E,Z)-2,6-NONADIEN-1-OL ACETATE",182.3,2.85,0,2,26.3,6,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,"(E,Z)-3,6-NONADIEN-1-OL ACETATE",182.3,2.85,0,2,26.3,6,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,"CIS,CIS-3,6-NONADIENYL ACETATE",182.3,2.85,0,2,26.3,6,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,GAMMA-NONALACTONE,156.2,2.27,0,2,26.3,4,0,1,0,Aliphatic_long_chain
+library,NONANAL DIMETHYL ACETAL,188.3,3.36,0,2,18.5,9,0,3,1,Aliphatic_long_chain; het-C-het_not_in_ring; non_ring_acetal
+library,NONANAL PROPYLENEGLYCOL ACETAL,200.3,3.5,0,2,18.5,7,0,1,1,Aliphatic_long_chain
+library,"1,3-NONANEDIOL ACETATE (MIXED ESTERS)",202.3,2.27,1,3,46.5,8,0,1,0,Aliphatic_long_chain
+library,"1,4-NONANEDIOL DIACETATE",244.3,2.84,0,4,52.6,9,0,1,0,Aliphatic_long_chain
+library,"1,9-NONANEDITHIOL",192.4,3.58,2,2,0.0,8,0,3,1,Aliphatic_long_chain; gte_8_CF2_or_CH2; thiol_2
+library,NONANOIC ACID,158.2,2.82,1,1,37.3,7,0,1,0,Aliphatic_long_chain
+library,2-NONANONE PROPYLENEGLYCOL ACETAL,200.3,3.5,0,2,18.5,6,0,1,1,Aliphatic_long_chain
+library,3-NONANON-1-OL,158.2,1.91,1,2,37.3,7,0,1,0,Aliphatic_long_chain
+library,3-NONANON-1-YL ACETATE,200.3,2.48,0,3,43.4,8,0,1,0,Aliphatic_long_chain
+library,NONANOYL 4-HYDROXY-3-METHOXYBENZYLAMIDE,293.4,3.77,2,3,58.6,10,0,1,1,Aliphatic_long_chain
+library,(E)-2-NONENOIC ACID,156.2,2.6,1,1,37.3,6,0,2,0,Aliphatic_long_chain; Michael_acceptor_1
+library,2-NONENOIC ACID GAMMA-LACTONE,154.2,2.05,0,2,26.3,4,0,1,0,Aliphatic_long_chain
+library,CIS-3-NONENYL ACETATE,184.3,3.08,0,2,26.3,7,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,CIS-6-NONENYL ACETATE,184.3,3.08,0,2,26.3,7,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,NONYL ACETATE,186.3,3.3,0,2,26.3,8,0,2,1,Aliphatic_long_chain; gte_8_CF2_or_CH2
+library,3-NONYL ACETATE,186.3,3.3,0,2,26.3,7,0,1,1,Aliphatic_long_chain
+library,NONYL ISOVALERATE,228.4,4.33,0,2,26.3,10,0,2,1,Aliphatic_long_chain; gte_8_CF2_or_CH2
+library,NOOTKATONE,218.3,3.9,0,1,17.1,1,0,1,1,isolated_alkene
+library,N-P-BENZENEACETONITRILEMENTHANECARBOXAMIDE,298.4,4.4,1,2,52.9,4,0,0,1,-
+library,N-(2-(PYRIDIN-2-YL)ETHYL)-3-P-MENTHANECARBOXAMIDE,288.4,3.45,1,2,42.0,5,0,0,1,-
+library,OCTAFLUOROCYCLOBUTANE,200.0,2.54,0,0,0.0,0,0,1,0,Perfluorinated_chain
+library,"OCTAHYDRO-4,8A-DIMETHYL-4A(2H)-NAPHTHOL",182.3,3.12,1,1,20.2,0,0,0,1,-
+library,OCTAHYDROCOUMARIN,154.2,1.88,0,2,26.3,0,0,0,0,-
+library,OCTANAL DIMETHYL ACETAL,174.3,2.97,0,2,18.5,8,0,3,0,Aliphatic_long_chain; het-C-het_not_in_ring; non_ring_acetal
+library,OCTANAL PROPYLENEGLYCOL ACETAL,186.3,3.11,0,2,18.5,6,0,1,1,Aliphatic_long_chain
+library,"1,8-OCTANEDITHIOL",178.4,3.19,2,2,0.0,7,0,3,1,Aliphatic_long_chain; gte_8_CF2_or_CH2; thiol_2
+library,1-OCTEN-3-YL ACETATE,170.3,2.68,0,2,26.3,6,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,TRANS-2-OCTEN-1-YL ACETATE,170.3,2.69,0,2,26.3,6,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,Z-5-OCTENYL ACETATE,170.3,2.69,0,2,26.3,6,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,TRANS-2-OCTEN-1-YL BUTANOATE,198.3,3.47,0,2,26.3,8,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,1-OCTEN-3-YL BUTYRATE,198.3,3.46,0,2,26.3,8,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,(E)-2-(2-OCTENYL)CYCLOPENTANONE,194.3,3.88,0,1,17.1,6,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,CIS-3-OCTENYL PROPIONATE,184.3,3.08,0,2,26.3,7,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,(Z)-5-OCTENYL PROPIONATE,184.3,3.08,0,2,26.3,7,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,1-OCTENYL SUCCINIC ANHYDRIDE,210.3,2.6,0,3,43.4,6,0,4,0,Aliphatic_long_chain; anhydride; beta-keto/anhydride; isolated_alkene
+library,OCTYL ACETATE,172.3,2.91,0,2,26.3,7,0,1,0,Aliphatic_long_chain
+library,3-OCTYL ACETATE,172.3,2.91,0,2,26.3,6,0,1,0,Aliphatic_long_chain
+library,OCTYL BUTYRATE,200.3,3.69,0,2,26.3,9,0,1,1,Aliphatic_long_chain
+library,3-OCTYL BUTYRATE,200.3,3.69,0,2,26.3,8,0,1,1,Aliphatic_long_chain
+library,OCTYL FORMATE,158.2,2.52,0,2,26.3,8,0,2,0,Aliphatic_long_chain; aldehyde
+library,3-OCTYL FORMATE,158.2,2.52,0,2,26.3,7,0,2,0,Aliphatic_long_chain; aldehyde
+library,OCTYL 2-FUROATE,224.3,3.8,0,3,39.4,8,0,1,1,Aliphatic_long_chain
+library,OCTYL GALLATE,282.3,3.32,3,5,87.0,8,0,3,1,Aliphatic_long_chain; catechol; catechol_A(92)
+library,OCTYL HEPTANOATE,242.4,4.86,0,2,26.3,12,0,1,1,Aliphatic_long_chain
+library,OCTYL ISOBUTYRATE,200.3,3.55,0,2,26.3,8,0,1,1,Aliphatic_long_chain
+library,OCTYL ISOVALERATE,214.3,3.94,0,2,26.3,9,0,1,1,Aliphatic_long_chain
+library,OCTYL 2-METHYLBUTYRATE,214.3,3.94,0,2,26.3,9,0,1,1,Aliphatic_long_chain
+library,OCTYL PHENYLACETATE,248.4,4.13,0,2,26.3,9,0,1,1,Aliphatic_long_chain
+library,OCTYL PROPIONATE,186.3,3.3,0,2,26.3,8,0,1,1,Aliphatic_long_chain
+library,(+/-)-6-OCTYLTETRAHYDRO-2H-PYRAN-2-ONE,212.3,3.83,0,2,26.3,7,0,1,1,Aliphatic_long_chain
+library,O-ETHYL S-(2-FURYLMETHYL)THIOCARBONATE,186.2,2.67,0,4,39.4,3,0,2,0,thiocarbonate; thioester
+library,ORIN LACTONE,182.3,2.83,0,2,26.3,3,0,1,0,isolated_alkene
+library,5-OXODECANOIC ACID,186.3,2.39,1,2,54.4,8,0,2,0,Aliphatic_long_chain; gte_10_carbon_sb_chain
+library,5-OXODODECANOIC ACID,214.3,3.17,1,2,54.4,10,0,2,1,Aliphatic_long_chain; gte_10_carbon_sb_chain
+library,5-OXOOCTANOIC ACID,158.2,1.61,1,2,54.4,6,0,0,0,-
+library,2-OXO-3-PHENYLPROPIONIC ACID,164.2,0.88,1,2,54.4,3,0,2,0,alpha_dicarbonyl; diketo_group
+library,PANCREATIN,283.3,0.46,0,4,63.7,4,0,0,0,-
+library,D-PANTOTHENAMIDE,218.3,-1.64,4,4,112.7,6,0,0,0,-
+library,OMEGA-PENTADECALACTONE,240.4,4.61,0,2,26.3,0,0,0,1,-
+library,2-PENTANOYLFURAN,152.2,2.65,0,2,30.2,4,0,0,0,-
+library,PENT-2-ENYL HEXANOATE,184.3,3.08,0,2,26.3,7,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,2-PENTYL BUTYRATE,158.2,2.52,0,2,26.3,5,0,0,0,-
+library,PENTYL 2-FURYL KETONE,166.2,3.04,0,2,30.2,5,0,1,1,Aliphatic_long_chain
+library,5-PENTYL-3H-FURAN-2-ONE,154.2,2.4,0,2,26.3,4,0,1,0,Aliphatic_long_chain
+library,2-PENTYL-3-METHYL-2-CYCLOPENTEN-1-ONE,166.3,3.25,0,1,17.1,4,0,1,1,Aliphatic_long_chain
+library,2-PENTYL 2-METHYLPENTANOATE,186.3,3.15,0,2,26.3,6,0,0,1,-
+library,2-PENTYLTHIAZOLE,155.3,2.88,0,2,12.9,4,0,1,0,Aliphatic_long_chain
+library,2-PENTYLTHIOPHENE,154.3,3.48,0,1,0.0,4,0,1,1,Aliphatic_long_chain
+library,perfluorohexane,338.0,4.65,0,0,0.0,3,0,1,1,Perfluorinated_chain
+library,PERILLALDEHYDE,150.2,2.49,0,1,17.1,2,0,2,0,aldehyde; isolated_alkene
+library,PERILLALDEHYDE PROPYLENEGLYCOL ACETAL,208.3,3.05,0,2,18.5,2,0,1,1,isolated_alkene
+library,PERILLYL ACETATE,194.3,2.85,0,2,26.3,3,0,1,0,isolated_alkene
+library,PHENETHYL ACETATE,164.2,1.79,0,2,26.3,3,0,0,0,-
+library,PHENETHYL ANTHRANILATE,241.3,2.67,1,3,52.3,4,0,1,0,aniline
+library,PHENETHYL BENZOATE,226.3,3.09,0,2,26.3,4,0,0,1,-
+library,PHENETHYL BUTYRATE,192.3,2.57,0,2,26.3,5,0,0,0,-
+library,PHENETHYL CINNAMATE,252.3,3.49,0,2,26.3,5,0,1,1,Michael_acceptor_1
+library,PHENETHYL DECANOATE,276.4,4.91,0,2,26.3,11,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,PHENETHYL FORMATE,150.2,1.4,0,2,26.3,4,0,2,0,Aliphatic_long_chain; aldehyde
+library,PHENETHYL 2-FUROATE,216.2,2.68,0,3,39.4,4,0,0,0,-
+library,PHENETHYL HEXANOATE,220.3,3.35,0,2,26.3,7,0,1,1,Aliphatic_long_chain
+library,PHENETHYL ISOBUTYRATE,192.3,2.43,0,2,26.3,4,0,0,0,-
+library,PHENETHYL ISOTHIOCYANATE,163.2,2.33,0,2,12.4,3,0,3,0,Thiocarbonyl_group; carbodiimide_iso#thio#cyanate; imine_1
+library,PHENETHYL ISOVALERATE,206.3,2.82,0,2,26.3,5,0,0,0,-
+library,PHENETHYL 2-METHYLBUTYRATE,206.3,2.82,0,2,26.3,5,0,0,0,-
+library,PHENETHYL OCTANOATE,248.4,4.13,0,2,26.3,9,0,1,1,Aliphatic_long_chain
+library,PHENETHYL PHENYLACETATE,240.3,3.02,0,2,26.3,5,0,0,1,-
+library,PHENETHYL PROPIONATE,178.2,2.18,0,2,26.3,4,0,0,0,-
+library,PHENETHYL SALICYLATE,242.3,2.79,1,3,46.5,4,0,0,0,-
+library,PHENETHYL SENECIOATE,204.3,2.74,0,2,26.3,4,0,1,0,Michael_acceptor_1
+library,PHENETHYL TIGLATE,204.3,2.74,0,2,26.3,4,0,1,0,Michael_acceptor_1
+library,"PHENOL-FORMALDEHYDE, CROSS-LINKED, TETRAETHYLENEPENTAMINE ACTIVATED",189.3,-2.33,5,5,88.1,10,0,2,0,Aliphatic_long_chain; gte_4_basic_N
+library,PHENOXYACETIC ACID,152.1,1.15,1,2,46.5,3,0,0,0,-
+library,2-PHENOXYETHYL ISOBUTYRATE,208.3,2.26,0,3,35.5,5,0,1,0,Aliphatic_long_chain
+library,2-PHENOXYETHYL PROPIONATE,194.2,2.02,0,3,35.5,5,0,1,0,Aliphatic_long_chain
+library,"PHENYLACETALDEHYDE 2,3-BUTYLENE GLYCOL ACETAL",192.3,2.38,0,2,18.5,2,0,0,0,-
+library,PHENYLACETALDEHYDE DIETHYL ACETAL,194.3,2.63,0,2,18.5,6,0,2,0,het-C-het_not_in_ring; non_ring_acetal
+library,PHENYLACETALDEHYDE DIISOBUTYL ACETAL,250.4,3.9,0,2,18.5,8,0,2,1,het-C-het_not_in_ring; non_ring_acetal
+library,PHENYLACETALDEHYDE DIMETHYL ACETAL,166.2,1.85,0,2,18.5,4,0,2,0,het-C-het_not_in_ring; non_ring_acetal
+library,PHENYLACETALDEHYDE GLYCERYL ACETAL,194.2,0.96,1,3,38.7,3,0,0,0,-
+library,PHENYLACETALDEHYDE PROPYLENEGLYCOL ACETAL,178.2,1.99,0,2,18.5,2,0,0,0,-
+library,DL-PHENYLALANINE,165.2,0.64,2,2,63.3,3,0,0,0,-
+library,L-PHENYLALANINE,165.2,0.64,2,2,63.3,3,0,0,0,-
+library,4-PHENYL-2-BUTANOL,150.2,2.0,1,1,20.2,3,0,0,0,-
+library,4-PHENYL-2-BUTYL ACETATE,192.3,2.57,0,2,26.3,4,0,0,0,-
+library,PHENYL BUTYRATE,164.2,2.39,0,2,26.3,3,0,1,0,phenol_ester
+library,2-PHENYL-3-CARBETHOXY FURAN,216.2,3.12,0,3,39.4,3,0,0,1,-
+library,PHENYL DISULFIDE,218.3,4.49,0,2,0.0,3,0,2,1,disulfide_acyclic; disulphide
+library,(+/-)-2-PHENYL-4-METHYL-2-HEXENAL,188.3,3.32,0,1,17.1,4,0,2,1,Michael_acceptor_1; aldehyde
+library,1-PHENYL-3-METHYL-3-PENTANOL,178.3,2.78,1,1,20.2,4,0,0,0,-
+library,1-PHENYL-3 OR 5-PROPYLPYRAZOLE,186.3,2.82,0,1,17.8,3,0,0,0,-
+library,5-PHENYLPENTANOL,164.2,2.39,1,1,20.2,5,0,1,0,Aliphatic_long_chain
+library,2-PHENYL-4-PENTENAL,160.2,2.55,0,1,17.1,4,0,2,0,aldehyde; isolated_alkene
+library,3-PHENYL-4-PENTENAL,160.2,2.55,0,1,17.1,4,0,2,0,aldehyde; isolated_alkene
+library,O-PHENYLPHENOL,170.2,3.06,1,1,20.2,1,0,0,1,-
+library,2-PHENYL-3-(2-FURYL)-PROP-2-ENAL,198.2,3.02,0,2,30.2,3,0,2,1,Michael_acceptor_1; aldehyde
+library,2-PHENYLPROPIONALDEHYDE DIMETHYL ACETAL,180.2,2.41,0,2,18.5,4,0,2,0,het-C-het_not_in_ring; non_ring_acetal
+library,3-PHENYLPROPIONIC ACID,150.2,1.7,1,1,37.3,3,0,0,0,-
+library,3-PHENYLPROPYL ACETATE,178.2,2.18,0,2,26.3,4,0,1,0,Aliphatic_long_chain
+library,2-PHENYLPROPYL BUTYRATE,206.3,3.13,0,2,26.3,5,0,0,1,-
+library,3-PHENYLPROPYL CINNAMATE,266.3,3.88,0,2,26.3,6,0,2,1,Aliphatic_long_chain; Michael_acceptor_1
+library,3-PHENYLPROPYL FORMATE,164.2,1.79,0,2,26.3,5,0,2,0,Aliphatic_long_chain; aldehyde
+library,3-PHENYLPROPYL HEXANOATE,234.3,3.74,0,2,26.3,8,0,1,1,Aliphatic_long_chain
+library,2-PHENYLPROPYL ISOBUTYRATE,206.3,2.99,0,2,26.3,4,0,0,0,-
+library,3-PHENYLPROPYL ISOBUTYRATE,206.3,2.82,0,2,26.3,5,0,1,0,Aliphatic_long_chain
+library,3-PHENYLPROPYL ISOVALERATE,220.3,3.21,0,2,26.3,6,0,1,1,Aliphatic_long_chain
+library,3-PHENYLPROPYL PROPIONATE,192.3,2.57,0,2,26.3,5,0,1,0,Aliphatic_long_chain
+library,2-(3-PHENYLPROPYL)PYRIDINE,197.3,3.26,0,1,12.9,4,0,0,1,-
+library,2-(3-PHENYLPROPYL)TETRAHYDROFURAN,190.3,3.19,0,1,9.2,4,0,0,1,-
+library,PHENYL SALICYLATE,214.2,2.61,1,3,46.5,2,0,1,0,phenol_ester
+library,3-PINANONE,152.2,2.26,0,1,17.1,0,0,0,0,-
+library,PINOCARVEOL,152.2,1.97,1,1,20.2,0,0,1,0,isolated_alkene
+library,PINOCARVYL ISOBUTYRATE,222.3,3.18,0,2,26.3,2,0,1,1,isolated_alkene
+library,PIPERINE,285.3,3.0,0,3,38.8,3,0,2,0,Michael_acceptor_1; polyene
+library,PIPERITENONE,150.2,2.63,0,1,17.1,0,0,1,0,Michael_acceptor_1
+library,PIPERITENONE OXIDE,166.2,1.84,0,2,29.6,0,0,2,0,Michael_acceptor_1; Three-membered_heterocycle
+library,D-PIPERITONE,152.2,2.57,0,1,17.1,1,0,0,0,-
+library,L-PIPERITONE,152.2,2.57,0,1,17.1,1,0,0,0,-
+library,PIPERONAL,150.1,1.23,0,3,35.5,1,0,1,0,aldehyde
+library,PIPERONAL PROPYLENEGLYCOL ACETAL,208.2,1.85,0,4,36.9,1,0,0,0,-
+library,PIPERONYL ACETATE,194.2,1.48,0,4,44.8,2,0,0,0,-
+library,PIPERONYL ISOBUTYRATE,222.2,2.11,0,4,44.8,3,0,0,0,-
+library,"1,3-P-MENTHADIEN-7-AL",150.2,2.49,0,1,17.1,2,0,1,0,aldehyde
+library,"P-MENTHANE-3,8-DIOL",172.3,1.55,2,2,40.5,1,0,0,0,-
+library,P-MENTHAN-7-OL,156.3,2.44,1,1,20.2,2,0,0,0,-
+library,P-MENTH-1-EN-9-OL,154.3,2.36,1,1,20.2,2,0,1,0,isolated_alkene
+library,POTASSIUM 2-(1'-ETHOXY)ETHOXYPROPANOATE,162.2,0.86,1,3,55.8,5,0,2,0,het-C-het_not_in_ring; non_ring_acetal
+library,POTASSIUM GIBBERELLATE,346.4,1.03,3,5,104.1,1,0,1,0,isolated_alkene
+library,PRENYL BENZOATE,190.2,2.81,0,2,26.3,3,0,1,0,isolated_alkene
+library,PRENYL CAPROATE,184.3,3.08,0,2,26.3,6,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,PRENYL ISOBUTYRATE,156.2,2.15,0,2,26.3,3,0,1,0,isolated_alkene
+library,"4-PROPENYL-2,6-DIMETHOXYPHENOL",194.2,2.44,1,3,38.7,3,0,0,0,-
+library,PROPENYLGUAETHOL,178.2,2.82,1,2,29.5,3,0,0,0,-
+library,4-(2-PROPENYL)PHENYL-BETA-D-GLUCOPYRANOSIDE,296.3,-0.41,4,6,99.4,5,0,1,0,isolated_alkene
+library,2-(4-METHYL-2-HYDROXYPHENYL)PROPIONIC ACID-GAMMA-LACTONE,162.2,2.02,0,2,26.3,0,0,1,0,phenol_ester
+library,P-PROPYLANISOLE,150.2,2.65,0,1,9.2,3,0,0,0,-
+library,PROPYL BENZOATE,164.2,2.25,0,2,26.3,3,0,0,0,-
+library,PROPYL CINNAMATE,190.2,2.65,0,2,26.3,4,0,1,0,Michael_acceptor_1
+library,"PROPYL 2,4-DECADIENOATE",210.3,3.63,0,2,26.3,8,0,3,1,Aliphatic_long_chain; Michael_acceptor_1; polyene
+library,"4-PROPYL-2,6-DIMETHOXYPHENOL",196.2,2.36,1,3,38.7,4,0,0,0,-
+library,PROPYL DISULFIDE,150.3,3.19,0,2,0.0,5,0,3,1,Aliphatic_long_chain; disulfide_acyclic; disulphide
+library,PROPYLENEGLYCOL DIACETATE,160.2,0.5,0,4,52.6,3,0,0,0,-
+library,PROPYLENE GLYCOL DIBENZOATE,284.3,3.09,0,4,52.6,5,0,0,1,-
+library,PROPYLENEGLYCOL DIBUTYRATE,216.3,2.06,0,4,52.6,7,0,0,0,-
+library,PROPYLENEGLYCOL DIHEXANOATE,272.4,3.62,0,4,52.6,11,0,1,1,Aliphatic_long_chain
+library,PROPYLENEGLYCOL DI-2-METHYLBUTYRATE,244.3,2.55,0,4,52.6,7,0,0,0,-
+library,PROPYLENEGLYCOL DIPROPIONATE,188.2,1.28,0,4,52.6,5,0,0,0,-
+library,PROPYLENEGLYCOL MONOHEXANOATE,174.2,1.49,1,3,46.5,6,0,1,0,Aliphatic_long_chain
+library,PROPYL 2-FURANACRYLATE,180.2,2.25,0,3,39.4,4,0,1,0,Michael_acceptor_1
+library,PROPYL 2-FUROATE,154.2,1.85,0,3,39.4,3,0,0,0,-
+library,PROPYL HEPTANOATE,172.3,2.91,0,2,26.3,7,0,1,0,Aliphatic_long_chain
+library,PROPYL HEXANOATE,158.2,2.52,0,2,26.3,6,0,1,0,Aliphatic_long_chain
+library,3-PROPYLIDENEPHTHALIDE,174.2,2.61,0,2,26.3,1,0,0,0,-
+library,PROPYL LEVULINATE,158.2,1.31,0,3,43.4,5,0,0,0,-
+library,PROPYL 2-METHYL-3-FURYL DISULFIDE,188.3,3.74,0,3,13.1,4,0,3,1,Aliphatic_long_chain; disulfide_acyclic; disulphide
+library,ALPHA-PROPYLPHENETHYL ALCOHOL,164.2,2.39,1,1,20.2,4,0,0,0,-
+library,PROPYL PHENYLACETATE,178.2,2.18,0,2,26.3,4,0,0,0,-
+library,PROPYL PROPANE THIOSULFONATE,182.3,1.87,0,3,34.1,5,0,1,0,disulphide
+library,PROPYL SORBATE,154.2,2.07,0,2,26.3,4,0,2,0,Michael_acceptor_1; polyene
+library,PROPYL 4-TERT-BUTYLPHENYLACETATE,234.3,3.38,0,2,26.3,6,0,0,1,-
+library,PSEUDOIONONE,192.3,3.82,0,1,17.1,5,0,3,1,Michael_acceptor_1; isolated_alkene; polyene
+library,"PYRROLIDINO-[1,2E]-4H-2,4-DIMETHYL-1,3,5-DITHIAZINE",189.3,2.58,0,3,3.2,0,0,0,0,-
+library,QUATERNARY AMMONIUM CHLORIDE COMBINATION,184.2,0.94,0,0,7.8,0,0,2,0,gte_2_N_quats; quaternary_nitrogen_1
+library,QUININE BISULFATE,324.4,3.17,1,4,45.6,4,0,1,1,isolated_alkene
+library,L-RHAMNOSE,164.2,-2.19,4,5,90.2,0,0,0,0,-
+library,RHODINOL,156.3,2.75,1,1,20.2,6,0,1,0,isolated_alkene
+library,RHODINYL ACETATE,198.3,3.32,0,2,26.3,7,0,1,1,isolated_alkene
+library,RHODINYL BUTYRATE,226.4,4.1,0,2,26.3,9,0,1,1,isolated_alkene
+library,RHODINYL FORMATE,184.3,2.93,0,2,26.3,8,0,3,0,Aliphatic_long_chain; aldehyde; isolated_alkene
+library,RHODINYL ISOBUTYRATE,226.4,3.96,0,2,26.3,8,0,1,1,isolated_alkene
+library,RHODINYL ISOVALERATE,240.4,4.35,0,2,26.3,9,0,1,1,isolated_alkene
+library,RHODINYL PHENYLACETATE,274.4,4.54,0,2,26.3,9,0,1,1,isolated_alkene
+library,RHODINYL PROPIONATE,212.3,3.71,0,2,26.3,8,0,1,1,isolated_alkene
+library,D-RIBOSE,150.1,-2.58,4,5,90.2,0,0,0,0,-
+library,"ROSIN, WOOD, GLYCEROL ESTER",376.5,4.02,2,4,66.8,5,0,0,1,-
+library,"(1R,2S,5R)-N-(4-METHOXYPHENYL)-5-METHYL-2-(1-METHYLETHYL)CYCLOHEXANECARBOXAMIDE",289.4,4.34,1,2,38.3,4,0,0,1,-
+library,RUM,388.3,1.85,1,5,87.9,3,0,0,0,-
+library,SACCHARIN,183.2,0.12,1,3,63.2,0,0,0,0,-
+library,"SANTALOL, BETA",220.4,3.7,1,1,20.2,4,0,1,1,isolated_alkene
+library,"SANTALOL, ALPHA",220.4,3.39,1,1,20.2,4,0,1,1,isolated_alkene
+library,SANTALOL (ALPHA AND BETA),220.4,3.7,1,1,20.2,4,0,1,1,isolated_alkene
+library,(-)-SCLAREOL,308.5,4.7,2,2,40.5,4,0,1,1,isolated_alkene
+library,SCLAREOLIDE,250.4,3.93,0,2,26.3,0,0,0,1,-
+library,2-SEC-BUTYLCYCLOHEXANONE,154.3,2.79,0,1,17.1,2,0,0,0,-
+library,SODIUM N-ALKYLBENZENESULFONATE,158.2,0.93,1,2,54.4,1,0,1,0,Sulfonic_acid_2
+library,SODIUM LAURYL SULFATE,266.4,3.73,1,3,63.6,12,0,4,1,Aliphatic_long_chain; Sulfonic_acid_2; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,SODIUM (4-METHOXYBENZOYLOXY)ACETATE,210.2,0.94,1,4,72.8,4,0,0,0,-
+library,SODIUM 3-METHOXY-4-HYDROXYCINNAMATE,194.2,1.5,2,3,66.8,3,0,1,0,Michael_acceptor_1
+library,SODIUM 2-(4-METHOXYPHENOXY)PROPANOATE,196.2,1.55,1,3,55.8,4,0,0,0,-
+library,SODIUM ZINC METASILICATE,158.2,2.33,0,2,18.5,4,0,2,0,het-C-het_not_in_ring; non_ring_ketal
+library,SORBITAN MONOOLEATE,428.6,4.05,3,6,96.2,18,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,SORBITAN MONOSTEARATE,430.6,4.27,3,6,96.2,19,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,SORBOSE,180.2,-3.38,5,6,118.2,5,0,0,0,-
+library,"SPIRO(2,4-DITHIA-1-METHYL-8-OXABICYCLO(3.3.0)OCTANE-3,3'-(1'-OXA-2'-METHYL)CYCLOPENTANE)",232.4,2.48,0,4,18.5,0,0,0,0,-
+library,"(2S,5R)-N-[4-(2-AMINO-2-OXOETHYL)PHENYL]-5-METHYL-2-(PROPAN-2-YL)CYCLOHEXANECARBOXAMIDE",316.4,3.36,2,2,72.2,5,0,0,1,-
+library,SUCRALOSE,397.6,-1.66,5,8,128.8,5,0,3,0,alkyl_halide; primary_halide_sulfate; secondary_halide_sulfate
+library,ALPHA-TERPINEOL,154.3,2.5,1,1,20.2,1,0,1,0,isolated_alkene
+library,BETA-TERPINEOL,154.3,2.5,1,1,20.2,1,0,1,0,isolated_alkene
+library,TERPINYL ACETATE,196.3,3.07,0,2,26.3,2,0,1,1,isolated_alkene
+library,ALPHA-TERPINYL ANTHRANILATE,273.4,3.95,1,3,52.3,3,0,2,1,aniline; isolated_alkene
+library,TERPINYL BUTYRATE,224.3,3.85,0,2,26.3,4,0,1,1,isolated_alkene
+library,TERPINYL CINNAMATE,284.4,4.77,0,2,26.3,4,0,2,1,Michael_acceptor_1; isolated_alkene
+library,TERPINYL FORMATE,182.3,2.68,0,2,26.3,3,0,2,0,aldehyde; isolated_alkene
+library,TERPINYL ISOBUTYRATE,224.3,3.71,0,2,26.3,3,0,1,1,isolated_alkene
+library,TERPINYL ISOVALERATE,238.4,4.1,0,2,26.3,4,0,1,1,isolated_alkene
+library,TERPINYL PROPIONATE,210.3,3.46,0,2,26.3,3,0,1,1,isolated_alkene
+library,TERT-BUTYLHYDROQUINONE,166.2,2.4,2,2,40.5,0,0,2,0,hydroquinone; para_hydroquinone
+library,2-TERT-PENTYLCYCLOHEXYL ACETATE,212.3,3.54,0,2,26.3,3,0,0,1,-
+library,DELTA-TETRADECALACTONE,226.4,4.22,0,2,26.3,8,0,2,1,Aliphatic_long_chain; gte_8_CF2_or_CH2
+library,TETRADEC-2-ENAL,210.4,4.66,0,1,17.1,11,0,5,1,Aliphatic_long_chain; Michael_acceptor_1; aldehyde; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,(Z)-8-TETRADECENAL,210.4,4.66,0,1,17.1,11,0,3,1,Aliphatic_long_chain; aldehyde; isolated_alkene
+library,9-TETRADECEN-5-OLIDE,224.3,4.0,0,2,26.3,7,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,"1,1'-(TETRAHYDRO-6A-HYDROXY-2,3A,5-TRIMETHYLFURO[2,3-D]-1,3-DIOXOLE-2,5-DIYL)BIS-ETHANONE",258.3,0.51,1,6,82.1,2,0,0,0,-
+library,"1,2,5,6-TETRAHYDROCUMINIC ACID",168.2,2.45,1,1,37.3,2,0,1,0,isolated_alkene
+library,"4,5,6,7-TETRAHYDRO-3,6-DIMETHYLBENZOFURAN",150.2,2.71,0,1,13.1,0,0,0,0,-
+library,TETRAHYDROFURFURYL BUTYRATE,172.2,1.51,0,3,35.5,4,0,0,0,-
+library,TETRAHYDROFURFURYL CINNAMATE,232.3,2.42,0,3,35.5,4,0,1,0,Michael_acceptor_1
+library,2-TETRAHYDROFURFURYL 2-MERCAPTOPROPIONATE,190.3,1.03,1,4,35.5,3,0,1,0,thiol_2
+library,TETRAHYDROFURFURYL PROPIONATE,158.2,1.12,0,3,35.5,3,0,0,0,-
+library,TETRAHYDROLINALOOL,158.3,2.97,1,1,20.2,5,0,0,0,-
+library,TETRAHYDRO-4-METHYL-2-(2-METHYLPROPEN-1-YL)PYRAN,154.3,2.77,0,1,9.2,1,0,1,0,isolated_alkene
+library,TETRAHYDRO-PSEUDO-IONONE,196.3,4.13,0,1,17.1,7,0,1,1,isolated_alkene
+library,"2,2,6,7-TETRAMETHYLBICYCLO[4.3.0]NONA-4,9(1)-DIEN-8-OL",192.3,2.92,1,1,20.2,0,0,1,0,isolated_alkene
+library,"2,2,6,7-TETRAMETHYLBICYCLO[4.3.0]NONA-4,9(1)-DIEN-8-ONE",190.3,3.12,0,1,17.1,0,0,1,1,isolated_alkene
+library,"ALPHA-{P-(1,1,3,3-TETRAMETHYLBUTYL)PHENYL}-OMEGA-HYDROXYPOLY(OXYETHYLENE)",206.3,4.11,1,1,20.2,2,0,0,1,-
+library,"ALPHA-(P-(1,1,3,3-TETRAMETHYLBUTYL)PHENYL)-OMEGA-HYDROXYPOLY(OXYETHYLENE)(1 MOL)",250.4,3.77,1,2,29.5,5,0,0,1,-
+library,"(+/-)-2,6,10,10-TETRAMETHYL-1-OXASPIRO[4,5]DECA-2,6-DIEN-8-ONE",206.3,2.99,0,2,26.3,0,0,0,0,-
+library,"1,5,5,9-TETRAMETHYL-13-OXATRICYCLO(8.3.0.0(4,9))TRIDECANE",236.4,4.41,0,1,9.2,0,0,0,1,-
+library,THEASPIRANE,194.3,3.69,0,1,9.2,0,0,1,1,isolated_alkene
+library,THEOBROMINE,180.2,-1.04,1,3,72.7,0,0,0,0,-
+library,2-THIENYL DISULFIDE,230.4,4.61,0,4,0.0,3,0,2,1,disulfide_acyclic; disulphide
+library,"2,2'-(THIODIMETHYLENE)-DIFURAN",194.3,3.31,0,3,26.3,4,0,0,1,-
+library,THIOGERANIOL,170.3,3.61,1,1,0.0,4,0,2,1,isolated_alkene; thiol_2
+library,4-THUJANOL,154.3,2.19,1,1,20.2,1,0,0,0,-
+library,THUJYL ALCOHOL,154.3,2.05,1,1,20.2,1,0,0,0,-
+library,THYMOL,150.2,2.82,1,1,20.2,1,0,0,0,-
+library,O-TOLYL ACETATE,150.2,1.92,0,2,26.3,1,0,1,0,phenol_ester
+library,P-TOLYL ACETATE,150.2,1.92,0,2,26.3,1,0,1,0,phenol_ester
+library,4-(P-TOLYL)-2-BUTANONE,162.2,2.52,0,1,17.1,3,0,0,0,-
+library,O-TOLYL ISOBUTYRATE,178.2,2.56,0,2,26.3,2,0,1,0,phenol_ester
+library,P-TOLYL ISOBUTYRATE,178.2,2.56,0,2,26.3,2,0,1,0,phenol_ester
+library,P-TOLYL 3-METHYLBUTYRATE,192.3,2.95,0,2,26.3,3,0,1,0,phenol_ester
+library,P-TOLYL OCTANOATE,234.3,4.26,0,2,26.3,7,0,2,1,Aliphatic_long_chain; phenol_ester
+library,P-TOLYL PHENYLACETATE,226.3,3.14,0,2,26.3,3,0,1,1,phenol_ester
+library,O-TOLYL SALICYLATE,228.2,2.92,1,3,46.5,2,0,1,0,phenol_ester
+library,(+/-)-TRANS- AND CIS-2-HEXENAL PROPYLENE GLYCOL ACETAL,156.2,2.1,0,2,18.5,3,0,1,0,isolated_alkene
+library,"2-TRANS,6-CIS-DODECADIENAL",180.3,3.66,0,1,17.1,8,0,4,1,Aliphatic_long_chain; Michael_acceptor_1; aldehyde; isolated_alkene
+library,O-TRANS-COUMARIC ACID,164.2,1.49,2,2,57.5,2,0,1,0,Michael_acceptor_1
+library,TRANS-2-DECENOL,156.3,2.9,1,1,20.2,7,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,TRANS-3-HEPTENYL ACETATE,156.2,2.3,0,2,26.3,5,0,2,0,Aliphatic_long_chain; isolated_alkene
+library,TRANS-2-HEXENYL 2-METHYLBUTYRATE,184.3,2.93,0,2,26.3,6,0,1,0,isolated_alkene
+library,TRANS-2-NONENYL ACETATE,184.3,3.08,0,2,26.3,7,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,2-(TRANS-2-PENTENYL)CYCLOPENTANONE,152.2,2.71,0,1,17.1,3,0,1,0,isolated_alkene
+library,TRANS-4-TERT-BUTYLCYCLOHEXANOL,156.3,2.58,1,1,20.2,0,0,0,0,-
+library,"TRANS,TRANS-2,4-DODECADIENAL",180.3,3.66,0,1,17.1,8,0,4,1,Aliphatic_long_chain; Michael_acceptor_1; aldehyde; polyene
+library,TRANS-2-TRIDECENOL,198.3,4.07,1,1,20.2,10,0,4,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2; isolated_alkene
+library,TRIBUTYL ACETYLCITRATE,402.5,3.1,0,8,105.2,15,0,2,1,>_2_ester_groups; Aliphatic_long_chain
+library,TRIDECANAL,198.3,4.5,0,1,17.1,11,0,4,1,Aliphatic_long_chain; aldehyde; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,TRIDECANOIC ACID,214.3,4.38,1,1,37.3,11,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,2-TRIDECANONE,198.3,4.5,0,1,17.1,10,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,"2-TRANS,4-CIS,7-CIS-TRIDECATRIENAL",192.3,3.82,0,1,17.1,8,0,5,1,Aliphatic_long_chain; Michael_acceptor_1; aldehyde; isolated_alkene; polyene
+library,2-TRIDECENAL,196.3,4.27,0,1,17.1,10,0,5,1,Aliphatic_long_chain; Michael_acceptor_1; aldehyde; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,TRIFLUOROMETHANE SULFONIC ACID,150.1,0.39,1,2,54.4,0,0,2,0,Sulfonic_acid_2; triflate
+library,"2,4,5-TRIHYDROXYBUTYROPHENONE",196.2,1.79,3,4,77.8,3,0,3,0,catechol; catechol_A(92); hydroquinone
+library,(TRIHYDROXY-PHENYL)-PROPAN-1-ONE,274.3,2.32,4,5,98.0,4,0,0,0,-
+library,"P,ALPHA,ALPHA-TRIMETHYLBENZYL ALCOHOL",150.2,2.22,1,1,20.2,1,0,0,0,-
+library,"4-(2,6,6-TRIMETHYLCYCLOHEXA-1,3-DIENYL)BUT-2-EN-4-ONE",190.3,3.43,0,1,17.1,2,0,1,1,Michael_acceptor_1
+library,"2,6,6-TRIMETHYLCYCLOHEXA-1,3-DIENYL METHANAL",150.2,2.49,0,1,17.1,1,0,1,0,aldehyde
+library,"2,6,6-TRIMETHYL-1-CYCLOHEXEN-1-ACETALDEHYDE",166.3,3.1,0,1,17.1,2,0,2,1,aldehyde; isolated_alkene
+library,"2,6,6-TRIMETHYLCYCLOHEX-2-ENE-1,4-DIONE",152.2,1.5,0,2,34.1,0,0,0,0,-
+library,"4-(2,6,6-TRIMETHYLCYCLOHEX-1-ENYL)BUT-2-EN-4-ONE",192.3,3.66,0,1,17.1,2,0,1,1,Michael_acceptor_1
+library,"3,3,5-TRIMETHYLCYCLOHEXYL ACETATE",184.3,2.76,0,2,26.3,1,0,0,0,-
+library,"2,2,3-TRIMETHYLCYCLOPENT-3-EN-1-YL ACETALDEHYDE",152.2,2.57,0,1,17.1,2,0,2,0,aldehyde; isolated_alkene
+library,"4-(2,2,3-TRIMETHYLCYCLOPENTYL)BUTANOIC ACID",198.3,3.31,1,1,37.3,4,0,0,1,-
+library,"3,7,11-TRIMETHYLDODECA-2,6,10-TRIENYL ACETATE",264.4,4.97,0,2,26.3,8,0,1,1,isolated_alkene
+library,"2,6,6-TRIMETHYL-2-HYDROXYCYCLOHEXANONE",156.2,1.52,1,2,37.3,0,0,0,0,-
+library,"(2,6,6-TRIMETHYL-2-HYDROXYCYCLOHEXYLIDENE)ACETIC ACID GAMMA-LACTONE",180.2,2.44,0,2,26.3,0,0,0,0,-
+library,"2,3,3-TRIMETHYLINDANONE",174.2,2.8,0,1,17.1,0,0,0,0,-
+library,"TRANS- AND CIS-2,4,8-TRIMETHYL-3,7-NONA-DIEN-2-OL",182.3,3.45,1,1,20.2,4,0,1,1,isolated_alkene
+library,"(+/-)-2,4,8-TRIMETHYL-7-NONEN-2-OL",184.3,3.53,1,1,20.2,5,0,1,1,isolated_alkene
+library,"1,3,3-TRIMETHYL-2-NORBORNANYL ACETATE",196.3,2.76,0,2,26.3,1,0,0,0,-
+library,"2,2,6-TRIMETHYL-6-VINYLTETRAHYDROPYRAN",154.3,2.91,0,1,9.2,1,0,1,0,isolated_alkene
+library,"1,2,3-TRIS((1'-ETHOXY)ETHOXY)-PROPANE",308.4,2.55,0,6,55.4,14,0,2,0,het-C-het_not_in_ring; non_ring_acetal
+library,TRISODIUM NITRILOTRIACETATE,191.1,-1.46,3,4,115.1,6,0,1,0,gte_3_COOH
+library,"2,4,6-TRITHIAHEPTANE",154.3,2.36,0,3,0.0,4,0,3,0,Aliphatic_long_chain; het-C-het_not_in_ring; non_ring_CH2O_acetal
+library,TRITHIOACETONE,222.4,4.41,0,3,0.0,0,0,0,1,-
+library,L-TRYPTOPHAN,204.2,1.12,3,2,79.1,3,0,0,0,-
+library,TUBEROSE LACTONE,194.3,2.99,0,2,26.3,5,0,1,0,isolated_alkene
+library,L-TYROSINE,181.2,0.35,3,3,83.5,3,0,0,0,-
+library,L-TYROSINE ETHYL ESTER HYDROCHLORIDE,209.2,0.83,2,4,72.5,4,0,0,0,-
+library,"2,5-UNDECADIENAL",166.3,3.27,0,1,17.1,7,0,4,1,Aliphatic_long_chain; Michael_acceptor_1; aldehyde; isolated_alkene
+library,"2,4-UNDECADIENAL",166.3,3.27,0,1,17.1,7,0,4,1,Aliphatic_long_chain; Michael_acceptor_1; aldehyde; polyene
+library,"2,3-UNDECADIONE",184.3,2.9,0,2,34.1,8,0,5,0,Aliphatic_long_chain; alpha_dicarbonyl; diketo_group; gte_10_carbon_sb_chain; imine_one_A(321)
+library,GAMMA-UNDECALACTONE,184.3,3.05,0,2,26.3,6,0,1,1,Aliphatic_long_chain
+library,UNDECANAL,170.3,3.72,0,1,17.1,9,0,4,1,Aliphatic_long_chain; aldehyde; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,UNDECANAL PROPYLENEGLYCOL ACETAL,228.4,4.28,0,2,18.5,9,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,UNDECANOIC ACID,186.3,3.6,1,1,37.3,9,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,2-UNDECANOL,172.3,3.51,1,1,20.2,8,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,2-UNDECANONE,170.3,3.72,0,1,17.1,8,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,"1,3,5-UNDECATRIENE",150.3,3.87,0,0,0.0,6,0,2,1,Aliphatic_long_chain; polyene
+library,(E)-4-UNDECENAL,168.3,3.49,0,1,17.1,8,0,3,1,Aliphatic_long_chain; aldehyde; isolated_alkene
+library,10-UNDECENAL,168.3,3.49,0,1,17.1,9,0,5,1,Aliphatic_long_chain; aldehyde; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2; isolated_alkene
+library,2-UNDECENAL,168.3,3.49,0,1,17.1,8,0,3,1,Aliphatic_long_chain; Michael_acceptor_1; aldehyde
+library,9-UNDECENAL,168.3,3.49,0,1,17.1,8,0,3,1,Aliphatic_long_chain; aldehyde; isolated_alkene
+library,10-UNDECENOIC ACID,184.3,3.38,1,1,37.3,9,0,4,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2; isolated_alkene
+library,UNDECEN-1-OL,170.3,3.29,1,1,20.2,9,0,4,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2; isolated_alkene
+library,2-UNDECEN-1-OL,170.3,3.29,1,1,20.2,8,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,10-UNDECEN-2-ONE,168.3,3.49,0,1,17.1,8,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; isolated_alkene
+library,10-UNDECEN-1-YL ACETATE,212.3,3.86,0,2,26.3,10,0,4,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2; isolated_alkene
+library,UNDECYL ALCOHOL,172.3,3.51,1,1,20.2,9,0,3,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
+library,VALENCENE,204.4,4.73,0,0,0.0,1,0,1,1,isolated_alkene
+library,VALERALDEHYDE DIBUTYL ACETAL,216.4,4.14,0,2,18.5,11,0,3,1,Aliphatic_long_chain; het-C-het_not_in_ring; non_ring_acetal
+library,VANILLIC ACID,168.1,1.1,2,3,66.8,2,0,0,0,-
+library,VANILLIN,152.1,1.21,1,3,46.5,2,0,1,0,aldehyde
+library,VANILLIN ACETATE,194.2,1.43,0,4,52.6,3,0,2,0,aldehyde; phenol_ester
+library,"VANILLIN 1,2-BUTYLENE GLYCOL ACETAL",224.3,2.22,1,4,47.9,2,0,0,0,-
+library,VANILLIN ISOBUTYRATE,222.2,2.07,0,4,52.6,4,0,2,0,aldehyde; phenol_ester
+library,"VANILLIN 3-(L-MENTHOXY)PROPANE-1,2-DIOL ACETAL",364.5,4.29,1,5,57.2,6,0,0,1,-
+library,VANILLIN PROPYLENE GLYCOL ACETAL,210.2,1.83,1,4,47.9,2,0,0,0,-
+library,VANILLYL ALCOHOL,154.2,0.89,2,3,49.7,2,0,0,0,-
+library,VANILLYL BUTYL ETHER,210.3,2.72,1,3,38.7,6,0,1,0,Aliphatic_long_chain
+library,VANILLYL ETHYL ETHER,182.2,1.94,1,3,38.7,4,0,0,0,-
+library,VANILLYLIDENE ACETONE,192.2,2.0,1,3,46.5,3,0,1,0,Michael_acceptor_1
+library,VERATRALDEHYDE,166.2,1.52,0,3,35.5,3,0,1,0,aldehyde
+library,VERBENOL,152.2,1.97,1,1,20.2,0,0,1,0,isolated_alkene
+library,VERBENONE,150.2,2.18,0,1,17.1,0,0,0,0,-
+library,VETIVEROL,220.4,3.7,1,1,20.2,0,0,1,1,isolated_alkene
+library,VETIVERYL ACETATE,262.4,4.27,0,2,26.3,1,0,1,1,isolated_alkene
+library,XYLITOL,152.1,-2.95,5,5,101.2,4,0,0,0,-
+library,D-XYLOSE,150.1,-2.58,4,5,90.2,0,0,0,0,-
+library,YUZUNONE,164.2,3.04,0,1,17.1,6,0,1,1,polyene
+library,ZINGERONE,194.2,1.92,1,3,46.5,4,0,0,0,-
+library,BENZOPHENONE,182.2,2.92,0,1,17.1,2,0,0,0,-
+library,PULEGONE,152.2,2.71,0,1,17.1,0,0,1,0,Michael_acceptor_1
+library,"SACCHARIN, CALCIUM SALT",183.2,0.69,1,2,66.7,0,0,0,0,-
+library,CITRUS RED NO. 2,308.3,4.98,1,5,63.4,4,0,3,1,azo_A(324); azo_aryl; diazo_group
+library,"2,2-DIBROMO-3-NITRILOPROPIONAMIDE",241.9,0.48,1,2,66.9,1,0,1,0,alkyl_halide
+library,SODIUM 2-ETHYLHEXYL SULFATE,210.3,2.02,1,3,63.6,7,0,1,0,Sulfonic_acid_2
+library,ETHYL (P-TOLYLOXY)ACETATE,194.2,1.94,0,3,35.5,4,0,0,0,-
+library,DIOCTYL SODIUM SULFOSUCCINATE,422.6,4.15,1,6,107.0,16,0,1,1,Sulfonic_acid_2
+library,OXYSTEARIN,332.5,3.59,4,4,98.0,16,0,5,1,Aliphatic_long_chain; gte_10_carbon_sb_chain; gte_8_CF2_or_CH2; het-C-het_not_in_ring; non_ring_ketal
+library,ALPHA-BISABOLOL,222.4,4.23,1,1,20.2,4,0,1,1,isolated_alkene
+library,HEPT-2-EN-1-YL ISOVALERATE,198.3,3.32,0,2,26.3,7,0,2,1,Aliphatic_long_chain; isolated_alkene
+library,"(2E,6Z,8E)-N-(2-METHYLPROPYL)-2,6,8-DECATRIENAMIDE",221.3,3.23,1,1,29.1,7,0,3,1,Aliphatic_long_chain; Michael_acceptor_1; polyene
+library,"(2E,6E,8E)-N-(2-METHYLPROPYL)-2,6,8-DECATRIENAMIDE",221.3,3.23,1,1,29.1,7,0,3,1,Aliphatic_long_chain; Michael_acceptor_1; polyene
+screen,gallic_acid,170.1,0.5,4,4,98.0,1,0,2,0,catechol; catechol_A(92)
+screen,propyl_gallate,212.2,1.37,3,5,87.0,3,0,2,0,catechol; catechol_A(92)
+screen,methyl_gallate,184.1,0.59,3,5,87.0,1,0,2,0,catechol; catechol_A(92)
+screen,quercetin,302.2,1.99,5,7,131.4,1,0,3,0,catechol; catechol_A(92); gte_5_phenolic_OH
+screen,myricetin,318.2,1.69,6,8,151.6,1,1,3,0,catechol; catechol_A(92); gte_5_phenolic_OH
+screen,luteolin,286.2,2.28,4,6,111.1,1,0,2,0,catechol; catechol_A(92)
+screen,catechin,290.3,1.55,5,6,110.4,1,0,2,0,catechol; catechol_A(92)
+screen,epicatechin,290.3,1.55,5,6,110.4,1,0,2,0,catechol; catechol_A(92)
+screen,caffeic_acid,180.2,1.2,3,3,77.8,2,0,3,0,Michael_acceptor_1; catechol; catechol_A(92)
+screen,chlorogenic_acid,354.3,-0.65,6,8,164.8,4,1,3,0,Michael_acceptor_1; catechol; catechol_A(92)
+screen,ferulic_acid,194.2,1.5,2,3,66.8,3,0,1,0,Michael_acceptor_1
+screen,ellagic_acid,292.2,1.18,6,8,151.6,0,1,6,0,Polycyclic_aromatic_hydrocarbon_3; catechol; catechol_A(92); cumarine; gte_5_phenolic_OH; hydroquinone
+screen,curcumin,368.4,3.37,2,6,93.1,8,0,2,1,Michael_acceptor_1; beta-keto/anhydride
+screen,resveratrol,228.2,2.97,3,3,60.7,2,0,1,0,stilbene
+screen,carvacrol,150.2,2.82,1,1,20.2,1,0,0,0,-
+screen,thymol,150.2,2.82,1,1,20.2,1,0,0,0,-
+screen,eugenol,164.2,2.13,1,2,29.5,3,0,1,0,isolated_alkene
+screen,vanillin,152.1,1.21,1,3,46.5,2,0,1,0,aldehyde
+screen,cinnamaldehyde,132.2,1.9,0,1,17.1,2,0,2,0,Michael_acceptor_1; aldehyde
+screen,citric_acid,192.1,-1.25,4,4,132.1,5,0,1,0,gte_3_COOH
+screen,malic_acid,134.1,-1.09,3,3,94.8,3,0,0,0,-
+screen,tartaric_acid,150.1,-2.12,4,4,115.1,3,0,0,0,-
+screen,edta,292.2,-2.07,4,6,155.7,11,0,1,0,gte_3_COOH
+screen,kojic_acid,142.1,-0.16,2,4,70.7,1,0,0,0,-
+screen,maltol,126.1,0.65,1,3,50.4,0,0,0,0,-
+screen,ethyl_maltol,140.1,0.91,1,3,50.4,1,0,0,0,-
+screen,n_acetylcysteine,163.2,-0.49,3,3,66.4,3,0,2,0,thiol_2; thiol_warhead
+screen,lipoic_acid,206.3,2.79,1,3,37.3,5,0,2,0,Aliphatic_long_chain; disulphide
+screen,captopril,217.3,0.63,2,3,57.6,3,0,1,0,thiol_2
+screen,acetohydroxamic_acid,75.1,-0.49,2,2,49.3,0,0,3,0,Oxygen-nitrogen_single_bond; hydroxamate_warhead; hydroxamic_acid
+screen,salicylhydroxamic_acid,153.1,0.51,3,3,69.6,1,0,3,0,Oxygen-nitrogen_single_bond; hydroxamate_warhead; hydroxamic_acid
+screen,glcnac,221.2,-3.08,5,6,119.3,2,0,0,0,-
+screen,glucosamine,179.2,-3.25,5,6,116.2,1,0,0,0,-
+screen,murnac,293.3,-2.58,5,7,145.5,5,0,0,0,-
+screen,d_tyrosine,181.2,0.35,3,3,83.6,3,0,0,0,-
+screen,xylitol,152.1,-2.95,5,5,101.2,4,0,0,0,-
+screen,farnesol,222.4,4.4,1,1,20.2,7,0,1,1,isolated_alkene
+screen,baicalein,270.2,2.58,3,5,90.9,1,0,2,0,catechol; catechol_A(92)
+screen,gal_C00_gallic,170.1,0.5,4,4,98.0,1,0,2,0,catechol; catechol_A(92)
+screen,gal_C01_methyl,184.1,0.59,3,5,87.0,1,0,2,0,catechol; catechol_A(92)
+screen,gal_C02_ethyl,198.2,0.98,3,5,87.0,2,0,2,0,catechol; catechol_A(92)
+screen,gal_C03_propyl,212.2,1.37,3,5,87.0,3,0,2,0,catechol; catechol_A(92)
+screen,gal_C04_butyl,226.2,1.76,3,5,87.0,4,0,3,0,Aliphatic_long_chain; catechol; catechol_A(92)
+screen,gal_C06_hexyl,254.3,2.54,3,5,87.0,6,0,3,0,Aliphatic_long_chain; catechol; catechol_A(92)
+screen,gal_C08_octyl,282.3,3.32,3,5,87.0,8,0,3,1,Aliphatic_long_chain; catechol; catechol_A(92)
+screen,gal_C12_dodecyl,338.4,4.88,3,5,87.0,12,0,5,1,Aliphatic_long_chain; catechol; catechol_A(92); gte_10_carbon_sb_chain; gte_8_CF2_or_CH2
