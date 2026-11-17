@@ -1,0 +1,5 @@
+id,name,status,seconds,n_poses,top_cnn_score,top_cnn_affinity,top_vina,best_cnn_affinity,best_vina,error
+00001_baicalein_r2,baicalein_r2,ok,3.1,9,,,,,-8.02212,
+00002_luteolin_r2,luteolin_r2,ok,3.53,9,,,,,-8.41074,
+00003_chrysin_r2,chrysin_r2,ok,3.0,9,,,,,-7.94011,
+00004_propyl_gallate_r2,propyl_gallate_r2,ok,3.27,9,,,,,-6.23103,

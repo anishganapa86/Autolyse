@@ -1,0 +1,20 @@
+{
+  "started": "2026-11-14T17:17:47",
+  "gnina_version": "gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.",
+  "receptor": "structures/rec_9dgx_nowat_h.pdb",
+  "ligands": "library/flavone_rep2_3d.sdf",
+  "box": {
+    "center_x": "6.465",
+    "center_y": "65.180",
+    "center_z": "94.300",
+    "size_x": "18",
+    "size_y": "18",
+    "size_z": "18"
+  },
+  "cnn_scoring": "none",
+  "exhaustiveness": 8,
+  "num_modes": 9,
+  "seed": 1,
+  "no_gpu": false,
+  "n_ligands": 4
+}

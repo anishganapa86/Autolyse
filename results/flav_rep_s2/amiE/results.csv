@@ -1,0 +1,3 @@
+id,name,status,seconds,n_poses,top_cnn_score,top_cnn_affinity,top_vina,best_cnn_affinity,best_vina,error
+00001_baicalein_rep,baicalein_rep,ok,1.73,9,,,,,-7.95873,
+00002_luteolin_rep,luteolin_rep,ok,1.84,9,,,,,-8.39996,
