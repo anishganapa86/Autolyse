@@ -1,10 +1,14 @@
 import glob, gzip, sys
 import numpy as np
 from rdkit import Chem, RDLogger
+import os
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import refs
 RDLogger.DisableLog("rdApp.*")
 
-REF = "results/substrate_on_amiE.pdb"
-RINGNAMES = ["C1", "C2", "C3", "C4", "C5", "O5"]
+REF = refs.GATE_PDB
+RINGNAMES = list(refs.RING_ATOMS)
 
 
 def ref_centroid(path=REF):

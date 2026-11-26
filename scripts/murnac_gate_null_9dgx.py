@@ -34,7 +34,11 @@ def read_box(path):
             np.array([v["size_x"], v["size_y"], v["size_z"]]))
 
 
-def read_receptor(path):
+METALS = ("ZN", "MG", "MN", "FE", "CA", "CO", "NI", "CU", "CD")
+ZN_CLASH = 1.9
+
+
+def read_receptor(path, drop_metals=True):
     out = []
     for line in open(path):
         if not line.startswith(("ATOM", "HETATM")):
@@ -45,11 +49,23 @@ def read_receptor(path):
         e = element_of(line)
         if e == "H":
             continue
+        if drop_metals and (e in METALS or resn in METALS):
+            continue
         try:
             out.append((float(line[30:38]), float(line[38:46]), float(line[46:54])))
         except ValueError:
             continue
     return np.array(out)
+
+
+def read_zn(path):
+    for line in open(path):
+        if not line.startswith(("ATOM", "HETATM")):
+            continue
+        if element_of(line) == "ZN" or line[12:16].strip().upper() == "ZN":
+            return np.array([float(line[30:38]), float(line[38:46]),
+                             float(line[46:54])])
+    return None
 
 
 def murnac_ring_centroid():
@@ -132,6 +148,7 @@ def main():
     ap.add_argument("--draws", type=int, default=45)
     ap.add_argument("--replicates", type=int, default=400)
     ap.add_argument("--clash", type=float, default=2.2)
+    ap.add_argument("--zn-clash", type=float, default=ZN_CLASH)
     ap.add_argument("--gate", type=float, default=2.5)
     ap.add_argument("--seed", type=int, default=20261102)
     ap.add_argument("--designs", default=DESIGNS)
@@ -145,6 +162,7 @@ def main():
         return
     rec = read_receptor(RECEPTOR)
     tree = cKDTree(rec)
+    znpos = read_zn(RECEPTOR)
     cen, size = read_box(BOX)
     lo, hi = cen - size / 2.0, cen + size / 2.0
     designs = load_designs(args.designs)
@@ -155,7 +173,8 @@ def main():
     print("box %s, receptor %s" % (BOX, RECEPTOR))
     print("%d accepted placements per replicate (matches 9 poses x 5 seeds), %d replicates"
           % (args.draws, args.replicates))
-    print("clash cutoff %.1f A, gate %.2f A" % (args.clash, args.gate))
+    print("clash cutoff %.1f A (protein heavy atoms), metal clash cutoff %.2f A, gate %.2f A"
+          % (args.clash, args.zn_clash, args.gate))
     print("designs %s" % args.designs)
     hit = len(set(obs) & set(designs))
     print("observed names matching designs: %d of %d observed, %d designs"
@@ -183,7 +202,11 @@ def main():
             flat = coords.reshape(-1, 3)
             d, _ = tree.query(flat, k=1)
             mind = d.reshape(n, -1).min(axis=1)
-            ok = np.where(mind >= args.clash)[0]
+            if znpos is None:
+                ok = np.where(mind >= args.clash)[0]
+            else:
+                zmin = np.linalg.norm(coords - znpos, axis=2).min(axis=1)
+                ok = np.where((mind >= args.clash) & (zmin >= args.zn_clash))[0]
             if len(ok) == 0:
                 continue
             for i in ok:

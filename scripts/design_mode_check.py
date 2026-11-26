@@ -1,16 +1,19 @@
 import glob
 import gzip
-import os
 
 import numpy as np
 from rdkit import Chem, RDLogger
 
+import os
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import refs
 RDLogger.DisableLog("rdApp.*")
 
-SUB = "results/substrate_4knl_on_amiE.pdb"
-REC = "structures/rec_9dgx_nowat_h.pdb"
-RING = {"C1", "C2", "C3", "C4", "C5", "O5"}
-CUT = 3.0
+SUB = refs.SUBSTRATE_PDB
+REC = refs.REC
+RING = set(refs.RING_ATOMS)
+CUT = refs.CUT_MODE
 SOURCES = {"r6": "results/subsite_r6_s%d/amiE/poses/*.sdf*",
            "r5": "results/subsite_r5_s%d/amiE/poses/*.sdf*",
            "r4": "results/r4prot_s%d/amiE/poses/*.sdf*",

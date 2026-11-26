@@ -13,23 +13,11 @@ def strip_prefix(name):
     return name
 
 
+from auc_lib import auc_groups
+
+
 def auc_closer(pos, neg):
-    if not pos or not neg:
-        return None
-    vals = sorted([(v, 0) for v in pos] + [(v, 1) for v in neg])
-    ranks = {}
-    i = 0
-    while i < len(vals):
-        j = i
-        while j + 1 < len(vals) and vals[j + 1][0] == vals[i][0]:
-            j += 1
-        r = (i + j) / 2.0 + 1
-        for k in range(i, j + 1):
-            ranks[k] = r
-        i = j + 1
-    rank_pos = sum(ranks[k] for k in range(len(vals)) if vals[k][1] == 0)
-    n1, n2 = len(pos), len(neg)
-    return 1.0 - (rank_pos - n1 * (n1 + 1) / 2.0) / (n1 * n2)
+    return auc_groups(pos, neg, lower_is_better=True)
 
 
 def load_reference(census, mapping):

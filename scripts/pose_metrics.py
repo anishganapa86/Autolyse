@@ -1,33 +1,39 @@
 import csv
 import glob
 import gzip
-import os
 
 import numpy as np
 from rdkit import Chem, RDLogger
 
+import os
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import refs
 RDLogger.DisableLog("rdApp.*")
 
-REC = "structures/rec_9dgx_nowat_h.pdb"
-SUB = "results/substrate_4knl_on_amiE.pdb"
-PROD = "results/product_2y2b_on_amiE.pdb"
+REC = refs.REC
+SUB = refs.SUBSTRATE_PDB
+PROD = refs.PRODUCT_PDB
 CACHE = "results/pose_metrics.csv"
+OPTIONAL_CACHE_NOTE = "pass --cache=PATH to rebuild into a different file"
 REFCACHE = "results/pose_metrics_refs.csv"
 
 SOURCES = {"lib": "results/subsite_s%d/amiE",
            "gal": "results/subsite_gal_s%d/amiE",
            "r6": "results/subsite_r6_s%d/amiE"}
-OPTIONAL = {"rand": "results/rand_s%d/amiE",
+OPTIONAL = {"w000gal": "results/subsite_w000_gal_s%d/amiE",
+            "w000aring": "results/aring_w000_s%d/amiE",
+            "rand": "results/rand_s%d/amiE",
             "r5": "results/subsite_r5_s%d/amiE",
             "aring": "results/aring_s%d/amiE"}
 SEEDS = [0, 1, 2, 3, 4]
-SUBSITE = {62, 63, 64, 68, 72, 75, 76, 88}
-RING = {"C1", "C2", "C3", "C4", "C5", "O5"}
-CUT_PAIR = 4.0
-CUT_RESID = 4.5
-CUT_MODE = 3.0
-METALS = {"ZN", "MG", "MN", "FE", "CA", "CO", "NI", "CU", "CD"}
-SKIP = {"HOH", "WAT", "DOD"}
+SUBSITE = refs.SUBSITE
+RING = set(refs.RING_ATOMS)
+CUT_PAIR = refs.CUT_PAIR
+CUT_RESID = refs.CUT_RESID
+CUT_MODE = refs.CUT_MODE
+METALS = refs.METALS
+SKIP = refs.SKIP_RES
 
 FIELDS = ["src", "name", "nha", "npair", "nsub_pair", "nres", "overlap",
           "prha", "dr", "dc", "dz", "mode", "affinity", "nseeds"]
@@ -235,7 +241,12 @@ RFLOATS = ["nha", "npair", "nsub_pair", "nres", "prha", "overlap"]
 RFIELDS = ["label", "nha", "npair", "nsub_pair", "nres", "prha", "overlap"]
 
 
-def load(rebuild=False, extra=()):
+def load(rebuild=False, extra=(), cache=None, refcache=None):
+    global CACHE, REFCACHE
+    if cache:
+        CACHE = cache
+    if refcache:
+        REFCACHE = refcache
     if rebuild or not os.path.exists(CACHE):
         rows = build(extra)
         _write(CACHE, rows, FIELDS)
@@ -294,6 +305,18 @@ def pretty(name):
 
 if __name__ == "__main__":
     import sys
+    for _a in sys.argv[1:]:
+        if _a.startswith("--cache="):
+            CACHE = _a.split("=", 1)[1]
+            REFCACHE = CACHE.replace(".csv", "_refs.csv")
+    if "--rebuild" in sys.argv:
+        _alt = [a for a in sys.argv[1:] if a in OPTIONAL]
+        if _alt and CACHE == "results/pose_metrics.csv":
+            raise SystemExit(
+                "refusing to rebuild the default cache with extra sources %s.\n"
+                "results/pose_metrics.csv is the committed w050 cache that the three "
+                "fig_* scripts read.\npass --cache=results/pose_metrics_<tag>.csv "
+                "to write elsewhere." % _alt)
     rows, refs = load(rebuild="--rebuild" in sys.argv,
                       extra=[a for a in sys.argv[1:] if a in OPTIONAL])
     residual(rows)

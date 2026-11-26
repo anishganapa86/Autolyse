@@ -1,7 +1,11 @@
 import numpy as np
 
-REC = "structures/rec_9dgx_nowat_h.pdb"
-SUB = "results/substrate_4knl_on_amiE.pdb"
+import os
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import refs
+REC = refs.REC
+SUB = refs.SUBSTRATE_PDB
 PROBES = ["C8", "C11", "C10", "C6"]
 LABEL = {"C8": "N-acetyl methyl", "C11": "lactyl methyl",
          "C10": "lactyl carboxyl C", "C6": "sugar C6"}

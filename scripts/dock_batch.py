@@ -75,13 +75,14 @@ def parse_poses(path):
         text = handle.read()
     poses = []
     for block in text.split("$$$$"):
-        if block.strip():
-            poses.append({key: value.strip() for key, value in PROP_RE.findall(block)})
+        props = {key: value.strip() for key, value in PROP_RE.findall(block)}
+        if "minimizedAffinity" in props:
+            poses.append(props)
     return poses
 
 
 def summarize(poses):
-    top = max(poses, key=lambda pose: num(pose, "CNNscore") or -1.0)
+    top = poses[0]
     cnn_affinities = [v for v in (num(p, "CNNaffinity") for p in poses) if v is not None]
     vina_scores = [v for v in (num(p, "minimizedAffinity") for p in poses) if v is not None]
     return {

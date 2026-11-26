@@ -1,13 +1,17 @@
+import argparse
 import csv
 import math
 import os
 import random
 import re
 
-import argparse
+import numpy as np
+
+from auc_lib import auc, enrichment_detail, paired_bootstrap, percentile_interval
 
 DEFAULT_LABELS = "benchmark/hdac8/labels_stage1.csv"
 DEFAULT_DIST = "results/zn_distances_hdac8.csv"
+RULES = ("first", "last", "mean", "median", "min")
 
 
 def as_label(value, key):
@@ -36,8 +40,11 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--labels", default=DEFAULT_LABELS)
 ap.add_argument("--dist", default=DEFAULT_DIST)
 ap.add_argument("--name", default="")
-ap.add_argument("--boots", type=int, default=2000)
+ap.add_argument("--boots", type=int, default=5000)
 ap.add_argument("--window", default="1.9,2.2")
+ap.add_argument("--state", choices=RULES, default="first")
+ap.add_argument("--draws", type=int, default=2000)
+ap.add_argument("--seed", type=int, default=20270304)
 args = ap.parse_args()
 LABELS, DIST = args.labels, args.dist
 for _p in (LABELS, DIST):
@@ -48,6 +55,19 @@ print("target: %s" % (args.name or os.path.basename(DIST)))
 print("labels: %s" % LABELS)
 print("dists:  %s" % DIST)
 print()
+
+def pick(entries, rule):
+    ordered = [d for _, d in sorted(entries)]
+    if rule == "first":
+        return ordered[0]
+    if rule == "last":
+        return ordered[-1]
+    if rule == "min":
+        return min(ordered)
+    if rule == "mean":
+        return float(np.mean(ordered))
+    return float(np.median(ordered))
+
 
 lab_rows = list(csv.DictReader(open(LABELS)))
 lf = list(lab_rows[0].keys())
@@ -65,17 +85,35 @@ col = next(c for c in ("pose_id", "compound", "name") if c in rows[0]
            and sum(1 for r in rows if any(v in labels for v in variants(r[c]))) > 0)
 dcol = next(c for c in ("dist", "zn_dist", "min_dist", "distance") if c in rows[0])
 
-per = {}
+states = {}
+unmatched = 0
+unparsed = 0
 for r in rows:
     key = next((v for v in variants(r[col]) if v in labels), None)
     if key is None:
+        unmatched += 1
         continue
     try:
         d = float(r[dcol])
     except (TypeError, ValueError):
+        unparsed += 1
         continue
-    if key not in per or d < per[key]:
-        per[key] = d
+    states.setdefault(key, []).append((r[col], d))
+
+multi = [k for k, v in states.items() if len(v) > 1]
+print("rows in file %d, matched to a label %d, unmatched %d, distance not a number %d"
+      % (len(rows), sum(len(v) for v in states.values()), unmatched, unparsed))
+print("labelled compounds %d, with a distance %d, with more than one state row %d"
+      % (len(labels), len(states), len(multi)))
+act_states = [len(v) for k, v in states.items() if labels[k] == 1]
+dec_states = [len(v) for k, v in states.items() if labels[k] == 0]
+print("state rows per compound: actives %.3f, decoys %.3f" % (np.mean(act_states), np.mean(dec_states)))
+print("state rule for the numbers below: %s%s" % (
+    args.state,
+    " (takes the closest of several states, which favours compounds with more states)" if args.state == "min" else ""))
+print()
+
+per = {k: pick(v, args.state) for k, v in states.items()}
 
 act = sorted(d for k, d in per.items() if labels[k] == 1)
 dec = sorted(d for k, d in per.items() if labels[k] == 0)
@@ -90,7 +128,7 @@ def pct(vals, q):
     return vals[i]
 
 
-print("closest approach to the zinc, per compound (A)")
+print("distance to the zinc, one value per compound (A)")
 print("  %-10s %6s %6s %6s %6s %6s %6s" % ("", "min", "p10", "p25", "med", "p75", "max"))
 for name, vals in (("actives", act), ("decoys", dec)):
     print("  %-10s %6.2f %6.2f %6.2f %6.2f %6.2f %6.2f"
@@ -109,57 +147,41 @@ for cut in (2.0, 2.2, 2.5, 3.0, 4.0, 5.0, 6.0):
              "%.1fx" % (fa / fb) if fb else "inf"))
 print()
 
-ranked = sorted(((d, labels[k]) for k, d in per.items()), key=lambda t: t[0])
-n_a, n_d = len(act), len(dec)
-seen = 0
-tot = 0
-for _, lab in ranked:
-    if lab == 1:
-        tot += seen
-    else:
-        seen += 1
-auc = 1.0 - tot / float(n_a * n_d)
-
-rng = random.Random(20270304)
-boots = []
-N_BOOT = args.boots
 keys = list(per)
-for _ in range(N_BOOT):
-    samp = [keys[rng.randrange(len(keys))] for _ in keys]
-    aa = [per[k] for k in samp if labels[k] == 1]
-    dd = [per[k] for k in samp if labels[k] == 0]
-    if not aa or not dd:
-        continue
-    r2 = sorted([(d, 1) for d in aa] + [(d, 0) for d in dd], key=lambda t: t[0])
-    s = t = 0
-    for _, lab in r2:
-        if lab == 1:
-            t += s
-        else:
-            s += 1
-    boots.append(1.0 - t / float(len(aa) * len(dd)))
-boots.sort()
-lo = boots[int(0.025 * len(boots))]
-hi = boots[int(0.975 * len(boots))]
-
-print("ROC AUC using distance-to-zinc alone as the score (closer = better):")
-print("  AUC %.3f   95%% CI %.3f-%.3f   (%d bootstrap resamples)" % (auc, lo, hi, len(boots)))
+y = np.array([labels[k] for k in keys])
+dist = np.array([per[k] for k in keys])
+draws, kept = paired_bootstrap({"zn": -dist}, y, (0.01, 0.05), args.boots, args.seed)
+lo, hi = percentile_interval(draws["zn"]["auc"])
+print("ROC AUC using distance-to-zinc alone as the score (closer = better), ties split by average rank:")
+print("  AUC %.3f   95%% CI %.3f-%.3f   (%d bootstrap resamples)" % (auc(-dist, y), lo, hi, kept))
+print()
+for frac, label in ((0.01, "EF 1%"), (0.05, "EF 5%")):
+    ef, hits, k = enrichment_detail(-dist, y, frac)
+    l, u = percentile_interval(draws["zn"][frac])
+    print("  %s  %.1f  95%% CI %.1f-%.1f  (%.2f of top %d are actives, %.2f expected)"
+          % (label, ef, l, u, hits, k, y.sum() * k / float(len(y))))
+k1 = enrichment_detail(-dist, y, 0.01)[2]
+print("  one active in the top %d moves EF 1%% by %.2f; ties at the cut are split fractionally" % (k1, len(y) / float(y.sum() * k1)))
 print()
 
-cut = max(1, int(round(0.01 * len(ranked))))
-hits = sum(1 for _, lab in ranked[:cut] if lab == 1)
-exp = n_a * cut / float(len(ranked))
-print("  EF 1%%  %.1f  (%d of top %d are actives, %.1f expected)"
-      % (hits / exp if exp else float("nan"), hits, cut, exp))
-cut5 = max(1, int(round(0.05 * len(ranked))))
-hits5 = sum(1 for _, lab in ranked[:cut5] if lab == 1)
-exp5 = n_a * cut5 / float(len(ranked))
-print("  EF 5%%  %.1f  (%d of top %d are actives, %.1f expected)"
-      % (hits5 / exp5 if exp5 else float("nan"), hits5, cut5, exp5))
+print("state rule sensitivity, one distance per compound")
+print("  %-8s %7s %7s" % ("rule", "AUC", "EF 1%"))
+for rule in RULES:
+    d = np.array([pick(states[k], rule) for k in keys])
+    print("  %-8s %7.4f %7.2f" % (rule, auc(-d, y), enrichment_detail(-d, y, 0.01)[0]))
+if multi:
+    rng = random.Random(args.seed)
+    aucs, efs = [], []
+    for _ in range(args.draws):
+        d = np.array([rng.choice(states[k])[1] for k in keys])
+        aucs.append(auc(-d, y))
+        efs.append(enrichment_detail(-d, y, 0.01)[0])
+    print("  one random state per compound, %d draws: AUC mean %.4f (%.4f-%.4f), EF 1%% mean %.2f (%.2f-%.2f)"
+          % (args.draws, np.mean(aucs), np.percentile(aucs, 2.5), np.percentile(aucs, 97.5),
+             np.mean(efs), np.percentile(efs, 2.5), np.percentile(efs, 97.5)))
 print()
-print("compare against cnn_affinity AUC 0.884 (0.851-0.915), EF1% 12.0.")
-print("if these two AUCs overlap, the CNN score and the zinc distance are")
-print("not independent findings and the writeup must say so.")
+print("to compare against another score on the same compounds, use bench_metrics.py --distance, which")
+print("resamples all metrics together and reports the paired difference.")
 
 near = [(k, d) for k, d in per.items() if LO <= d <= HI]
 if near:

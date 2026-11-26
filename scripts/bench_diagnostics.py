@@ -12,32 +12,11 @@ RDLogger.DisableLog("rdApp.*")
 ZBG = Chem.MolFromSmarts("[CX3](=O)[NX3][OX2H1,OX1-]")
 
 
-def rank_avg(values):
-    values = np.asarray(values, dtype=float)
-    order = np.argsort(values, kind="mergesort")
-    sorted_vals = values[order]
-    ranks = np.empty(len(values), dtype=float)
-    i = 0
-    n = len(values)
-    while i < n:
-        j = i
-        while j + 1 < n and sorted_vals[j + 1] == sorted_vals[i]:
-            j += 1
-        ranks[order[i : j + 1]] = (i + j) / 2.0 + 1.0
-        i = j + 1
-    return ranks
+from auc_lib import auc as _auc
 
 
 def auc(scores, labels):
-    scores = np.asarray(scores, dtype=float)
-    labels = np.asarray(labels)
-    pos = labels == 1
-    n_pos = int(pos.sum())
-    n_neg = len(labels) - n_pos
-    if n_pos < 3 or n_neg < 3:
-        return float("nan")
-    ranks = rank_avg(scores)
-    return (ranks[pos].sum() - n_pos * (n_pos + 1) / 2.0) / (n_pos * n_neg)
+    return _auc(scores, labels, min_group=3)
 
 
 def zinc_xyz(path):

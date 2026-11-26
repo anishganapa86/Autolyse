@@ -1,5 +1,4 @@
 import csv
-import glob
 import gzip
 import os
 
@@ -26,27 +25,7 @@ def subsite_atoms(path):
     return np.array(ids), np.array(out)
 
 
-def scores(seed, target):
-    p = "results/panel_corr_s%d/%s/results.csv" % (seed, target)
-    if not os.path.exists(p):
-        return {}
-    out = {}
-    with open(p, newline="") as fh:
-        for row in csv.DictReader(fh):
-            v = row.get("top_vina") or row.get("best_vina") or ""
-            if v not in ("", None):
-                out[row["name"]] = float(v)
-    return out
-
-
-def top_pose(seed, name):
-    hits = []
-    for ext in ("sdf.gz", "sdf"):
-        for d in ("poses/", ""):
-            hits += glob.glob("results/panel_corr_s%d/amiE/%s*%s*.%s" % (seed, d, name, ext))
-    if not hits:
-        return None
-    path = sorted(hits)[0]
+def read_top(path):
     opener = gzip.open if path.endswith(".gz") else open
     with opener(path, "rt") as fh:
         text = fh.read()
@@ -58,16 +37,56 @@ def top_pose(seed, name):
     return None
 
 
+def collect(seed, target):
+    p = "results/panel_corr_s%d/%s/results.csv" % (seed, target)
+    out = {}
+    stat = {"rows": 0, "no_pose": 0, "no_vina": 0, "best_differs": 0, "dup_name": 0}
+    if not os.path.exists(p):
+        return out, stat
+    with open(p, newline="") as fh:
+        for row in csv.DictReader(fh):
+            if row.get("status") != "ok":
+                continue
+            stat["rows"] += 1
+            base = "results/panel_corr_s%d/%s/poses/%s" % (seed, target, row["id"])
+            path = next((base + e for e in (".sdf.gz", ".sdf") if os.path.exists(base + e)), None)
+            mol = read_top(path) if path else None
+            if mol is None:
+                stat["no_pose"] += 1
+                continue
+            if not mol.HasProp("minimizedAffinity"):
+                stat["no_vina"] += 1
+                continue
+            v = float(mol.GetProp("minimizedAffinity"))
+            best = row.get("best_vina")
+            if best not in ("", None) and abs(float(best) - v) > 1e-4:
+                stat["best_differs"] += 1
+            if row["name"] in out:
+                stat["dup_name"] += 1
+                continue
+            out[row["name"]] = (v, mol)
+    return out, stat
+
+
 sub_ids, sub = subsite_atoms(REC)
 table = {t: {} for t in TARGETS}
+amie_mols = {}
+print("score = Vina of pose 1, read from the same pose file that supplies the geometry")
+print("results.csv supplies only id and name, and its best_vina is compared against pose 1")
+print("%-14s %5s %6s %8s %8s %12s %9s" % ("target", "seed", "rows", "no_pose", "no_vina", "best!=pose1", "dup_name"))
 for t in TARGETS:
     for s in SEEDS:
-        for n, v in scores(s, t).items():
+        got, stat = collect(s, t)
+        print("%-14s %5d %6d %8d %8d %12d %9d" % (t, s, stat["rows"], stat["no_pose"], stat["no_vina"], stat["best_differs"], stat["dup_name"]))
+        for n, (v, m) in got.items():
             table[t].setdefault(n, []).append(v)
+            if t == "amiE":
+                amie_mols[(s, n)] = m
+print("")
 
 names = sorted(table["amiE"])
 if not names:
-    raise SystemExit("no amiE scores found, check results.csv name column")
+    raise SystemExit("no amiE pose-1 scores found, check results.csv id column and the poses directory")
 
 print("subsite: %d heavy atoms across %d residues" % (len(sub), len(set(sub_ids))))
 print("")
@@ -81,7 +100,7 @@ for n in names:
     am, bo = float(np.mean(a)), float(min(offs))
     nsub = []
     for s in SEEDS:
-        m = top_pose(s, n)
+        m = amie_mols.get((s, n))
         if m is None:
             continue
         c = m.GetConformer()
