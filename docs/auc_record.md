@@ -1,6 +1,22 @@
-# Task 6 record: the AUC implementations, tie handling and the HDAC8 protonation join
+# Task 6 record: top pose, the AUC implementations, tie handling and the HDAC8 protonation join
 
 Written 2026-11-26. The distances are zinc distances from the committed `results/zn_distances_*.csv` files. For HDAC8 stage 1 (100 actives, 1,500 decoys) that file is identical to the mode-1 file `results/zn_toppose_hdac8.csv`, so the number is a pose 1 statistic.
+
+## Top pose
+
+Top pose now means pose 1 of the pose file. Under the canonical protocol (`--cnn-scoring none`) the pose files carry `minimizedAffinity` only, and pose 1 is the lowest Vina score in 7,260 of 7,260 files. That count covers `results/panel_corr_s*` and `results/screen_canon_s*/amiE`, audited with `scripts/top_pose_audit.py`. For these runs, pose 1, rank 1 by Vina and the lowest Vina are the same pose.
+
+The old `summarize` in `dock_batch.py` took the pose with the highest CNNscore, with `or -1.0` as the fallback for a missing value. In a canonical file every pose has no CNNscore, so all keys tied and `max` returned the first fragment of the file. Where the input SDF record carried a data field (a `smiles` field from `generate_conformers.py`), gnina writes that field after the mol block, and the text split on `$$$$` leaves a bare fragment with no score in front of each scored one. In those files `top_vina` came out blank while `best_vina`, the minimum over scored fragments, was filled. This affects 905 of the 7,260 canonical files, which is 118 of 1,389 per library seed. The other 1,271 files per library seed already had `top_vina` filled.
+
+Files whose meaning changed:
+
+- `dock_batch.py`: `parse_poses` keeps only blocks that contain `minimizedAffinity`, and `summarize` takes `poses[0]`.
+- `panel_selectivity.py`: it no longer falls through from `top_vina` to `best_vina` and no longer matches pose files by substring. It reads the score and the geometry from pose 1 of the same file, found by exact `id`. Its diagnostic table shows `no_pose`, `no_vina` and `best!=pose1` at 0 for all 35 target-seed rows. The old and new delta tables are identical.
+- The distance scripts that take the first record in a file need no change, because the first record is pose 1.
+
+No published canonical number changes. The library numbers use `best_vina`, and `best_vina` equals the pose 1 Vina score in every file checked. Existing canonical `results.csv` files keep a blank `top_vina` for the 118 compounds per library seed until they are re-summarized.
+
+The October runs used CNN rescoring, which orders the poses by CNNscore. In those files pose 1 is the CNN top pose and not necessarily the best Vina pose, so `vina_of_cnn_top_pose` keeps its meaning there. On canonical data that name is misleading, because the CNN is off.
 
 ## What changed
 
@@ -37,4 +53,16 @@ The earlier recomputation that gave 0.886 with EF1% 1.40 is not reproduced. No s
 
 ## Comparison with the CNN score
 
-`results/NOTES.md` item 1 set 0.900 (0.868 to 0.929) against 0.884 (0.851 to 0.915) for `cnn_affinity` and reasoned from the overlap of the two intervals. Intervals from separate resamples cannot test a difference between two scores. `bench_metrics.py --distance` now compares them on shared resamples, with a Holm correction over every pair. That run needs `docking_output/hdac8_stage1/results.csv`, which lives on the local machine, and it has not been run.
+`results/NOTES.md` item 1 set 0.900 (0.868 to 0.929) against 0.884 (0.851 to 0.915) for `cnn_affinity` and reasoned from the overlap of the two intervals. Intervals from separate resamples cannot test a difference between two scores. `bench_metrics.py --distance` compares them on one shared set of 5,000 resamples, with one state per compound (first row by id) and a Holm correction over a family of 63 tests (7 scores, 21 pairs, three statistics). The docking is the October HDAC8 stage 1 run with CNN rescoring, not the canonical protocol, and the distances come from `results/zn_toppose_hdac8.csv`. The full table is in `results/bench_metrics_hdac8_pairs.csv`.
+
+| statistic | cnn_affinity minus distance | 95% CI | raw p | Holm p |
+|---|---|---|---|---|
+| AUC | -0.015 | -0.042 to 0.013 | 0.308 | 1.00 |
+| EF1% | 9.5 | 3.3 to 14.1 | 0.0052 | 0.244 |
+| EF5% | 0.4 | -1.6 to 2.2 | 0.861 | 1.00 |
+
+Distance (AUC 0.896) and `cnn_affinity` (0.881) cannot be told apart on any of the three statistics. The EF1% gap points toward the CNN score and does not survive the correction. `cnn_affinity_best_pose` gives the same picture, with an AUC difference of -0.020 (Holm p 1.00) and an EF1% difference of 9.5 (Holm p 0.344).
+
+Distance against `vina_best_pose` splits by statistic, and both differences survive the correction (Holm p 0.025). Distance has the higher AUC, 0.896 against 0.823, a difference of 0.073 (0.030 to 0.118). `vina_best_pose` has the higher EF1%, 15.0 against 0.5, a difference of 14.5 (8.0 to 17.9), which puts about 15 actives in its top 16. The distance table suggests why a distance ranking does badly at the top: 16 decoys sit within 2.2 A of the zinc against 5 actives, and the closest active is at 2.19 A. That explanation has not been tested.
+
+The record supports one statement: distance alone ranks the HDAC8 actives about as well as the CNN affinity does, and neither is shown to be better. It does not support distance as the better score at the top of the list, where the Vina best pose is far ahead. EF1% at 16 compounds is a count of hits. Its bootstrap intervals can exceed the maximum of 16.0, because the resampling is not stratified and the number of actives changes from one resample to the next.
