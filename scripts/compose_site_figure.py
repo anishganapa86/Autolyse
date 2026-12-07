@@ -5,6 +5,10 @@ import os
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+
+import figmeta
+
+figmeta.install()
 import numpy as np
 from matplotlib.lines import Line2D
 

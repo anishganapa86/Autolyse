@@ -300,6 +300,9 @@ def main():
             if cell(row, prohibited_col) or '--PROHIBITED' in name.upper():
                 rejected.append({'name': name, 'cas': cas, 'reason': 'prohibited in food (21 CFR 189)'})
                 continue
+            if '--DELISTED' in name.upper():
+                rejected.append({'name': name, 'cas': cas, 'reason': 'delisted color additive'})
+                continue
             if 'NO LONGER' in cell(row, status_col).upper() or name.upper().endswith('--NLFG'):
                 rejected.append({'name': name, 'cas': cas, 'reason': 'no longer FEMA GRAS'})
                 continue

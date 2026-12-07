@@ -7,12 +7,17 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
+import figmeta
+
+figmeta.install()
+
 GNINA_ORANGE = "#eb6834"
 GPDOCK_BLUE = "#2a78d6"
 INK = "#0b0b0b"
 INK_SOFT = "#52514e"
 GRID = "#dcdbd6"
-REF_ZN_O = 1.97
+REF_ZN_O = 2.24
+REF_ZN_O_SURVEY = 1.97
 
 
 def pick_column(fields, wanted, path, label):
@@ -126,10 +131,17 @@ def main():
             label="GPDOCK (geometry-based), n=%d" % len(gp))
 
     ax.axvline(REF_ZN_O, color=INK, linewidth=1.4, linestyle=(0, (4, 3)), zorder=5,
-               label="Zn–O coordination reference, 1.97 Å")
+               label="Zn–O in the 2Y2B product state, %.2f Å (measured)" % REF_ZN_O)
+    ax.axvline(REF_ZN_O_SURVEY, color=INK_SOFT, linewidth=1.0, linestyle=":", zorder=5,
+               label="survey mean, %.2f Å (literature, not a project structure)" % REF_ZN_O_SURVEY)
 
     gn_below = sum(1 for v in gn if v < REF_ZN_O)
     gp_below = sum(1 for v in gp if v < REF_ZN_O)
+    gn_below_s = sum(1 for v in gn if v < REF_ZN_O_SURVEY)
+    gp_below_s = sum(1 for v in gp if v < REF_ZN_O_SURVEY)
+    gp_sorted = sorted(gp)
+    gp_p10 = gp_sorted[len(gp_sorted) // 10]
+    gp_p90 = gp_sorted[(9 * len(gp_sorted)) // 10]
     gn_min = min(gn)
     gn_med = sorted(gn)[len(gn) // 2]
     gp_med = sorted(gp)[len(gp) // 2]
@@ -154,26 +166,30 @@ def main():
              "The same compounds, the same zinc, two docking methods",
              fontsize=12, color=INK, ha="left", va="top")
     fig.text(0.013, 0.027,
-             "GNINA: %d compounds, median %.2f Å, closest %.2f Å, %d below the reference. "
-             "GPDOCK: %d compounds, median %.2f Å, %d below.\n"
+             "GNINA (October protocol): %d compounds, median %.2f Å, closest %.2f Å.\n"
+             "GPDOCK: %d compounds, median %.2f Å, 10th to 90th percentile %.2f to %.2f Å.\n"
+             "Below the measured %.2f Å: GNINA %d, GPDOCK %d. Below the %.2f Å survey mean: GNINA %d, GPDOCK %d.\n"
              "Each distribution is scaled to its own compound count, since the two sets differ in size.\n"
-             "Beyond %.1f \u00c5 and not shown: %d GNINA compounds (%.0f%%), %d GPDOCK (%.0f%%).\n"
-             "GNINA has no metal term, so its contacts stop at the steric limit. GPDOCK places donor atoms on measured\n"
-             "Zn–O/N/S distance distributions, so nearly every compound lands at the reference — which is its sampling prior,\n"
-             "not a per-compound prediction. Neither distribution ranks compounds."
-             % (len(gn), gn_med, gn_min, gn_below, len(gp), gp_med, gp_below,
+             "Beyond %.1f Å and not shown: %d GNINA compounds (%.0f%%), %d GPDOCK (%.0f%%).\n"
+             "GNINA has no metal term, so its contacts stop at the steric limit. GPDOCK places donor atoms by\n"
+             "metal-site geometry, so its distances reflect that placement rule and are not a per-compound\n"
+             "prediction. Neither distribution ranks compounds."
+             % (len(gn), gn_med, gn_min, len(gp), gp_med, gp_p10, gp_p90,
+                REF_ZN_O, gn_below, gp_below, REF_ZN_O_SURVEY, gn_below_s, gp_below_s,
                 args.xmax, gn_out, 100.0 * gn_out / len(gn), gp_out, 100.0 * gp_out / len(gp)),
              fontsize=7.6, color=INK_SOFT, va="bottom")
 
-    fig.subplots_adjust(left=0.095, right=0.985, top=0.86, bottom=0.39)
+    fig.subplots_adjust(left=0.095, right=0.985, top=0.86, bottom=0.46)
     outdir = os.path.dirname(args.out)
     if outdir:
         os.makedirs(outdir, exist_ok=True)
     fig.savefig(args.out + ".png", dpi=300, facecolor="white")
     fig.savefig(args.out + ".pdf", facecolor="white")
     print("wrote %s.png and %s.pdf" % (args.out, args.out))
-    print("  GNINA  n=%d  median %.2f  min %.2f  below 1.97: %d" % (len(gn), gn_med, gn_min, gn_below))
-    print("  GPDOCK n=%d  median %.2f  below 1.97: %d" % (len(gp), gp_med, gp_below))
+    print("  GNINA  n=%d  median %.2f  min %.2f  below %.2f: %d  below %.2f: %d"
+          % (len(gn), gn_med, gn_min, REF_ZN_O, gn_below, REF_ZN_O_SURVEY, gn_below_s))
+    print("  GPDOCK n=%d  median %.2f  p10 %.2f  p90 %.2f  below %.2f: %d  below %.2f: %d"
+          % (len(gp), gp_med, gp_p10, gp_p90, REF_ZN_O, gp_below, REF_ZN_O_SURVEY, gp_below_s))
     print("  beyond %.1f A, not plotted: GNINA %d, GPDOCK %d" % (args.xmax, gn_out, gp_out))
 
 

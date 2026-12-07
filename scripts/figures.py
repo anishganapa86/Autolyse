@@ -3,6 +3,10 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+
+import figmeta
+
+figmeta.install()
 from rdkit import Chem, RDLogger
 RDLogger.DisableLog("rdApp.*")
 

@@ -19,6 +19,7 @@ REACTIVE = [
     ("michael acceptor", "[CX3]=[CX3][CX3]=[OX1]"),
     ("acyl halide", "[CX3](=O)[F,Cl,Br,I]"),
     ("quinone", "[OX1]=[CX3]1[CX3]=[CX3][CX3](=[OX1])[CX3]=[CX3]1"),
+    ("thioester", "[SX2][CX3]=[OX1]"),
 ]
 
 SUBSTRATE = [
@@ -143,7 +144,7 @@ def main():
     ap.add_argument("--depth", type=int, default=150)
     ap.add_argument("--contact", type=float, default=2.8)
     ap.add_argument("--show", type=int, default=30)
-    ap.add_argument("--out", default="results/shortlist.csv")
+    ap.add_argument("--out", default="results/shortlist_oct_superseded.csv")
     args = ap.parse_args()
 
     need(args.corrected, "size-corrected ranking")

@@ -6,6 +6,10 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
+import figmeta
+
+figmeta.install()
+
 DONOR_BLUE = "#2a78d6"
 CONTROL_ORANGE = "#eb6834"
 INK = "#0b0b0b"

@@ -1,0 +1,321 @@
+{
+  "figure": "results/fig_library_funnel.png",
+  "script": "scripts/fig_library_funnel.py",
+  "argv": [],
+  "created_utc": "2026-12-07T00:44:00Z",
+  "git_head": "d4acd1442b69456a7fe99ff1a03a8f32ca79c5bd",
+  "git_dirty": true,
+  "python": "3.14.7",
+  "inputs_opened_best_effort": [
+    {
+      "path": "library/gras_rejected.csv",
+      "bytes": 41972,
+      "sha256": "387f9d6b6ec3b54cd20c8d95c9ff0d5b6e5f749c6751c675da79fb49c5edb043"
+    },
+    {
+      "path": "library/library_all.csv",
+      "bytes": 220734,
+      "sha256": "9bf5f39f829af7d3582f64764f29499d88aef05101ad169778a04aa3a2d773ad"
+    },
+    {
+      "path": "library/screen_state_manifest.csv",
+      "bytes": 202259,
+      "sha256": "abec5964e4cbccb8d1309b4762046b7ae7338521c07ec804da9d629fa14b5cda"
+    },
+    {
+      "path": "results/screen_canon_s0/amiE/results.csv",
+      "bytes": 145409,
+      "sha256": "cf7cfbf60a16de08a2abb05c874a20190c73ab712a22feb7b588edefb16146ba"
+    },
+    {
+      "path": "results/screen_canon_s1/amiE/results.csv",
+      "bytes": 145298,
+      "sha256": "fba0cd9f67ea17ec247befcbc58e49f79610f64a802a6387af198cb000e97ac1"
+    },
+    {
+      "path": "results/screen_canon_s2/amiE/results.csv",
+      "bytes": 145340,
+      "sha256": "9233eb65a89951d22dd9461e49161ccb9cc8ad8c97e5d424fa261b75dcca0261"
+    },
+    {
+      "path": "results/screen_canon_s3/amiE/results.csv",
+      "bytes": 145320,
+      "sha256": "1f15cfaf67fb586c7285302cf5f21b46307ab3d0ad4dc7e0ba441f8f954287cc"
+    },
+    {
+      "path": "results/screen_canon_s4/amiE/results.csv",
+      "bytes": 145380,
+      "sha256": "fabb1e68bcc89bf4bc6de254984e0cca10386167f9cd3e787d5873f93f660c0f"
+    },
+    {
+      "path": "results/screen_ranked.csv",
+      "bytes": 224556,
+      "sha256": "29df33d139f93eb37d528aeeb4a7d5ffb102b73bbb1fb8fb3a005659ab01bb5b"
+    },
+    {
+      "path": "results/screen_ranked_sizecorrected.csv",
+      "bytes": 155519,
+      "sha256": "508895d00702eaefe382f61fe525f0e5e9d409f038cb42eb32b0ca826422d871"
+    }
+  ],
+  "figure_texts": [
+    "October and canonical are two protocol versions of the same screen. October: CNN rescoring, no custom metal term, up to two charge states per compound. Canonical: neutral states, custom zinc term at",
+    "weight 0.50, no CNN rescoring, seeds 0 to 4 (pose set screen_canon); canonical ranks use the median best_vina over the five seeds. October ranks are the files results/screen_ranked*.csv. HA = heavy atoms.",
+    "Oct. = October protocol, Canon. = canonical protocol. Sulfur = any sulfur atom in the docked neutral SMILES, sulfonates included. FD&C and delisted status are read from compound names.",
+    "Mixture group = compare_targets.looks_like_mixture minus 2 substring false positives (ROSIN inside TYROSINE). Geminal diol (one carbon, two hydroxyls) = OXYSTEARIN.",
+    "Pyrazolyl-imidazolidinediones = the two entries whose name contains DIMETHYLISOXAZOL (CAS 1217341-48-4 and 1119831-25-2).",
+    "October ranked files hold 1392 compounds, not 1393: glycerophosphate (library index 0018) is absent (name-keying; docs/screen_audit.md).",
+    "The October size-corrected list leaves 10 entries unranked: 4 carry a mixture word and 6 have 7 heavy atoms.",
+    "The library has 1,393 distinct CAS numbers and 1,392 distinct names (two glycerol phosphates share a name). Library composition is not evidence of activity against AmiE.",
+    "The library screen under two protocols: how it narrows and what reaches the top"
+  ],
+  "size_inches": [
+    13.2,
+    11.4
+  ],
+  "axes": [
+    {
+      "title": "A. From the rejected rows to the docked set",
+      "xlabel": "compounds",
+      "ylabel": "",
+      "xlim": [
+        0.0,
+        1950.0
+      ],
+      "ylim": [
+        3.6,
+        -0.6
+      ],
+      "texts": [
+        "331 rows rejected",
+        "1,393 library entries",
+        "1,389 docked",
+        "4 not docked (permanent charge)",
+        "Rejected, left to right: 114 no organic component; 79 not a defined small molecule; 58 MW below 150; 36 no PubChem",
+        "structure; 41 outside MW, logP, HBD or HBA limits; 3 multi-component mixture.",
+        "Docked (dark | light): 1,271 with a net-neutral state already prepared | 118 neutralised."
+      ],
+      "lines": [],
+      "rectangles": [
+        [
+          0.0,
+          -0.25,
+          114.0,
+          0.5
+        ],
+        [
+          114.0,
+          -0.25,
+          79.0,
+          0.5
+        ],
+        [
+          193.0,
+          -0.25,
+          58.0,
+          0.5
+        ],
+        [
+          251.0,
+          -0.25,
+          36.0,
+          0.5
+        ],
+        [
+          287.0,
+          -0.25,
+          41.0,
+          0.5
+        ],
+        [
+          328.0,
+          -0.25,
+          3.0,
+          0.5
+        ],
+        [
+          0.0,
+          0.75,
+          1393.0,
+          0.5
+        ],
+        [
+          0.0,
+          1.75,
+          1271.0,
+          0.5
+        ],
+        [
+          1271.0,
+          1.75,
+          118.0,
+          0.5
+        ],
+        [
+          0.0,
+          2.75,
+          4.0,
+          0.5
+        ]
+      ],
+      "points": []
+    },
+    {
+      "title": "C. Flagged entries and their best rank",
+      "xlabel": "",
+      "ylabel": "",
+      "xlim": [
+        0.0,
+        1.0
+      ],
+      "ylim": [
+        0.0,
+        1.0
+      ],
+      "texts": [
+        "flagged group (entries)",
+        "Oct.\nraw",
+        "Oct.\nsize-corr.",
+        "Canon.\nraw",
+        "Canon.\nper HA",
+        "geminal diol in SMILES (1)",
+        "6",
+        "39",
+        "167",
+        "1370",
+        "two delisted azo dyes (2)",
+        "17",
+        "\u2013",
+        "3",
+        "1327",
+        "pyrazolyl-imidazolidinediones (2)",
+        "13",
+        "453",
+        "1",
+        "1303",
+        "mixture or ester-blend names (8)",
+        "6",
+        "39",
+        "3",
+        "1107",
+        "Number = best rank any entry of the group reaches in that list (1 = top).\nBlue = inside the top 20. A dash = no entry of the group is ranked in that list."
+      ],
+      "lines": [
+        {
+          "label": "_child5",
+          "n": 2,
+          "x": [
+            0.0,
+            1.0
+          ],
+          "y": [
+            0.78,
+            0.78
+          ]
+        }
+      ],
+      "rectangles": [],
+      "points": []
+    },
+    {
+      "title": "B. What sits in the top 20 of each ranked list",
+      "xlabel": "share of the top 20 (%)",
+      "ylabel": "",
+      "xlim": [
+        0.0,
+        100.0
+      ],
+      "ylim": [
+        3.5,
+        -0.6
+      ],
+      "texts": [
+        "3 of 20",
+        "10 of 20",
+        "7 of 20",
+        "3 of 20",
+        "1 of 20",
+        "0 of 20",
+        "6 of 20",
+        "0 of 20"
+      ],
+      "lines": [
+        {
+          "label": "_child16",
+          "n": 2,
+          "x": [
+            12.455004,
+            12.455004
+          ],
+          "y": [
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "label": "_child17",
+          "n": 2,
+          "x": [
+            0.431965,
+            0.431965
+          ],
+          "y": [
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "rectangles": [
+        [
+          0.0,
+          -0.34,
+          15.0,
+          0.34
+        ],
+        [
+          0.0,
+          0.66,
+          50.0,
+          0.34
+        ],
+        [
+          0.0,
+          1.66,
+          35.0,
+          0.34
+        ],
+        [
+          0.0,
+          2.66,
+          15.0,
+          0.34
+        ],
+        [
+          0.0,
+          0.0,
+          5.0,
+          0.34
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.34
+        ],
+        [
+          0.0,
+          2.0,
+          30.0,
+          0.34
+        ],
+        [
+          0.0,
+          3.0,
+          0.0,
+          0.34
+        ]
+      ],
+      "points": []
+    }
+  ]
+}

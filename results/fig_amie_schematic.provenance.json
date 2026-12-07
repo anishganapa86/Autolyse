@@ -1,0 +1,133 @@
+{
+  "figure": "results/fig_amie_schematic.png",
+  "script": "scripts/fig_amie_schematic.py",
+  "argv": [],
+  "created_utc": "2026-12-07T00:44:01Z",
+  "git_head": "d4acd1442b69456a7fe99ff1a03a8f32ca79c5bd",
+  "git_dirty": true,
+  "python": "3.14.7",
+  "inputs_opened_best_effort": [],
+  "figure_texts": [],
+  "size_inches": [
+    13.2,
+    8.4
+  ],
+  "axes": [
+    {
+      "title": "",
+      "xlabel": "",
+      "ylabel": "",
+      "xlim": [
+        0.0,
+        132.0
+      ],
+      "ylim": [
+        0.0,
+        84.0
+      ],
+      "texts": [
+        "What AmiE is thought to do, and where the project's hypothesis could fail",
+        "Background: how autolysis is thought to start a biofilm on an implant",
+        "AtlE, the autolysin of S.\nepidermidis, sits on the\ncell surface. AmiE is its\nzinc amidase domain.",
+        "Background",
+        "AmiE cuts peptidoglycan,\nthe cell wall mesh, at the\nbond joining its sugar to\nits peptide stem.",
+        "Background",
+        "With the wall cut, some\ncells lyse. This is\nautolysis.",
+        "Working assumption",
+        "Lysed cells release their\nDNA into the surroundings\n(extracellular DNA, eDNA).",
+        "Open for S. epidermidis",
+        "eDNA is proposed to help\ncells stick to an implant\nsurface, which starts a\nbiofilm.",
+        "Open for S. epidermidis",
+        "The project's hypothesis: block AmiE and the chain above weakens (untested)",
+        "A small molecule that\nbinds AmiE. No compound\nhas been shown to inhibit\nAmiE.",
+        "The inhibitor occupies the\nzinc site, so fewer\npeptidoglycan cuts.",
+        "Less autolysis.",
+        "Less eDNA released.",
+        "Less attachment, so\nbiofilm initiation is\nreduced.",
+        "Open risks to the hypothesis",
+        "How much of attachment depends on eDNA in S. epidermidis\nis not established. It makes abundant polysaccharide\nmatrix, including PIA (polysaccharide intercellular\nadhesin), which may do most of the structural work.",
+        "Other S. epidermidis autolysins might compensate, in\nwhich case blocking AmiE alone changes little. Whether\nblocking a commensal's enzyme is desirable is also open.",
+        "The approach is antivirulence, not bactericidal, and\naddresses biofilm initiation only, not established\nbiofilms.",
+        "AtlE = autolysin of S. epidermidis. AmiE = its amidase domain, a zinc enzyme (PDB 3LAT, chain A). eDNA = extracellular DNA. PIA = polysaccharide intercellular adhesin.",
+        "Schematic only; nothing is plotted. Status labels follow the project premise in CONTEXT.md. The hypothesis has not been tested, and the computational arm is hypothesis-generating only."
+      ],
+      "lines": [
+        {
+          "label": "_child21",
+          "n": 2,
+          "x": [
+            2.0,
+            130.0
+          ],
+          "y": [
+            47.2,
+            47.2
+          ]
+        }
+      ],
+      "rectangles": [
+        [
+          2.0,
+          56.0,
+          22.0,
+          15.0
+        ],
+        [
+          28.5,
+          56.0,
+          22.0,
+          15.0
+        ],
+        [
+          55.0,
+          56.0,
+          22.0,
+          15.0
+        ],
+        [
+          81.5,
+          56.0,
+          22.0,
+          15.0
+        ],
+        [
+          108.0,
+          56.0,
+          22.0,
+          15.0
+        ],
+        [
+          2.0,
+          25.5,
+          22.0,
+          15.0
+        ],
+        [
+          28.5,
+          25.5,
+          22.0,
+          15.0
+        ],
+        [
+          55.0,
+          25.5,
+          22.0,
+          15.0
+        ],
+        [
+          81.5,
+          25.5,
+          22.0,
+          15.0
+        ],
+        [
+          108.0,
+          25.5,
+          22.0,
+          15.0
+        ]
+      ],
+      "points": []
+    }
+  ]
+}

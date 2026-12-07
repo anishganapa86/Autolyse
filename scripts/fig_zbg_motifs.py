@@ -7,6 +7,10 @@ import sys
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+
+import figmeta
+
+figmeta.install()
 from matplotlib.lines import Line2D
 
 CHEL = "#2a78d6"
@@ -17,7 +21,7 @@ INK_MUTED = "#86847f"
 GRID = "#dcdbd6"
 BAND = "#eef1f4"
 SURFACE = "#fcfcfb"
-REF = 1.97
+REF = 2.24
 
 ORDER = ["galloyl / pyrogallol", "salicylate", "catechol", "alpha-hydroxy acid",
          "thiol", "beta-diketone / enol", "salicylaldehyde"]
@@ -77,6 +81,15 @@ def main():
     for b in bars:
         print("%-22s n=%4d  median %.2f A" % (b["label"], b["n"], b["med"]))
 
+    chel_vals = [d for c, d in best.items() if cen[c].get("strong_zbg")]
+    from auc_lib import auc as _auc
+    _scores = [-d for d in chel_vals] + [-d for d in none_vals]
+    _labels = [1] * len(chel_vals) + [0] * len(none_vals)
+    chel_auc = _auc(_scores, _labels, min_group=3)
+    print("rank AUC, chelating motif closer than no motif: %.3f (n=%d vs %d), distances from %s"
+          % (chel_auc, len(chel_vals), len(none_vals), args.dist))
+    n_compounds = len(best)
+
     fig, ax = plt.subplots(figsize=(8.0, 0.56 * len(bars) + 2.7))
     fig.patch.set_facecolor(SURFACE)
     ax.set_facecolor(SURFACE)
@@ -85,7 +98,7 @@ def main():
     ax.text(2.6, len(bars) - 0.34, "2.4–2.8 Å\nbenchmark actives", ha="center",
             va="bottom", fontsize=8, color=INK_MUTED, linespacing=1.35)
     ax.axvline(REF, color=INK_SOFT, lw=1.2, ls=(0, (4, 3)), zorder=2)
-    ax.text(REF + 0.07, -0.70, "Zn–O bond\n1.97 Å", ha="left", va="bottom",
+    ax.text(REF - 0.07, -0.75, "Zn–O in 2Y2B, %.2f Å" % REF, ha="right", va="bottom",
             fontsize=8, color=INK_MUTED, linespacing=1.35)
 
     for i, b in enumerate(bars):
@@ -120,18 +133,20 @@ def main():
         t.set_color(INK)
 
     fig.text(0.013, 0.97,
-             "Only the aromatic chelators reach the zinc-binder shell",
+             "Closest approach to the AmiE zinc, grouped by metal-binding motif",
              fontsize=12.5, color=INK, ha="left", va="top")
     fig.text(0.013, 0.925,
-             "1,331 food-additive compounds screened against AmiE, grouped by metal-binding motif.",
+             "%d food-additive compounds, October pose set (%s)." % (n_compounds, args.dist),
              fontsize=9.5, color=INK_SOFT, ha="left", va="top")
     fig.text(0.013, 0.022,
-             "Compounds carrying any chelating motif sit closer than those without "
-             "(rank AUC 0.700, p = 4.5 × 10⁻⁹).\nThiols are long-chain flavour mercaptans; "
-             "the signal is in the aromatic O,O bidentate groups — gallates and catechols.",
+             "Rank AUC for chelating-motif compounds sitting closer than the rest: %.3f on this pose set (n=%d vs %d).\n"
+             "docs/2026-10-21_seed_variance_and_pockets.md retracts the 0.700 once quoted here. The canonical re-dock does not\n"
+             "reproduce a chelator signal (docs/screen_compare.md), so this describes the October poses and is not evidence\n"
+             "of chelator enrichment. Thiols here are long-chain flavour mercaptans."
+             % (chel_auc, len(chel_vals), len(none_vals)),
              fontsize=8, color=INK_MUTED, ha="left", va="bottom")
 
-    fig.subplots_adjust(left=0.235, right=0.985, top=0.86, bottom=0.20)
+    fig.subplots_adjust(left=0.235, right=0.985, top=0.86, bottom=0.25)
     d = os.path.dirname(args.out)
     if d:
         os.makedirs(d, exist_ok=True)

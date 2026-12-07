@@ -1,0 +1,4 @@
+CCCOC(=O)c1cc(O)c(O)c(O)c1 propyl_gallate
+ONC(=O)c1ccccc1O salicylhydroxamic_acid
+COC(=O)c1cc(O)c(O)c(O)c1 methyl_gallate
+OC(=O)[C@H](O)[C@@H](O)C(O)=O L_tartaric_acid
