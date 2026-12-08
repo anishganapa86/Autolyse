@@ -179,7 +179,7 @@ def main():
     print("decoy minus active median, per target: " + "; ".join(gap_items))
     half = (len(gap_items) + 1) // 2
     fig.text(0.013, 0.022,
-             "Each point is the median over that target's compounds, taking each compound's closest pose.\n"
+             "Each point is the median over that target's compounds, taking each compound's top-ranked pose.\n"
              "Decoy minus active median, which is what distance-based ranking can detect:\n"
              + "; ".join(gap_items[:half]) + ";\n" + "; ".join(gap_items[half:]) + ".\n"
              "QPCT = glutaminyl-peptide cyclotransferase; ACE, ACE2 = angiotensin-converting enzyme 1, 2; ADAM17 = ADAM metallopeptidase 17.\n"
