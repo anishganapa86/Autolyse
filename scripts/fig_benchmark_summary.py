@@ -9,6 +9,12 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 
+try:
+    import figmeta
+    figmeta.install()
+except ImportError:
+    pass
+
 ACTIVE = "#2a78d6"
 DECOY = "#eb6834"
 INK = "#0b0b0b"
@@ -17,7 +23,7 @@ INK_MUTED = "#86847f"
 GRID = "#dcdbd6"
 BAND = "#eef1f4"
 SURFACE = "#fcfcfb"
-REF = 1.97
+REF_ZN_O = 2.24
 
 TARGETS = [
     ("HDAC8 (DUD-E)", "benchmark/hdac8/labels_stage1.csv", "results/zn_distances_hdac8.csv"),
@@ -104,7 +110,8 @@ def main():
             print("skipping %s (join produced nothing)" % label)
             continue
         rows.append({"label": label, "act": med(act), "dec": med(dec),
-                     "n_act": len(act), "n_dec": len(dec)})
+                     "n_act": len(act), "n_dec": len(dec),
+                     "n_below": sum(1 for d in act if d < REF_ZN_O)})
         print("%-16s actives %5.2f (n=%d)   decoys %5.2f (n=%d)"
               % (label, rows[-1]["act"], len(act), rows[-1]["dec"], len(dec)))
     if not rows:
@@ -120,9 +127,9 @@ def main():
     ax.axvspan(2.4, 2.8, color=BAND, zorder=0)
     ax.text(2.6, len(rows) - 0.34, "2.4–2.8 Å", ha="center", va="bottom",
             fontsize=8.5, color=INK_MUTED)
-    ax.axvline(REF, color=INK_SOFT, lw=1.2, ls=(0, (4, 3)), zorder=2)
-    ax.text(REF - 0.07, -0.72, "Zn–O reference 1.97 Å", ha="right", va="center",
-            fontsize=8.5, color=INK_SOFT)
+    ax.axvline(REF_ZN_O, color=INK_SOFT, lw=1.2, ls=(0, (4, 3)), zorder=2)
+    ax.text(REF_ZN_O + 0.07, -0.66, "Zn–O %.2f Å\n(2Y2B cleaved-product complex)" % REF_ZN_O,
+            ha="left", va="center", fontsize=8.5, color=INK_SOFT, linespacing=1.3)
 
     for i, r in enumerate(rows):
         lo, hi = sorted((r["act"], r["dec"]))
@@ -162,16 +169,26 @@ def main():
 
     fig.text(0.013, 0.97, "Known zinc binders land just outside coordination distance",
              fontsize=12.5, color=INK, ha="left", va="top")
-    fig.text(0.013, 0.925,
-             "GNINA places real inhibitors in a narrow shell in five of six targets, never at the 1.97 Å reference.",
-             fontsize=9.5, color=INK_SOFT, ha="left", va="top")
+    far = max(rows, key=lambda r: r["act"])
+    rest = [r["act"] for r in rows if r is not far]
+    n_below = sum(r["n_below"] for r in rows)
+    n_all = sum(r["n_act"] for r in rows)
+    sub = ("Median closest approach of known actives: %.2f–%.2f Å on %d of %d targets, %.2f Å on %s.\n"
+           "%d of %d actives have a pose inside the %.2f Å reference."
+           % (min(rest), max(rest), len(rest), len(rows), far["act"], far["label"],
+              n_below, n_all, REF_ZN_O))
+    print(sub)
+    fig.text(0.013, 0.925, sub, fontsize=9.5, color=INK_SOFT, ha="left", va="top", linespacing=1.35)
+    gap_hi = max(rows, key=lambda r: r["dec"] - r["act"])
+    gap_lo = min(rows, key=lambda r: r["dec"] - r["act"])
     fig.text(0.013, 0.022,
              "Each point is the median over that target's compounds, taking each compound's closest pose. "
-             "QPCT is the exception at 3.33 Å.\nSeparation between the two points is what distance-based "
-             "ranking can detect: it is 4.25 Å on HDAC8 (DUD-E) and 0.12 Å on ACE.",
+             "October protocol: CNN rescoring, no metal term.\nThe gap between the two points is what "
+             "distance-based ranking can detect: %.2f Å on %s and %.2f Å on %s."
+             % (gap_hi["dec"] - gap_hi["act"], gap_hi["label"], gap_lo["dec"] - gap_lo["act"], gap_lo["label"]),
              fontsize=8, color=INK_MUTED, ha="left", va="bottom")
 
-    fig.subplots_adjust(left=0.19, right=0.985, top=0.86, bottom=0.20)
+    fig.subplots_adjust(left=0.19, right=0.985, top=0.83, bottom=0.20)
     d = os.path.dirname(args.out)
     if d:
         os.makedirs(d, exist_ok=True)

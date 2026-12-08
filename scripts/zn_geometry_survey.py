@@ -7,6 +7,12 @@ import os
 
 from rdkit import Chem, RDLogger
 
+try:
+    import figmeta
+    figmeta.install()
+except ImportError:
+    pass
+
 RDLogger.DisableLog("rdApp.*")
 
 CLASSES = [
@@ -22,7 +28,8 @@ CLASSES = [
 ]
 
 COORD_LO, COORD_HI = 1.9, 2.2
-REF_ZN_O = 1.97
+REF_ZN_O = 2.24
+REF_ZN_O_SURVEY = 1.97
 REF_ZN_N = 2.04
 REF_ZN_S = 2.32
 
@@ -270,7 +277,7 @@ def main():
     ax.axvspan(COORD_LO, COORD_HI, color="#2c7a7b", alpha=0.20)
     ax.set_ylim(0, max(counts) * 1.26)
     ax.text(0.5 * (COORD_LO + COORD_HI), max(counts) * 1.28,
-            "true Zn-O\ncoordination", fontsize=7.5, color="#1f5758", ha="center", va="top")
+            "coordination\nwindow %.1f-%.1f" % (COORD_LO, COORD_HI), fontsize=7.5, color="#1f5758", ha="center", va="top")
     closest = min(dists)
     ax.axvline(closest, color="#c53030", ls="--", lw=1.1)
     ax.annotate("closest approach\nin %d poses: %.2f A" % (len(dists), closest),
@@ -305,7 +312,7 @@ def main():
             ax.plot([min(vals)], [i], marker="|", color="#c53030", ms=9, mew=1.6, zorder=4)
         ax.set_yticklabels(["%s (n=%d)" % (labels[i], len(data[i])) for i in range(len(labels))], fontsize=7.5)
     ax.axvspan(COORD_LO, COORD_HI, color="#2c7a7b", alpha=0.20)
-    for value, text, color in ((REF_ZN_O, "Zn-O 1.97", "#1f5758"), (REF_ZN_S, "Zn-S 2.32", "#7b341e")):
+    for value, text, color in ((REF_ZN_O, "Zn-O %.2f" % REF_ZN_O, "#1f5758"), (REF_ZN_S, "Zn-S 2.32", "#7b341e")):
         ax.axvline(value, color=color, ls=":", lw=1.0)
     left = min([COORD_LO] + [min(v) for _, v in trimmed]) - 0.2 if trimmed else 1.7
     ax.set_xlim(left, approach + 0.15)
@@ -313,7 +320,7 @@ def main():
     ax.set_title("B   Closest approach by functional group, poses within %.0f A" % approach,
                  loc="left", fontsize=10, fontweight="bold")
     ax.legend(handles=[
-        plt.Line2D([], [], color="#1f5758", ls=":", lw=1.0, label="Zn-O reference 1.97 A"),
+        plt.Line2D([], [], color="#1f5758", ls=":", lw=1.0, label="Zn-O reference %.2f A" % REF_ZN_O),
         plt.Line2D([], [], color="#7b341e", ls=":", lw=1.0, label="Zn-S reference 2.32 A"),
         plt.Line2D([], [], color="#c53030", marker="|", ls="", ms=9, mew=1.6, label="closest pose in group"),
     ], loc="upper center", bbox_to_anchor=(0.5, -0.16), ncol=3, fontsize=6.8, frameon=False)

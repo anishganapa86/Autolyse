@@ -11,7 +11,8 @@ from multiprocessing import Pool
 
 DONOR = ("O", "N", "S")
 COORD_LO, COORD_HI = 1.9, 2.2
-REF_ZN_O = 1.97
+REF_ZN_O = 2.24
+REF_ZN_O_SURVEY = 1.97
 REF_ZN_N = 2.04
 REF_ZN_S = 2.32
 REFERENCES = ["Citric acid", "EDTA", "Sodium citrate", "L(+)-tartaric acid"]
@@ -533,7 +534,7 @@ def report(rows, args):
         print("WARNING: rows were produced under %d different threshold settings (%s);"
               " they are not comparable in one table" % (
                   len(pairs), "; ".join("%.2f/%.2f" % p for p in sorted(pairs))))
-    print(header % ("group", "n", "min O/N/S", "median", "min any", "in 1.9-2.2", "<1.97",
+    print(header % ("group", "n", "min O/N/S", "median", "min any", "in 1.9-2.2", "<%.2f" % REF_ZN_O,
                     "poses", "clash %", "conf ok %"))
     stats = {}
     for group in ("shortlist", "reference", "library control", "no-donor control",
@@ -615,7 +616,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--receptor", required=True)
     ap.add_argument("--library", default="library/library_all.csv")
-    ap.add_argument("--shortlist", default="results/shortlist.csv")
+    ap.add_argument("--shortlist", default="results/shortlist_october_superseded.csv")
     ap.add_argument("--gpdock", default=os.path.expanduser("~/GPDOCK/gpdock"))
     ap.add_argument("--workdir", default="docking_output/gpdock_amiE")
     ap.add_argument("--out", default="results/zn_distances_gpdock.csv")

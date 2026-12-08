@@ -5,6 +5,12 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
+try:
+    import figmeta
+    figmeta.install()
+except ImportError:
+    pass
+
 from pose_metrics import load, residual, pearson, spearman, pretty
 
 FOCUS = "#2a78d6"
@@ -59,7 +65,7 @@ for mode in ORDER:
                label="%s (n=%d)" % (mode, len(sel)))
 ax.set_xlabel("subsite residual (size-regressed)")
 ax.set_ylabel("contacts on the substrate's residue set (%)")
-ax.set_title("Rank predicts overlap, and not through size")
+ax.set_title("Subsite residual against substrate-residue overlap")
 ax.legend(loc="upper left", fontsize=9, labelcolor=INK2)
 ax.annotate("overlap vs residual   r = %.3f, $\\rho$ = %.3f\n"
             "overlap vs heavy atoms  r = %.3f, $\\rho$ = %.3f\n"
@@ -90,10 +96,9 @@ for k, mode in enumerate(ORDER):
 bx.set_xticks(ticks)
 bx.set_xticklabels(names, fontsize=9.5)
 bx.set_ylabel("contacts on the substrate's residue set (%)")
-bx.set_title("It reads region, not site occupancy")
+bx.set_title("Overlap by census verdict")
 bx.set_ylim(-6, 100)
-bx.annotate("the two sites share 5 of 8 residues,\n"
-            "and only one pose of 156 is at the substrate position",
+bx.annotate("%d poses in total" % len(rows),
             xy=(0.5, 0.03), xycoords="axes fraction", fontsize=9.5,
             color=INK2, va="bottom", ha="center")
 

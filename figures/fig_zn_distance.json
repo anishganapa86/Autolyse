@@ -1,0 +1,1068 @@
+{
+  "figmeta": 1,
+  "outputs": [
+    "fig_zn_distance.pdf",
+    "fig_zn_distance.png"
+  ],
+  "script": "scripts/zn_geometry_survey.py",
+  "script_sha256": "e5e357c23b7d226a7269bd45102791872ea73b1b6f6e9466c65ec08aaafa9197",
+  "argv": [],
+  "git_commit": "d4acd1442b69456a7fe99ff1a03a8f32ca79c5bd",
+  "script_differs_from_commit": true,
+  "run_utc": "2026-11-29T01:32:31Z",
+  "python": "3.14.6",
+  "matplotlib": "3.11.2",
+  "inputs_read": [
+    {
+      "path": "structures/rec_primary_nowat_h.pdb",
+      "bytes": 263744,
+      "sha256": "efcb9d1d7f7f18c4b532c0986aa0b385bfea974c3968c107ed4b28193518f2ba"
+    },
+    {
+      "path": "library/ligand_map.csv",
+      "bytes": 200542,
+      "sha256": "81c174374877bf5a2df562520f1b3e1d0b43a048db8a6b5c0e590b10492844b6"
+    },
+    {
+      "path": "docking_output/gras_primary/results.csv",
+      "bytes": 216973,
+      "sha256": "fd062295ce8e69d81d91fd698e0ee56d1a743797277c75bfe5a739497b10a87d"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00001_0001_Butylated_Hydroxytoluene_BHT__s1.sdf.gz",
+      "bytes": 2660,
+      "sha256": "a867dfe727a56039074cda16941b5329683e7699d12320dd762f888487d2d703"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00002_0002_Propyl_Paraben__s1.sdf.gz",
+      "bytes": 2234,
+      "sha256": "00ac3d327cf41935e1d4f22bf3c1565fedfe8c4cf5972bdadf90a41806928f34"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00003_0002_Propyl_Paraben__s2.sdf.gz",
+      "bytes": 2378,
+      "sha256": "6c8e6371ffa7c008d675d2a2f96bbc0a67d66c83669dbdeeef58749e23cbff3d"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00004_0003_Methyl_Paraben__s1.sdf.gz",
+      "bytes": 1999,
+      "sha256": "03be5b744de7de6d9976ee50d4503f0b115e380e140e9abb0fabcb0134e4353d"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00005_0003_Methyl_Paraben__s2.sdf.gz",
+      "bytes": 2074,
+      "sha256": "24856a9bc33ac0d4be2a9d5f4ad73b3dfc1950e03fea89a8d3f5cc0d2768c5c5"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00006_0004_Propyl_Gallate__s1.sdf.gz",
+      "bytes": 2524,
+      "sha256": "59ebd92911a6ef82bb492c06aa54fbc3314a3e2d9277baa842ba86ab3aa7b744"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00007_0004_Propyl_Gallate__s2.sdf.gz",
+      "bytes": 2662,
+      "sha256": "b93e14696010d584d4f37d4376f28e2fd5f689e24dcf7e08dc86f003eb928ffc"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00008_0004_Propyl_Gallate__s3.sdf.gz",
+      "bytes": 2618,
+      "sha256": "7c26ab3574a68914b60e86bfce7118c84aa1a01e105bb12eb9c6b05c638a81ee"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00009_0004_Propyl_Gallate__s4.sdf.gz",
+      "bytes": 2787,
+      "sha256": "46ca3861cd4bf545ad6c49d3852b9182a354a25067df71fa8b4bf3225627859f"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00010_0005_p-Hydroxybenzyl_isothiocyanate__s1.sdf.gz",
+      "bytes": 1985,
+      "sha256": "9846c95293f2907d109e6077d80bdeb8da45ebb55b78d4d4314d80e86786540f"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00011_0005_p-Hydroxybenzyl_isothiocyanate__s2.sdf.gz",
+      "bytes": 2160,
+      "sha256": "7dd146f301d08eae2e0c8a933b0a4a43c9f33bccffb2220ce76f6a6849ebf18e"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00012_0006_Citric_acid__s1.sdf.gz",
+      "bytes": 2373,
+      "sha256": "95e297f3d9ea55cc1b2bac44de59f9c3166f0e79289349b0dc2abc89d96c285c"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00013_0007_EDTA__s1.sdf.gz",
+      "bytes": 3131,
+      "sha256": "d4e6b92540f5ce41e468f3384be7c9caf078c2a0da470ce599d0cc0acf75e8ba"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00014_0007_EDTA__s2.sdf.gz",
+      "bytes": 3284,
+      "sha256": "55e3c5349ebc6716f8845ced221934c03e6c7df108b1a92ae93888c90ea83ecc"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00015_0007_EDTA__s3.sdf.gz",
+      "bytes": 3440,
+      "sha256": "a874b9bc44ca8d2a45824d1cfac877d7fe20b0e599668da6890a173dd0cd1350"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00016_0008_L-Ascorbic_acid__s1.sdf.gz",
+      "bytes": 2499,
+      "sha256": "8198a5a97849ae201ce4f787d6e393aee1032f5dd0d0f46215ae0a91a83f40b3"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00017_0009_Aconitic_Acid__s1.sdf.gz",
+      "bytes": 2143,
+      "sha256": "4c59c5fd453f92a038aaebeaf50677e29da4bc8b862813c44d52191a904e901c"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00018_0010_Glycocholic_acid__s1.sdf.gz",
+      "bytes": 5396,
+      "sha256": "160a43523fb67a37be348d3478a7713fdb8e1ef1b0d9a182bc45741a37dd85d5"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00019_0011_Desoxycholic_acid__s1.sdf.gz",
+      "bytes": 4456,
+      "sha256": "61cba29c16070e39d3b245dbad04ee9c225231476d24caed8d8f2552e8d81fb0"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00020_0012_Cholic_acid__s1.sdf.gz",
+      "bytes": 4671,
+      "sha256": "8b88a8cc6af3f2184f0a6fe36b59b793d21ad3896835ffc64e62b4019b45d46f"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00021_0013_Sorbose__s1.sdf.gz",
+      "bytes": 2749,
+      "sha256": "c1cbeededcaac2f32461cfa17274a879f1dbea2d575bbad656b56e9211d89064"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00022_0014_Corn_Sugar_Dextrose__s1.sdf.gz",
+      "bytes": 2770,
+      "sha256": "54eee0d50c7a71c099c6f19a3e9c1f7c72fee98e7b881146bd6ac8612d4898c1"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00023_0015_Butylated_Hydroxyanisole_BHA__s1.sdf.gz",
+      "bytes": 2256,
+      "sha256": "49738de2837d8321bbf22c445ceaf1dd63ebad6a2128bbb07fd10b3eaa99b4fe"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00024_0015_Butylated_Hydroxyanisole_BHA__s2.sdf.gz",
+      "bytes": 2345,
+      "sha256": "6bc59e382698591cf5485e2f2154311cff18c80908233e90c7dcaa6d72d1e53e"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00025_0016_Erythorbic_acid_D-isoascorbic_acid__s1.sdf.gz",
+      "bytes": 2524,
+      "sha256": "f1f59b788dd3d2231ccfb8359b38057c7cf88ba5fd86fbe3467c3780e272fa16"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00026_0017_Ascorbyl_palmitate_palmitoyl_L-ascorbic__s1.sdf.gz",
+      "bytes": 4532,
+      "sha256": "80f2658a44fb80f8f60134a0c8c2893d7cf85f31716ae6fa73800b34c454c100"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00027_0018_glycerophosphate__s1.sdf.gz",
+      "bytes": 2088,
+      "sha256": "d49307b1faac4f3fcf2ef9ca8e712b28326740d8644536c0d77d8e3c03d73623"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00028_0019_glycerophosphate__s1.sdf.gz",
+      "bytes": 2149,
+      "sha256": "54231c8a06e3d5da202e914b479422374fcdfc121d405a801946107a9b4ed76a"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00029_0020_Thiodipropionic_acid__s1.sdf.gz",
+      "bytes": 2027,
+      "sha256": "043a53bd0b00527fe141200616eecb34fc5060aa2a90e38dce4e4a3bd17eb739"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00030_0021_Triethyl_citrate__s1.sdf.gz",
+      "bytes": 3129,
+      "sha256": "7352ad621c5657bdb339cfc2ed81758c1c8380a5f16619b481afb9e04103718d"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00031_0022_Isopropyl_citrate__s1.sdf.gz",
+      "bytes": 2360,
+      "sha256": "49a13bf536e3807fe129353fd5e18bb63dabaf13658d90296e3484bce4fda659"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00032_0023_Caffeine__s1.sdf.gz",
+      "bytes": 2327,
+      "sha256": "6f95c5c659efcf4735ca723c2b4997b7161d4fff3fab36533f588e9b72ae789e"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00033_0024_Biotin__s1.sdf.gz",
+      "bytes": 2910,
+      "sha256": "3452a2294eb0cf340401d032d0c7241bb53ed2c0c6662d944afd506e3a9e05ab"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00034_0025_D-_or_DL-_pantothenate__s1.sdf.gz",
+      "bytes": 2936,
+      "sha256": "ffecba31caba3c828ab47a405811422b99561b2ca74657782d4442e48af278d8"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00035_0026_D-Pantothenyl_alcohol__s1.sdf.gz",
+      "bytes": 2910,
+      "sha256": "76bcb35eaf7347c4005c9c679c8916124b22ba8ae67198b158a66c86856d6877"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00036_0027_Pyridoxine__s1.sdf.gz",
+      "bytes": 2373,
+      "sha256": "1549dc08ccaf670ba69fc362c293a381b28e3741a5c85ca06f6c57c730407c4b"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00037_0027_Pyridoxine__s2.sdf.gz",
+      "bytes": 2497,
+      "sha256": "cae4ae97735dfa8b017d0ef1de512175e1e5641be97973a8ebd5365c020e9a8f"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00038_0028_L___-tartaric_acid__s1.sdf.gz",
+      "bytes": 2134,
+      "sha256": "6a9515ce45bcd795bb4e05bd15126ce73d254230e26eaaf5abf59d435e753e50"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00039_0029_Thiamine__s1.sdf.gz",
+      "bytes": 3284,
+      "sha256": "9cf7314238f1aeb3529f2b70d27b27b3de4c43939369566dfbe582fdfd633ad8"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00040_0030_Riboflavin__s1.sdf.gz",
+      "bytes": 4583,
+      "sha256": "b6f9b9263efd58af649824e32e085b81613b49546b485698a45a611545b3ca61"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00041_0030_Riboflavin__s2.sdf.gz",
+      "bytes": 4702,
+      "sha256": "a2163c9e626a85a79d4f333322fa6bc0a18b7de9d987b350553b290be34b00d5"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00042_0031_ACESULFAME__s1.sdf.gz",
+      "bytes": 1883,
+      "sha256": "745eb4dbb6e383d096cd693b2278414cc130733c750202765cb8fee50db5a1d3"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00043_0032_ACETALDEHYDE_BUTYL_PHENETHYL_ACETAL__s1.sdf.gz",
+      "bytes": 2628,
+      "sha256": "46b6c76d9d8ac52b7100b72d7cd18fcaf552cd2c4444f4637bbc658f183e45d5"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00044_0033_ACETALDEHYDE_DI-CIS-3-HEXENYL_ACETAL__s1.sdf.gz",
+      "bytes": 2643,
+      "sha256": "d00cb3b2d2bcf8709b08ff2ef69920310f9b267bbd5ed99d509ce96ed22de20f"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00045_0034_ACETALDEHYDE_DIISOAMYL_ACETAL__s1.sdf.gz",
+      "bytes": 2359,
+      "sha256": "cd99fb870300bb2efdc7fd995c74f4017bb69059948e9d28565be6cd603d4617"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00046_0035_ACETALDEHYDE_DI-ISOBUTYLACETAL__s1.sdf.gz",
+      "bytes": 2120,
+      "sha256": "f104b3444e36ba14668368d167f32fee7dc1cafbbb9b539a17641a3f63b9e6db"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00047_0036_ACETALDEHYDE_ETHYL_CIS-3-HEXENYL_ACETAL__s1.sdf.gz",
+      "bytes": 2134,
+      "sha256": "a87fed5378a94272188c9458d2eaf7c0e5e551579b88249c6ac122b99c34178f"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00048_0037_ACETALDEHYDE_HEXYL_ISOAMYL_ACETAL__s1.sdf.gz",
+      "bytes": 2526,
+      "sha256": "a972f223467ef751266623e3946252999485a9f3240198fddc13eaef487b8838"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00049_0038_ACETALDEHYDE_1_3-OCTANEDIOL_ACETAL__s1.sdf.gz",
+      "bytes": 2134,
+      "sha256": "14763cd99c6b99017ec99a15335fea782ff6538e901241e4a88be186322eb284"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00050_0039_ACETALDEHYDE_PHENETHYL_PROPYL_ACETAL__s1.sdf.gz",
+      "bytes": 2521,
+      "sha256": "207cea007cdee79fca58b7a3f7d99b8c7f54964fc21d0cfa6183ea193eecc913"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00051_0040_ACETANISOLE__s1.sdf.gz",
+      "bytes": 1950,
+      "sha256": "11f3a34f0e99308381d0aeff4a39e0002d149516ea0ffe834f640af6f5b22e21"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00052_0041_6-ACETOXYDIHYDROTHEASPIRANE__s1.sdf.gz",
+      "bytes": 2834,
+      "sha256": "0ce712a51e8842be8b9703ec3e05951b702b279d6f6cb2d99f9a1ed80324c703"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00053_0042_4-ACETOXY-2_5-DIMETHYL-3_2H_-FURANONE__s1.sdf.gz",
+      "bytes": 2124,
+      "sha256": "f611a323a1df422b5b742971f9fc488f5bf84435aa69aa59ba7e49d786c9d441"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00054_0043_4-_P-ACETOXYPHENYL_-2-BUTANONE__s1.sdf.gz",
+      "bytes": 2500,
+      "sha256": "c2709e4c53ac6863bf776ce41e0af7208a989eee92e4cd3538f27a3015a30829"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00055_0044_4-ACETYL-2_5-DIMETHYL-3_2H_-FURANONE__s1.sdf.gz",
+      "bytes": 1992,
+      "sha256": "a56fbe7609ea9f5dbb331f431784bbeccd7e41e09dc082d7e0a0af8b2e346680"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00056_0045_2-ACETYL-3-ETHYLPYRAZINE__s1.sdf.gz",
+      "bytes": 2006,
+      "sha256": "e45d3d2b965c0ae9d0f4cceb7ea87ea8940a04b727c97d0b1c3880661d2a629f"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00057_0046_2-ACETYL-4-ISOPROPENYLPYRIDINE__s1.sdf.gz",
+      "bytes": 2102,
+      "sha256": "45dc3d3d7912e1a75c80e737e61b8431f2b724edadfef6694c9a878c950a318b"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00058_0047_4-ACETYL-2-ISOPROPENYLPYRIDINE__s1.sdf.gz",
+      "bytes": 2073,
+      "sha256": "a2930324cff545ef9d5198c387a8c50e8280ce80e09eb2db4e383d454fe5d1ad"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00059_0048_2-ACETYL-4-ISOPROPYLPYRIDINE__s1.sdf.gz",
+      "bytes": 2131,
+      "sha256": "02c49091f3e2aa9a50af10f22c9b2eaa698478e62554fc8c9f22bd29a4197d14"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00060_0049_3-ACETYLMERCAPTOHEXYL_ACETATE__s1.sdf.gz",
+      "bytes": 2403,
+      "sha256": "7b1c455d1accec32a09f205286fd057e76e51696faf5bd994e552cf7d6ea2333"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00061_0050_N-ACETYL-L-METHIONINE__s1.sdf.gz",
+      "bytes": 2298,
+      "sha256": "9e6e1e318fe9d798e924d370df75e6ca6999442cd99f2350772c882e9311a936"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00062_0051_4-ACETYL-6-TERT-BUTYL-1_1-DIMETHYLINDANE__s1.sdf.gz",
+      "bytes": 2857,
+      "sha256": "defbdd3f5514afd73b7af59834b7e577fc4757be14dc93f092160074810c2eb7"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00063_0052_3-_ACETYLTHIO_-2-METHYLFURAN__s1.sdf.gz",
+      "bytes": 1875,
+      "sha256": "e1f7e5cef239fc212012675e175b3179ab28030fd32db7007f8300d61daa0645"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00064_0053_ADVANTAME__s1.sdf.gz",
+      "bytes": 5037,
+      "sha256": "00d389395f61231fb6ac9426595907740ce0882cadcf0f7e635ceaf9aa8215c0"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00065_0053_ADVANTAME__s2.sdf.gz",
+      "bytes": 5232,
+      "sha256": "2da74b4e68e046da5a283b981d2d525e1f0cc926d5a1121215e7b85a24b72204"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00066_0053_ADVANTAME__s3.sdf.gz",
+      "bytes": 5188,
+      "sha256": "d0a4e559a6d02f5af7e0962de9dc3351e6c9af9ff2e459c475f6485545677137"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00067_0053_ADVANTAME__s4.sdf.gz",
+      "bytes": 5373,
+      "sha256": "76126d042be5049c4a9f850e1e8d4e151629c8e8ebac92c0bc29871b2c68fb89"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00068_0054_L-ALANYL-L-GLUTAMINE__s1.sdf.gz",
+      "bytes": 3156,
+      "sha256": "20c30b572fc64f09ad5f6aed300ebf8f0a066fe123cf12cf874907c1b8fc225c"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00069_0054_L-ALANYL-L-GLUTAMINE__s2.sdf.gz",
+      "bytes": 3317,
+      "sha256": "f30cb4db1ded929bdd33017306937b49d1ce936ac1f0d9f7c2e24e9b49b8358d"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00070_0055_ALLYL_ALPHA-IONONE__s1.sdf.gz",
+      "bytes": 2721,
+      "sha256": "6f83ce5da1415b03049c7fc59343972f4622aa61beab75527366bffbeb41e07e"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00071_0056_ALLYL_ANTHRANILATE__s1.sdf.gz",
+      "bytes": 2487,
+      "sha256": "131e63cec6b690dbcb1600ef4e87da0dd068b8ec7a2f1e8505b374a477293060"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00072_0057_ALLYL_CINNAMATE__s1.sdf.gz",
+      "bytes": 2371,
+      "sha256": "cdda319711b451d84e8f894a639e82e638d145e91cd586f298a7f9e8a4a1026d"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00073_0058_ALLYL_CYCLOHEXANEACETATE__s1.sdf.gz",
+      "bytes": 2241,
+      "sha256": "f558123c7094c21f41363ac36a5ae99fc601239dbdfcfc2b90a12fac52044066"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00074_0059_ALLYL_CYCLOHEXANEBUTYRATE__s1.sdf.gz",
+      "bytes": 2490,
+      "sha256": "441d3ad698e0be0f3816b4883bb56da0fe59608fec3c353a5d1e684d57278d07"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00075_0060_ALLYL_CYCLOHEXANEHEXANOATE__s1.sdf.gz",
+      "bytes": 2753,
+      "sha256": "8b13f4108fe50acb928603f6bc0b24e4523821b93c52dc20f9235ea665661db7"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00076_0061_ALLYL_CYCLOHEXANEPROPIONATE__s1.sdf.gz",
+      "bytes": 2375,
+      "sha256": "529c89ceb26371a42b5a6402ea104ec2f39438ff45211005e02491eb67c28bf8"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00077_0062_ALLYL_CYCLOHEXANEVALERATE__s1.sdf.gz",
+      "bytes": 2628,
+      "sha256": "74e37a650c61e7e99480a65198f9d284c2c60a547f03b3675286c2031dad9fc2"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00078_0063_S-ALLYL-L-CYSTEINE__s1.sdf.gz",
+      "bytes": 2104,
+      "sha256": "448efac6e5ed109a52b5eba841c6bd30243340de4ceebdd58b37b3de8534f581"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00079_0063_S-ALLYL-L-CYSTEINE__s2.sdf.gz",
+      "bytes": 2295,
+      "sha256": "1f13366bee263dd7f9ea6cefa7f82b16b3e7f490706766f19cd5ef82c4747206"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00080_0064_4-ALLYL-2_6-DIMETHOXYPHENOL__s1.sdf.gz",
+      "bytes": 2375,
+      "sha256": "73c0709f7e96e6cab5a2a5c2a987cd78c94fdccf0b005a58e9fd23b8493914a8"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00081_0064_4-ALLYL-2_6-DIMETHOXYPHENOL__s2.sdf.gz",
+      "bytes": 2472,
+      "sha256": "1d2d3dfcca120cc798768f53d3d4daa1a3c56f224cf04b03743d590e3f803358"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00082_0065_ALLYL_2-ETHYLBUTYRATE__s1.sdf.gz",
+      "bytes": 1972,
+      "sha256": "be94768ad65827d81e69588f83ade7bfbee0e6744c521a327d361fda164dfdd8"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00083_0066_ALLYL_2-FUROATE__s1.sdf.gz",
+      "bytes": 1983,
+      "sha256": "f08bde671435cf737d37f4ab6518c697e77372deeb801dbe50dbf97ccab96827"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00084_0067_ALLYL_HEPTANOATE__s1.sdf.gz",
+      "bytes": 2081,
+      "sha256": "2948f777da46bcebbf8b8afb0ad0f452f2df3f1acbefdb772d9f40e3fdd878ae"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00085_0068_ALLYL_HEXANOATE__s1.sdf.gz",
+      "bytes": 1964,
+      "sha256": "e7ef0a5f57b33377a2ceff77596f5a738c73425a68f5bb9f93fc716797124cb4"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00086_0069_ALLYL_HEXENOATE__s1.sdf.gz",
+      "bytes": 1997,
+      "sha256": "64271be677487054fa72102aeb472c142c578849afe64835a416f4b1a39d7ef3"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00087_0070_ALLYL_METHYL_TRISULFIDE__s1.sdf.gz",
+      "bytes": 1469,
+      "sha256": "ee32a43874870788f7b7202f115b8591cd9edcf0287445fc2173453736397e5b"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00088_0071_ALLYL_NONANOATE__s1.sdf.gz",
+      "bytes": 2306,
+      "sha256": "a0c7c2494869aa796700516a09da79aef7c26033a718b91fe1a0616eef2bf078"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00089_0072_ALLYL_OCTANOATE__s1.sdf.gz",
+      "bytes": 2252,
+      "sha256": "801bab83c72c9a294b60db5ca930738e104a2d2f643e6cb719d4a5725df84e65"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00090_0073_ALLYL_PHENOXYACETATE__s1.sdf.gz",
+      "bytes": 2366,
+      "sha256": "047830baea159c7ab7b77d975c9371c3fe9a22b49f91074c2931b62579ae6dcd"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00091_0074_ALLYL_PHENYLACETATE__s1.sdf.gz",
+      "bytes": 2260,
+      "sha256": "0741c494fae5b8142c30dc110fd1467ec1b3a02374abbb5b77803fca7eb20d56"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00092_0075_ALLYL_SORBATE__s1.sdf.gz",
+      "bytes": 1988,
+      "sha256": "7f5b0ecda086527baf8b10794136960b12fcfc12397f5c1f76c9cd8df83472b7"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00093_0076_ALLYL_THIOHEXANOATE__s1.sdf.gz",
+      "bytes": 1994,
+      "sha256": "2eba532689a134e2b5efd4905a8da09d8c6393dcac5aae9fe94a9a791c20c3bc"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00094_0077_ALLYL_10-UNDECENOATE__s1.sdf.gz",
+      "bytes": 2615,
+      "sha256": "ca95a3f1e0379f5f845975a10a4fcaa8047daccf041d4cdbb288bde734a6e6ed"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00095_0078_ALPHA-ETHYL_BENZYL_BUTYRATE__s1.sdf.gz",
+      "bytes": 2504,
+      "sha256": "75133420af5eb7f9a54ba9a34b7148800da621ca52a51153ee9ab6a4e36a4afe"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00096_0079_ALPHA-ISOBUTYLPHENETHYL_ALCOHOL__s1.sdf.gz",
+      "bytes": 2326,
+      "sha256": "8e5911c9ea2f8944e20437082a25b9900d885eb71b73b45425df1389abd48534"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00097_0080_ALPHA-METHYLBENZYL_BUTYRATE__s1.sdf.gz",
+      "bytes": 2370,
+      "sha256": "b8dcb9a7f43641b33e6370374d3eecae4f7490f53230bea481585fdd273c848d"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00098_0081_ALPHA-METHYLBENZYL_ISOBUTYRATE__s1.sdf.gz",
+      "bytes": 2385,
+      "sha256": "54a1d0a380be068960c46934fcc79fc8bfc6f761a826b85756a55fffc462078f"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00099_0082_DECANOIC_ACID__s1.sdf.gz",
+      "bytes": 2112,
+      "sha256": "ca8b4859728e8a85ff834d194c4ec0c6bdd2caa6f3cdcd715e803b69b15a82a8"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00100_0083_LAURIC_ACID__s1.sdf.gz",
+      "bytes": 2337,
+      "sha256": "9c91dcee62fe8d6d8ac8a1ffd4b04092203169ab54fcf2a5c1d93523443de504"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00101_0084_MYRISTIC_ACID__s1.sdf.gz",
+      "bytes": 2627,
+      "sha256": "31789bb01b88f58131393ea33a85644e59fb3fd54e23a6f51def51fe4bf06ecc"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00102_0085_DL-_3-AMINO-3-CARBOXYPROPYL_DIMETHYLSULFONIUM_CH__s1.sdf.gz",
+      "bytes": 2214,
+      "sha256": "edb74f6c12edf75dcd04604cbe335b26da3c26a0202d54001cb4996472f451d3"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00103_0085_DL-_3-AMINO-3-CARBOXYPROPYL_DIMETHYLSULFONIUM_CH__s2.sdf.gz",
+      "bytes": 2310,
+      "sha256": "3874a56c39435635e98bef4d4760fac55196b2f2063bc4ff62162ca93dbac717"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00104_0086_4-AMINO-5_6-DIMETHYLTHIENO_2_3-D_PYRIMIDIN-2_1H___s1.sdf.gz",
+      "bytes": 2596,
+      "sha256": "ddf8e43d9cb2be345189e075233d5ee5fe183968c7b690db6bef2af90a5518a1"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00105_0086_4-AMINO-5_6-DIMETHYLTHIENO_2_3-D_PYRIMIDIN-2_1H___s2.sdf.gz",
+      "bytes": 2675,
+      "sha256": "f6d8aa6fe8c02bba63e09d37bb825622f4c4fd2aa681c0f8a3f085eac6a9d70b"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00106_0087_3-_4-AMINO-2_2-DIOXIDO-1H-2_1_3-BENZOTHIADIAZIN-__s1.sdf.gz",
+      "bytes": 4103,
+      "sha256": "6a5bc870da4f317f36dbda1eaa9720ec5e890df5389e4dd7361c290596dc1b65"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00107_0087_3-_4-AMINO-2_2-DIOXIDO-1H-2_1_3-BENZOTHIADIAZIN-__s2.sdf.gz",
+      "bytes": 4232,
+      "sha256": "07a680837c098e6fb0b587d7c60c384247e6758fcb7dff9b91421d24736bd594"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00108_0088_AMYL_BUTYRATE__s1.sdf.gz",
+      "bytes": 1980,
+      "sha256": "2a74a2be69fc5e1a35b1457914a47c412464d642bab3d9d95adb3409d35d2dfe"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00109_0089_ALPHA-AMYLCINNAMALDEHYDE__s1.sdf.gz",
+      "bytes": 2502,
+      "sha256": "060d658e575c822a10b88daf8b382fff814264f282587504a699f25a0cf8bc9a"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00110_0090_ALPHA-AMYLCINNAMALDEHYDE_DIMETHYL_ACETAL__s1.sdf.gz",
+      "bytes": 2862,
+      "sha256": "2b781e34c22d3d1935497ca30b92f9216b9debac47554229368da1e022dd895e"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00111_0091_ALPHA-AMYLCINNAMYL_ACETATE__s1.sdf.gz",
+      "bytes": 2921,
+      "sha256": "e162a391c730e218b23485de363904027c1fff04e69808e6c87620932ed5c61c"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00112_0092_ALPHA-AMYLCINNAMYL_ALCOHOL__s1.sdf.gz",
+      "bytes": 2630,
+      "sha256": "9c8539059e9e977d688dc7b711f20f5dc8ee1a19c091c1d1bbf3602a740c0030"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00113_0093_ALPHA-AMYLCINNAMYL_FORMATE__s1.sdf.gz",
+      "bytes": 2772,
+      "sha256": "89f06588e26501109e85518ede9d090cb2ba3d11a38715dc9276d014bbccc328"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00114_0094_AMYL_DECANOATE__s1.sdf.gz",
+      "bytes": 2724,
+      "sha256": "66cfe9929d79ca566252037182608f967994a827050cdd3d7da8280e3066e21b"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00115_0095_AMYL_2-FUROATE__s1.sdf.gz",
+      "bytes": 2270,
+      "sha256": "9b86ce53e37005816258bfe0ffbc96ef91fc9af548c4cf5bb80701c0ecd7ff00"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00116_0096_AMYL_HEPTANOATE__s1.sdf.gz",
+      "bytes": 2365,
+      "sha256": "2ffcc17d14b7d2ec7334abbb2dbfb9216294be8f8630e0e960fdc21c09b9abf3"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00117_0097_AMYL_HEXANOATE__s1.sdf.gz",
+      "bytes": 2238,
+      "sha256": "1e1b98d42f1459b012d653e50298142a3a5d5426daede91b14a5aa9ebbbc89c0"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00118_0098_AMYL_METHYL_DISULFIDE__s1.sdf.gz",
+      "bytes": 1612,
+      "sha256": "eb663df2459339cfface512b6e8b91f5ee4719ac23a485f08b42c2c0f27f7dc5"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00119_0099_AMYL_OCTANOATE__s1.sdf.gz",
+      "bytes": 2472,
+      "sha256": "66daf160f574b1316b35307eeb99a9eccc3aa4594212f6a3787ac2a6c686b938"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00120_0100_AMYL_SALICYLATE__s1.sdf.gz",
+      "bytes": 2485,
+      "sha256": "af43b280af6fab92338a78bb06bff4a1103a9c72459dcb67f78bfae87ca8d729"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00121_0100_AMYL_SALICYLATE__s2.sdf.gz",
+      "bytes": 2618,
+      "sha256": "6d3a7f23c85adfe03747c1d82c39c9083dc6e68f8ff7123f11be2dcb2b291005"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00122_0101_ANISALDEHYDE_PROPYLENEGLYCOL_ACETAL__s1.sdf.gz",
+      "bytes": 2402,
+      "sha256": "d19e7d32c1c96af31bf5ee7192280b8ca133636a110f77cc27eedf7032bf7ce2"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00123_0102_ANISIC_ACID__s1.sdf.gz",
+      "bytes": 1971,
+      "sha256": "b2062282b954411c5e4525d0088bfae2847340f757db155ffdc2a451fb920a83"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00124_0103_ANISYL_ACETATE__s1.sdf.gz",
+      "bytes": 2211,
+      "sha256": "18f0f4f55e86bc918e1c864b2907de1fb7d4572e7bab2b1ca39006ace54d8ac1"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00125_0104_ANISYL_BUTYRATE__s1.sdf.gz",
+      "bytes": 2510,
+      "sha256": "5722bfda2fcfb1bdc7a0b6241d788ff26e34fb0369d981e4812aedcedbeaa06a"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00126_0105_ANISYL_FORMATE__s1.sdf.gz",
+      "bytes": 2131,
+      "sha256": "6f0978c36ef45ed26603f56577123d1e127ca57dd7b6e1a5f9e445bd45669799"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00127_0106_ANISYL_PHENYLACETATE__s1.sdf.gz",
+      "bytes": 2972,
+      "sha256": "68f686c933d30d1190a70a56a8cc1d1025fce77026cde9f556b71eb7b5eae289"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00128_0107_ANISYL_PROPIONATE__s1.sdf.gz",
+      "bytes": 2370,
+      "sha256": "ce58b262c9b72e8e8456247edbaec76597133c2f577b615c5a5d929c6364dc8d"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00129_0108_L-ARABINOSE__s1.sdf.gz",
+      "bytes": 2361,
+      "sha256": "4ef54a57dc7a7a6eac0a3fe1b58a014472a6c69b998d00b504893facb3e0a335"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00130_0109_L-ARGININE__s1.sdf.gz",
+      "bytes": 3010,
+      "sha256": "5ec000aed8548d074f5e0a3bd967541feb9ba47818aede579af00fb17f005c64"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00131_0109_L-ARGININE__s2.sdf.gz",
+      "bytes": 3181,
+      "sha256": "fd399778e2d39e5f9fb038773a66784f2c247f99c8b61f5f8dc588d2a96f79b1"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00132_0110_ASPARTAME__s1.sdf.gz",
+      "bytes": 3664,
+      "sha256": "0bf3917eef5cf02b4fd7907f877e5d123b3698153fa1490b47b9a5d0144473d0"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00133_0110_ASPARTAME__s2.sdf.gz",
+      "bytes": 3814,
+      "sha256": "f2ee065ac0a1885bf05ba2af82a184f6c7ec8844374325808d23fa7d36b2c012"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00134_0111_BENZALDEHYDE_DIMETHYL_ACETAL__s1.sdf.gz",
+      "bytes": 1978,
+      "sha256": "a661034a2832673ce1e4f09a92ce11f8095d70edbad02cc52a64c0cbfc7efe00"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00135_0112_BENZALDEHYDE_GLYCERYL_ACETAL__s1.sdf.gz",
+      "bytes": 2630,
+      "sha256": "40a115fa27c12344b71fd7cc6f99b873041cc898beca09278bd0d57028924504"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00136_0113_BENZALDEHYDE_PROPYLENE_GLYCOL_ACETAL__s1.sdf.gz",
+      "bytes": 2136,
+      "sha256": "14c1fa4c7facfd4d75d034176bd4342453ed8d142e5cc759c48e5711bf11093e"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00137_0114_BENZOIN__s1.sdf.gz",
+      "bytes": 2765,
+      "sha256": "c2c113011424e81f7b9f1fb6d6b44f620bbc942c6aa590963092802bb2c3504f"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00138_0115_N-BENZOYLANTHRANILIC_ACID__s1.sdf.gz",
+      "bytes": 3067,
+      "sha256": "4d4d6189849d284392cb6c476f30b42aacc907976d1c2b01f4ab7a29c5252964"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00139_0116_BENZOYL_PEROXIDE__s1.sdf.gz",
+      "bytes": 2855,
+      "sha256": "8b3a15873238fe6fcc3d569dbe2fc9ee4389451d7a0917675d9c5838caa55584"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00140_0117_BENZYL_ACETATE__s1.sdf.gz",
+      "bytes": 1997,
+      "sha256": "40f1e6048326ee017a403fdf15d57e46dec3348c17b08db169e047e0eebe00a3"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00141_0118_BENZYL_ACETOACETATE__s1.sdf.gz",
+      "bytes": 2338,
+      "sha256": "75d7ca63745315b6bc051627235e1ada53f424b8854ed119ca1a7425f4f0eb19"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00142_0119_BENZYL_BENZOATE__s1.sdf.gz",
+      "bytes": 2623,
+      "sha256": "a6092cfb8d40527d5b130bf294e19cfe5a0891e13304d82f7c7c28696b44fd57"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00143_0120_BENZYL_BUTYL_ETHER__s1.sdf.gz",
+      "bytes": 2098,
+      "sha256": "1a06aa3711632300fdb697fc5651758907ef515db628dafe85cf28f6a9f0c445"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00144_0121_BENZYL_BUTYRATE__s1.sdf.gz",
+      "bytes": 2224,
+      "sha256": "17ac81f5d5d32183952c52913844b6a9c9bcab78b5ed9918f6b013c6fb87866b"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00145_0122_BENZYL_CINNAMATE__s1.sdf.gz",
+      "bytes": 2857,
+      "sha256": "1517bf8404052f4ec6f525a39065a2267af014f8769970e5b59cb59f8c476802"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00146_0123_BENZYL_2_3-DIMETHYLCROTONATE__s1.sdf.gz",
+      "bytes": 2488,
+      "sha256": "bd995569342d2a87c8a994fa5e318f6a7ce751c82402f1f09aed5682b064f193"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00147_0124_BENZYL_DISULFIDE__s1.sdf.gz",
+      "bytes": 2619,
+      "sha256": "a991bf842f5e869df1216e18078d04765249e18d8b91e7c1d9a9b784a13be16e"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00148_0125_3-BENZYL-4-HEPTANONE__s1.sdf.gz",
+      "bytes": 2497,
+      "sha256": "b18e77d04f796f22aa43dd13453933b59d58821b01dbad2fdd713d53289d1fec"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00149_0126_BENZYL_HEXANOATE__s1.sdf.gz",
+      "bytes": 2444,
+      "sha256": "82904c38fb5166a33ca81f1b70ccd8453aa7d3fe5cd8cf22b8b760179e0fb6a6"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00150_0127_BENZYL_ISOBUTYRATE__s1.sdf.gz",
+      "bytes": 2231,
+      "sha256": "267608badf9ff26cfd6344af75098473b0fcd0ba1f30d848a6ea2e30eb769fb7"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00151_0128_BENZYL_ISOVALERATE__s1.sdf.gz",
+      "bytes": 2374,
+      "sha256": "e31e0d9f4974e0054576fa020fda3dacd0fb5e87c008fada5f3998a758318d85"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00152_0129_BENZYL_LEVULINATE__s1.sdf.gz",
+      "bytes": 2465,
+      "sha256": "43b183b220022e4939e35e3876f915b2bda5e165b527ea413724d2921695d439"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00153_0130_BENZYL_METHOXYETHYL_ACETAL__s1.sdf.gz",
+      "bytes": 2505,
+      "sha256": "c61925d4ebaad223dc39cc91340573aceabb9d3078494d7be2dd0da720d89ff0"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00154_0131_BENZYL_TRANS-2-METHYL-2-BUTENOATE__s1.sdf.gz",
+      "bytes": 2371,
+      "sha256": "64910f06afab042cb58c7ca717f739a518cfb16c8553a7fa194e3c5c71954166"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00155_0132_BENZYL_NONANOATE__s1.sdf.gz",
+      "bytes": 2833,
+      "sha256": "f1e9d4ceedc1c82c3f36726edb31bbfc1532898a14e0c3606be5015dbd13e152"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00156_0133_BENZYL_PHENYLACETATE__s1.sdf.gz",
+      "bytes": 2749,
+      "sha256": "2ff78feffdf1a628346d48da2a9b151cbeb2eece7ed34ce90783d8afdc43107a"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00157_0134_BENZYL_PROPIONATE__s1.sdf.gz",
+      "bytes": 2115,
+      "sha256": "4a50749e1776f11665db52c36cdab1e30cf82979c9a3bfd7d2f4bc952fc3d182"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00158_0135_BENZYL_SALICYLATE__s1.sdf.gz",
+      "bytes": 2750,
+      "sha256": "645b941047ea99d343e11b6f632d9dfc50d8a15c94298040e2aeecb05e255ba4"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00159_0135_BENZYL_SALICYLATE__s2.sdf.gz",
+      "bytes": 2864,
+      "sha256": "18ff41df5cfae6e229d7ccc852f8f4a9c4847b11f9d01cb48232eb8d46d2a8ff"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00160_0136_BIPHENYL__s1.sdf.gz",
+      "bytes": 2081,
+      "sha256": "50943e21385da0419e64197f605b8120d5e97bfbc61df4b177d1da39ca2c30f6"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00161_0137_BIS_2_5-DIMETHYL-3-FURYL_DISULFIDE__s1.sdf.gz",
+      "bytes": 2655,
+      "sha256": "0702f0f78f2461966f9e1c3b2814773d04694c64425dd200dcd2dda2c6b1f7b1"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00162_0138_BIS_1-MERCAPTOPROPYL_SULFIDE__s1.sdf.gz",
+      "bytes": 2014,
+      "sha256": "532c3df718b22d874806ffb21609eb58a1f47f19599942225f3071c5703ca724"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00163_0139_BIS_2-METHYL-3-FURYL_DISULFIDE__s1.sdf.gz",
+      "bytes": 2350,
+      "sha256": "9bc84f8c28c6fe0433e5b415511eafe56c532afa91fd718cdf17c08864897721"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00164_0140_BORNEOL__s1.sdf.gz",
+      "bytes": 2054,
+      "sha256": "2141f681f36bb758aafa8486f0e6ae52902e16aab065af2027690f4d6d13c1c7"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00165_0141_BORNYL_ACETATE__s1.sdf.gz",
+      "bytes": 2293,
+      "sha256": "b1219b33a1b50da72436418055c6bb3a24d6f4b611b4dbf3367864b3285660ba"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00166_0142_BORNYL_BUTYRATE__s1.sdf.gz",
+      "bytes": 2579,
+      "sha256": "a0c3421138411fd23d8d997d7e634599fefc86e24e0bd2e805c77d888bfc4b2e"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00167_0143_BORNYL_FORMATE__s1.sdf.gz",
+      "bytes": 2177,
+      "sha256": "084f4daca8924ec78db782954cef2655ffc7ee9f5a4c690067584eb595abf36d"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00168_0144_BORNYL_ISOVALERATE__s1.sdf.gz",
+      "bytes": 2676,
+      "sha256": "c341d6d126a2c5b87acf5dc9cb320802506555466753917002a967d405979800"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00169_0145_BORNYL_VALERATE__s1.sdf.gz",
+      "bytes": 2692,
+      "sha256": "0f93f3da470dd84b0e63da314ed6ed4d3c7842d1ca582006c7d9fa1d148ec2fd"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00170_0146_BETA-BOURBONENE__s1.sdf.gz",
+      "bytes": 2498,
+      "sha256": "38a08c2ddae377de9d8dca81aa41cc4466b586a72f893297d3a6b54522a23ef3"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00171_0147_BUTAN-3-ONE-2-YL_BUTANOATE__s1.sdf.gz",
+      "bytes": 2003,
+      "sha256": "d0f274f2496552e8ba5759ba1e371c970bdd4c4f25aaa6908cdfe3e101a69ce0"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00172_0148_4-_2-BUTENYLIDENE_-3_5_5-TRIMETHYLCYCLOHEX-2-EN-__s1.sdf.gz",
+      "bytes": 2366,
+      "sha256": "694504b41a9bbf88e3b12cd4aa2c2d1c189b4855a9bf5f3caa2c2a0a9e2ca685"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00173_0149_BUTYL_ACETOACETATE__s1.sdf.gz",
+      "bytes": 1975,
+      "sha256": "e591fbe8e1a38e70abb1a8ce1b6b883d5647b6d266af3005e0df1bdea1505c0c"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00174_0150_BUTYL_ANTHRANILATE__s1.sdf.gz",
+      "bytes": 2660,
+      "sha256": "844d160065f9b6cf8017780a5855de07364ce12b67692aa27569ec140008067d"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00175_0151_BUTYL_BUTYRYLLACTATE__s1.sdf.gz",
+      "bytes": 2513,
+      "sha256": "960e9c0343584fa7db2c877bf470c6e1c4e378db2930e1450b81c11026dbe71e"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00176_0152_ALPHA-BUTYLCINNAMALDEHYDE__s1.sdf.gz",
+      "bytes": 2360,
+      "sha256": "98065ba7ddc0df31beeb81d77658789e2834436dc50e0ffe606f0214c0347ca8"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00177_0153_BUTYL_CINNAMATE__s1.sdf.gz",
+      "bytes": 2493,
+      "sha256": "b3d8d804cd38e63948bf1eececfc3e7e56df46a5f551f5aebfd57bb1b23f531f"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00178_0154_BUTYL_2-DECENOATE__s1.sdf.gz",
+      "bytes": 2583,
+      "sha256": "2d731f1f575ce427caf18d2dbbda67dc14404ccf73f155e3a4bc5cad45de4ec7"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00179_0155_BUTYL_ETHYL_DISULFIDE__s1.sdf.gz",
+      "bytes": 1608,
+      "sha256": "bef6b953afaf89ee880738989971d5fdc87a89be0830b67730730d144d74c8b2"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00180_0156_BUTYL_ETHYL_MALONATE__s1.sdf.gz",
+      "bytes": 2268,
+      "sha256": "b24e7df7d7f4207dca0227b7512a3a7919b922051941b8767859f11e275f187a"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00181_0157_BUTYL_HEPTANOATE__s1.sdf.gz",
+      "bytes": 2231,
+      "sha256": "2624afac765c151b9ba4bf8157ac9d39a978dfe24ce99ced5b3df041ad60df5d"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00182_0158_BUTYL_HEXANOATE__s1.sdf.gz",
+      "bytes": 2119,
+      "sha256": "a0ba22b5843d708f56baa9b3d103ce84dec07b3c7eaa8d1f632bff6bda89d394"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00183_0159_BUTYL_P-HYDROXYBENZOATE__s1.sdf.gz",
+      "bytes": 2357,
+      "sha256": "29fe388ab91d97acf0e91d35fb6ffae24a59c9a9b891c8b6fad16d7f3bdd8987"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00184_0159_BUTYL_P-HYDROXYBENZOATE__s2.sdf.gz",
+      "bytes": 2500,
+      "sha256": "51ee926c540f5a79a9ffb8cd090066f44d98dc55c9a19b9a3f6f87b2e7b4e0db"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00185_0160_3-BUTYLIDENEPHTHALIDE__s1.sdf.gz",
+      "bytes": 2391,
+      "sha256": "54400a14d4467d1453f99e5252095ce3ecf13fab4b89698c031e41b192f209f0"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00186_0161_BUTYL_ISOVALERATE__s1.sdf.gz",
+      "bytes": 1969,
+      "sha256": "0b9dd55f75a8376b67a55f60cdd02930141e92dc2d42932983451ca9058e5acd"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00187_0162_BUTYL_LEVULINATE__s1.sdf.gz",
+      "bytes": 2116,
+      "sha256": "760a262c7e97c9cf8631eb034022ec0be8747b8118e09b880dd4ee65dd3c80d4"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00188_0163_N-BUTYL_2-METHYLBUTYRATE__s1.sdf.gz",
+      "bytes": 1977,
+      "sha256": "f9199de011cdb66ebadcdfe1f95926024447acd45f170b676259964adc91d174"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00189_0164_BUTYL_BETA-_METHYLTHIO_ACRYLATE__s1.sdf.gz",
+      "bytes": 2015,
+      "sha256": "6512832c6e55b715bbdfe86a7f264f506d8a989deba04c02886e72328714d200"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00190_0165_BUTYL_BETA-NAPHTHYL_ETHER__s1.sdf.gz",
+      "bytes": 2501,
+      "sha256": "b9acc25f211a914f3982194ed502e7eb7b08e6796ece002f1b9cce938e1c6deb"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00191_0166_BUTYL_PHENYLACETATE__s1.sdf.gz",
+      "bytes": 2323,
+      "sha256": "a6aa75b3bec797f82c55038af1b0b7849157b4abbcae1af45e95cecd2d8bb417"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00192_0167_3-N-BUTYLPHTHALIDE__s1.sdf.gz",
+      "bytes": 2354,
+      "sha256": "68683a2161f26dd4a07473183cfe76d7b18ced13cde2a36bd37c144d61f3b334"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00193_0168_BUTYL_SALICYLATE__s1.sdf.gz",
+      "bytes": 2391,
+      "sha256": "7f361860a3d63301e2c3ddf868ffafbf1a488cdec800933885a71b2f7ea84efb"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00194_0168_BUTYL_SALICYLATE__s2.sdf.gz",
+      "bytes": 2479,
+      "sha256": "da07a351f6620c61f2f911052d7b1b1c39a61c6753d04ca624772bc77fd7b10d"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00195_0169_BUTYL_10-UNDECENOATE__s1.sdf.gz",
+      "bytes": 2731,
+      "sha256": "8624ac676eb782c70cbd7dc87d504d1c6b10aba04592f2ae5dcf8a0a2e83b907"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00196_0170_BUTYL_VALERATE__s1.sdf.gz",
+      "bytes": 1969,
+      "sha256": "dea7b76b714719666c8f5586b678b32b14c4d59ac4b1352f713aba71e1d04e9a"
+    },
+    {
+      "path": "docking_output/gras_primary/poses/00197_0171_CADINENE__s1.sdf.gz",
+      "bytes": 2484,
+      "sha256": "e4cd0146bc7386537a7757d174cb4eee2f40ddd28326cde2162cf848aab76ab1"
+    }
+  ],
+  "inputs_total": 1544,
+  "numbers": {},
+  "text_on_figure": [
+    "Only 0.1% of poses reach Zn-O coordination distance, and closest approach barely depends on functional group",
+    "A   Where docking puts the nearest polar atom",
+    "Nearest ligand O/N/S to catalytic zinc (A)",
+    "Docked compounds",
+    "coordination\nwindow 1.9-2.2",
+    "closest approach\nin 1528 poses: 2.11 A",
+    "846 poses beyond 6 A not shown",
+    "B   Closest approach by functional group, poses within 5 A",
+    "Nearest ligand O/N/S to catalytic zinc (A)",
+    "Zn-O reference 2.24 A",
+    "Zn-S reference 2.32 A",
+    "closest pose in group"
+  ],
+  "extra": {},
+  "printed_lines": [
+    "poses measured: 1528  (unreadable: 0)",
+    "nearest ligand O/N/S to the catalytic zinc, across every docked compound",
+    "  median 6.35 A   10th 2.52   90th 10.08   min 2.11   max 16.76",
+    "  inside true Zn-O coordination range (1.9-2.2 A): 2 of 1528 (0.1%)",
+    "  reference coordination distances: Zn-O 2.24, Zn-N 2.04, Zn-S 2.32",
+    "",
+    "closest approach, which is what a docking floor would show",
+    "  minimum over all 1528 poses: 2.11 A",
+    "  1st percentile 2.32   5th percentile 2.43   10th percentile 2.52",
+    "  poses closer than the Zn-O reference (2.24 A): 4",
+    "",
+    "most common distance bin: 2.4-2.5 A with 89 poses (5.8% of all)",
+    "poses beyond 6.1 A, not shown in the histogram: 846 (55.4%)",
+    "",
+    "does the functional group change how close the ligand gets?",
+    "group present            n     min   5th pct    median in 1.9-2.2",
+    "carboxylate            114    2.31      2.38      2.77      0.0%",
+    "catechol                28    2.28      2.39      3.79      0.0%",
+    "thiol                   24    2.27      3.07      3.26      0.0%",
+    "amide                   68    2.26      2.43      4.78      0.0%",
+    "ester                  693    2.25      2.42      6.40      0.0%",
+    "ketone/aldehyde        264    2.20      2.44      5.62      0.0%",
+    "alcohol                194    2.11      2.43      6.08      0.5%",
+    "ether                  963    2.11      2.42      6.47      0.2%",
+    "none of the above      210    2.32      2.55      6.37      0.0%",
+    "",
+    "spread of the 5th-percentile closest approach across groups: 0.69 A",
+    "  closest  carboxylate          2.38 A",
+    "  furthest thiol                3.07 A",
+    "",
+    "wrote results/zn_distances.csv",
+    "wrote figures/fig_zn_distance.png and figures/fig_zn_distance.pdf"
+  ]
+}

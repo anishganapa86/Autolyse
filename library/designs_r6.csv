@@ -1,0 +1,10 @@
+name,smiles
+mur_lactyl_hxm,C[C@@H](O[C@H]1[C@H](O)[C@@H](CO)O[C@@H](O)[C@@H]1NC(C)=O)C(=O)NO
+mur_lactyl_hxm_homolog,C[C@@H](O[C@H]1[C@H](O)[C@@H](CO)O[C@@H](O)[C@@H]1NC(C)=O)CC(=O)NO
+mur_glycolyl_hxm,C(O[C@H]1[C@H](O)[C@@H](CO)O[C@@H](O)[C@@H]1NC(C)=O)C(=O)NO
+mur_lactyl_retrohxm,C[C@@H](O[C@H]1[C@H](O)[C@@H](CO)O[C@@H](O)[C@@H]1NC(C)=O)N(O)C=O
+mur_lactyl_Nhydroxy_ala,C[C@@H](O[C@H]1[C@H](O)[C@@H](CO)O[C@@H](O)[C@@H]1NC(C)=O)C(=O)N(O)[C@@H](C)C(N)=O
+mur_lactyl_Nhydroxy_alaiGln,C[C@@H](O[C@H]1[C@H](O)[C@@H](CO)O[C@@H](O)[C@@H]1NC(C)=O)C(=O)N(O)[C@@H](C)C(=O)N[C@@H](CCC(N)=O)C(O)=O
+mur_lactyl_hxm_bishomolog,C[C@@H](O[C@H]1[C@H](O)[C@@H](CO)O[C@@H](O)[C@@H]1NC(C)=O)CCC(=O)NO
+mur_lactyl_hxm_trishomolog,C[C@@H](O[C@H]1[C@H](O)[C@@H](CO)O[C@@H](O)[C@@H]1NC(C)=O)CCCC(=O)NO
+mur_lactyl_hxm_tetrahomolog,C[C@@H](O[C@H]1[C@H](O)[C@@H](CO)O[C@@H](O)[C@@H]1NC(C)=O)CCCCC(=O)NO

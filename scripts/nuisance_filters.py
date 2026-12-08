@@ -1,3 +1,4 @@
+import argparse
 import csv
 import os
 import sys
@@ -17,8 +18,18 @@ FOCUS = ["gallic", "gallate", "salicylhydroxamic", "kojic", "maltol", "murnac",
          "edta", "vanillin", "eugenol", "gal_c", "tartaric", "captopril",
          "glucosamine", "baicalein"]
 
-if len(sys.argv) > 1:
-    SCREEN = sys.argv[1:]
+ap = argparse.ArgumentParser()
+ap.add_argument("paths", nargs="*")
+ap.add_argument("--out", default=OUT)
+ap.add_argument("--label", default="screen")
+ap.add_argument("--no-census", action="store_true")
+args = ap.parse_args()
+if args.paths:
+    SCREEN = args.paths
+OUT = args.out
+LABEL = args.label
+if args.no_census:
+    CENSUS = []
 
 p = FilterCatalogParams()
 for c in ("PAINS_A", "PAINS_B", "PAINS_C", "BRENK", "NIH"):
@@ -66,7 +77,7 @@ def build(paths, label):
     return rows, tally
 
 
-screen, t_screen = build(SCREEN, "screen")
+screen, t_screen = build(SCREEN, LABEL)
 census, t_census = build(CENSUS, "library")
 if not screen and not census:
     raise SystemExit("no molecules read")
@@ -114,7 +125,7 @@ def census_block(label, rows):
 
 
 census_block("full food-additive library", census)
-census_block("screening set", screen)
+census_block("%s" % LABEL, screen)
 
 if census and screen:
     nc, ns = len(census), len(screen)

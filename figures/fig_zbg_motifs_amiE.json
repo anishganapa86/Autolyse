@@ -1,0 +1,65 @@
+{
+  "figmeta": 1,
+  "outputs": [
+    "fig_zbg_motifs_amiE.pdf",
+    "fig_zbg_motifs_amiE.png"
+  ],
+  "script": "scripts/fig_zbg_motifs.py",
+  "script_sha256": "f6777157e19089b48914c3e352aa671ca148d35be80dd5ea05a8fd8c5e63b513",
+  "argv": [],
+  "git_commit": "d4acd1442b69456a7fe99ff1a03a8f32ca79c5bd",
+  "script_differs_from_commit": true,
+  "run_utc": "2026-11-29T01:32:18Z",
+  "python": "3.14.6",
+  "matplotlib": "3.11.2",
+  "inputs_read": [
+    {
+      "path": "results/zbg_census.csv",
+      "bytes": 132225,
+      "sha256": "9f8eee7b342209808baffe7873e89f6c5521307105cb516687bcbfa2a05569b3"
+    },
+    {
+      "path": "library/ligand_map.csv",
+      "bytes": 200542,
+      "sha256": "81c174374877bf5a2df562520f1b3e1d0b43a048db8a6b5c0e590b10492844b6"
+    },
+    {
+      "path": "results/zn_distances.csv",
+      "bytes": 131090,
+      "sha256": "998199661d24ed023115d0806da8b6c36bf019c037b49f3f6566d614d334f002"
+    }
+  ],
+  "inputs_total": 3,
+  "numbers": {},
+  "text_on_figure": [
+    "Closest zinc approach by metal-binding motif",
+    "1,331 food-additive compounds with a docked pose, grouped by metal-binding motif.",
+    "October protocol: CNN rescoring, no metal term. The closer approach of chelator-flagged compounds seen here was not reproduced\nby the canonical re-dock, so this figure shows where October poses sat, not that chelators bind AmiE better.",
+    "median closest approach to the AmiE catalytic zinc (\u00c5)",
+    "2.4\u20132.8 \u00c5\nbenchmark actives",
+    "Zn\u2013O 2.24 \u00c5\n(2Y2B cleaved-product complex)",
+    "2.48  (n=3)",
+    "2.48  (n=1)",
+    "2.52  (n=6)",
+    "2.59  (n=6)",
+    "3.23  (n=25)",
+    "5.93  (n=1)",
+    "6.46  (n=1287)",
+    "8.31  (n=2)",
+    "chelating motif",
+    "no chelating motif"
+  ],
+  "extra": {},
+  "printed_lines": [
+    "galloyl                n=   3  median 2.48 A",
+    "salicylate             n=   1  median 2.48 A",
+    "catechol               n=   6  median 2.52 A",
+    "\u03b1-hydroxy acid         n=   6  median 2.59 A",
+    "thiol                  n=  25  median 3.23 A",
+    "salicylaldehyde        n=   1  median 5.93 A",
+    "no chelating motif     n=1287  median 6.46 A",
+    "\u03b2-diketone             n=   2  median 8.31 A",
+    "",
+    "wrote figures/fig_zbg_motifs_amiE.png and figures/fig_zbg_motifs_amiE.pdf"
+  ]
+}

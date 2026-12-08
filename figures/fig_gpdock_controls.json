@@ -1,0 +1,46 @@
+{
+  "figmeta": 1,
+  "outputs": [
+    "fig_gpdock_controls.pdf",
+    "fig_gpdock_controls.png"
+  ],
+  "script": "scripts/fig_controls.py",
+  "script_sha256": "e30dbf132f969da4d4fd28d9bddb9a83c5e934acfd0482638c4ed33410a7acea",
+  "argv": [],
+  "git_commit": "d4acd1442b69456a7fe99ff1a03a8f32ca79c5bd",
+  "script_differs_from_commit": true,
+  "run_utc": "2026-11-29T01:32:24Z",
+  "python": "3.14.6",
+  "matplotlib": "3.11.2",
+  "inputs_read": [
+    {
+      "path": "results/zn_distances_gpdock_ens.csv",
+      "bytes": 38399,
+      "sha256": "9ac02165bca531169b88250772040210f8f7cf4ce7d54d8bd02af8b10aa3159f"
+    }
+  ],
+  "inputs_total": 1,
+  "numbers": {},
+  "text_on_figure": [
+    "Only compounds with an O, N or S reach the zinc \u2014 but nearly all of them do",
+    "GPDOCK, 5 cached conformers per compound. A compound counts as reaching coordination if any\nconformer yields a pose with no atom inside 1.90 \u00c5 of the zinc and no non-O/N/S heavy atom inside 2.60 \u00c5.\nOrange groups contain no oxygen, nitrogen or sulfur and so cannot coordinate zinc.",
+    "compounds reaching zinc coordination geometry",
+    "189 of 198",
+    "95%",
+    "39 of 40",
+    "98%",
+    "3 of 3",
+    "100%",
+    "0 of 13",
+    "0 of 16"
+  ],
+  "extra": {},
+  "printed_lines": [
+    "wrote figures/fig_gpdock_controls.png and figures/fig_gpdock_controls.pdf",
+    "  GNINA shortlist                    189/198   95.5%",
+    "  Random library sample               39/ 40   97.5%",
+    "  Known chelators                      3/  3  100.0%",
+    "  Library compounds with no O, N or S   0/ 13    0.0%",
+    "  Hydrocarbons (external negatives)    0/ 16    0.0%"
+  ]
+}

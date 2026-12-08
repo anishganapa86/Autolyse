@@ -12,6 +12,7 @@ REACTIVE = [
     ("polysulfide", "[SX2][SX2][SX2]"),
     ("isothiocyanate", "[NX2]=[CX2]=[SX1]"),
     ("thiocyanate", "[SX2][CX2]#[NX1]"),
+    ("thioester", "[SX2][CX3]=[OX1]"),
     ("aldehyde", "[CX3H1](=O)[#6]"),
     ("epoxide", "[CX4]1[OX2][CX4]1"),
     ("michael acceptor", "[CX3]=[CX3][CX3]=[OX1]"),
@@ -34,7 +35,7 @@ MIXTURE_WORDS = [
     "CELLULOSE", "SOLIDS", "POWDER", "DRIED", "JUICE", "SYRUP", "PEEL",
     "LEAF", "LEAVES", "ROOT", "BARK", "SEED", "FLOWER", "HERB", "SPICE",
 ]
-MIXTURE_SUBSTRINGS = ["STEARIN", "OLEIN", "PALMITIN", "GLYCERIDE", "ROSIN", "LANOLIN"]
+MIXTURE_SUBSTRINGS = ["STEARIN", "OLEIN", "PALMITIN", "GLYCERIDE", "ROSIN", "LANOLIN", "SORBITAN", "POLYSORBATE"]
 
 PATTERNS = [(name, Chem.MolFromSmarts(s)) for name, s in REACTIVE]
 
@@ -99,7 +100,7 @@ def reactive_groups(smiles):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--amie", default="results/shortlist.csv")
+    ap.add_argument("--amie", default="results/shortlist_october_superseded.csv")
     ap.add_argument("--amib", default="results/shortlist_amiB.csv")
     ap.add_argument("--library", default="library/library_all.csv")
     ap.add_argument("--contact", type=float, default=2.8)

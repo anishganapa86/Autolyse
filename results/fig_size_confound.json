@@ -1,0 +1,89 @@
+{
+  "figmeta": 1,
+  "outputs": [
+    "fig_size_confound.png"
+  ],
+  "script": "scripts/fig_size_confound.py",
+  "script_sha256": "9a3175574028fae735bee548e9e3c17f9fcfafb0d86733e2cc79839c3690fb9a",
+  "argv": [],
+  "git_commit": "d4acd1442b69456a7fe99ff1a03a8f32ca79c5bd",
+  "script_differs_from_commit": true,
+  "run_utc": "2026-11-29T01:32:29Z",
+  "python": "3.14.6",
+  "matplotlib": "3.11.2",
+  "inputs_read": [
+    {
+      "path": "structures/rec_9dgx_nowat_h.pdb",
+      "bytes": 263743,
+      "sha256": "04926643793c331b5ff6d47fc82b654ec94b0675f335c19018bcf1ac0fa3156a"
+    },
+    {
+      "path": "results/substrate_4knl_on_amiE.pdb",
+      "bytes": 4276,
+      "sha256": "094883f2dfa2fd13c176136dffe9d183dbbb1bbf335a4d728adbd9f101ce0859"
+    },
+    {
+      "path": "results/product_2y2b_on_amiE.pdb",
+      "bytes": 1656,
+      "sha256": "4298e6d4eef248cf9bd2a7d93bc1a1d5239c59281710674c1488bc8e0e395faf"
+    },
+    {
+      "path": "results/substrate_on_amiE.pdb",
+      "bytes": 3482,
+      "sha256": "f2157ee6d93f413734805c6e48705c33148e527d4e943ecca57a88e08a8993e6"
+    },
+    {
+      "path": "results/pose_metrics.csv",
+      "bytes": 8384,
+      "sha256": "da47f9b182fd0d125eb73be4681058ff980529bc2966723da0460fb560849602"
+    },
+    {
+      "path": "results/pose_metrics_refs.csv",
+      "bytes": 285,
+      "sha256": "05ba1421dffb0af257620f1a687e96c8e09c06cd4cc5858b12a6ff551462cb4b"
+    }
+  ],
+  "inputs_total": 6,
+  "numbers": {},
+  "text_on_figure": [
+    "The docking score is a size ranking",
+    "ligand heavy atoms",
+    "Vina score, minimizedAffinity (kcal/mol)",
+    "Pearson r = -0.886\nSpearman $\\rho$ = -0.926\n86% of rank variance",
+    "n = 55, AmiE, canonical protocol, top pose, 5 seeds",
+    "Correcting for size inverts it",
+    "ligand heavy atoms",
+    "20-35 HA",
+    "5-12 HA",
+    "overlap between the two top 10: 0 of 10\nSpearman(raw, per-HA) = -0.763"
+  ],
+  "extra": {},
+  "printed_lines": [
+    "wrote results/fig_size_confound.png",
+    "",
+    "raw top 10",
+    "   ellagic acid                    -9.27   21 HA   -0.441 per HA",
+    "   myricetin                       -8.89   23 HA   -0.387 per HA",
+    "   quercetin                       -8.69   22 HA   -0.395 per HA",
+    "   chlorogenic acid                -8.56   25 HA   -0.342 per HA",
+    "   epicatechin                     -8.51   21 HA   -0.405 per HA",
+    "   mur lactyl Nhydroxy alaiGln     -8.46   35 HA   -0.242 per HA",
+    "   luteolin                        -8.43   21 HA   -0.401 per HA",
+    "   catechin                        -8.40   21 HA   -0.400 per HA",
+    "   mur lactyl hxm                  -8.34   21 HA   -0.397 per HA",
+    "   baicalein                       -8.03   20 HA   -0.401 per HA",
+    "per-heavy-atom top 10",
+    "   acetohydroxamic acid            -4.08    5 HA   -0.815 per HA",
+    "   malic acid                      -5.09    9 HA   -0.565 per HA",
+    "   salicylhydroxamic acid          -6.10   11 HA   -0.554 per HA",
+    "   xylitol                         -5.48   10 HA   -0.548 per HA",
+    "   tartaric acid                   -5.38   10 HA   -0.538 per HA",
+    "   maltol                          -4.81    9 HA   -0.535 per HA",
+    "   kojic acid                      -5.22   10 HA   -0.522 per HA",
+    "   thymol                          -5.53   11 HA   -0.503 per HA",
+    "   glucosamine                     -5.99   12 HA   -0.499 per HA",
+    "   gal C00 gallic                  -5.99   12 HA   -0.499 per HA",
+    "",
+    "overlap 0/10   r_HA -0.886   rho_HA -0.926"
+  ]
+}

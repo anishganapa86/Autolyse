@@ -14,6 +14,7 @@ REACTIVE = [
     ("polysulfide", "[SX2][SX2][SX2]"),
     ("isothiocyanate", "[NX2]=[CX2]=[SX1]"),
     ("thiocyanate", "[SX2][CX2]#[NX1]"),
+    ("thioester", "[SX2][CX3]=[OX1]"),
     ("aldehyde", "[CX3H1](=O)[#6]"),
     ("epoxide", "[CX4]1[OX2][CX4]1"),
     ("michael acceptor", "[CX3]=[CX3][CX3]=[OX1]"),
@@ -143,7 +144,7 @@ def main():
     ap.add_argument("--depth", type=int, default=150)
     ap.add_argument("--contact", type=float, default=2.8)
     ap.add_argument("--show", type=int, default=30)
-    ap.add_argument("--out", default="results/shortlist.csv")
+    ap.add_argument("--out", default="results/shortlist_october_superseded.csv")
     args = ap.parse_args()
 
     need(args.corrected, "size-corrected ranking")

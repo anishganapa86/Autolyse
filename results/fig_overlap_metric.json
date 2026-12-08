@@ -1,0 +1,86 @@
+{
+  "figmeta": 1,
+  "outputs": [
+    "fig_overlap_metric.png"
+  ],
+  "script": "scripts/fig_overlap_metric.py",
+  "script_sha256": "7f76cb02e663566790831bb392c59ea798057abd1e35bddf69dd4a101631f4bc",
+  "argv": [],
+  "git_commit": "d4acd1442b69456a7fe99ff1a03a8f32ca79c5bd",
+  "script_differs_from_commit": true,
+  "run_utc": "2026-11-29T01:32:29Z",
+  "python": "3.14.6",
+  "matplotlib": "3.11.2",
+  "inputs_read": [
+    {
+      "path": "structures/rec_9dgx_nowat_h.pdb",
+      "bytes": 263743,
+      "sha256": "04926643793c331b5ff6d47fc82b654ec94b0675f335c19018bcf1ac0fa3156a"
+    },
+    {
+      "path": "results/substrate_4knl_on_amiE.pdb",
+      "bytes": 4276,
+      "sha256": "094883f2dfa2fd13c176136dffe9d183dbbb1bbf335a4d728adbd9f101ce0859"
+    },
+    {
+      "path": "results/product_2y2b_on_amiE.pdb",
+      "bytes": 1656,
+      "sha256": "4298e6d4eef248cf9bd2a7d93bc1a1d5239c59281710674c1488bc8e0e395faf"
+    },
+    {
+      "path": "results/substrate_on_amiE.pdb",
+      "bytes": 3482,
+      "sha256": "f2157ee6d93f413734805c6e48705c33148e527d4e943ecca57a88e08a8993e6"
+    },
+    {
+      "path": "results/pose_metrics.csv",
+      "bytes": 8384,
+      "sha256": "da47f9b182fd0d125eb73be4681058ff980529bc2966723da0460fb560849602"
+    },
+    {
+      "path": "results/pose_metrics_refs.csv",
+      "bytes": 285,
+      "sha256": "05ba1421dffb0af257620f1a687e96c8e09c06cd4cc5858b12a6ff551462cb4b"
+    }
+  ],
+  "inputs_total": 6,
+  "numbers": {},
+  "text_on_figure": [
+    "Subsite residual against substrate-residue overlap",
+    "subsite residual (size-regressed)",
+    "contacts on the substrate's residue set (%)",
+    "MUB = 90%, the definition of the residue set",
+    "overlap vs residual   r = 0.761, $\\rho$ = 0.741\noverlap vs heavy atoms  r = 0.171, $\\rho$ = 0.238\nboth read the same 8 residues, so the first is partly definitional",
+    "subsite (n=1)",
+    "C8pocket (n=25)",
+    "elsewhere (n=21)",
+    "noring (n=8)",
+    "Overlap by census verdict",
+    "contacts on the substrate's residue set (%)",
+    "56%\nn=1",
+    "39%\nn=25",
+    "21%\nn=21",
+    "18%\nn=8",
+    "55 poses in total"
+  ],
+  "extra": {},
+  "printed_lines": [
+    "wrote results/fig_overlap_metric.png",
+    "",
+    "subsite    n=1   mean  56.1%  median  56.1%  range  56.1- 56.1%",
+    "C8pocket   n=25  mean  38.7%  median  37.3%  range  19.7- 71.8%",
+    "elsewhere  n=21  mean  21.4%  median  20.5%  range   0.0- 52.7%",
+    "noring     n=8   mean  18.4%  median  11.5%  range   0.0- 65.5%",
+    "",
+    "   salicylhydroxamic acid          72%  resid   2.43  C8pocket",
+    "   farnesol                        66%  resid   1.85  noring",
+    "   vanillin                        62%  resid   1.63  C8pocket",
+    "   ferulic acid                    58%  resid   1.16  C8pocket",
+    "   caffeic acid                    56%  resid   0.32  C8pocket",
+    "   baicalein                       56%  resid   0.22  subsite",
+    "   tartaric acid                    0%  resid  -3.21  noring",
+    "   glucosamine                      0%  resid  -3.52  elsewhere",
+    "   acetohydroxamic acid             3%  resid  -0.42  noring",
+    "   gal C01 methyl                   5%  resid  -2.68  elsewhere"
+  ]
+}

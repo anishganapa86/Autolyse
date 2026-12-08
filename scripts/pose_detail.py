@@ -142,7 +142,7 @@ def load_pose_ids(path):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--shortlist", default="results/shortlist.csv")
+    ap.add_argument("--shortlist", default="results/shortlist_october_superseded.csv")
     ap.add_argument("--poses", default="docking_output/gras_primary/poses")
     ap.add_argument("--receptor", default="structures/rec_primary_nowat_h.pdb")
     ap.add_argument("--compound", action="append", default=[])

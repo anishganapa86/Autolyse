@@ -2,28 +2,6 @@ Autolyse report  2026-11-06T18:48:34-08:00
 gnina: gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
 
 ================================================================
-== reference inventory and angles
-================================================================
-hand-built   ring centroid 3.910 67.319 92.752   r = 7.35 A
-4knl         ring centroid 4.452 69.671 90.394   r = 9.73 A
-ampd         ring centroid 6.607 69.460 92.883   r = 7.47 A
-
-angles between ring directions as seen from the Zn
-  hand-built   vs 4knl           16.3 deg   3.37 A apart
-  hand-built   vs ampd           26.9 deg   3.45 A apart
-  4knl         vs ampd           16.2 deg   3.30 A apart
-
-radial correction of the 4knl ring to r = 7.48 A
-  moves the ring 2.25 A   new centroid 5.507 68.140 91.653
-  wrote results/substrate_corrected.pdb
-
-residues within 4.5 A of the corrected MurNAc ring:
-  THR A62        3.17
-  GLU A72        3.56
-  PHE A75        4.14
-  GLU A119       4.40
-
-================================================================
 == zinc site correspondence 4knl vs 9dgx
 ================================================================
 9DGX own triad, distance to its zinc:

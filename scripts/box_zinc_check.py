@@ -189,8 +189,8 @@ def main():
         for r in out:
             print("  %-14s %9.2f A %11.3f%%" % (r["label"], r["offset"], r["shells"][shells[0]][1]))
         print()
-        print("if this column tracks the observed proximity rates (AmiE 9.2%, AmiB 38.5%,")
-        print("HDAC8 decoys 7.6%), the differences are pocket geometry and the cutoff")
+        print("if this column tracks the observed per-receptor proximity rates in results/NOTES.md,")
+        print("the differences are pocket geometry and the cutoff")
         print("cannot be transferred between receptors.")
 
 

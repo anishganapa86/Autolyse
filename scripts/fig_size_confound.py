@@ -5,6 +5,12 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
+try:
+    import figmeta
+    figmeta.install()
+except ImportError:
+    pass
+
 from pose_metrics import load, pearson, spearman, pretty
 
 FOCUS = "#2a78d6"

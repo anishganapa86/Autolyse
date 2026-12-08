@@ -1,0 +1,1069 @@
+{
+  "figmeta": 1,
+  "outputs": [
+    "fig_benchmark.pdf",
+    "fig_benchmark.png"
+  ],
+  "script": "scripts/fig_benchmark.py",
+  "script_sha256": "9d2ecc3cfef48f20e05500bef9a58ea27f1f521456ead047b5186a4223497bfd",
+  "argv": [],
+  "git_commit": "d4acd1442b69456a7fe99ff1a03a8f32ca79c5bd",
+  "script_differs_from_commit": true,
+  "run_utc": "2026-11-29T01:32:24Z",
+  "python": "3.14.6",
+  "matplotlib": "3.11.2",
+  "inputs_read": [
+    {
+      "path": "benchmark/hdac8/labels_stage1.csv",
+      "bytes": 27217,
+      "sha256": "fd8f822c99095968b2248b3d7abb5e17d25ff20d22f7b9cc4f470e3534b81829"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/results.csv",
+      "bytes": 171207,
+      "sha256": "27f44a3177ea5c2e2668f8e0629fd6ca9dd65de38c65421744f3d8521381157b"
+    },
+    {
+      "path": "benchmark/hdac8/receptor_clean.pdb",
+      "bytes": 249012,
+      "sha256": "083409a3a00045870e696452ecc94b36a28535bf24faf8531ce10ac83f21ca53"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00001_A_CHEMBL1213490.sdf.gz",
+      "bytes": 5699,
+      "sha256": "0ed54bb5392f55fbe2eee168c210492d18204b5369635325cba793e1f10eacf4"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00002_A_CHEMBL481802.sdf.gz",
+      "bytes": 3727,
+      "sha256": "f35b6b6c6867b3420a6c6d35b23bd45157477d16bd0875a93bdff1a121e45077"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00003_A_CHEMBL1095972.sdf.gz",
+      "bytes": 4998,
+      "sha256": "dabb3d85c3f2dca61dd872594124290983f004f847ec4f56c744726cd53a882a"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00006_A_CHEMBL146446.sdf.gz",
+      "bytes": 3736,
+      "sha256": "fd596ea8973cc50dc75972489e874efce062a4cd66a36364f08314dcbf88dac7"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00007_A_CHEMBL112234.sdf.gz",
+      "bytes": 3379,
+      "sha256": "e4837b2df291f016fa5888be6f8ef891a991d48814ba70ab336c629b7af355ad"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00008_A_CHEMBL347068.sdf.gz",
+      "bytes": 3737,
+      "sha256": "ec11f0579f77e8fa602e514b81d717c6c60dd01d058a61f547c6fc04d583f677"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00009_A_CHEMBL335812.sdf.gz",
+      "bytes": 4232,
+      "sha256": "e9d2c8b3b2ac71a8b63932ee17ee0486b7b9f6fce5f6d3ba4e2b9995340b4818"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00010_A_CHEMBL340725.sdf.gz",
+      "bytes": 3983,
+      "sha256": "a53c69aa7a170d3408620469f17da9ac2025526dee4c1ba3f5072452091d2194"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00011_A_CHEMBL270887.sdf.gz",
+      "bytes": 4129,
+      "sha256": "837672858162999ff3f8e2a7b01538ea57d8f956434593d0d1383ed94baa3890"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00012_A_CHEMBL140899.sdf.gz",
+      "bytes": 3957,
+      "sha256": "8eb789e3f9fc3c2425a7441e4521c64922dcadfdc687ded711bbddb98d27bc2b"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00013_A_CHEMBL1097761.sdf.gz",
+      "bytes": 4627,
+      "sha256": "67a00e8b80fac47aece55e999947d8e51ec292c0ad645022d81cc922568d634e"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00016_A_CHEMBL343068.sdf.gz",
+      "bytes": 4097,
+      "sha256": "3a4d8b90ecee726f22831b0e10de02f4a5831108f3d899df200b5b672563458d"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00017_A_CHEMBL1095076.sdf.gz",
+      "bytes": 4622,
+      "sha256": "c781894e2d66b3ef18dff47ac13a8aa1d8c237ad0a4603b59a2dd178715b328e"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00018_A_CHEMBL275380.sdf.gz",
+      "bytes": 4206,
+      "sha256": "3b8702dae71636f3c9525a36d3a781e63d7b9b9c0ca3c0e1334dd17e278b2825"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00019_A_CHEMBL320323.sdf.gz",
+      "bytes": 3579,
+      "sha256": "d64ef60ab528e026c68b93f58b74d1dd6204a350a1604cd2c7d3695f40578bc8"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00020_A_CHEMBL1083742.sdf.gz",
+      "bytes": 4763,
+      "sha256": "3ec1bc930220d2d526789703f0513e202d13fa5b59ac5d63144536a3d7361b93"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00021_A_CHEMBL332246.sdf.gz",
+      "bytes": 2862,
+      "sha256": "70e75657271ed49ada91652536af0560eafbabc3c28fe56f95d52175406b76bb"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00022_A_CHEMBL152133.sdf.gz",
+      "bytes": 4129,
+      "sha256": "ac518d32feb002948957ff51e031fcc684b0bd9af82f3754bc309a20f8e74ff9"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00023_A_CHEMBL142120.sdf.gz",
+      "bytes": 4369,
+      "sha256": "275148c76a7089fc5a3810b6a2105a350f6e45e6c38921351647f4a66fe045d7"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00025_A_CHEMBL1099048.sdf.gz",
+      "bytes": 5091,
+      "sha256": "f58e541c3737fb70e9bc7d9e2930226299eba391c0efdcd4606f17519ff9f7ad"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00027_A_CHEMBL192098.sdf.gz",
+      "bytes": 4139,
+      "sha256": "b688b75528e2fb346f38c9db3ad280d4ae1c0bb463a14b40b106bd6caa12078b"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00029_A_CHEMBL56770.sdf.gz",
+      "bytes": 3880,
+      "sha256": "898b48c380770784cf9a5360cc434ee5de3aeb86c564f720fdddfad2039e0a53"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00032_A_CHEMBL1094793.sdf.gz",
+      "bytes": 4446,
+      "sha256": "f6e9bbc745dc215f36c54481acce9921e792b2e518af80091a9885d61da8c7ff"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00034_A_CHEMBL1095075.sdf.gz",
+      "bytes": 4616,
+      "sha256": "0b8de10ff8bcedcbf8c1ed92e5c40c1909cba0f77691404f5607a7a700cf04cf"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00035_A_CHEMBL423515.sdf.gz",
+      "bytes": 3629,
+      "sha256": "aacfd8a3f220935ab35a452ac5b0d8279115f89a01cceb0893e8ab52239a12bf"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00036_A_CHEMBL1094077.sdf.gz",
+      "bytes": 5125,
+      "sha256": "2519d3b64e4042424c227d774399ea404086d7aa69a659afa93706c5a2b9673f"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00037_A_CHEMBL59316.sdf.gz",
+      "bytes": 3954,
+      "sha256": "27371fa26e0871daf8bb6d3e60a652aa03f415edf9a35d7f127f4643155ad435"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00038_A_CHEMBL141087.sdf.gz",
+      "bytes": 5427,
+      "sha256": "d35a00ddffa6a891be780deadf0314ba360259eaad5367ced8be0887fd23bbb7"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00039_A_CHEMBL317734.sdf.gz",
+      "bytes": 5344,
+      "sha256": "fad9eb300dc3dc2dcad6681a73f02cddd27b6f31b2962fb014b41af0da0216fe"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00040_A_CHEMBL483893.sdf.gz",
+      "bytes": 5389,
+      "sha256": "310d2507ab7b7f6a50fde57ccd2b85ae0193ba0e75c538cb4362675b748ca12a"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00042_A_CHEMBL406800.sdf.gz",
+      "bytes": 2358,
+      "sha256": "95d24cf9b30e40018414810a8a92140423ebed94aff8769f89f1726111e01438"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00043_A_CHEMBL141236.sdf.gz",
+      "bytes": 4766,
+      "sha256": "4df7434abdf9d8cb40c0225206a2b3ce744207a68ce1d571aed3900af292bc7c"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00045_A_CHEMBL322504.sdf.gz",
+      "bytes": 3776,
+      "sha256": "e53aebb2b03bc2098b2d47d79dc907276e363cabb818f3a90c9f014a6d7bfbfa"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00046_A_CHEMBL604178.sdf.gz",
+      "bytes": 5608,
+      "sha256": "6fdbbf61770e01c800f05f875ecfacc529b3e65ee845142858a6eb0930dfc52b"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00047_A_CHEMBL142931.sdf.gz",
+      "bytes": 4361,
+      "sha256": "fa00637d1239df69485b2772e6a48b37619ed18ea2ca6152669fd02341d4b420"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00049_A_CHEMBL198990.sdf.gz",
+      "bytes": 3530,
+      "sha256": "c8e9d7395f4702e0b5449c4bf267df15fca340ec6775745c20a149c35e7de46a"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00051_A_CHEMBL424189.sdf.gz",
+      "bytes": 6375,
+      "sha256": "79fdf7a5f37f0f8b9b85df6e68f1dc97ba355382e694b1a1614d72ea2f8684cd"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00055_A_CHEMBL99.sdf.gz",
+      "bytes": 3600,
+      "sha256": "c18e0ba68780108391d141305bfd1ba32c186d43672f02b02af53f21beaad5bc"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00056_A_CHEMBL336935.sdf.gz",
+      "bytes": 5461,
+      "sha256": "b861f0964171aace976d8c5548f66ecdedf2ce27e0cd41b5170604b4545da8dc"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00057_A_CHEMBL16481.sdf.gz",
+      "bytes": 5894,
+      "sha256": "7494ada08d1074435e7a98615b84ef561f06f11c1e935dbc9f974cd40cb6435b"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00059_A_CHEMBL483892.sdf.gz",
+      "bytes": 5051,
+      "sha256": "90999b02ca351a673816c12f2379acf61415e2bc74c93f3b922f867028bf1433"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00061_A_CHEMBL314389.sdf.gz",
+      "bytes": 3916,
+      "sha256": "19cb4b229e566bb1346e258b8db885b18126efb12405bf6662dbfde936cb324e"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00062_A_CHEMBL1098067.sdf.gz",
+      "bytes": 5123,
+      "sha256": "e76c34abd9e95dbcb898a11fd9f376140ae7c208deac5904c643b9110c126053"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00064_A_CHEMBL1097369.sdf.gz",
+      "bytes": 4224,
+      "sha256": "d8bd4adc7b60330bad7671f336962842da4b1c09bc1e111f9dce2c3ac63e680b"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00066_A_CHEMBL191227.sdf.gz",
+      "bytes": 3401,
+      "sha256": "4ba7f404bc6d1675dd914ff372bf0ea72a70f9fa290a09ccef744f2947b825c4"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00067_A_CHEMBL226224.sdf.gz",
+      "bytes": 3702,
+      "sha256": "c9e544b490d4223ce313a0e12449f7526c7f3ac73b394438a8b3173b8f89313c"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00068_A_CHEMBL518957.sdf.gz",
+      "bytes": 4458,
+      "sha256": "5a11a945b062f599c7b321481ca5a226a628ef15120793821aa031e52785e8a4"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00069_A_CHEMBL126289.sdf.gz",
+      "bytes": 4133,
+      "sha256": "9f43bcb8a6d97e2d0df815367b7c4bda100607ce35fee50975250e0226e4d89d"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00070_A_CHEMBL1095719.sdf.gz",
+      "bytes": 4366,
+      "sha256": "3c542e886c3f3674cc8592b40c28298e068df164dc9fea1a7b5a5ed47c2a6961"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00071_A_CHEMBL26844.sdf.gz",
+      "bytes": 4252,
+      "sha256": "39394249a0591166368f36ca3434a617f7d0ccf9ebc734c3d84f4a067ca9cd0d"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00072_A_CHEMBL127351.sdf.gz",
+      "bytes": 3872,
+      "sha256": "6b153bed225916276cb588a8a34e5c517750bc33f1a6c3d2db1665963a6e27bd"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00073_A_CHEMBL491316.sdf.gz",
+      "bytes": 4736,
+      "sha256": "55e38f6a417282d1ca554eb513e56bb995ee543eb2ab5be034e825094db945f7"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00074_A_CHEMBL569446.sdf.gz",
+      "bytes": 6301,
+      "sha256": "66bb530fff5dafd3a718f630bde6adca1821a86028483432c6d88a5bc977a3c1"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00076_A_CHEMBL218027.sdf.gz",
+      "bytes": 4000,
+      "sha256": "b09d7097282457c23a20ad85c0f33883d4e95ee68a4fd4423a489399db2b4472"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00077_A_CHEMBL143497.sdf.gz",
+      "bytes": 4733,
+      "sha256": "e05351cf0899aa68bf7764519c369f4eda4306476636dc140381c785bc4285ac"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00079_A_CHEMBL140900.sdf.gz",
+      "bytes": 4889,
+      "sha256": "8699cf4e58ddc96d303e24e5b523177940c1b85a423a76212573b5d6c7e2d7c7"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00080_A_CHEMBL598797.sdf.gz",
+      "bytes": 4995,
+      "sha256": "4e4c9304cf951d914e3bdebc6c4dcc7eb019befa36fb9048bcacf658ca0a425b"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00082_A_CHEMBL348256.sdf.gz",
+      "bytes": 4762,
+      "sha256": "8989114a0224243fd6cb405514993ad1402187d4e44be5f39904e5343ed68c10"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00083_A_CHEMBL197774.sdf.gz",
+      "bytes": 3854,
+      "sha256": "d014a6f45ce1f99dab1b19ad0fd17879731f9fae384f603c9c7858c71a121f07"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00084_A_CHEMBL57792.sdf.gz",
+      "bytes": 4155,
+      "sha256": "9094d29d4af0bfae5e41c0b2188ce8dbabb7917e2a4ae02dbda8d6e42a712e32"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00085_A_CHEMBL126465.sdf.gz",
+      "bytes": 3846,
+      "sha256": "c1ba85cc6eb15078d88c449edeb54eac4feec88ad206745df2ec12c1882d59d2"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00086_A_CHEMBL125416.sdf.gz",
+      "bytes": 4285,
+      "sha256": "890827190edd91450b5aae940c8cf698a2e6ee7dc9fd231f7ae192f1d4a279d0"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00088_A_CHEMBL16847.sdf.gz",
+      "bytes": 6381,
+      "sha256": "79639a639a58b5423b8e7aad7eb723934a435a3295b7809445caaa6d5467c2d7"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00090_A_CHEMBL143329.sdf.gz",
+      "bytes": 5792,
+      "sha256": "01f4923bc4ebed74f844a571b03ffecf88c6d43952647c10ce18edabdefe65b9"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00091_A_CHEMBL329977.sdf.gz",
+      "bytes": 5482,
+      "sha256": "e0065f72d7fafff53726ee948d282b57dc0c189da58fb73c68f229127d993b53"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00092_A_CHEMBL140525.sdf.gz",
+      "bytes": 5518,
+      "sha256": "fb51321956ba44842fb369a8b47e2f00f65ca30eb3e06e62b8e76d450c6f0a4c"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00093_A_CHEMBL317614.sdf.gz",
+      "bytes": 5509,
+      "sha256": "0c40ad5952947d8751654265cffaa61d350be33faaa6198fced71315d51d8c61"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00095_A_CHEMBL1094094.sdf.gz",
+      "bytes": 4969,
+      "sha256": "8a892d87467570e81c22ed5d06e1bde623895b1bc8e96bea937863c1b5345e3a"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00096_A_CHEMBL143255.sdf.gz",
+      "bytes": 4997,
+      "sha256": "b1c6aaf743af89449602fd921bef9a5128ab4fa173114b91e5d56ed70da9a74e"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00097_A_CHEMBL113421.sdf.gz",
+      "bytes": 3386,
+      "sha256": "5c190d1d970f73724c74f7232c0a61809deb145ecac562d68926c1a36774d58e"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00098_A_CHEMBL594544.sdf.gz",
+      "bytes": 4513,
+      "sha256": "81dde7783dc52d2fdf4ebaee82853c052c6df63101740d4d82814b5039f081ef"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00100_A_CHEMBL140530.sdf.gz",
+      "bytes": 4240,
+      "sha256": "964f51ce8a165475db3b0960131e98dfe7cac8ce2af6430c0edc76466e43dfdc"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00101_A_CHEMBL585939.sdf.gz",
+      "bytes": 6607,
+      "sha256": "701adc4903d7d5500e529955af67ddb596b64736b94d33209b2a7a680645986c"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00102_A_CHEMBL320497.sdf.gz",
+      "bytes": 2837,
+      "sha256": "81c7cbfa33c22a370d1d589fb3da0f06bfe7e518620a15753d8bc7fb8d43a107"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00104_A_CHEMBL1097017.sdf.gz",
+      "bytes": 3971,
+      "sha256": "e0fa68ca61cec6a2a68c5719f0ed38be4258994d6834b2b27f5aab608d546a2a"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00105_A_CHEMBL127953.sdf.gz",
+      "bytes": 4415,
+      "sha256": "620d5768df8e7581997f5468f3fac2b90bc4fc5fe6d6a8bc6ea2cd0c584965d6"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00106_A_CHEMBL152543.sdf.gz",
+      "bytes": 4364,
+      "sha256": "e221cedba3c4f6d61d3b210b795f0af0f0275bcd1647aac2af3dd8b630a82233"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00107_A_CHEMBL211802.sdf.gz",
+      "bytes": 3803,
+      "sha256": "0d9da59b7426c5c0c3d6fc8dcfd1648247c8c25e3b8d2fae04e07e4bc4579f38"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00108_A_CHEMBL198140.sdf.gz",
+      "bytes": 3986,
+      "sha256": "66f2e6fce0bb026d99da5abc143edfd840ac252a2379a0d3cce143191e70780c"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00109_A_CHEMBL139836.sdf.gz",
+      "bytes": 4502,
+      "sha256": "2217d1f43571e61d1b478e5cbfe54d09debcb4ec88a43db830566bc3f8ce78f2"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00111_A_CHEMBL1095437.sdf.gz",
+      "bytes": 4980,
+      "sha256": "6019144c0c713059b3aa4415887a210706e87d7fcdbecbdde73a8d614de97b61"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00112_A_CHEMBL388195.sdf.gz",
+      "bytes": 5488,
+      "sha256": "d1e854e5f2f346723a3eae9ce392e30139abd2b2608f4f13a7228616007a9568"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00113_A_CHEMBL197577.sdf.gz",
+      "bytes": 2755,
+      "sha256": "010e9ca7b389e6f20757f3a19d7d4ee22f2c62972192095e44dd2496136b2012"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00114_A_CHEMBL95881.sdf.gz",
+      "bytes": 6398,
+      "sha256": "43737ff2d1a62f5fa1e1967c1c8050cbc14b26c086b0118ed283a9bf27cabfd5"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00117_A_CHEMBL1095451.sdf.gz",
+      "bytes": 4874,
+      "sha256": "dfc5ea007a33aa1c9a183f913325edac5e9c0e506a32e3799bfe76a52c4d9cab"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00119_A_CHEMBL1096433.sdf.gz",
+      "bytes": 4838,
+      "sha256": "fdeb3e44765e210b19ce60bd703a91a2cc46145673b469ad7d295ad30e79637b"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00120_A_CHEMBL147655.sdf.gz",
+      "bytes": 3862,
+      "sha256": "f22af1eb34719a8fccf6bec5685922c2cd480c436b4b40ac0829c416bc1be4c2"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00122_A_CHEMBL310279.sdf.gz",
+      "bytes": 6325,
+      "sha256": "26e5d00437a7bf9c4a751e4bd908a196bb2281f15293a5ce0a46b07542f32b2a"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00123_A_CHEMBL214049.sdf.gz",
+      "bytes": 3486,
+      "sha256": "d190b7c610d72d10bb4c1bc2f1c135ef5a0c25586c9da8ac488a12a3f3a8bc22"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00124_A_CHEMBL143283.sdf.gz",
+      "bytes": 4646,
+      "sha256": "93c570eb847aab3d2d38fb77960cb5c49940c61a6b7d5047f3b784aaf06ef52c"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00125_A_CHEMBL1094085.sdf.gz",
+      "bytes": 4272,
+      "sha256": "68eaae056a05e2f62c4c4f45192d803e4b5cb3f01a731d46e39c56d7b8e8353d"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00126_A_CHEMBL143179.sdf.gz",
+      "bytes": 4249,
+      "sha256": "8dc1c6b3119c8e783c47a84ced7c5cfaffa9c384103e0a95d9e869124ffc77ea"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00127_A_CHEMBL357231.sdf.gz",
+      "bytes": 5017,
+      "sha256": "aee62b5556d26a79f0e99ac6e67510d49d85c04b6179979b2142df24854ae4b5"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00128_A_CHEMBL126777.sdf.gz",
+      "bytes": 4375,
+      "sha256": "1b9e8c1d4a7be4c445a1e69188895ea5061da857f2152d17db33540bd5166ac2"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00129_A_CHEMBL28280.sdf.gz",
+      "bytes": 3986,
+      "sha256": "5c780ead7ec83f00d2070179abebb9915a56125c94a4807b1b126438e98e73f5"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00131_A_CHEMBL373049.sdf.gz",
+      "bytes": 4012,
+      "sha256": "cf46b0808703222e8e796a308f562f3d639ccd022e47362fc3b931a4f82aeb01"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00133_A_CHEMBL192870.sdf.gz",
+      "bytes": 3835,
+      "sha256": "4ffef5d8091b431dce7eeec5d815ed627a842cd868198e673efa38f7d1413d68"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00134_A_CHEMBL1096705.sdf.gz",
+      "bytes": 4952,
+      "sha256": "ac8d340b09c2569b6293b1b5aa416d66c9eced6e0b4b7b7c0c4846cc0a3f9e36"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00136_A_CHEMBL16071.sdf.gz",
+      "bytes": 6313,
+      "sha256": "2dc07a6a1fbc7214aac8c4efce62ac723338cc19202be80d2bb9e4c82b6b9b75"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00139_A_CHEMBL312206.sdf.gz",
+      "bytes": 6274,
+      "sha256": "82abce839d4584fe02a7583068f19afd350425cc337093949b94ecaeb1413a61"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00140_D_ZINC32141384.sdf.gz",
+      "bytes": 3354,
+      "sha256": "8110a01ac41dcd133afa47c1c99da8baf63d3db25e51773c311d8f8466fb13da"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00141_D_ZINC01755670.sdf.gz",
+      "bytes": 3311,
+      "sha256": "602ea3a6fb8c5c9d9640e63c469aa020e45f61b0c5901a9f7d131449be329f18"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00142_D_ZINC23140105.sdf.gz",
+      "bytes": 3943,
+      "sha256": "0ce47ce7614737eb488e2be6eaf284bccd07e3ba7c2d205bd26b522204b9e0bc"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00143_D_ZINC62375368.sdf.gz",
+      "bytes": 4039,
+      "sha256": "d745c123a2dc5e8edba71a01bb55ab7ce64682d1e95a550df0acfcd088e08a96"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00144_D_ZINC62956589.sdf.gz",
+      "bytes": 3727,
+      "sha256": "f374526f228663538f7d646e0b4b106d37d1a9f2bf92c3b120602aba0697087f"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00145_D_ZINC32999495.sdf.gz",
+      "bytes": 4697,
+      "sha256": "2ae55a2ae02680e87ad018c6068efc0f393d0c35da11e8b17a3158ffbdd55448"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00146_D_ZINC45365615.sdf.gz",
+      "bytes": 3290,
+      "sha256": "d9bc22fd2b85fa6727bcdafd1682f3c6e4196847168b5f5fe024f3186e9c5d5c"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00147_D_ZINC59171023.sdf.gz",
+      "bytes": 4411,
+      "sha256": "277bb58b48127a0089b374924cce20779f7d0898c3a43cfd7f7048815b5eaf5d"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00148_D_ZINC40685612.sdf.gz",
+      "bytes": 4089,
+      "sha256": "1cb5c3b76607a202e582a5483072ab7d3f1616b606e5d54f4ca59ecd202c93ca"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00149_D_ZINC65206117.sdf.gz",
+      "bytes": 3728,
+      "sha256": "f702908a05b4dd10ef60de274303f00d6ee9915c98ceaabc029bd20f9a2a47a1"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00150_D_ZINC40896585.sdf.gz",
+      "bytes": 4355,
+      "sha256": "a2b47c0abd1b5ba2163587c2ffa0a6b7106e2b48ae449a96bc173ee70edc7f97"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00151_D_ZINC51151766.sdf.gz",
+      "bytes": 3407,
+      "sha256": "ef6f1a5f31d20b8c8c5f28cc231132231705e90e5e454c378dbf3d4b7b7fbe86"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00152_D_ZINC36540074.sdf.gz",
+      "bytes": 3565,
+      "sha256": "16074ec557df7094c9c5ce3f9bd88776e1628de97b329723fd0b806657468f63"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00153_D_ZINC62934254.sdf.gz",
+      "bytes": 3490,
+      "sha256": "43280b50a2e1a8251ccd92b1686b56b6d87a126a8384ab802e73e88d1e8d44b7"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00154_D_ZINC66813040.sdf.gz",
+      "bytes": 4470,
+      "sha256": "aac2b82b8b114c12fdcd2f73f384bb8a680a46ac0947e4aea65b940a12ee947f"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00155_D_ZINC00847243.sdf.gz",
+      "bytes": 3805,
+      "sha256": "b1f7354ac0e3f4d70dd17cd436b23e6cf6b67ffd67a89fa04da70ef1d1c2983f"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00156_D_ZINC43493384.sdf.gz",
+      "bytes": 3386,
+      "sha256": "a724ac8192af79202f16e791cebfe4b4cccc6437fb035ab15bf45e08ec60db9f"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00157_D_ZINC59094683.sdf.gz",
+      "bytes": 4537,
+      "sha256": "58e174b906ff21c228a22269fab0be895a074a446b3f7aa611c2f4f1c94c5723"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00158_D_ZINC13639007.sdf.gz",
+      "bytes": 3885,
+      "sha256": "bf0ebc4f6f80ee580f00f1b0ca82c76e48828ac7a1087a1e4f0d32771e6c6114"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00160_D_ZINC59792798.sdf.gz",
+      "bytes": 3888,
+      "sha256": "cbea2a54112edeac70b0bfa2e31af89346920476853ea49951d56f0135396e1e"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00161_D_ZINC63708360.sdf.gz",
+      "bytes": 5028,
+      "sha256": "0e7a285471cb8aab0a538143b62578938f5213ebf3af10b1357225933d435ba9"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00162_D_ZINC24478427.sdf.gz",
+      "bytes": 4553,
+      "sha256": "93d313c9f70db263db1473c61f7ac49240105a74aa0b8fc9aa170174b31fdb1d"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00163_D_ZINC48456939.sdf.gz",
+      "bytes": 3518,
+      "sha256": "a73a617f3216e594d970aa875ef1e2481f7cc4145770fc703b258207ed472e5d"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00164_D_ZINC06309544.sdf.gz",
+      "bytes": 3780,
+      "sha256": "eb8a1d8db7b22c78fd72268bfbd53e4bb807e88e481bbb00d4afb8122526186b"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00165_D_ZINC54717271.sdf.gz",
+      "bytes": 3466,
+      "sha256": "92cac23a046cde92a710baa5d1b01346ea0725f0950195fec309dc606c0c1f55"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00166_D_ZINC41801413.sdf.gz",
+      "bytes": 2993,
+      "sha256": "3bd28ef52ebd508a3504bcbfc4cb2a647df63b08239097abdf2a44708caa3b2f"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00167_D_ZINC64416617.sdf.gz",
+      "bytes": 4512,
+      "sha256": "f426c01a7bcb066bab8d7e1a00bfbc716a81afbb36846a52e6507f7cfb4ec9c8"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00168_D_ZINC63329933.sdf.gz",
+      "bytes": 4273,
+      "sha256": "de26362f0cd52e01133ac0845741b5881383bcbabe14f77f4f7382ef3723493d"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00169_D_ZINC23192581.sdf.gz",
+      "bytes": 4549,
+      "sha256": "1f5253784157c2677a89af6ebb0fcc39180f44abe792ea61d06f6bbd3edd5b4f"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00170_D_ZINC58226463.sdf.gz",
+      "bytes": 4186,
+      "sha256": "143096eeb428bc5146318b2b015b742f5da823e196a8b99e242ec0a41ba3fe77"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00171_D_ZINC46438179.sdf.gz",
+      "bytes": 4328,
+      "sha256": "834432217dc822298d11a3ad0fe40c0f5e28a1a71143793dcd07c3a7b2fad15f"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00172_D_ZINC55327937.sdf.gz",
+      "bytes": 4168,
+      "sha256": "ecd5c101e40c7602c73a977bd98711306a57de44fb979088dfc17dbe59613670"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00173_D_ZINC41101589.sdf.gz",
+      "bytes": 3509,
+      "sha256": "b1e41ce506469d6b98dd079502cd040e8e94be51f8fe76d199e5dce0339b5b96"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00174_D_ZINC46668324.sdf.gz",
+      "bytes": 3800,
+      "sha256": "14de2864dc507284f1acbc85eb55dc4798fc6b664d06cb107eeb633fd6a9bfa6"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00175_D_ZINC40709287.sdf.gz",
+      "bytes": 3938,
+      "sha256": "c965f2d7a285f1b77a3ed059e1802f102e5dc1b940ba9e888c7011600e54a918"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00176_D_ZINC00284802.sdf.gz",
+      "bytes": 3954,
+      "sha256": "ca865f30d7fff99267f14435cd8cdade6bb1f492fbe580b5e943c65269d58c82"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00177_D_ZINC62351997.sdf.gz",
+      "bytes": 2475,
+      "sha256": "ab9d7a3c15bc9c089d7ef0aeab8bfefa37101f301ef73a987941b963fb2206eb"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00178_D_ZINC62443860.sdf.gz",
+      "bytes": 2712,
+      "sha256": "ba41e68430fffdb78c2efde1337df3316a102dcac25e0113f429358ec71d375b"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00179_D_ZINC67289046.sdf.gz",
+      "bytes": 3765,
+      "sha256": "e4509bcd2936b0d51137987b2eac406435adf86fc9276e178689d0e45a8b9322"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00180_D_ZINC66926617.sdf.gz",
+      "bytes": 4535,
+      "sha256": "0b1a010276c7e25ef82ff1c44ca2312bce40b8331b9ff2f681ba73e7fe7f4ae8"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00181_D_ZINC39974770.sdf.gz",
+      "bytes": 4193,
+      "sha256": "d2fd35afc1424faa03566e2b8e190807b5638ca6487654db7d85d7ebade5a157"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00182_D_ZINC51074495.sdf.gz",
+      "bytes": 2410,
+      "sha256": "b15f0c4740c70057ff4f5f1e3655f1084e8d98b273566e3d7aa3b5fe35a22983"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00183_D_ZINC66391764.sdf.gz",
+      "bytes": 4337,
+      "sha256": "d85beb60b5c3cd561a90ed7d251f03f33996d1d01e959446edfaa2fcb2ab02df"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00184_D_ZINC03582121.sdf.gz",
+      "bytes": 4606,
+      "sha256": "79cee1ab582705e6c0cc48706b207770d8955938b75cff8a00f885df165147c3"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00185_D_ZINC32691183.sdf.gz",
+      "bytes": 5212,
+      "sha256": "de06b605e21bf8401e097f2580cd672a6c3a24e06c74ad4cea059677b4dbf624"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00186_D_ZINC20471143.sdf.gz",
+      "bytes": 3191,
+      "sha256": "8c140e9e6ea6f749573623138a84de521384360c383e8d5913b87067b7eeec51"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00187_D_ZINC63161334.sdf.gz",
+      "bytes": 4459,
+      "sha256": "2d1a317e8d48a03c131e83f084aaeb33f49b35c443eaf41be7312171c7353222"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00188_D_ZINC65548168.sdf.gz",
+      "bytes": 3761,
+      "sha256": "2623827f5f5f17450133d84093e3da9f1444db950b5c8b808141326001c9c6fb"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00189_D_ZINC20679270.sdf.gz",
+      "bytes": 4768,
+      "sha256": "08d728e41be1e13b4fbc9217ee972c0e79cf39f6b308db2846da32145384ab4c"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00190_D_ZINC09674117.sdf.gz",
+      "bytes": 4776,
+      "sha256": "740bb8c617a3bcfee55d81a9616e71b4bf0295ce580f4924091a6ee2112da3d6"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00191_D_ZINC63165337.sdf.gz",
+      "bytes": 4993,
+      "sha256": "cbe7412998ba2bd17b7aad164e578e55b7dc08616d5458d67e507562ccfaa25e"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00192_D_ZINC35813563.sdf.gz",
+      "bytes": 4399,
+      "sha256": "96b1eba180e701a90acfc24989c275ff30099ee728e19a0d0e747d5ba3705fa1"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00193_D_ZINC04168854.sdf.gz",
+      "bytes": 4582,
+      "sha256": "c29920501a092c154a5635fad320f4c50f3d8edc241ca0a6298ba668e930f561"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00194_D_ZINC08032157.sdf.gz",
+      "bytes": 4411,
+      "sha256": "16033a41176a336a77a5fa31aa6ee4a2471b1dcc32c9eb41ef23abd850e0b770"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00195_D_ZINC09138105.sdf.gz",
+      "bytes": 5055,
+      "sha256": "c98add2fe88f8b5813e104a1adfaf412f66614ee2b5e76fc7adb3c76b92279df"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00196_D_ZINC02337123.sdf.gz",
+      "bytes": 4202,
+      "sha256": "b9b7004d890371be5e1e566e23664319492166f98057c58759f254a9beec2cde"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00197_D_ZINC50631558.sdf.gz",
+      "bytes": 3486,
+      "sha256": "7bde7c8a0a517a0f2be29b190381ddee0e3633fce2a179eec2be2b9124027631"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00198_D_ZINC02085660.sdf.gz",
+      "bytes": 4609,
+      "sha256": "aa487d57be3032409f206304840544745dca9127f1765581be1186a7810e3b21"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00199_D_ZINC37063224.sdf.gz",
+      "bytes": 3644,
+      "sha256": "7d1ee00fd4ed682926b2042cbedcdf4cbfb7626723ad40dd67868054cc72ef8a"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00200_D_ZINC35596750.sdf.gz",
+      "bytes": 4401,
+      "sha256": "4281261f335ae7cbc2d46a6853fa65c21c261074831cacde9b935a58168d89e3"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00201_D_ZINC36528566.sdf.gz",
+      "bytes": 4652,
+      "sha256": "4c6520435969f1bc4c0c280d0a1a4a1af9ec4d98566205783cc6ed1ce22ebd99"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00202_D_ZINC12292532.sdf.gz",
+      "bytes": 4516,
+      "sha256": "6b70125892cf820901a303fb8abeea60cc0548ae5095dc94897163059a37d45b"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00203_D_ZINC67326414.sdf.gz",
+      "bytes": 3445,
+      "sha256": "20d86b71e8edf8c0b1a2101be40e6bd88d400e3f8b5709c1dc3267371bf766f6"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00204_D_ZINC20883347.sdf.gz",
+      "bytes": 5581,
+      "sha256": "4d36d5d32d652b0abb51dc06b52a45096c3cc33f2b63d955682c4c6e826a6a42"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00205_D_ZINC40687707.sdf.gz",
+      "bytes": 4182,
+      "sha256": "73bb902680b702d7c844c4d1d8ac9ebfddea6258057da89f223b778fb46d33c5"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00206_D_ZINC37620879.sdf.gz",
+      "bytes": 3605,
+      "sha256": "60972e5d892322a06ad35e22014350e629720747098162b3d8b7ec877549b593"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00207_D_ZINC07932020.sdf.gz",
+      "bytes": 4232,
+      "sha256": "070660b15283967c3480a2d80187903a0c680dc4abeb2fa8f1a1571832b5df66"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00208_D_ZINC19732928.sdf.gz",
+      "bytes": 3714,
+      "sha256": "ebecf93eead02db89367037551fbf2947000eeedb8f447bb3b04767acecaa0d2"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00209_D_ZINC17127315.sdf.gz",
+      "bytes": 3559,
+      "sha256": "c5985e34544de956934a746f8c1b42df38a15b5d798a9a1de27c6e744759f57c"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00210_D_ZINC35810913.sdf.gz",
+      "bytes": 4108,
+      "sha256": "8fb315131092c48adf0df047c2defe6af0127bc351f3edee35d18dab8c430b78"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00211_D_ZINC61271016.sdf.gz",
+      "bytes": 3534,
+      "sha256": "4309ca1995af7fc59aab41269e7251f02682637d820b6c7c98682740516b4e7e"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00212_D_ZINC19790745.sdf.gz",
+      "bytes": 4469,
+      "sha256": "9b12ef7b9d43dbbf0993e681e61c0c7cdf0549e28b19643a16dbb880eaba9bf3"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00213_D_ZINC36597588.sdf.gz",
+      "bytes": 4513,
+      "sha256": "543626c0ff8bc0e2f9babc17717e204a1b1cd2a2ec62752fcbf6483a50495081"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00214_D_ZINC37890551.sdf.gz",
+      "bytes": 3628,
+      "sha256": "33e2f728cf5a63e48ecc4e5b0dc916c9fe8426c890fbc60dae53f9d2bcdec34f"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00215_D_ZINC50673107.sdf.gz",
+      "bytes": 3322,
+      "sha256": "95d889f24708a650c8908aa5840a5d06bf7a095e3aa0c08abd0bcd80c28ab4ca"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00216_D_ZINC39666728.sdf.gz",
+      "bytes": 4447,
+      "sha256": "48f20b0d324d6f77813e46e905f0d4b1b6bf7b30252090f783a54798b1e20558"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00217_D_ZINC57563018.sdf.gz",
+      "bytes": 3770,
+      "sha256": "91543e040fd97f107f40708d4f75cae344ea4387aa282204b6d66d8b8c826ec9"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00218_D_ZINC53546460.sdf.gz",
+      "bytes": 4336,
+      "sha256": "8d4965554521c2223663f4e35c57151f253997e3702c7a580dd87f265deb5a75"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00219_D_ZINC12521742.sdf.gz",
+      "bytes": 5114,
+      "sha256": "92ff7118f0f8dbb5f1d2c3cbd902ed6b186ca8f06ab04d124eb7493e09d5e2a1"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00220_D_ZINC03038711.sdf.gz",
+      "bytes": 4141,
+      "sha256": "fc4ea018dd4ee7b5f56160aae45f03737547a1cc627dfdaf6f0ff781590666ea"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00222_D_ZINC39362302.sdf.gz",
+      "bytes": 5040,
+      "sha256": "a77009fdb34362240295cc302f821fe43d74c2100aee5ae04e3a1c41a6f9ad33"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00223_D_ZINC43732357.sdf.gz",
+      "bytes": 5230,
+      "sha256": "19e2f7e7ecead93ed3ec16a6febb43c57c5701ea61dbce36e8fd573a00cab490"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00224_D_ZINC40679634.sdf.gz",
+      "bytes": 4443,
+      "sha256": "b263d5fe5fbf2c405f25c3700e0a65b79a3eac1be669b6f2b2355ed372cf44e4"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00225_D_ZINC47782858.sdf.gz",
+      "bytes": 3754,
+      "sha256": "01e2197ff40e79bf842726e4ac9fcd7109ca7d0bd6081c9853c6f2dfe1b4648d"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00226_D_ZINC21260033.sdf.gz",
+      "bytes": 4829,
+      "sha256": "0052457bed0f6e2d5ba8523cf3e15e01cd56c900449fbd5bdc3e59dde3b2313d"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00227_D_ZINC36096116.sdf.gz",
+      "bytes": 3998,
+      "sha256": "fd929414e58d6e1085390cbbe7de3ae799621f3e847f03f600dac3ea1e1fdf9c"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00228_D_ZINC12239670.sdf.gz",
+      "bytes": 3542,
+      "sha256": "666dc69c88527ad8c7d8e5406e96ebdc1b1242c7b422495b384c408488f5ad6e"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00229_D_ZINC35745881.sdf.gz",
+      "bytes": 4563,
+      "sha256": "5e98903f9b7b962f39bb62140af64cea9765155379002620fcf0afdefcd67d51"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00230_D_ZINC58952887.sdf.gz",
+      "bytes": 4492,
+      "sha256": "d6ffab2e34f43ce4b214baa73e8cb9c6de7154a86023c3edafb6bb8e7558355a"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00231_D_ZINC25257638.sdf.gz",
+      "bytes": 4353,
+      "sha256": "3b4b6cb7ef52a4a90bf65eaf2862fdeabf9ad471e96cbfa7284383808aebda71"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00232_D_ZINC66647015.sdf.gz",
+      "bytes": 3797,
+      "sha256": "887b50f8eb66cd63e28f088eec4290cb74f762689f31b86a019ab9bcb7ac6d6a"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00233_D_ZINC48953726.sdf.gz",
+      "bytes": 3625,
+      "sha256": "e6cfec9efe52ae17712f6afd4217a754160a24bfd7a294a1cf90eb21caa73fd4"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00234_D_ZINC02802242.sdf.gz",
+      "bytes": 4770,
+      "sha256": "5a817cd3403f65cebb7838f7facde31be1fbe7d3bb2865da7a16bf1e0fdf5c74"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00235_D_ZINC31910167.sdf.gz",
+      "bytes": 3810,
+      "sha256": "8412cdcaad0e36114a2f96c966daa085dab750a39e76a1f66a28fa67da150b6e"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00236_D_ZINC02531229.sdf.gz",
+      "bytes": 4517,
+      "sha256": "0599d6816d300986735ba537b6d6f07ee023f3f5930ebb94476bcf20f7a17952"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00237_D_ZINC44829613.sdf.gz",
+      "bytes": 3573,
+      "sha256": "0216c556a7e4a1556cdd0b4305380a36522914964c6ae27ea02e18a18d80af91"
+    },
+    {
+      "path": "docking_output/hdac8_stage1/poses/00238_D_ZINC15188190.sdf.gz",
+      "bytes": 5406,
+      "sha256": "57b9aa79128c7a065d4174aeb6ff278ca3ec48bf1f15e793a9b4751840aa5e5b"
+    }
+  ],
+  "inputs_total": 1622,
+  "numbers": {},
+  "text_on_figure": [
+    "Validating the docking pipeline before screening AmiE",
+    "GNINA docking, October protocol (no metal term). HDAC8 (PDB 3F07) from DUD-E: 100 actives, 1500 property-matched decoys.",
+    "\u2020 marked 'unverified' in the ligand file (library/smoke_test_ligands.sdf).\nPanel C supports pose placement only: a 2.39 \u00c5 zinc contact is at this screen's steric floor, so it does not test metal geometry.",
+    "A   Ranking performance on HDAC8",
+    "AUC (95% CI)",
+    "chance",
+    "GNINA CNN",
+    "Vina empirical",
+    "Ligand property only",
+    "B   Does the top pose reach the zinc?",
+    "% of top-ranked poses",
+    "95%",
+    "13%",
+    "48%",
+    "0%",
+    "14%",
+    "2%",
+    "any contact (< 3.0 A)",
+    "2+ atoms (< 2.8 A)",
+    "C   Redocking the HDAC8 crystal ligand (pose placement only)",
+    "RMSD to crystal pose (A)",
+    "CNN pose score",
+    "correct pose\n(< 2 A)",
+    "top-ranked pose\n2.31 A (Zn at 2.39 A)",
+    "best pose found\n1.75 A",
+    "D   AmiE: removing the zinc-bound water",
+    "Nearest ligand O/N/S to catalytic zinc (A)",
+    "water retained",
+    "water removed",
+    "metal-chelating group",
+    "steric floor in this screen (2.2-2.8 \u00c5)"
+  ],
+  "extra": {},
+  "printed_lines": [
+    "panel A: 9 metrics over 100 actives and 1500 decoys",
+    "   CNN affinity (primary)     0.884  (0.851-0.915)",
+    "   CNN score x affinity       0.894  (0.863-0.921)",
+    "   CNN affinity, best pose    0.881  (0.845-0.914)",
+    "   CNN score                  0.865  (0.827-0.897)",
+    "   Vina, best pose            0.836  (0.786-0.882)",
+    "   Vina, CNN top pose         0.795  (0.745-0.846)",
+    "   Rotatable bonds only       0.700  (0.644-0.754)",
+    "   Heavy atoms only           0.612  (0.552-0.667)",
+    "   Molecular weight only      0.530  (0.466-0.594)",
+    "panel B: 3 groups",
+    "panel C: 9 poses, crystal ligand Zn contact 2.41 A, 3 atoms within 2.8 A",
+    "panel D: 8 ligands",
+    "wrote figures/fig_benchmark.png and figures/fig_benchmark.pdf"
+  ]
+}

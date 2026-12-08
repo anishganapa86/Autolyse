@@ -8,6 +8,12 @@ import os
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+
+try:
+    import figmeta
+    figmeta.install()
+except ImportError:
+    pass
 import numpy as np
 from matplotlib.patches import Patch
 from rdkit import Chem, RDLogger
@@ -266,8 +272,10 @@ def water_effect(poses_water, rec_water, poses_nowat, rec_nowat, ligands_sdf):
     for name in before:
         if name not in after:
             continue
-        pretty = name.replace("_", " ")
+        pretty = name.replace("_unverified", "").replace("_", " ")
         pretty = pretty[0].upper() + pretty[1:] if pretty else name
+        if name.endswith("_unverified"):
+            pretty += " †"
         rows.append((pretty, before[name], after[name], chel.get(name, False)))
     rows.sort(key=lambda r: (not r[3], r[2]))
     return rows
@@ -394,12 +402,12 @@ def main():
                 arrowprops=dict(arrowstyle="-", color="#4a5568", lw=0.8, shrinkB=5))
     ax.set_xlabel("RMSD to crystal pose (A)")
     ax.set_ylabel("CNN pose score")
-    ax.set_title("C   Redocking the %s crystal ligand" % args.target_name, loc="left")
+    ax.set_title("C   Redocking the %s crystal ligand (pose placement only)" % args.target_name, loc="left")
     ax.spines[["top", "right"]].set_visible(False)
 
     ax = fig.add_subplot(gs[1, 1])
     y = np.arange(len(smoke))[::-1]
-    ax.axvspan(1.8, 2.8, color=TEAL, alpha=0.12)
+    ax.axvspan(2.2, 2.8, color=TEAL, alpha=0.12)
     for yi, (name, before, after, binder) in zip(y, smoke):
         color = ORANGE if binder else GREY
         ax.annotate("", xy=(after, yi), xytext=(before, yi),
@@ -418,15 +426,19 @@ def main():
         plt.Line2D([], [], marker="o", ls="", mfc="white", mec="#4a5568", mew=1.3, ms=5, label="water retained"),
         plt.Line2D([], [], marker="o", ls="", color="#4a5568", ms=5.5, label="water removed"),
         Patch(facecolor=ORANGE, label="metal-chelating group"),
-        Patch(facecolor=TEAL, alpha=0.12, label="coordination range (1.8-2.8 A)"),
+        Patch(facecolor=TEAL, alpha=0.12, label="steric floor in this screen (2.2-2.8 Å)"),
     ], loc="upper center", bbox_to_anchor=(0.5, -0.155), ncol=2, fontsize=7, frameon=False)
 
     fig.suptitle("Validating the docking pipeline before screening AmiE",
                  fontsize=13, fontweight="bold", x=0.16, ha="left", y=0.968)
     fig.text(0.16, 0.933,
-             "GNINA zinc-aware docking. %s (PDB %s) from DUD-E: %d actives, %d property-matched decoys."
+             "GNINA docking, October protocol (no metal term). %s (PDB %s) from DUD-E: %d actives, %d property-matched decoys."
              % (args.target_name, args.target_pdb, n_act, n_dec),
              fontsize=8.5, color="#4a5568", ha="left")
+
+    fig.text(0.16, 0.012, "† marked 'unverified' in the ligand file (library/smoke_test_ligands.sdf).\n"
+             "Panel C supports pose placement only: a 2.39 Å zinc contact is at this screen's steric floor, so it does not test metal geometry.",
+             fontsize=7.5, color="#4a5568", ha="left", va="bottom")
 
     outdir = os.path.dirname(args.out)
     if outdir:

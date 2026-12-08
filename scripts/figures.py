@@ -3,6 +3,12 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+
+try:
+    import figmeta
+    figmeta.install()
+except ImportError:
+    pass
 from rdkit import Chem, RDLogger
 RDLogger.DisableLog("rdApp.*")
 
@@ -159,7 +165,7 @@ ax.annotate("His60 / His165 / Asp179\nin this structure", (0.0, 2.035),
             fontsize=9.5, color=SEC)
 ax.set_xlabel("Zn-acceptor Gaussian weight (kcal/mol)")
 ax.set_ylabel("median Zn-O distance (A)")
-ax.set_title("Vina places Zn-O coordination 0.3-0.5 A too long;\nthe error titrates out")
+ax.set_title("Median Zn-O distance against the Zn-acceptor Gaussian weight")
 ax.set_xlim(0.16, -1.42)
 ax.set_ylim(1.96, 2.52)
 ax.set_xticks([w for _, w in WTS])
@@ -182,7 +188,7 @@ for i, (key, lab, _) in enumerate(LIGS):
 ax.set_xticks(range(len(LIGS)))
 ax.set_xticklabels([l[1] for l in LIGS])
 ax.set_ylabel("poses coordinating Zn via\nthe hydroxamate (%)")
-ax.set_title("A Zn-centred box forbids the designed binding mode;\nre-centring recovers it")
+ax.set_title("Poses coordinating Zn via the hydroxamate, by box centre")
 ax.annotate("grey: 13 A box centred on the Zn          blue: 18 A box centred\n"
             "on the Zn-subsite midpoint",
             (0.0, 1.015), xycoords="axes fraction", fontsize=10, color=SEC, va="bottom")
@@ -245,7 +251,7 @@ if csvs:
     ax.set_yticklabels(["pocket %d" % r[0] for r in rows])
     ax.set_xlabel("P2Rank ligandability score")
     ax.set_xlim(0, max(r[1] for r in rows) * 1.5)
-    ax.set_title("P2Rank independently ranks the active site first")
+    ax.set_title("P2Rank pocket ranking")
     ax.grid(axis="y", visible=False)
     save(fig, "fig4_p2rank.png")
 

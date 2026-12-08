@@ -1,0 +1,9 @@
+series,ligand,n_heavy,n_rings,seeds_found,pose_files,top_mean,all_mean,all_best,null_median,null_p05,null_min,null_accept,p_value,source
+gallates,gal_C00_gallic,12,1,5,5,7.855,3.667,3.649,2.038,0.894,0.122,0.206,0.9775,poses
+gallates,gal_C01_methyl,13,1,5,5,7.730,3.397,3.244,2.080,0.894,0.379,0.194,0.8950,poses
+gallates,gal_C02_ethyl,14,1,5,5,4.081,2.936,2.711,2.113,0.859,0.321,0.181,0.7375,poses
+gallates,gal_C03_propyl,15,1,5,5,3.849,2.820,2.797,2.208,0.919,0.273,0.166,0.7575,poses
+gallates,gal_C04_butyl,16,1,5,5,3.748,2.834,2.808,2.207,0.896,0.292,0.151,0.7450,poses
+gallates,gal_C06_hexyl,18,1,5,5,2.965,2.831,2.782,2.182,0.968,0.467,0.131,0.7375,poses
+gallates,gal_C08_octyl,20,1,5,5,3.234,2.813,2.799,2.206,0.945,0.344,0.110,0.7675,poses
+gallates,gal_C12_dodecyl,24,1,5,5,8.381,3.121,2.680,2.025,0.794,0.420,0.083,0.7975,poses

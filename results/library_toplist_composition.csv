@@ -1,0 +1,81 @@
+list,position,compound,class,metric
+October raw,1,Glycocholic acid,Bile acids,6.9929
+October raw,2,Cholic acid,Bile acids,6.711
+October raw,3,NEOTAME,Aspartame-type sweeteners,6.664
+October raw,4,N-[(ETHOXYCARBONYL)METHYL)-P-MENTHANE-3-CARBOXAMIDE,Terpenoid and menthane flavour compounds,6.6165
+October raw,5,ADVANTAME,Aspartame-type sweeteners,6.5176
+October raw,6,OXYSTEARIN,Mixtures and polymers,6.3943
+October raw,7,"ROSIN, WOOD, GLYCEROL ESTER",Mixtures and polymers,6.393
+October raw,8,GAMMA-GLUTAMYL-VALYL-GLYCINE,Other,6.3469
+October raw,9,MENTHONE-8-THIOACETATE,Organosulfur flavour compounds,6.289
+October raw,10,"MONOMENTHYL GLUTARATE, L-",Terpenoid and menthane flavour compounds,6.2666
+October raw,11,"N-(2-METHYLCYCLOHEXYL)-2,3,4,5,6-PENTAFLUOROBENZAMIDE",Terpenoid and menthane flavour compounds,6.0904
+October raw,12,Triethyl citrate,Other,6.0291
+October raw,13,"3-(1-((3,5-DIMETHYLISOXAZOL-4-YL)METHYL)-1H-PYRAZOL-4-YL)-1-(3- HYDROXYBENZYL)-5,5-DIMETHYLIMIDAZOLIDINE-2,4-DIONE",Drug-like synthetic entries,5.9861
+October raw,14,CARYOPHYLLENE ALCOHOL ACETATE,Terpenoid and menthane flavour compounds,5.9782
+October raw,15,"1-(3-(METHYLTHIO)-BUTYRYL)-2,6,6-TRIMETHYLCYCLOHEXENE",Organosulfur flavour compounds,5.967
+October raw,16,ASPARTAME,Aspartame-type sweeteners,5.9425
+October raw,17,FD&C RED NO. 1--DELISTED,Dyes and colourants,5.9404
+October raw,18,MONOMENTHYL SUCCINATE,Terpenoid and menthane flavour compounds,5.9315
+October raw,19,2-TERT-PENTYLCYCLOHEXYL ACETATE,Terpenoid and menthane flavour compounds,5.9288
+October raw,20,BETA-IONYL ACETATE,Terpenoid and menthane flavour compounds,5.9221
+October per HA,1,"2,4,6-TRITHIAHEPTANE",Organosulfur flavour compounds,0.6965
+October per HA,2,ETHYL PROPYL TRISULFIDE,Organosulfur flavour compounds,0.6503
+October per HA,3,METHYL ISOPENTYL DISULFIDE,Organosulfur flavour compounds,0.6482
+October per HA,4,"1,6-HEXANEDITHIOL",Organosulfur flavour compounds,0.6409
+October per HA,5,"2,2-DIBROMO-3-NITRILOPROPIONAMIDE",Other,0.6091
+October per HA,6,METHYL PROPYL TRISULFIDE,Organosulfur flavour compounds,0.5722
+October per HA,7,4-(METHYLTHIO)BUTYL ISOTHIOCYANATE,Organosulfur flavour compounds,0.5681
+October per HA,8,"1,8-OCTANEDITHIOL",Organosulfur flavour compounds,0.5624
+October per HA,9,BUTYL ETHYL DISULFIDE,Organosulfur flavour compounds,0.5456
+October per HA,10,METHYL OCTYL SULFIDE,Organosulfur flavour compounds,0.5401
+October per HA,11,METHYL BENZYL DISULFIDE,Organosulfur flavour compounds,0.5317
+October per HA,12,5-(METHYLTHIO)PENTYL ISOTHIOCYANATE,Organosulfur flavour compounds,0.5305
+October per HA,13,METHYL FURFURYL DISULFIDE,Organosulfur flavour compounds,0.5294
+October per HA,14,BIS(1-MERCAPTOPROPYL)SULFIDE,Organosulfur flavour compounds,0.5283
+October per HA,15,"DIHYDRO-2,4,6-TRIMETHYL-4H-1,3,5-DITHIAZINE",Organosulfur flavour compounds,0.5275
+October per HA,16,THIOGERANIOL,Organosulfur flavour compounds,0.5233
+October per HA,17,DISODIUM ETHYLENEBISDITHIOCARBAMATE,Organosulfur flavour compounds,0.5128
+October per HA,18,AMYL METHYL DISULFIDE,Organosulfur flavour compounds,0.5119
+October per HA,19,DIETHYL TRISULFIDE,Organosulfur flavour compounds,0.5081
+October per HA,20,6-(METHYLTHIO)HEXYL ISOTHIOCYANATE,Organosulfur flavour compounds,0.4987
+Canonical raw,1,"3-(1-((3,5-DIMETHYLISOXAZOL-4-YL)METHYL)-1H-PYRAZOL-4-YL)-1-(3- HYDROXYBENZYL)-5,5-DIMETHYLIMIDAZOLIDINE-2,4-DIONE",Drug-like synthetic entries,9.593
+Canonical raw,2,FD&C BLUE NO. 2,Dyes and colourants,9.412
+Canonical raw,3,FD&C RED NO. 4--DELISTED,Dyes and colourants,9.2914
+Canonical raw,4,"3-(1-((3,5-DIMETHYLISOXAZOL-4-YL)METHYL)-1H-PYRAZOL-4-YL)-1-(3- HYDROXYBENZYL)IMIDAZOLIDINE-2,4-DIONE",Drug-like synthetic entries,9.1693
+Canonical raw,5,Riboflavin,Dyes and colourants,9.1402
+Canonical raw,6,GIBBERELLATE,Other,9.0944
+Canonical raw,7,Glycocholic acid,Bile acids,9.0352
+Canonical raw,8,FD&C RED NO. 1--DELISTED,Dyes and colourants,9.016
+Canonical raw,9,LIGNIN,Mixtures and polymers,8.9521
+Canonical raw,10,Cholic acid,Bile acids,8.7369
+Canonical raw,11,FD&C YELLOW NO. 5,Dyes and colourants,8.7111
+Canonical raw,12,FD&C RED NO. 40,Dyes and colourants,8.6023
+Canonical raw,13,DISODIUM INOSINATE,Other,8.5085
+Canonical raw,14,GLYCERYL TRIBENZOATE,Other,8.4853
+Canonical raw,15,ADVANTAME,Aspartame-type sweeteners,8.42
+Canonical raw,16,(+/-)-ERIODICTYOL,Flavonoids,8.394
+Canonical raw,17,FD&C YELLOW NO. 6,Dyes and colourants,8.3798
+Canonical raw,18,"ROSIN, WOOD, GLYCEROL ESTER",Mixtures and polymers,8.3058
+Canonical raw,19,P-MENTH-1-EN-3-OL,Terpenoid and menthane flavour compounds,8.3002
+Canonical raw,20,"(-)-HOMOERIODICTYOL, SALT",Flavonoids,8.1935
+Canonical per HA,1,CHLOROFLUOROCARBON 113,Halogenated small molecules,0.587
+Canonical per HA,2,CHLOROPENTAFLUOROETHANE,Halogenated small molecules,0.5842
+Canonical per HA,3,D-RIBOSE,Sugars and polyols,0.5791
+Canonical per HA,4,BORNEOL,Terpenoid and menthane flavour compounds,0.5623
+Canonical per HA,5,D-XYLOSE,Sugars and polyols,0.5622
+Canonical per HA,6,TRIFLUOROMETHANE SULFONIC ACID,Other,0.5615
+Canonical per HA,7,L-ARABINOSE,Sugars and polyols,0.5565
+Canonical per HA,8,"3,4-DIHYDROXYBENZOIC ACID",Hydroxy-aromatic and hydroxy acids,0.5525
+Canonical per HA,9,"2,4-DIHYDROXYBENZOIC ACID",Hydroxy-aromatic and hydroxy acids,0.5504
+Canonical per HA,10,OCTAFLUOROCYCLOBUTANE,Halogenated small molecules,0.5489
+Canonical per HA,11,N-ALKYLBENZENESULFONATE,Other,0.5447
+Canonical per HA,12,L-RHAMNOSE,Sugars and polyols,0.5435
+Canonical per HA,13,L-FENCHONE,Terpenoid and menthane flavour compounds,0.5417
+Canonical per HA,14,S-METHYL BENZOTHIOATE,Organosulfur flavour compounds,0.5401
+Canonical per HA,15,"2-HYDROXY-3,5,5-TRIMETHYL-2-CYCLOHEXENONE",Other,0.54
+Canonical per HA,16,L(+)-tartaric acid,Hydroxy-aromatic and hydroxy acids,0.539
+Canonical per HA,17,D-FENCHONE,Terpenoid and menthane flavour compounds,0.5382
+Canonical per HA,18,XYLITOL,Sugars and polyols,0.5368
+Canonical per HA,19,PINOCARVEOL,Terpenoid and menthane flavour compounds,0.5316
+Canonical per HA,20,TRANS-4-TERT-BUTYLCYCLOHEXANOL,Terpenoid and menthane flavour compounds,0.531

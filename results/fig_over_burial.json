@@ -1,0 +1,79 @@
+{
+  "figmeta": 1,
+  "outputs": [
+    "fig_over_burial.png"
+  ],
+  "script": "scripts/fig_over_burial.py",
+  "script_sha256": "58fb35e39e90c790fce53f3334ac813cc823cb00d21572c4d1db6eb8bbc9afe5",
+  "argv": [],
+  "git_commit": "d4acd1442b69456a7fe99ff1a03a8f32ca79c5bd",
+  "script_differs_from_commit": true,
+  "run_utc": "2026-11-29T01:32:25Z",
+  "python": "3.14.6",
+  "matplotlib": "3.11.2",
+  "inputs_read": [
+    {
+      "path": "structures/rec_9dgx_nowat_h.pdb",
+      "bytes": 263743,
+      "sha256": "04926643793c331b5ff6d47fc82b654ec94b0675f335c19018bcf1ac0fa3156a"
+    },
+    {
+      "path": "results/substrate_4knl_on_amiE.pdb",
+      "bytes": 4276,
+      "sha256": "094883f2dfa2fd13c176136dffe9d183dbbb1bbf335a4d728adbd9f101ce0859"
+    },
+    {
+      "path": "results/product_2y2b_on_amiE.pdb",
+      "bytes": 1656,
+      "sha256": "4298e6d4eef248cf9bd2a7d93bc1a1d5239c59281710674c1488bc8e0e395faf"
+    },
+    {
+      "path": "results/substrate_on_amiE.pdb",
+      "bytes": 3482,
+      "sha256": "f2157ee6d93f413734805c6e48705c33148e527d4e943ecca57a88e08a8993e6"
+    },
+    {
+      "path": "results/pose_metrics.csv",
+      "bytes": 8384,
+      "sha256": "da47f9b182fd0d125eb73be4681058ff980529bc2966723da0460fb560849602"
+    },
+    {
+      "path": "results/pose_metrics_refs.csv",
+      "bytes": 285,
+      "sha256": "05ba1421dffb0af257620f1a687e96c8e09c06cd4cc5858b12a6ff551462cb4b"
+    }
+  ],
+  "inputs_total": 6,
+  "numbers": {},
+  "text_on_figure": [
+    "Over-burial, stated at matched size",
+    "ligand heavy atoms",
+    "protein-ligand contact pairs per heavy atom (4.0 A, metals excluded)",
+    "docked trend, r = -0.563\n(small ligands are intrinsically denser,\nso the raw inverse scaling is partly geometric)",
+    "myricetin\n2.58 (1.14x)",
+    "ellagic acid\n2.67 (1.18x)",
+    "murnac\n2.96 (1.31x)",
+    "full muropeptide\n46 HA, 2.15",
+    "2Y2B product state\n19 HA, 2.26 pairs/HA",
+    "no size-matched reference\nexists below 19 heavy atoms",
+    "docked, AmiE (n=55)",
+    "size-matched to the reference",
+    "crystallographic reference"
+  ],
+  "extra": {},
+  "printed_lines": [
+    "wrote results/fig_over_burial.png",
+    "",
+    "reference: 2Y2B product state        19 HA   2.26 pairs/HA",
+    "   murnac                      20 HA   2.96 pairs/HA  1.31x",
+    "   ellagic acid                21 HA   2.67 pairs/HA  1.18x",
+    "   myricetin                   23 HA   2.58 pairs/HA  1.14x",
+    "",
+    "pairs/HA vs HA across the docked set   r -0.563   rho -0.544",
+    "all references:",
+    "   FULL muropeptide (4KNL)     46 HA   2.15 pairs/HA",
+    "   MUB residue only            19 HA   1.58 pairs/HA",
+    "   peptide only                27 HA   2.56 pairs/HA",
+    "   2Y2B product state          19 HA   2.26 pairs/HA"
+  ]
+}

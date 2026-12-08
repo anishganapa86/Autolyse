@@ -1,22 +1,38 @@
+> **Corrections applied 2026-11-26 (`docs/task7_sweep.md`).** The 0.884 `cnn_affinity`
+> comparison is deleted. The random-placement enrichment factors (247x, 66x) and the
+> 3.7-fold selectivity claim are withdrawn. The 0.900 AUC is HDAC8 from DUD-E and is 0.896
+> with one protonation state per compound; HDAC8 from DEKOIS 2.0 gives 0.792 and the
+> five-target DEKOIS 2.0 mean is 0.663. The 1.97 Å value is an idealised survey mean and the
+> measured reference is 2.24 Å (`scripts/refs.py`). One of 1,653 HDAC8 rows is under 1.97 Å,
+> the 3,056 amidase measurements come from 27,738 poses, the chelator count is 63 under
+> `is_chelator` and 47 under the strict census, and the library spans 150-491 Da.
+>
 > **Under revision as of 2026-10-14.** The zinc-coordination claims below are
 > being rewritten. Four measurements taken after they were written contradict
 > them, and the corrected versions are not yet in this file.
 >
 > 1. **Distance to the zinc is itself the enrichment.** On the HDAC8 benchmark,
 >    ranking compounds by closest ligand O/N/S to the catalytic zinc gives
->    ROC AUC **0.900 (95% CI 0.868–0.929)**, against **0.884 (0.851–0.915)** for
->    `cnn_affinity`. The intervals overlap and distance is nominally better, so
->    the statement "enrichment does not come from metal coordination" is
->    withdrawn. The two are not identical, however: distance-only EF1% is 2.0
->    against 12.0 for `cnn_affinity`, so the CNN score concentrates actives at
->    the very top of the ranking better than geometry alone.
+>    ROC AUC **0.896 (95% CI 0.858–0.926)** on HDAC8 from DUD-E
+>    (`docs/auc_record.md`; the 0.900 quoted before was the minimum over
+>    protonation states). On HDAC8 from DEKOIS 2.0 the same ranking gives 0.792,
+>    and the five-target DEKOIS 2.0 mean is 0.663 (`docs/dekois_panel.md`), so
+>    the DUD-E figure is the high end. The statement "enrichment does not come
+>    from metal coordination" is withdrawn. The 0.884 `cnn_affinity` figure and
+>    the argument from overlapping intervals are deleted. On shared resamples
+>    `docs/auc_record.md` finds distance (0.896) and `cnn_affinity` (0.881)
+>    indistinguishable, and the EF1% gap toward the CNN score does not survive
+>    correction; that run is October protocol with CNN rescoring.
 > 2. **GNINA does place real zinc binders in near-coordination geometry.**
 >    HDAC8 actives' closest approach: p10 2.21 Å, median **2.40 Å**, p75 2.57 Å.
 >    Decoys: median **6.65 Å**. 69% of actives fall within 2.5 Å against 7.6% of
->    decoys. What survives of the original claim is narrower: GNINA never
->    reaches the 1.97 Å Zn–O reference (0 of 1,653 on HDAC8, 0 of 3,056 across
->    the two amidases), but it does put donor atoms in a tight shell at
->    2.2–2.6 Å — contact distance, systematically 0.3–0.6 Å long.
+>    decoys. What survives of the original claim is narrower: GNINA reached the
+>    1.97 Å idealised survey mean on one of 1,653 HDAC8 rows and on none of the
+>    3,056 amidase rows (each row is the closest approach of one compound state
+>    over its poses; 27,738 poses in all), and it puts donor atoms in a tight
+>    shell at 2.2–2.6 Å. Against the 2.24 Å measured in the 2Y2B product complex
+>    the counts are 53 of 1,653 (HDAC8), 4 of 1,528 (AmiE) and 159 of 1,528
+>    (AmiB); October protocol, no metal term.
 > 3. **Raw proximity rates are not comparable between receptors, so no hit list
 >    in this file is calibrated.** The same library gives 9.2% of compounds
 >    within 2.5 Å on AmiE and 38.6% on AmiB. Eliminated as explanations: box
@@ -26,20 +42,16 @@
 >    (Spearman rho −0.06 on MW and −0.01 on heavy atoms for AmiE; median MW 184
 >    in the near-zinc set against 186 in the rest). The 140-compound AmiE list
 >    at 2.5 Å is therefore not a hit list.
-> 4. **Against a per-receptor random-placement null, both amidases enrich
->    strongly but by different factors.** Random rigid placement of the same
->    conformers in the same box, keeping only clash-free poses, reaches 2.5 Å
->    at 0.037% on AmiE (12 hits in 290,056 placements) and 0.589% on AmiB
->    (194 in 295,860) for best-of-9-modes. Enrichment over that null is
->    **247x (95% CI 141–478)** for AmiE and **66x (57–76)** for AmiB —
->    non-overlapping, so AmiE is the more selective pocket by roughly 3.7x.
->    Molecular-scale accessibility of the zinc differs 16x between the pockets
->    while the raw rates differ only 4.2x, which is why the earlier single-atom
->    grid estimate (0.093% vs 0.126% of open volume) appeared to under-explain
->    the gap: one atom fits beside AmiE's zinc, a whole molecule does not.
->    Replication between the two amidases holds qualitatively — both two orders
->    of magnitude above chance, neither ever coordinating — but not
->    quantitatively, and should not be written as "the same result."
+> 4. **The random-placement null is withdrawn.** The enrichment factors that stood
+>    here (247x for AmiE, 66x for AmiB, "roughly 3.7x" apart) came from a run
+>    about six times larger than the committed `results/random_pose_null.csv`.
+>    On the committed file the factors are 164x (56-795, 3 hits) for AmiE and
+>    88x (59-138, 24 hits) for AmiB, the AmiE interval contains the AmiB
+>    interval entirely, and the ratio is 1.9-fold. The script's own rule asks
+>    for at least twenty hits before a point estimate is quoted, and AmiE has
+>    three. Both amidases sit roughly two orders of magnitude above random
+>    placement; the data do not separate them, so no selectivity claim rests on
+>    this.
 >
 > Open: a property-matched empirical baseline (decoys docked into AmiE and AmiB
 > with identical settings) would sit alongside the geometric null, but nothing
@@ -52,24 +64,31 @@
 >
 > 1. **Distance to the zinc is itself the enrichment.** On the HDAC8 benchmark,
 >    ranking compounds by closest ligand O/N/S to the catalytic zinc gives
->    ROC AUC **0.900 (95% CI 0.868–0.929)**, against **0.884 (0.851–0.915)** for
->    `cnn_affinity`. The two intervals overlap and distance is nominally better,
->    so the statement "enrichment does not come from metal coordination" is
->    withdrawn.
+>    ROC AUC **0.896 (95% CI 0.858–0.926)** on HDAC8 from DUD-E
+>    (`docs/auc_record.md`; the 0.900 quoted before was the minimum over
+>    protonation states). On HDAC8 from DEKOIS 2.0 the same ranking gives 0.792,
+>    and the five-target DEKOIS 2.0 mean is 0.663 (`docs/dekois_panel.md`). The
+>    statement "enrichment does not come from metal coordination" is withdrawn,
+>    and the 0.884 `cnn_affinity` figure with the interval-overlap argument is
+>    deleted (shared-resample comparison in `docs/auc_record.md`: 0.896 against
+>    0.881, indistinguishable).
 > 2. **GNINA does place real zinc binders in near-coordination geometry.**
 >    HDAC8 actives' closest approach: p10 2.21 Å, median **2.40 Å**, p75 2.57 Å.
 >    Decoys: median **6.65 Å**. 69% of actives fall within 2.5 Å against 7.6% of
->    decoys. What survives of the original claim is narrower: GNINA never reaches
->    the 1.97 Å Zn–O reference (0 of 1,653 on HDAC8, 0 of 3,056 across the two
->    amidases), but it does put donor atoms in a tight shell at 2.2–2.6 Å —
->    contact distance, systematically 0.3–0.6 Å long.
+>    decoys. What survives of the original claim is narrower: GNINA reached the
+>    1.97 Å idealised survey mean on one of 1,653 HDAC8 rows and on none of the
+>    3,056 amidase rows (each row is the closest approach of one compound state
+>    over its poses; 27,738 poses in all), and it puts donor atoms in a tight
+>    shell at 2.2–2.6 Å. Against the 2.24 Å measured in the 2Y2B product complex
+>    the counts are 53 of 1,653 (HDAC8), 4 of 1,528 (AmiE) and 159 of 1,528
+>    (AmiB); October protocol, no metal term.
 > 3. **The distance cutoff does not transfer between receptors, so no hit list
 >    here is calibrated.** The same food library gives 9.2% of compounds within
 >    2.5 Å on AmiE and **38.5%** on AmiB. Open volume next to the zinc (0.058%
 >    vs 0.115% of accessible box volume) does not account for a 4x gap, and the
 >    AmiB zinc used was confirmed correct — the second zinc in 8C0J is 46 Å away
 >    in chain C, outside the box. The remaining untested confound is molecular
->    size: the food library is 100–250 Da while the HDAC8 decoys are 300–500 Da,
+>    size: the food library is 150–491 Da while the HDAC8 decoys are 300–500 Da,
 >    and smaller ligands reach a buried metal more easily.
 >
 > Open controls before any of this is reportable: decoys docked into AmiE and
@@ -92,9 +111,11 @@ candidate inhibitors — for opposite reasons.
 
 **GNINA ranks but cannot see the metal.** The ranking reflects shape complementarity to a
 cavity beside the catalytic zinc, not zinc affinity. GNINA has no metal-coordination term,
-and across two structurally unrelated amidases it never produces coordination geometry:
-0 of 3,056 poses reach the 1.97 Å Zn–O reference. No compound makes a two-point zinc contact
-that survives changing the enzyme.
+and across two structurally unrelated amidases it rarely produces anything near coordination
+geometry: none of the 3,056 closest-approach measurements (27,738 poses) reaches the 1.97 Å
+idealised survey mean, and 163 of them (4 AmiE, 159 AmiB) fall under the 2.24 Å measured in
+the 2Y2B product complex. No compound makes a two-point zinc contact that survives changing
+the enzyme.
 
 **GPDOCK sees the metal but cannot rank.** A geometry-based metal docking method reproduces a
 crystal zinc complex to 1.64 Å RMSD and separates donor-containing from donor-free compounds
@@ -143,7 +164,7 @@ show PROPKA accounted for the metal. 8C0J has an unmodelled backbone gap, Asn288
 | `screen_hits.py` | `results/screen_ranked.csv` | merges scores with `ligand_map.csv`, best charge state per compound, SMARTS chelator flags, zinc contact for top poses |
 | `score_bias.py` | `results/screen_ranked_le.csv` | descriptor correlations, mixture-name flags, ligand efficiency |
 | `size_corrected.py` | `results/screen_ranked_sizecorrected.csv` | regresses score on heavy atoms, ranks residuals |
-| `shortlist.py` | `results/shortlist.csv`, `results/shortlist_amiB.csv` | union of both rankings' top 150, zinc geometry for all, reactive/substrate group flags |
+| `shortlist.py` | `results/shortlist_october_superseded.csv`, `results/shortlist_amiB.csv` | October-protocol list, superseded by the canonical top lists in `docs/screen_compare.md`; union of both rankings' top 150, zinc geometry for all, reactive/substrate group flags |
 | `pose_detail.py` | stdout | per-atom zinc contacts with functional-group assignment, catalytic-residue contacts |
 | `zn_geometry_survey.py` | `results/zn_distances*.csv`, `figures/fig_zn_distance*` | nearest heteroatom to zinc across all poses, grouped by functional group |
 | `align_amidases.py` | `figures/fig_amidase_alignment.png` | structure-based alignment of AmiE against E. coli amidases, zinc-site signatures |
@@ -154,10 +175,12 @@ show PROPKA accounted for the metal. 8C0J has an unmodelled backbone gap, Asn288
 
 ## Findings — AmiE screen
 
-**Not a chelator screen.** 63 of 1,392 compounds (5%) carry a known metal-chelating group;
-2 of the top 25. Citric acid ranked 1096, ascorbic acid 1236, tartaric acid 978, caffeine
-1362, vanillin 1249, EDTA 262. Median rank 449 for chelators vs 704 for non-chelators — a
-mild effect.
+**Not a chelator screen.** 63 of 1,392 compounds (5%) carry the `is_chelator` flag, 2 of them
+in the top 25; the stricter strong-group census (`results/zbg_census.csv`) flags 47. Citric
+acid ranked 1096, ascorbic acid 1236, tartaric acid 978, caffeine 1362, vanillin 1249. EDTA
+(rank 262) is flagged non-chelator in the source file, so its rank is not evidence either way.
+Median rank 449 for flagged compounds against 704 for the rest in the October run; the
+canonical re-dock shows no chelator shift (`docs/screen_compare.md`, section 6).
 
 **Partial size bias.** Pearson 0.496 / Spearman 0.420 for molecular weight; R² = 0.218
 against heavy atoms. Top 25 averages 23.3 heavy atoms vs a library mean of 13.9. Note the
@@ -212,14 +235,17 @@ Phe88 → Leu58. One of six.
 
 1,541 structures docked against activated AmiB, 0 failures.
 
-**The distance floor replicates in a second, unrelated enzyme.** Full survey, 1,528
-measurable poses: minimum 2.04 Å, 1st percentile 2.20, 5th percentile 2.21, 10th 2.24,
-median 2.99, **0 poses below the 1.97 Å Zn–O reference**. 18 poses (1.2%) fall in the
-1.9–2.2 Å window, against 0.1% for AmiE — consistent with AmiB's larger, more open pocket.
-The 5th-percentile approach spans 2.20–2.32 Å across all nine functional-group classes, a
-0.12 Å range, with catechol closest and thiol furthest.
+**The distance floor replicates in a second, unrelated enzyme.** Full survey, 1,528 measurable
+compound states (the closest approach of each over its nine poses): minimum 2.04 Å, 1st
+percentile 2.20, 5th percentile 2.21, 10th 2.24, median 2.99, **none below the 1.97 Å
+idealised survey mean and 159 below the 2.24 Å measured in the 2Y2B product complex**. 18
+states (1.2%) have their closest approach in the 1.9–2.2 Å window, against 0.1% for AmiE —
+consistent with AmiB's larger, more open pocket. The 5th-percentile approach spans 2.20–2.32 Å
+across all nine functional-group classes, a 0.12 Å range, with catechol closest and thiol
+furthest.
 
-**Combined across both enzymes: 0 of 3,056 poses reach 1.97 Å.**
+**Combined across both enzymes: 0 of 3,056 closest-approach measurements reach 1.97 Å (27,738
+poses in all); 163 are under 2.24 Å.**
 
 The floor sits at a different absolute value in each enzyme (≈2.21 vs ≈2.43 Å at the 5th
 percentile), which indicates it is set by steric contact with the surrounding protein rather

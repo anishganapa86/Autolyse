@@ -1,0 +1,112 @@
+{
+  "figmeta": 1,
+  "outputs": [
+    "fig_shell_across_targets.pdf",
+    "fig_shell_across_targets.png"
+  ],
+  "script": "scripts/fig_benchmark_summary.py",
+  "script_sha256": "f3e9d46eb3e29ee697e1a44249e66b79710e0a610046d88d0fc6c9ec21fec42a",
+  "argv": [],
+  "git_commit": "d4acd1442b69456a7fe99ff1a03a8f32ca79c5bd",
+  "script_differs_from_commit": true,
+  "run_utc": "2026-11-29T01:32:17Z",
+  "python": "3.14.6",
+  "matplotlib": "3.11.2",
+  "inputs_read": [
+    {
+      "path": "benchmark/hdac8/labels_stage1.csv",
+      "bytes": 27217,
+      "sha256": "fd8f822c99095968b2248b3d7abb5e17d25ff20d22f7b9cc4f470e3534b81829"
+    },
+    {
+      "path": "results/zn_distances_hdac8.csv",
+      "bytes": 51382,
+      "sha256": "f3f9f2ff4ad3c2203a509fcd529e3286719a2260d4aeb928f52e17b0fee60e76"
+    },
+    {
+      "path": "benchmark/adam17_dekois/labels_stage1.csv",
+      "bytes": 19851,
+      "sha256": "e60467beb8227d304fa15b3fa74fa15a477001088dd15fc4d00b863970cf69cd"
+    },
+    {
+      "path": "results/zn_distances_adam17.csv",
+      "bytes": 37245,
+      "sha256": "1af883ac3bad01f4517fde3090277407a12b0427070aa6169aece89923881fd4"
+    },
+    {
+      "path": "benchmark/ace2_dekois/labels_stage1.csv",
+      "bytes": 17371,
+      "sha256": "4769f4eb0fb8406c123a4ec73a08946c8216a9fd34e2ef6e5c34933f1bc70458"
+    },
+    {
+      "path": "results/zn_distances_ace2_dekois.csv",
+      "bytes": 34741,
+      "sha256": "a6d4ae643db40a5c91b24ff17e47e94b581ad75d52fa0cc84a87e6ef217fc6dc"
+    },
+    {
+      "path": "benchmark/hdac8_dekois/labels_stage1.csv",
+      "bytes": 18611,
+      "sha256": "23bd31711c01e8974dddb4d3f76fce81f5ab0098992c1755cef19f0ed16cafb6"
+    },
+    {
+      "path": "results/zn_distances_hdac8_dekois.csv",
+      "bytes": 36038,
+      "sha256": "9cd2de7440d3ea4244c1fd4262b93262aa4d455a54df3feaadc7c6bd6669d09e"
+    },
+    {
+      "path": "benchmark/ace_dekois/labels_stage1.csv",
+      "bytes": 16131,
+      "sha256": "8e0888a53d8da25652dde6a6efdca98c6f0b7ae8444af43e1a863c5358b6c8fe"
+    },
+    {
+      "path": "results/zn_distances_ace.csv",
+      "bytes": 33523,
+      "sha256": "cceabb6f25e7774ce957910d56a9df3deaf3620a4ae21985f57bd572d5d05a24"
+    },
+    {
+      "path": "benchmark/qpct_dekois/labels_stage1.csv",
+      "bytes": 17371,
+      "sha256": "c50dd4f2be682862e8a580d6677ec0aa69ec215f5db795e3a3328738ec9a1f1b"
+    },
+    {
+      "path": "results/zn_distances_qpct_dekois.csv",
+      "bytes": 34907,
+      "sha256": "a0c794c3fa079cc852ab11c05464ea7b11870a04a801162ae4ccec1223a9419c"
+    }
+  ],
+  "inputs_total": 12,
+  "numbers": {},
+  "text_on_figure": [
+    "Known zinc binders land just outside coordination distance",
+    "Median closest approach of known actives: 2.40\u20132.75 \u00c5 on 5 of 6 targets, 3.33 \u00c5 on QPCT.\n42 of 300 actives have a pose inside the 2.24 \u00c5 reference.",
+    "Each point is the median over that target's compounds, taking each compound's closest pose. October protocol: CNN rescoring, no metal term.\nThe gap between the two points is what distance-based ranking can detect: 4.25 \u00c5 on HDAC8 (DUD-E) and 0.12 \u00c5 on ACE.",
+    "median closest ligand O/N/S to the catalytic zinc (\u00c5)",
+    "2.4\u20132.8 \u00c5",
+    "Zn\u2013O 2.24 \u00c5\n(2Y2B cleaved-product complex)",
+    "2.40",
+    "6.65",
+    "2.48",
+    "3.10",
+    "2.49",
+    "2.50",
+    "3.39",
+    "2.75",
+    "3.33",
+    "3.77",
+    "known actives",
+    "decoys"
+  ],
+  "extra": {},
+  "printed_lines": [
+    "HDAC8 (DUD-E)    actives  2.40 (n=100)   decoys  6.65 (n=1500)",
+    "ADAM17           actives  2.48 (n=40)   decoys  3.10 (n=1200)",
+    "ACE2             actives  2.49 (n=40)   decoys  2.66 (n=1199)",
+    "HDAC8 (DEKOIS)   actives  2.50 (n=40)   decoys  3.39 (n=1200)",
+    "ACE              actives  2.75 (n=40)   decoys  2.87 (n=1200)",
+    "QPCT             actives  3.33 (n=40)   decoys  3.77 (n=1200)",
+    "Median closest approach of known actives: 2.40\u20132.75 \u00c5 on 5 of 6 targets, 3.33 \u00c5 on QPCT.",
+    "42 of 300 actives have a pose inside the 2.24 \u00c5 reference.",
+    "",
+    "wrote figures/fig_shell_across_targets.png and figures/fig_shell_across_targets.pdf"
+  ]
+}

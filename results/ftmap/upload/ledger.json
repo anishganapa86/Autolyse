@@ -1,0 +1,118 @@
+{
+  "3lat_chainA": {
+    "altloc_B_lines_removed": 21,
+    "chainA_second_zinc_to_catalytic_A": 3.485928427262962,
+    "chainA_zinc_atoms": {
+      "ZN A 215": {
+        "occupancy": 1.0,
+        "xyz": [
+          9.082,
+          62.821,
+          95.887
+        ]
+      },
+      "ZN A 216": {
+        "occupancy": 0.9,
+        "xyz": [
+          5.824,
+          63.779,
+          95.1
+        ]
+      },
+      "ZN A 217": {
+        "occupancy": 0.75,
+        "xyz": [
+          21.922,
+          48.523,
+          104.05
+        ]
+      },
+      "ZN A 218": {
+        "occupancy": 0.6,
+        "xyz": [
+          28.291,
+          78.266,
+          93.524
+        ]
+      },
+      "ZN A 219": {
+        "occupancy": 0.6,
+        "xyz": [
+          26.74,
+          71.233,
+          94.461
+        ]
+      },
+      "ZN A 220": {
+        "occupancy": 0.4,
+        "xyz": [
+          4.136,
+          60.299,
+          79.603
+        ]
+      },
+      "ZN A 221": {
+        "occupancy": 0.4,
+        "xyz": [
+          5.242,
+          60.25,
+          77.474
+        ]
+      }
+    },
+    "kept_atom_lines": 1681,
+    "path": "results/ftmap/upload/3lat_chainA.pdb",
+    "removed": {
+      "chain A HETATM BU1": 6,
+      "chain A HETATM HOH": 266,
+      "chain A HETATM IMD": 5,
+      "chain A HETATM ZN": 7,
+      "chain B ALA": 85,
+      "chain B ARG": 118,
+      "chain B ASN": 159,
+      "chain B ASP": 112,
+      "chain B BU1": 12,
+      "chain B CL": 1,
+      "chain B GLN": 45,
+      "chain B GLU": 81,
+      "chain B GLY": 57,
+      "chain B HIS": 80,
+      "chain B HOH": 260,
+      "chain B ILE": 104,
+      "chain B IMD": 5,
+      "chain B LEU": 72,
+      "chain B LYS": 99,
+      "chain B MET": 24,
+      "chain B PHE": 77,
+      "chain B PRO": 70,
+      "chain B SER": 81,
+      "chain B THR": 91,
+      "chain B TRP": 42,
+      "chain B TYR": 240,
+      "chain B VAL": 70,
+      "chain B ZN": 7
+    },
+    "residues_with_altlocs": 4,
+    "sha256": "514d1e1716b8de7b346f35aa0f76f3cd6b5986e1335854a24dc159db9de6a2b0"
+  },
+  "9dgx": {
+    "as_is": {
+      "path": "results/ftmap/upload/9dgx_as_is.pdb",
+      "removed": "nothing",
+      "sha256": "04926643793c331b5ff6d47fc82b654ec94b0675f335c19018bcf1ac0fa3156a"
+    },
+    "fallback": {
+      "kept_atom_lines": 1681,
+      "path": "results/ftmap/upload/9dgx_fallback_noH_noZn.pdb",
+      "removed_hetatm": {
+        "ZN": 1
+      },
+      "removed_hydrogens": 1574,
+      "sha256": "c8d95ab1ad9a0b2fde4da7c0bec18cf14d90f6125ad151f838e4254a46776cb5"
+    }
+  },
+  "sources": {
+    "structures/3LAT.pdb": "7d8c257ffbb78725c7ab96cbabca08a3cef4a11d3f4490c31a52fe022aa19b8a",
+    "structures/rec_9dgx_nowat_h.pdb": "04926643793c331b5ff6d47fc82b654ec94b0675f335c19018bcf1ac0fa3156a"
+  }
+}

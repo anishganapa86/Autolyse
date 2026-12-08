@@ -1,0 +1,13 @@
+version,stage,count,note
+October,library entries,1393,
+October,distinct compound names,1392,two glycerophosphate isomers share one name
+October,docked states,1541,"charged and neutral states, void protocol"
+October,candidate list,198,top 150 raw plus top 150 size-corrected
+October,reaches the zinc,105,"N/O/S within 2.8 A, first pose"
+October,passes the filters,86,usable
+canonical,library entries,1393,
+canonical,distinct compound names,1392,"both glycerophosphate isomers docked, keyed by index"
+canonical,docked states,1389,"1271 reused, 118 neutralised, 4 excluded"
+canonical,candidate list,232,"same rule, rebuilt for this figure"
+canonical,reaches the zinc,98,"N/O/S within 2.8 A, top pose, median of 5 seeds"
+canonical,passes the filters,85,usable

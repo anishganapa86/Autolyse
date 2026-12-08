@@ -7,12 +7,19 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
+try:
+    import figmeta
+    figmeta.install()
+except ImportError:
+    pass
+
 GNINA_ORANGE = "#eb6834"
 GPDOCK_BLUE = "#2a78d6"
 INK = "#0b0b0b"
 INK_SOFT = "#52514e"
 GRID = "#dcdbd6"
-REF_ZN_O = 1.97
+REF_ZN_O = 2.24
+REF_ZN_O_SURVEY = 1.97
 
 
 def pick_column(fields, wanted, path, label):
@@ -126,7 +133,9 @@ def main():
             label="GPDOCK (geometry-based), n=%d" % len(gp))
 
     ax.axvline(REF_ZN_O, color=INK, linewidth=1.4, linestyle=(0, (4, 3)), zorder=5,
-               label="Zn–O coordination reference, 1.97 Å")
+               label="Zn–O in 2Y2B cleaved-product complex, %.2f Å" % REF_ZN_O)
+    ax.axvline(REF_ZN_O_SURVEY, color=INK_SOFT, linewidth=1.0, linestyle=":", zorder=5,
+               label="idealised survey mean, %.2f Å (not a coordination reference)" % REF_ZN_O_SURVEY)
 
     gn_below = sum(1 for v in gn if v < REF_ZN_O)
     gp_below = sum(1 for v in gp if v < REF_ZN_O)
@@ -154,14 +163,14 @@ def main():
              "The same compounds, the same zinc, two docking methods",
              fontsize=12, color=INK, ha="left", va="top")
     fig.text(0.013, 0.027,
-             "GNINA: %d compounds, median %.2f Å, closest %.2f Å, %d below the reference. "
+             "GNINA: %d compounds, median %.2f Å, closest %.2f Å, %d below the %.2f Å reference. "
              "GPDOCK: %d compounds, median %.2f Å, %d below.\n"
              "Each distribution is scaled to its own compound count, since the two sets differ in size.\n"
              "Beyond %.1f \u00c5 and not shown: %d GNINA compounds (%.0f%%), %d GPDOCK (%.0f%%).\n"
              "GNINA has no metal term, so its contacts stop at the steric limit. GPDOCK places donor atoms on measured\n"
-             "Zn–O/N/S distance distributions, so nearly every compound lands at the reference — which is its sampling prior,\n"
+             "Zn–O/N/S distance distributions, so nearly every compound lands near the 1.97 Å survey mean — its sampling prior,\n"
              "not a per-compound prediction. Neither distribution ranks compounds."
-             % (len(gn), gn_med, gn_min, gn_below, len(gp), gp_med, gp_below,
+             % (len(gn), gn_med, gn_min, gn_below, REF_ZN_O, len(gp), gp_med, gp_below,
                 args.xmax, gn_out, 100.0 * gn_out / len(gn), gp_out, 100.0 * gp_out / len(gp)),
              fontsize=7.6, color=INK_SOFT, va="bottom")
 
@@ -172,8 +181,8 @@ def main():
     fig.savefig(args.out + ".png", dpi=300, facecolor="white")
     fig.savefig(args.out + ".pdf", facecolor="white")
     print("wrote %s.png and %s.pdf" % (args.out, args.out))
-    print("  GNINA  n=%d  median %.2f  min %.2f  below 1.97: %d" % (len(gn), gn_med, gn_min, gn_below))
-    print("  GPDOCK n=%d  median %.2f  below 1.97: %d" % (len(gp), gp_med, gp_below))
+    print("  GNINA  n=%d  median %.2f  min %.2f  below %.2f: %d" % (len(gn), gn_med, gn_min, REF_ZN_O, gn_below))
+    print("  GPDOCK n=%d  median %.2f  below %.2f: %d" % (len(gp), gp_med, REF_ZN_O, gp_below))
     print("  beyond %.1f A, not plotted: GNINA %d, GPDOCK %d" % (args.xmax, gn_out, gp_out))
 
 

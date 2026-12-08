@@ -1,0 +1,48 @@
+{
+  "figmeta": 1,
+  "outputs": [
+    "fig_method_compare.pdf",
+    "fig_method_compare.png"
+  ],
+  "script": "scripts/fig_method_compare.py",
+  "script_sha256": "75005fd162194559e417be0484eb332d553c8a6c1244ad24941e7cec107345cd",
+  "argv": [],
+  "git_commit": "d4acd1442b69456a7fe99ff1a03a8f32ca79c5bd",
+  "script_differs_from_commit": true,
+  "run_utc": "2026-11-29T01:32:19Z",
+  "python": "3.14.6",
+  "matplotlib": "3.11.2",
+  "inputs_read": [
+    {
+      "path": "results/zn_distances.csv",
+      "bytes": 131090,
+      "sha256": "998199661d24ed023115d0806da8b6c36bf019c037b49f3f6566d614d334f002"
+    },
+    {
+      "path": "results/zn_distances_gpdock_ens.csv",
+      "bytes": 38399,
+      "sha256": "9ac02165bca531169b88250772040210f8f7cf4ce7d54d8bd02af8b10aa3159f"
+    }
+  ],
+  "inputs_total": 2,
+  "numbers": {},
+  "text_on_figure": [
+    "The same compounds, the same zinc, two docking methods",
+    "GNINA: 1366 compounds, median 6.40 \u00c5, closest 2.11 \u00c5, 4 below the 2.24 \u00c5 reference. GPDOCK: 231 compounds, median 2.01 \u00c5, 214 below.\nEach distribution is scaled to its own compound count, since the two sets differ in size.\nBeyond 6.0 \u00c5 and not shown: 791 GNINA compounds (58%), 0 GPDOCK (0%).\nGNINA has no metal term, so its contacts stop at the steric limit. GPDOCK places donor atoms on measured\nZn\u2013O/N/S distance distributions, so nearly every compound lands near the 1.97 \u00c5 survey mean \u2014 its sampling prior,\nnot a per-compound prediction. Neither distribution ranks compounds.",
+    "closest ligand O/N/S to the catalytic zinc, per compound (\u00c5)",
+    "% of that method's compounds",
+    "GNINA (CNN docking), n=1366",
+    "GPDOCK (geometry-based), n=231",
+    "Zn\u2013O in 2Y2B cleaved-product complex, 2.24 \u00c5",
+    "idealised survey mean, 1.97 \u00c5 (not a coordination reference)"
+  ],
+  "extra": {},
+  "printed_lines": [
+    "GNINA: 1366 compounds, closest approach per compound from column 'dist'",
+    "GPDOCK: 231 compounds with a clash-free coordinating pose",
+    "wrote figures/fig_method_compare.png and figures/fig_method_compare.pdf",
+    "  GNINA  n=1366  median 6.40  min 2.11  below 2.24: 4",
+    "  GPDOCK n=231  median 2.01  below 2.24: 214",
+    "  beyond 6.0 A, not plotted: GNINA 791, GPDOCK 0"
+  ]
+}
