@@ -149,7 +149,7 @@ def build_steps():
              needs=[one("structures/rec_9dgx_nowat_h.pdb"), one("structures/3LAT.pdb")],
              makes=["results/ftmap/upload/ledger.json"]),
         Step("prior_art",
-             [PY, "scripts/prior_art.py", "--smiles-csv"] + SMILES_CSVS + ["--screen-py", "scripts/library_safe.py"],
+             [PY, "scripts/prior_art_structures.py", "--smiles-csv"] + SMILES_CSVS + ["--screen-py", "scripts/library_safe.py"],
              needs=[one(p) for p in SMILES_CSVS] + [one("scripts/library_safe.py"), one("results/zbg_census.csv"),
                                                     one("results/zn_distances.csv"), one("library/ligand_map.csv")],
              makes=[PRIOR_ART_CSV, PRIOR_ART_CACHE], verify=check_prior_art, background=True),

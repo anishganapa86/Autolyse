@@ -1,0 +1,271 @@
+{
+  "script": "ftmap_prepare.py",
+  "argv": [],
+  "utc": "2026-12-07T00:20:26Z",
+  "git_head": "d4acd14",
+  "outputs": {
+    "rec_9dgx_protein.pdb": {
+      "source": "structures/rec_9dgx_nowat_h.pdb",
+      "chain": "A",
+      "altlocs_kept": [
+        " "
+      ],
+      "atom_records": 1681,
+      "hetatm_records": 0,
+      "zinc_kept": null,
+      "zinc_records_in_source_chain": [
+        {
+          "serial": 3256,
+          "resseq": 301,
+          "occupancy": 1.0,
+          "xyz": [
+            9.021,
+            63.041,
+            95.849
+          ]
+        }
+      ],
+      "removed": {
+        "hydrogen": 1574
+      },
+      "sha256": "c8d95ab1ad9a0b2fde4da7c0bec18cf14d90f6125ad151f838e4254a46776cb5"
+    },
+    "rec_9dgx_protein_zn.pdb": {
+      "source": "structures/rec_9dgx_nowat_h.pdb",
+      "chain": "A",
+      "altlocs_kept": [
+        " "
+      ],
+      "atom_records": 1681,
+      "hetatm_records": 1,
+      "zinc_kept": {
+        "serial": 3256,
+        "resseq": 301,
+        "occupancy": 1.0,
+        "xyz": [
+          9.021,
+          63.041,
+          95.849
+        ]
+      },
+      "zinc_records_in_source_chain": [
+        {
+          "serial": 3256,
+          "resseq": 301,
+          "occupancy": 1.0,
+          "xyz": [
+            9.021,
+            63.041,
+            95.849
+          ]
+        }
+      ],
+      "removed": {
+        "hydrogen": 1574
+      },
+      "sha256": "d9611cdc6af06834eeea95c265a783dab9836989afde7937d516f7d6f5c854ac"
+    },
+    "3LAT_A_protein.pdb": {
+      "source": "structures/3LAT.pdb",
+      "chain": "A",
+      "altlocs_kept": [
+        " ",
+        "A"
+      ],
+      "atom_records": 1681,
+      "hetatm_records": 0,
+      "zinc_kept": null,
+      "zinc_records_in_source_chain": [
+        {
+          "serial": 3417,
+          "resseq": 215,
+          "occupancy": 1.0,
+          "xyz": [
+            9.082,
+            62.821,
+            95.887
+          ]
+        },
+        {
+          "serial": 3418,
+          "resseq": 216,
+          "occupancy": 0.9,
+          "xyz": [
+            5.824,
+            63.779,
+            95.1
+          ]
+        },
+        {
+          "serial": 3419,
+          "resseq": 217,
+          "occupancy": 0.75,
+          "xyz": [
+            21.922,
+            48.523,
+            104.05
+          ]
+        },
+        {
+          "serial": 3420,
+          "resseq": 218,
+          "occupancy": 0.6,
+          "xyz": [
+            28.291,
+            78.266,
+            93.524
+          ]
+        },
+        {
+          "serial": 3421,
+          "resseq": 219,
+          "occupancy": 0.6,
+          "xyz": [
+            26.74,
+            71.233,
+            94.461
+          ]
+        },
+        {
+          "serial": 3422,
+          "resseq": 220,
+          "occupancy": 0.4,
+          "xyz": [
+            4.136,
+            60.299,
+            79.603
+          ]
+        },
+        {
+          "serial": 3423,
+          "resseq": 221,
+          "occupancy": 0.4,
+          "xyz": [
+            5.242,
+            60.25,
+            77.474
+          ]
+        }
+      ],
+      "removed": {
+        "altloc B": 21,
+        "ATOM other chain B": 1707,
+        "HETATM IMD chain A": 5,
+        "HETATM BU1 chain A": 6,
+        "HETATM IMD chain B": 5,
+        "HETATM ZN chain B": 7,
+        "HETATM BU1 chain B": 12,
+        "HETATM CL chain B": 1,
+        "HETATM HOH chain A": 266,
+        "HETATM HOH chain B": 260
+      },
+      "sha256": "514d1e1716b8de7b346f35aa0f76f3cd6b5986e1335854a24dc159db9de6a2b0"
+    },
+    "3LAT_A_protein_zn.pdb": {
+      "source": "structures/3LAT.pdb",
+      "chain": "A",
+      "altlocs_kept": [
+        " ",
+        "A"
+      ],
+      "atom_records": 1681,
+      "hetatm_records": 1,
+      "zinc_kept": {
+        "serial": 3417,
+        "resseq": 215,
+        "occupancy": 1.0,
+        "xyz": [
+          9.082,
+          62.821,
+          95.887
+        ]
+      },
+      "zinc_records_in_source_chain": [
+        {
+          "serial": 3417,
+          "resseq": 215,
+          "occupancy": 1.0,
+          "xyz": [
+            9.082,
+            62.821,
+            95.887
+          ]
+        },
+        {
+          "serial": 3418,
+          "resseq": 216,
+          "occupancy": 0.9,
+          "xyz": [
+            5.824,
+            63.779,
+            95.1
+          ]
+        },
+        {
+          "serial": 3419,
+          "resseq": 217,
+          "occupancy": 0.75,
+          "xyz": [
+            21.922,
+            48.523,
+            104.05
+          ]
+        },
+        {
+          "serial": 3420,
+          "resseq": 218,
+          "occupancy": 0.6,
+          "xyz": [
+            28.291,
+            78.266,
+            93.524
+          ]
+        },
+        {
+          "serial": 3421,
+          "resseq": 219,
+          "occupancy": 0.6,
+          "xyz": [
+            26.74,
+            71.233,
+            94.461
+          ]
+        },
+        {
+          "serial": 3422,
+          "resseq": 220,
+          "occupancy": 0.4,
+          "xyz": [
+            4.136,
+            60.299,
+            79.603
+          ]
+        },
+        {
+          "serial": 3423,
+          "resseq": 221,
+          "occupancy": 0.4,
+          "xyz": [
+            5.242,
+            60.25,
+            77.474
+          ]
+        }
+      ],
+      "removed": {
+        "altloc B": 21,
+        "ATOM other chain B": 1707,
+        "HETATM IMD chain A": 5,
+        "HETATM BU1 chain A": 6,
+        "HETATM IMD chain B": 5,
+        "HETATM ZN chain B": 7,
+        "HETATM BU1 chain B": 12,
+        "HETATM CL chain B": 1,
+        "HETATM HOH chain A": 266,
+        "HETATM HOH chain B": 260
+      },
+      "sha256": "02ef262e75d3cb80da96455506ccd46de4ac3a255ebd339dbc4f145f049cbfb3"
+    }
+  },
+  "catalytic_zinc_separation_between_structures_A": 0.231
+}

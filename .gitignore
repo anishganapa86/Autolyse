@@ -14,3 +14,4 @@ rdock/*.as
 rdock/*.mol2
 !results/consensus/*.sdf
 results/**/*.log
+.DS_Store

@@ -7,13 +7,11 @@ import sys
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib.lines import Line2D
 
-try:
-    import figmeta
-    figmeta.install()
-except ImportError:
-    pass
+import figmeta
+
+figmeta.install()
+from matplotlib.lines import Line2D
 
 ACTIVE = "#2a78d6"
 DECOY = "#eb6834"
@@ -23,7 +21,8 @@ INK_MUTED = "#86847f"
 GRID = "#dcdbd6"
 BAND = "#eef1f4"
 SURFACE = "#fcfcfb"
-REF_ZN_O = 2.24
+REF = 2.24
+BAND_LO, BAND_HI = 2.4, 2.8
 
 TARGETS = [
     ("HDAC8 (DUD-E)", "benchmark/hdac8/labels_stage1.csv", "results/zn_distances_hdac8.csv"),
@@ -110,8 +109,7 @@ def main():
             print("skipping %s (join produced nothing)" % label)
             continue
         rows.append({"label": label, "act": med(act), "dec": med(dec),
-                     "n_act": len(act), "n_dec": len(dec),
-                     "n_below": sum(1 for d in act if d < REF_ZN_O)})
+                     "n_act": len(act), "n_dec": len(dec)})
         print("%-16s actives %5.2f (n=%d)   decoys %5.2f (n=%d)"
               % (label, rows[-1]["act"], len(act), rows[-1]["dec"], len(dec)))
     if not rows:
@@ -124,12 +122,12 @@ def main():
     fig.patch.set_facecolor(SURFACE)
     ax.set_facecolor(SURFACE)
 
-    ax.axvspan(2.4, 2.8, color=BAND, zorder=0)
-    ax.text(2.6, len(rows) - 0.34, "2.4–2.8 Å", ha="center", va="bottom",
-            fontsize=8.5, color=INK_MUTED)
-    ax.axvline(REF_ZN_O, color=INK_SOFT, lw=1.2, ls=(0, (4, 3)), zorder=2)
-    ax.text(REF_ZN_O + 0.07, -0.66, "Zn–O %.2f Å\n(2Y2B cleaved-product complex)" % REF_ZN_O,
-            ha="left", va="center", fontsize=8.5, color=INK_SOFT, linespacing=1.3)
+    ax.axvspan(BAND_LO, BAND_HI, color=BAND, zorder=0)
+    ax.text(0.5 * (BAND_LO + BAND_HI), len(rows) - 0.34, "%.1f–%.1f Å" % (BAND_LO, BAND_HI),
+            ha="center", va="bottom", fontsize=8.5, color=INK_MUTED)
+    ax.axvline(REF, color=INK_SOFT, lw=1.2, ls=(0, (4, 3)), zorder=2)
+    ax.text(REF - 0.07, -0.72, "Zn–O in 2Y2B product state, %.2f Å" % REF, ha="right", va="center",
+            fontsize=8.5, color=INK_SOFT)
 
     for i, r in enumerate(rows):
         lo, hi = sorted((r["act"], r["dec"]))
@@ -167,28 +165,28 @@ def main():
     for t in leg.get_texts():
         t.set_color(INK)
 
-    fig.text(0.013, 0.97, "Known zinc binders land just outside coordination distance",
+    fig.text(0.013, 0.97, "Closest approach to the catalytic zinc, known actives against decoys",
              fontsize=12.5, color=INK, ha="left", va="top")
-    far = max(rows, key=lambda r: r["act"])
-    rest = [r["act"] for r in rows if r is not far]
-    n_below = sum(r["n_below"] for r in rows)
-    n_all = sum(r["n_act"] for r in rows)
-    sub = ("Median closest approach of known actives: %.2f–%.2f Å on %d of %d targets, %.2f Å on %s.\n"
-           "%d of %d actives have a pose inside the %.2f Å reference."
-           % (min(rest), max(rest), len(rest), len(rows), far["act"], far["label"],
-              n_below, n_all, REF_ZN_O))
-    print(sub)
-    fig.text(0.013, 0.925, sub, fontsize=9.5, color=INK_SOFT, ha="left", va="top", linespacing=1.35)
-    gap_hi = max(rows, key=lambda r: r["dec"] - r["act"])
-    gap_lo = min(rows, key=lambda r: r["dec"] - r["act"])
+    n_band = sum(1 for r in rows if BAND_LO <= r["act"] <= BAND_HI)
+    n_inside = sum(1 for r in rows if r["act"] <= REF)
+    print("target medians for actives in the %.1f-%.1f A band: %d of %d; at or inside %.2f A: %d"
+          % (BAND_LO, BAND_HI, n_band, len(rows), REF, n_inside))
+    fig.text(0.013, 0.925,
+             "Median closest approach of known actives: %d of %d targets in the %.1f–%.1f Å band, %d at or inside %.2f Å."
+             % (n_band, len(rows), BAND_LO, BAND_HI, n_inside, REF),
+             fontsize=9.5, color=INK_SOFT, ha="left", va="top")
+    gap_items = ["%s %.2f Å" % (r["label"], r["dec"] - r["act"]) for r in sorted(rows, key=lambda r: -(r["dec"] - r["act"]))]
+    print("decoy minus active median, per target: " + "; ".join(gap_items))
+    half = (len(gap_items) + 1) // 2
     fig.text(0.013, 0.022,
-             "Each point is the median over that target's compounds, taking each compound's closest pose. "
-             "October protocol: CNN rescoring, no metal term.\nThe gap between the two points is what "
-             "distance-based ranking can detect: %.2f Å on %s and %.2f Å on %s."
-             % (gap_hi["dec"] - gap_hi["act"], gap_hi["label"], gap_lo["dec"] - gap_lo["act"], gap_lo["label"]),
+             "Each point is the median over that target's compounds, taking each compound's closest pose.\n"
+             "Decoy minus active median, which is what distance-based ranking can detect:\n"
+             + "; ".join(gap_items[:half]) + ";\n" + "; ".join(gap_items[half:]) + ".\n"
+             "QPCT = glutaminyl-peptide cyclotransferase; ACE, ACE2 = angiotensin-converting enzyme 1, 2; ADAM17 = ADAM metallopeptidase 17.\n"
+             "DUD-E = Directory of Useful Decoys, Enhanced; DEKOIS = Demanding Evaluation Kits for Objective In Silico Screening.",
              fontsize=8, color=INK_MUTED, ha="left", va="bottom")
 
-    fig.subplots_adjust(left=0.19, right=0.985, top=0.83, bottom=0.20)
+    fig.subplots_adjust(left=0.19, right=0.985, top=0.86, bottom=0.29)
     d = os.path.dirname(args.out)
     if d:
         os.makedirs(d, exist_ok=True)

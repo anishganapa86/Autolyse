@@ -1,0 +1,272 @@
+{
+  "figure": "results/fig_two_arm.png",
+  "script": "scripts/fig_two_arm.py",
+  "argv": [],
+  "created_utc": "2026-12-07T00:44:00Z",
+  "git_head": "d4acd1442b69456a7fe99ff1a03a8f32ca79c5bd",
+  "git_dirty": true,
+  "python": "3.14.7",
+  "inputs_opened_best_effort": [
+    {
+      "path": "results/pose_metrics.csv",
+      "bytes": 8384,
+      "sha256": "da47f9b182fd0d125eb73be4681058ff980529bc2966723da0460fb560849602"
+    },
+    {
+      "path": "results/pose_metrics_refs.csv",
+      "bytes": 285,
+      "sha256": "05ba1421dffb0af257620f1a687e96c8e09c06cd4cc5858b12a6ff551462cb4b"
+    },
+    {
+      "path": "results/product_2y2b_on_amiE.pdb",
+      "bytes": 1656,
+      "sha256": "4298e6d4eef248cf9bd2a7d93bc1a1d5239c59281710674c1488bc8e0e395faf"
+    },
+    {
+      "path": "results/substrate_4knl_on_amiE.pdb",
+      "bytes": 4276,
+      "sha256": "094883f2dfa2fd13c176136dffe9d183dbbb1bbf335a4d728adbd9f101ce0859"
+    },
+    {
+      "path": "results/substrate_on_amiE.pdb",
+      "bytes": 3482,
+      "sha256": "f2157ee6d93f413734805c6e48705c33148e527d4e943ecca57a88e08a8993e6"
+    },
+    {
+      "path": "structures/rec_9dgx_nowat_h.pdb",
+      "bytes": 263743,
+      "sha256": "04926643793c331b5ff6d47fc82b654ec94b0675f335c19018bcf1ac0fa3156a"
+    }
+  ],
+  "figure_texts": [
+    "Pose set: subsite, canonical protocol (GNINA v1.3.3, receptor 9DGX, custom zinc term at weight 0.50, no CNN rescoring), seeds 0\u20134, averaged per compound.",
+    "Source table: results/pose_metrics.csv.",
+    "Closest zinc approach is the nearest ligand heavy atom of any element. Subsite overlap is the share of ligand\u2013protein heavy-atom pairs within 4.0 \u00c5 that fall on the eight declared subsite residues",
+    "(62, 63, 64, 68, 72, 75, 76, 88; a declared set, not contact-derived). Marker area is proportional to heavy-atom (HA) count; Spearman correlation of overlap with HA across all 55 compounds is +0.24.",
+    "MUB is the sugar residue of the 4KNL substrate placement superposed on AmiE; grey dashed lines are the overlap of that placement and of the 2Y2B product state, shown for scale.",
+    "Not shown: the 1,389-compound canonical library screen and the 118 designs. Their pose-derived metrics are not in the cached table; they can be added once the pose-based gate tables exist.",
+    "Nothing here has been tested against AmiE activity; a pose position is a docking outcome, not a binding result."
+  ],
+  "size_inches": [
+    11.4,
+    7.0
+  ],
+  "axes": [
+    {
+      "title": "Zinc approach and subsite overlap: food compounds, gallates and designs",
+      "xlabel": "Closest ligand heavy atom to the catalytic zinc (\u00c5), mean over 5 seeds",
+      "ylabel": "Subsite overlap (% of close contacts)",
+      "xlim": [
+        1.62,
+        7.0
+      ],
+      "ylim": [
+        0.0,
+        107.0
+      ],
+      "texts": [
+        "Zn\u2013O in the 2Y2B product state, 2.24 \u00c5 (measured)",
+        "survey mean 1.97 \u00c5 (literature)",
+        "full 4KNL substrate, 27%",
+        "MUB sugar alone, 90%",
+        "2Y2B product state, 21%"
+      ],
+      "lines": [
+        {
+          "label": "_child0",
+          "n": 2,
+          "x": [
+            2.24,
+            2.24
+          ],
+          "y": [
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "label": "_child1",
+          "n": 2,
+          "x": [
+            1.97,
+            1.97
+          ],
+          "y": [
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "label": "_child4",
+          "n": 2,
+          "x": [
+            0.0,
+            1.0
+          ],
+          "y": [
+            27.272727,
+            27.272727
+          ]
+        },
+        {
+          "label": "_child6",
+          "n": 2,
+          "x": [
+            0.0,
+            1.0
+          ],
+          "y": [
+            90.0,
+            90.0
+          ]
+        },
+        {
+          "label": "_child8",
+          "n": 2,
+          "x": [
+            0.0,
+            1.0
+          ],
+          "y": [
+            20.930233,
+            20.930233
+          ]
+        }
+      ],
+      "rectangles": [],
+      "points": [
+        {
+          "n": 38,
+          "x": [
+            2.173173,
+            2.186273,
+            2.190665,
+            2.190916,
+            2.191005,
+            2.192499,
+            2.197076,
+            2.201994,
+            2.205743,
+            2.205872,
+            2.213653,
+            2.22313,
+            2.23049,
+            2.383137,
+            2.596516,
+            3.124231,
+            3.127008,
+            3.128319,
+            3.466751,
+            3.5441,
+            3.551816,
+            3.659031,
+            3.827438,
+            4.164598,
+            4.202798,
+            4.206788,
+            4.272678,
+            4.294033,
+            4.541293,
+            4.651375,
+            4.759895,
+            5.040892,
+            5.060912,
+            5.595085,
+            5.707814,
+            6.112008,
+            6.36246,
+            6.605331
+          ],
+          "y": [
+            30.593607,
+            52.702703,
+            2.631579,
+            56.097561,
+            22.142857,
+            31.621622,
+            18.84058,
+            10.526316,
+            17.840376,
+            0.0,
+            22.357724,
+            26.027397,
+            6.224066,
+            0.0,
+            33.023256,
+            30.874317,
+            34.006734,
+            23.659306,
+            39.849624,
+            36.329588,
+            39.461883,
+            20.512821,
+            37.254902,
+            6.147541,
+            27.777778,
+            31.333333,
+            56.315789,
+            57.894737,
+            7.5,
+            12.538226,
+            44.680851,
+            5.033557,
+            62.5,
+            22.727273,
+            49.342105,
+            65.543071,
+            71.794872,
+            44.672131
+          ]
+        },
+        {
+          "n": 8,
+          "x": [
+            2.158951,
+            2.161475,
+            2.166791,
+            2.173283,
+            2.195629,
+            3.367555,
+            5.040589,
+            5.071083
+          ],
+          "y": [
+            31.612903,
+            29.680365,
+            31.092437,
+            21.875,
+            17.8125,
+            19.602978,
+            5.016722,
+            4.934211
+          ]
+        },
+        {
+          "n": 9,
+          "x": [
+            2.17169,
+            2.178676,
+            2.18611,
+            2.195769,
+            2.227966,
+            2.244622,
+            2.423829,
+            2.441991,
+            2.76067
+          ],
+          "y": [
+            42.771084,
+            28.92562,
+            51.404494,
+            30.701754,
+            12.972973,
+            38.356164,
+            43.010753,
+            19.715447,
+            31.343284
+          ]
+        }
+      ]
+    }
+  ]
+}

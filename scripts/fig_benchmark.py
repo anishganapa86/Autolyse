@@ -4,16 +4,15 @@ import glob
 import gzip
 import math
 import os
+import re
 
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-try:
-    import figmeta
-    figmeta.install()
-except ImportError:
-    pass
+import figmeta
+
+figmeta.install()
 import numpy as np
 from matplotlib.patches import Patch
 from rdkit import Chem, RDLogger
@@ -272,10 +271,9 @@ def water_effect(poses_water, rec_water, poses_nowat, rec_nowat, ligands_sdf):
     for name in before:
         if name not in after:
             continue
-        pretty = name.replace("_unverified", "").replace("_", " ")
+        pretty = name.replace("_", " ")
         pretty = pretty[0].upper() + pretty[1:] if pretty else name
-        if name.endswith("_unverified"):
-            pretty += " †"
+        pretty = re.sub(r"\s+unverified$", "", pretty, flags=re.I)
         rows.append((pretty, before[name], after[name], chel.get(name, False)))
     rows.sort(key=lambda r: (not r[3], r[2]))
     return rows
@@ -322,7 +320,9 @@ def main():
         print("   %-26s %.3f  (%.3f-%.3f)" % (label, point, lo, hi))
     print("panel B: %d groups" % len(groups))
     print("panel C: %d poses, crystal ligand Zn contact %.2f A, %d atoms within 2.8 A" % (len(poses), cryst_d, cryst_n))
-    print("panel D: %d ligands" % len(smoke))
+    print("panel D: %d ligands (nearest O/N/S to zinc, A: water retained -> water removed)" % len(smoke))
+    for name, before, after, binder in smoke:
+        print("   %-26s %6.2f -> %6.2f   chelating motif: %s" % (name, before, after, "yes" if binder else "no"))
 
     plt.rcParams.update({
         "font.family": "DejaVu Sans",
@@ -376,8 +376,8 @@ def main():
     ax.set_ylabel("% of top-ranked poses")
     ax.set_title("B   Does the top pose reach the zinc?", loc="left")
     ax.spines[["top", "right"]].set_visible(False)
-    ax.legend(handles=[Patch(facecolor="#4a5568", label="any contact (< 3.0 A)"),
-                       Patch(facecolor="#4a5568", alpha=0.45, label="2+ atoms (< 2.8 A)")],
+    ax.legend(handles=[Patch(facecolor="#4a5568", label="any contact (< 3.0 Å)"),
+                       Patch(facecolor="#4a5568", alpha=0.45, label="2+ atoms (< 2.8 Å)")],
               fontsize=7, frameon=False, loc="upper right")
 
     ax = fig.add_subplot(gs[1, 0])
@@ -393,16 +393,19 @@ def main():
     yhi = float(np.nanmax(sc)) + 0.07
     ax.set_xlim(0, xhi)
     ax.set_ylim(ylo, yhi)
-    ax.text(1.0, yhi - 0.012, "correct pose\n(< 2 A)", fontsize=7, color=TEAL, ha="center", va="top")
-    ax.annotate("top-ranked pose\n%.2f A (Zn at %.2f A)" % (rms[top], poses[top][2]), (rms[top], sc[top]),
+    ax.text(1.0, yhi - 0.012, "correct pose\n(< 2 Å)", fontsize=7, color=TEAL, ha="center", va="top")
+    ax.text(0.0, -0.27, "Supports pose placement only. The top pose's zinc contact (%.2f Å) sits at the\n"
+            "steric floor seen across the screen and does not validate metal geometry." % poses[top][2],
+            transform=ax.transAxes, fontsize=7, color="#4a5568", ha="left", va="top")
+    ax.annotate("top-ranked pose\nRMSD %.2f Å" % rms[top], (rms[top], sc[top]),
                 xytext=(xhi - 0.15, yhi - 0.025), fontsize=7.5, color=BLUE, ha="right", va="top",
                 arrowprops=dict(arrowstyle="-", color=BLUE, lw=0.8, shrinkB=5))
-    ax.annotate("best pose found\n%.2f A" % rms[bestp], (rms[bestp], sc[bestp]),
+    ax.annotate("best pose found\n%.2f Å" % rms[bestp], (rms[bestp], sc[bestp]),
                 xytext=(0.55, ylo + 0.09), fontsize=7.5, color="#4a5568", ha="left", va="center",
                 arrowprops=dict(arrowstyle="-", color="#4a5568", lw=0.8, shrinkB=5))
-    ax.set_xlabel("RMSD to crystal pose (A)")
+    ax.set_xlabel("RMSD to crystal pose (Å)")
     ax.set_ylabel("CNN pose score")
-    ax.set_title("C   Redocking the %s crystal ligand (pose placement only)" % args.target_name, loc="left")
+    ax.set_title("C   Redocking the %s crystal ligand: pose placement" % args.target_name, loc="left")
     ax.spines[["top", "right"]].set_visible(False)
 
     ax = fig.add_subplot(gs[1, 1])
@@ -419,26 +422,22 @@ def main():
     vals = [v for s in smoke for v in (s[1], s[2])]
     ax.set_xlim(min(1.4, min(vals) - 0.3), max(vals) + 0.6)
     ax.set_ylim(-0.9, len(smoke) - 0.35)
-    ax.set_xlabel("Nearest ligand O/N/S to catalytic zinc (A)")
+    ax.set_xlabel("Nearest ligand O/N/S to catalytic zinc (Å)")
     ax.set_title("D   AmiE: removing the zinc-bound water", loc="left")
     ax.spines[["top", "right"]].set_visible(False)
     ax.legend(handles=[
         plt.Line2D([], [], marker="o", ls="", mfc="white", mec="#4a5568", mew=1.3, ms=5, label="water retained"),
         plt.Line2D([], [], marker="o", ls="", color="#4a5568", ms=5.5, label="water removed"),
         Patch(facecolor=ORANGE, label="metal-chelating group"),
-        Patch(facecolor=TEAL, alpha=0.12, label="steric floor in this screen (2.2-2.8 Å)"),
+        Patch(facecolor=TEAL, alpha=0.12, label="steric floor of GNINA contacts (2.2–2.8 Å)"),
     ], loc="upper center", bbox_to_anchor=(0.5, -0.155), ncol=2, fontsize=7, frameon=False)
 
-    fig.suptitle("Validating the docking pipeline before screening AmiE",
+    fig.suptitle("Benchmarking the docking pipeline on HDAC8 before screening AmiE",
                  fontsize=13, fontweight="bold", x=0.16, ha="left", y=0.968)
     fig.text(0.16, 0.933,
-             "GNINA docking, October protocol (no metal term). %s (PDB %s) from DUD-E: %d actives, %d property-matched decoys."
+             "GNINA with CNN scoring and no metal-specific term (October protocol). %s (PDB %s) from DUD-E: %d actives, %d property-matched decoys."
              % (args.target_name, args.target_pdb, n_act, n_dec),
              fontsize=8.5, color="#4a5568", ha="left")
-
-    fig.text(0.16, 0.012, "† marked 'unverified' in the ligand file (library/smoke_test_ligands.sdf).\n"
-             "Panel C supports pose placement only: a 2.39 Å zinc contact is at this screen's steric floor, so it does not test metal geometry.",
-             fontsize=7.5, color="#4a5568", ha="left", va="bottom")
 
     outdir = os.path.dirname(args.out)
     if outdir:

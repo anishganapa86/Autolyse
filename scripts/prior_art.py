@@ -1,23 +1,79 @@
 import argparse
 import ast
 import csv
+import datetime
 import http.client
 import json
 import os
+import random
 import re
+import socket
 import sys
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
 
-BASE = "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
+EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
+PUBCHEM_IDENTITY = "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/fastidentity/smiles/cids/JSON"
+RETRY_CODES = {408, 425, 429, 500, 502, 503, 504}
+UNKNOWN = "UNKNOWN"
+NOT_RUN = "NOT_RUN"
+
 CONTEXTS = [
     ("antibacterial", 'TITLE_ABS:(biofilm OR antibacterial OR antimicrobial OR antibiofilm OR bactericidal)'),
     ("staph", 'TITLE_ABS:(Staphylococcus OR staphylococcal OR MRSA)'),
     ("autolysin", 'TITLE_ABS:(autolysin OR amidase OR "peptidoglycan hydrolase" OR AtlE OR AtlA OR autolysis)'),
     ("zinc", 'TITLE_ABS:(zinc OR metalloenzyme OR chelation OR chelator OR metalloprotein)'),
 ]
+VERDICT_LABELS = ("autolysin", "staph", "antibacterial")
+VERDICT_TEXT = {
+    "autolysin": "PRIOR ART - autolysin context",
+    "staph": "PRIOR ART - Staphylococcus",
+    "antibacterial": "prior art - antibacterial, other organisms",
+}
+
+CORES = {
+    "muramic": ('("muramic acid" OR MurNAc OR "N-acetylmuramic acid")', "muramic acid"),
+    "aminosugar": ('("N-acetylglucosamine" OR GlcNAc OR "N-acetylhexosamine" OR "N-acetylgalactosamine" OR "N-acetylmannosamine")', "N-acetyl amino sugar"),
+    "sugar": ('(glucose OR galactose OR mannose OR xylose OR monosaccharide OR carbohydrate)', "non-acetylated sugar"),
+    "chxtriol": ('(cyclohexanetriol OR "cyclohexane triol" OR cyclitol)', "cyclohexane triol"),
+    "thpdiol": ('(tetrahydropyran AND (diol OR polyol))', "tetrahydropyran diol"),
+}
+ZBGS = {
+    "hydroxamate": ('(hydroxamate OR "hydroxamic acid" OR "N-hydroxy")', "hydroxamates"),
+    "thiol": ('(thiol OR mercapto OR mercaptoamide OR sulfhydryl)', "thiols"),
+}
+CORE_RULES = [
+    ("muramic", re.compile(r"murnac|(^|_)mur_")),
+    ("aminosugar", re.compile(r"glcn|galnac|mannac|xylnac")),
+    ("sugar", re.compile(r"^(thio_)?(gal|glc|man|xyl)_")),
+    ("chxtriol", re.compile(r"^chx_triol")),
+    ("thpdiol", re.compile(r"^thp_diol")),
+]
+ZBG_RULES = [
+    ("hydroxamate", re.compile(r"hydroxamate|hxm|nhydroxy", re.I)),
+    ("thiol", re.compile(r"thiol|mercapto", re.I)),
+]
+CONTROL_NAMES = {
+    "ctrl_octyl_gallate": "octyl gallate",
+    "ctrl_shba": "salicylhydroxamic acid",
+}
+SCREEN_ALIASES = {
+    "glcnac": "N-acetylglucosamine",
+    "murnac": "N-acetylmuramic acid",
+    "edta": "EDTA",
+    "d_tyrosine": "D-tyrosine",
+    "n_acetylcysteine": "N-acetylcysteine",
+}
+
+
+class NetworkDown(Exception):
+    pass
+
+
+def now():
+    return datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
 def clean_name(name):
@@ -31,457 +87,235 @@ def clean_name(name):
     return n
 
 
-def query(term, context, timeout, email):
-    q = 'TITLE_ABS:"%s" AND %s' % (term.replace('"', ""), context)
-    params = {"query": q, "format": "json", "pageSize": "5",
-              "resultType": "lite"}
-    if email:
-        params["email"] = email
-    url = BASE + "?" + urllib.parse.urlencode(params)
-    req = urllib.request.Request(url, headers={"User-Agent": "autolyse-prior-art/1.0"})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return json.loads(resp.read().decode("utf-8", "replace"))
-
-
-def parse(payload):
-    total = int(payload.get("hitCount", 0) or 0)
-    out = []
-    for r in (payload.get("resultList", {}) or {}).get("result", []) or []:
-        out.append({"title": (r.get("title") or "").strip(),
-                    "journal": (r.get("journalTitle") or "").strip(),
-                    "year": (r.get("pubYear") or "").strip(),
-                    "pmid": (r.get("pmid") or "").strip(),
-                    "doi": (r.get("doi") or "").strip(),
-                    "cited": r.get("citedByCount", 0)})
-    return total, out
-
-
-PUG = "https://pubchem.ncbi.nlm.nih.gov/rest/pug"
-SUB_CAP = 200
-SIM_THRESHOLD = 90
-SIM_CAP = 25
-POLLS = 30
-NET_LIMIT = 6
-HTTP_PAUSES = {429: (10.0, 30.0), 500: (4.0,), 502: (3.0, 10.0), 503: (5.0, 15.0), 504: (5.0, 15.0)}
-NET_PAUSES = (3.0, 10.0, 30.0)
-NET = {"streak": 0, "faults": []}
-NETWORK_ERRORS = (OSError, http.client.HTTPException)
-RETRYABLE = NETWORK_ERRORS + (json.JSONDecodeError,)
-REGISTRY = re.compile(
-    r"^(?:\d{2,7}-\d{2}-\d$|UNII-|DTXSID|DTXCID|CHEMBL|SCHEMBL|ZINC\d|NSC[\s-]?\d|AKOS|CCRIS|"
-    r"EINECS|HSDB|BRN|CAS-|MFCD|BDBM|DB\d|CID\s?\d|[A-Z]{2,}\d{4,})", re.I)
-
-try:
-    from rdkit import Chem, RDLogger
-    from rdkit.Chem.MolStandardize import rdMolStandardize
-    RDLogger.DisableLog("rdApp.*")
-except Exception:
-    Chem = None
-    rdMolStandardize = None
-
-
-def fault_text(exc):
-    try:
-        payload = json.loads(exc.read().decode("utf-8", "replace"))
-    except Exception:
-        return ""
-    fault = payload.get("Fault") if isinstance(payload, dict) else None
-    if not isinstance(fault, dict):
-        return ""
-    parts = [str(fault.get("Message") or "")] + [str(d) for d in (fault.get("Details") or [])]
-    return " ".join(p for p in parts if p).strip()[:200]
-
-
-def http_json(url, data=None, timeout=30):
-    body = urllib.parse.urlencode(data).encode("utf-8") if data else None
-    headers = {"User-Agent": "autolyse-prior-art/2.0"}
-    if body is not None:
+def fetch(url, data, timeout):
+    headers = {"User-Agent": "autolyse-prior-art/2.0", "Accept": "application/json"}
+    body = None
+    if data is not None:
+        body = urllib.parse.urlencode(data).encode("utf-8")
         headers["Content-Type"] = "application/x-www-form-urlencoded"
-    attempt = 0
-    while True:
-        req = urllib.request.Request(url, data=body, headers=headers)
-        try:
-            with urllib.request.urlopen(req, timeout=timeout) as resp:
-                return json.loads(resp.read().decode("utf-8", "replace"))
-        except urllib.error.HTTPError as exc:
-            if exc.code == 404:
-                return {"IdentifierList": {"CID": []}}
-            pauses = HTTP_PAUSES.get(exc.code, ())
-            if attempt >= len(pauses):
-                exc.fault = fault_text(exc)
-                raise
-            wait = pauses[attempt]
-        except RETRYABLE:
-            if attempt >= len(NET_PAUSES):
-                raise
-            wait = NET_PAUSES[attempt]
-        attempt += 1
-        time.sleep(wait)
-
-
-def pug_cids(kind, smiles, timeout, extra=None):
-    url = "%s/compound/%s/smiles/cids/JSON" % (PUG, kind)
-    if extra:
-        url += "?" + urllib.parse.urlencode(extra)
-    payload = http_json(url, {"smiles": smiles}, timeout)
-    for _ in range(POLLS):
-        wait = payload.get("Waiting")
-        if not wait:
-            break
-        time.sleep(2.0)
-        payload = http_json("%s/compound/listkey/%s/cids/JSON" % (PUG, wait["ListKey"]),
-                            None, timeout)
-    if payload.get("Waiting"):
-        raise RuntimeError("PubChem search still running after %d polls" % POLLS)
-    fault = payload.get("Fault")
-    if fault:
-        raise RuntimeError("PubChem fault %s" % (fault.get("Code") or fault.get("Message") or fault))
-    ids = (payload.get("IdentifierList", {}) or {}).get("CID", []) or []
-    return [int(c) for c in ids if int(c) > 0]
-
-
-def pug_synonyms(cids, timeout):
-    if not cids:
-        return {}
-    url = "%s/compound/cid/%s/synonyms/JSON" % (PUG, ",".join(str(c) for c in cids))
-    payload = http_json(url, None, timeout)
-    out = {}
-    for info in (payload.get("InformationList", {}) or {}).get("Information", []) or []:
-        out[int(info.get("CID"))] = info.get("Synonym", []) or []
-    return out
-
-
-def usable_names(synonyms, limit):
-    out, seen = [], set()
-    for s in synonyms:
-        t = clean_name(s)
-        if len(t) < 4 or len(t) > 60 or REGISTRY.match(t) or t.lower() in seen:
-            continue
-        seen.add(t.lower())
-        out.append(t)
-        if len(out) >= limit:
-            break
-    return out
-
-
-def query_terms(terms, context, timeout, email):
-    quoted = " OR ".join('"%s"' % t.replace('"', "") for t in terms)
-    q = "TITLE_ABS:(%s) AND %s" % (quoted, context)
-    params = {"query": q, "format": "json", "pageSize": "5", "resultType": "lite"}
-    if email:
-        params["email"] = email
-    url = BASE + "?" + urllib.parse.urlencode(params)
-    return http_json(url, None, timeout)
-
-
-def verdict_for(na, ns, nl):
-    if nl:
-        return "PRIOR ART - autolysin context"
-    if ns:
-        return "PRIOR ART - Staphylococcus"
-    if na:
-        return "prior art - antibacterial, other organisms"
-    return "clear"
-
-
-def standardise(smiles):
-    if Chem is None:
-        return smiles, smiles
-    mol = Chem.MolFromSmiles(smiles)
-    if mol is None:
-        return None, None
+    req = urllib.request.Request(url, data=body, headers=headers)
     try:
-        mol = rdMolStandardize.LargestFragmentChooser().choose(mol)
-        mol = rdMolStandardize.Uncharger().uncharge(mol)
-    except Exception:
-        pass
-    return Chem.MolToSmiles(mol), Chem.MolToSmiles(mol, isomericSmiles=False)
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return resp.status, dict(resp.headers.items()), resp.read().decode("utf-8", "replace")
+    except urllib.error.HTTPError as exc:
+        text = exc.read().decode("utf-8", "replace") if exc.fp else ""
+        return exc.code, dict(exc.headers.items()) if exc.headers else {}, text
 
 
-def load_structures(args):
-    items = []
-    for path in args.smiles_csv:
-        with open(path, newline="") as h:
-            rows = list(csv.DictReader(h))
-        cols = list(rows[0].keys()) if rows else []
-        print("%s: %d rows, columns %s" % (path, len(rows), cols))
-        name_key = next((k for k in ("name", "compound", "title") if k in cols), None)
-        smi_key = next((k for k in cols if k.lower() == "smiles"), None)
-        if name_key is None or smi_key is None:
-            sys.exit("%s needs a name/compound column and a smiles column" % path)
-        for r in rows:
-            if (r.get(smi_key) or "").strip():
-                items.append({"name": r[name_key].strip(), "smiles": r[smi_key].strip(),
-                              "source": os.path.basename(path)})
-    if args.screen_py:
-        text = open(args.screen_py).read()
-        found = re.findall(r"^LIB = (\[.*?^\])", text, re.S | re.M)
-        if len(found) != 1:
-            sys.exit("expected exactly one LIB list in %s, found %d" % (args.screen_py, len(found)))
-        lib = ast.literal_eval(found[0])
-        print("%s: %d entries in LIB" % (args.screen_py, len(lib)))
-        for entry in lib:
-            items.append({"name": entry[0], "smiles": entry[1],
-                          "source": os.path.basename(args.screen_py)})
-    print("%d rows read before de-duplication" % len(items))
-    unique, index, failed = [], {}, []
-    for it in items:
-        query_smiles, key = standardise(it["smiles"])
-        if key is None:
-            failed.append(it["name"])
-            continue
-        if key in index:
-            index[key]["also"].append("%s (%s)" % (it["name"], it["source"]))
-            continue
-        it.update({"query_smiles": query_smiles, "key": key, "also": []})
-        index[key] = it
-        unique.append(it)
-    print("%d unique structures after neutralising and dropping stereo" % len(unique))
-    if failed:
-        print("RDKit could not parse %d: %s" % (len(failed), ", ".join(failed)))
-    if Chem is None:
-        print("RDKit not importable: structures are queried as written, de-duplication is by string")
-    return unique
+def pause(seconds):
+    time.sleep(seconds)
 
 
-def cached(cache, key, fn):
-    if key in cache:
-        return cache[key]
-    value = fn()
-    cache[key] = value
-    return value
+def retry_after(headers):
+    value = None
+    for key, val in (headers or {}).items():
+        if key.lower() == "retry-after":
+            value = val
+    try:
+        return max(0.0, float(value))
+    except (TypeError, ValueError):
+        return None
 
 
-def epmc_counts(cache, terms, args, tag):
-    counts, titles, failed = {}, [], False
-    for label, context in CONTEXTS:
-        key = "epmc||%s||%s" % ("|".join(t.lower() for t in terms), label)
-        if key in cache:
-            total, hits = cache[key]["total"], cache[key]["hits"]
+def attempt(url, data, opts):
+    reason = ""
+    timed_out = False
+    for k in range(opts.retries + 1):
+        wait = None
+        try:
+            code, headers, body = fetch(url, data, opts.timeout)
+        except (socket.timeout, TimeoutError):
+            reason = "timeout after %ss" % opts.timeout
+            timed_out = True
+        except (urllib.error.URLError, http.client.HTTPException, OSError) as exc:
+            text = str(getattr(exc, "reason", exc))
+            timed_out = "timed out" in text.lower()
+            reason = "%s: %s" % (type(exc).__name__, text)
         else:
-            try:
-                total, hits = parse(query_terms(terms, context, args.timeout, args.email))
-            except Exception as exc:
-                print("    %-12s %-14s QUERY FAILED: %s" % (tag, label, exc))
-                counts[label] = ""
-                failed = True
-                trip(exc)
-                continue
-            cache[key] = {"total": total, "hits": hits}
-            NET["streak"] = 0
-            time.sleep(args.sleep)
-        counts[label] = total
-        print("    %-12s %-14s %4d" % (tag, label, total))
-        if label in ("staph", "autolysin"):
-            titles.extend(h["title"][:70] for h in hits[:2] if h["title"])
-    return counts, titles, failed
+            if code == 200:
+                return {"code": code, "body": body, "reason": "", "timed_out": False, "attempts": k + 1}
+            reason = "HTTP %d" % code
+            timed_out = False
+            if code not in RETRY_CODES:
+                return {"code": code, "body": body, "reason": reason, "timed_out": False, "attempts": k + 1}
+            wait = retry_after(headers)
+        if k < opts.retries:
+            delay = min(opts.max_backoff, opts.backoff * (2 ** k))
+            if wait is not None:
+                delay = min(opts.max_backoff, max(delay, wait))
+            pause(delay + random.uniform(0, 0.25 * delay))
+    return {"code": None, "body": "", "timed_out": timed_out, "attempts": opts.retries + 1,
+            "reason": "gave up after %d attempts, last: %s" % (opts.retries + 1, reason)}
 
 
-def save_cache(cache, path):
+def unknown_from(out, fallback=""):
+    return {"status": "unknown", "reason": out["reason"] or fallback or "unrecognised response",
+            "timed_out": out["timed_out"]}
+
+
+def epmc_parser(out):
+    if out["code"] != 200:
+        return unknown_from(out)
+    try:
+        payload = json.loads(out["body"])
+    except ValueError:
+        return unknown_from(out, "response is not JSON")
+    if not isinstance(payload, dict) or "hitCount" not in payload:
+        return unknown_from(out, "response has no hitCount")
+    if payload.get("errCode") or payload.get("error"):
+        return unknown_from(out, "server reported an error")
+    try:
+        total = int(payload["hitCount"])
+    except (TypeError, ValueError):
+        return unknown_from(out, "hitCount is not an integer")
+    hits = []
+    for r in (payload.get("resultList") or {}).get("result") or []:
+        hits.append({"title": (r.get("title") or "").strip(),
+                     "journal": (r.get("journalTitle") or "").strip(),
+                     "year": (r.get("pubYear") or "").strip(),
+                     "pmid": (r.get("pmid") or "").strip(),
+                     "doi": (r.get("doi") or "").strip(),
+                     "cited": r.get("citedByCount", 0)})
+    return {"status": "ok", "total": total, "hits": hits}
+
+
+def pubchem_parser(out):
+    code = out["code"]
+    try:
+        payload = json.loads(out["body"]) if out["body"] else {}
+    except ValueError:
+        payload = None
+    if code == 200 and isinstance(payload, dict):
+        cids = (payload.get("IdentifierList") or {}).get("CID")
+        if isinstance(cids, list):
+            real = [c for c in cids if isinstance(c, int) and c > 0]
+            if real:
+                return {"status": "ok", "match": True, "cids": real[:10], "n_cids": len(real)}
+            return unknown_from(out, "PubChem returned a non-positive CID, ambiguous")
+        if "Waiting" in payload:
+            return unknown_from(out, "PubChem asked the client to wait for an asynchronous result")
+    if code == 404 and isinstance(payload, dict) and (payload.get("Fault") or {}).get("Code") == "PUGREST.NotFound":
+        return {"status": "ok", "match": False, "cids": [], "n_cids": 0}
+    return unknown_from(out)
+
+
+def load_cache(path):
+    if os.path.exists(path):
+        try:
+            data = json.load(open(path))
+            if isinstance(data, dict):
+                return data
+        except ValueError:
+            backup = path + ".corrupt"
+            os.replace(path, backup)
+            print("cache at %s was unreadable, moved to %s and started fresh" % (path, backup))
+    return {}
+
+
+def save_cache(path, cache):
     d = os.path.dirname(path)
     if d:
         os.makedirs(d, exist_ok=True)
-    with open(path, "w") as handle:
-        json.dump(cache, handle)
+    tmp = path + ".tmp"
+    with open(tmp, "w") as h:
+        json.dump(cache, h)
+        h.flush()
+        os.fsync(h.fileno())
+    os.replace(tmp, path)
 
 
-def trip(exc):
-    if isinstance(exc, NETWORK_ERRORS) and not isinstance(exc, urllib.error.HTTPError):
-        NET["streak"] += 1
-        if NET["streak"] >= NET_LIMIT:
-            raise SystemExit("PubChem or Europe PMC is not reachable: %d network errors in a row. Stopping "
-                             "so the run does not spend hours timing out. The cache keeps everything "
-                             "finished, so run it again once the connection is back." % NET["streak"])
+class Runner:
+    def __init__(self, opts, cache):
+        self.opts = opts
+        self.cache = cache
+        self.network = 0
+        self.streak = 0
+        self.stats = {"cached": 0, "ok": 0, "unknown": 0, "not_run": 0}
 
-
-def pug_step(cache, key, fn, args, row, label):
-    hit = key in cache
-    try:
-        value = cached(cache, key, fn)
-    except Exception as exc:
-        print("  PUBCHEM FAILED: %s: %s" % (label, exc))
-        fault = getattr(exc, "fault", "")
-        if fault and fault not in NET["faults"] and len(NET["faults"]) < 5:
-            NET["faults"].append(fault)
-            print("    server said: %s" % fault)
-        note = "%s: %s" % (label, exc)
-        row["pubchem_note"] = row["pubchem_note"] + " | " + note if row["pubchem_note"] else note
-        trip(exc)
-        return None
-    if not hit:
-        NET["streak"] = 0
-        time.sleep(args.sleep)
-    return value
-
-
-def query_structure(it, cache, args):
-    smi = it["query_smiles"]
-    row = {"name": it["name"], "source": it["source"], "smiles": smi,
-           "also_listed_as": "; ".join(it["also"]), "pubchem_note": ""}
-    ident = pug_step(cache, "pug||identity||" + smi, lambda: pug_cids(
-        "fastidentity", smi, args.timeout, {"identity_type": "same_connectivity"}), args, row, "identity")
-    sim = pug_step(cache, "pug||sim||" + smi, lambda: pug_cids(
-        "fastsimilarity_2d", smi, args.timeout,
-        {"Threshold": SIM_THRESHOLD, "MaxRecords": SIM_CAP}), args, row, "similarity")
-    sub = pug_step(cache, "pug||sub||" + smi, lambda: pug_cids(
-        "fastsubstructure", smi, args.timeout, {"MaxRecords": SUB_CAP}), args, row, "substructure")
-    if ident is None or sim is None:
-        row["verdict_exact"] = "query failed"
-        row["verdict_analogue"] = "query failed"
-        return row
-    sim_only = [c for c in sim if c not in ident]
-    row["n_pubchem_identical"] = len(ident)
-    row["n_pubchem_similar90"] = len(sim_only)
-    if sub is None:
-        row["n_pubchem_substructure"] = ""
-        row["substructure_capped"] = ""
-        sub_text = "substructure query failed"
-    else:
-        row["n_pubchem_substructure"] = len(sub)
-        row["substructure_capped"] = int(len(sub) >= SUB_CAP)
-        sub_text = "%d containing it%s" % (len(sub), " (capped)" if len(sub) >= SUB_CAP else "")
-    print("  PubChem: %d identical, %d similar at Tanimoto >= 0.%d, %s" % (
-        len(ident), len(sim_only), SIM_THRESHOLD, sub_text))
-    want = ident[:3] + sim_only[:3]
-    syn_key = "pug||syn||" + ",".join(str(c) for c in want)
-    syn_hit = syn_key in cache
-    try:
-        syn = cached(cache, syn_key,
-                     lambda: {str(k): v for k, v in pug_synonyms(want, args.timeout).items()})
-        if not syn_hit:
-            NET["streak"] = 0
-            time.sleep(args.sleep)
-    except Exception as exc:
-        print("  SYNONYMS FAILED: %s" % exc)
-        syn = {}
-        trip(exc)
-    exact_terms = []
-    for c in ident[:3]:
-        exact_terms.extend(usable_names(syn.get(str(c), []), 2))
-    analogue_terms = []
-    for c in sim_only[:3]:
-        analogue_terms.extend(usable_names(syn.get(str(c), []), 2))
-    exact_terms = list(dict.fromkeys(exact_terms))
-    analogue_terms = [t for t in dict.fromkeys(analogue_terms) if t not in exact_terms]
-    row["exact_terms"] = "; ".join(exact_terms)
-    row["analogue_terms"] = "; ".join(analogue_terms)
-    for tag, terms in (("exact", exact_terms), ("analogue", analogue_terms)):
-        if not terms:
-            row["verdict_" + tag] = ("not in PubChem" if tag == "exact" and not ident
-                                     else "no named neighbours" if tag == "analogue"
-                                     else "no usable synonym")
-            print("  %s: %s" % (tag, row["verdict_" + tag]))
-            continue
-        print("  %s terms: %s" % (tag, "; ".join(terms)))
-        counts, titles, failed = epmc_counts(cache, terms, args, tag)
-        for label, _ in CONTEXTS:
-            row["%s_n_%s" % (tag, label)] = counts.get(label, "")
-        if failed:
-            row["verdict_" + tag] = "query failed"
+    def get(self, key, url, data, parser):
+        rec = self.cache.get(key)
+        if rec and (rec.get("status") == "ok" or not self.opts.retry_unknown):
+            self.stats["cached"] += 1
+            return rec
+        capped = self.opts.max_queries and self.network >= self.opts.max_queries
+        if self.opts.no_network or capped:
+            self.stats["not_run"] += 1
+            return rec or {"status": "not_run"}
+        out = attempt(url, data, self.opts)
+        self.network += 1
+        rec = parser(out)
+        rec["attempts"] = out["attempts"]
+        rec["at"] = now()
+        self.cache[key] = rec
+        save_cache(self.opts.cache, self.cache)
+        if rec["status"] == "ok":
+            self.streak = 0
+            self.stats["ok"] += 1
         else:
-            row["verdict_" + tag] = verdict_for(counts.get("antibacterial") or 0,
-                                                counts.get("staph") or 0,
-                                                counts.get("autolysin") or 0)
-        print("  %s -> %s" % (tag, row["verdict_" + tag]))
-        for t in titles[:3]:
-            print("      %s" % t)
-    return row
+            self.streak += 1
+            self.stats["unknown"] += 1
+            if self.streak >= self.opts.abort_after:
+                raise NetworkDown("%d queries in a row did not complete, last reason: %s" % (self.streak, rec["reason"]))
+        pause(self.opts.sleep)
+        return rec
+
+    def epmc(self, label, expr):
+        q = expr
+        params = {"query": q, "format": "json", "pageSize": "5", "resultType": "lite"}
+        if self.opts.email:
+            params["email"] = self.opts.email
+        url = EPMC + "?" + urllib.parse.urlencode(params)
+        return self.get("epmc||%s||%s" % (label, q), url, None, epmc_parser)
+
+    def identity(self, smiles):
+        url = PUBCHEM_IDENTITY + "?identity_type=same_connectivity"
+        return self.get("pubchem||identity||%s" % smiles, url, {"smiles": smiles}, pubchem_parser)
 
 
-def run_structures(args):
-    items = load_structures(args)
-    if not items:
-        sys.exit("no structures to query")
-    cache = {}
-    if os.path.exists(args.cache):
-        try:
-            cache = json.load(open(args.cache))
-        except ValueError:
-            cache = {}
-    rows = []
-    try:
-        for n, it in enumerate(items, 1):
-            print()
-            print("[%d/%d] %s  (%s)" % (n, len(items), it["name"], it["source"]))
-            print("  %s" % it["query_smiles"])
-            rows.append(query_structure(it, cache, args))
-            save_cache(cache, args.cache)
-    finally:
-        save_cache(cache, args.cache)
-
-    fields = ["name", "source", "also_listed_as", "smiles", "n_pubchem_identical",
-              "n_pubchem_similar90", "n_pubchem_substructure", "substructure_capped",
-              "exact_terms", "exact_n_antibacterial", "exact_n_staph", "exact_n_autolysin",
-              "exact_n_zinc", "verdict_exact", "analogue_terms", "analogue_n_antibacterial",
-              "analogue_n_staph", "analogue_n_autolysin", "analogue_n_zinc", "verdict_analogue",
-              "pubchem_note"]
-    d = os.path.dirname(args.out)
-    if d:
-        os.makedirs(d, exist_ok=True)
-    with open(args.out, "w", newline="") as h:
-        w = csv.DictWriter(h, fieldnames=fields, lineterminator="\n", extrasaction="ignore")
-        w.writeheader()
-        for r in rows:
-            w.writerow(r)
-    print()
-    print("wrote %s and %s" % (args.out, args.cache))
-    for which in ("verdict_exact", "verdict_analogue"):
-        tally = {}
-        for r in rows:
-            tally[r.get(which, "")] = tally.get(r.get(which, ""), 0) + 1
-        print("%-16s %s" % (which, ", ".join("%s: %d" % (k, v) for k, v in sorted(tally.items()))))
-    causes = {}
-    for r in rows:
-        for part in (r.get("pubchem_note") or "").split(" | "):
-            if ": " in part:
-                label, msg = part.split(": ", 1)
-                causes[(label, msg[:70])] = causes.get((label, msg[:70]), 0) + 1
-    if causes:
-        ranked = sorted(causes.items(), key=lambda kv: -kv[1])[:6]
-        print("pubchem queries that failed: %s" % "; ".join("%s, %s (x%d)" % (k[0], k[1], v) for k, v in ranked))
-    print()
-    print("exact = names of PubChem records with the same connectivity; analogue = names of")
-    print("records at Tanimoto >= 0.%d. a hit means that name appears in a title or abstract on" % SIM_THRESHOLD)
-    print("that topic, not that the compound was shown to act. read the titles. the substructure")
-    print("count says how many PubChem records contain the structure, which is not literature.")
+def name_query(term, context):
+    return 'TITLE_ABS:"%s" AND %s' % (term.replace('"', ""), context)
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--census", default="results/zbg_census.csv")
-    ap.add_argument("--dist", default="results/zn_distances.csv")
-    ap.add_argument("--map", default="library/ligand_map.csv")
-    ap.add_argument("--compounds", default="",
-                    help="comma-separated names, overrides census/dist selection")
-    ap.add_argument("--top", type=int, default=20)
-    ap.add_argument("--cache", default="results/prior_art_cache.json")
-    ap.add_argument("--out", default="results/prior_art.csv")
-    ap.add_argument("--sleep", type=float, default=0.5)
-    ap.add_argument("--timeout", type=int, default=30)
-    ap.add_argument("--email", default="")
-    ap.add_argument("--offline", default="",
-                    help="path to a saved JSON payload, for testing the parser")
-    ap.add_argument("--smiles-csv", nargs="+", default=[],
-                    help="CSV files with a name/compound column and a smiles column")
-    ap.add_argument("--screen-py", default="",
-                    help="python file holding a LIB list of (name, smiles, ...) tuples")
-    args = ap.parse_args()
+def scaffold_query(expr, context):
+    base = "TITLE_ABS:" + expr
+    return base if context is None else "%s AND %s" % (base, context)
 
-    if args.smiles_csv or args.screen_py:
-        if args.out == "results/prior_art.csv":
-            args.out = "results/prior_art_structures.csv"
-        if args.cache == "results/prior_art_cache.json":
-            args.cache = "results/prior_art_structures_cache.json"
-        run_structures(args)
-        return
 
-    if args.offline:
-        total, hits = parse(json.load(open(args.offline)))
-        print("offline parse: hitCount %d, %d records" % (total, len(hits)))
-        for h in hits:
-            print("  %s (%s %s) cited=%s" % (h["title"][:70], h["journal"], h["year"], h["cited"]))
-        return
+def classify(name, zbg_hint=""):
+    core = next((c for c, pat in CORE_RULES if pat.search(name)), None)
+    zbg = next((z for z, pat in ZBG_RULES if pat.search(zbg_hint or "")), None)
+    if zbg is None:
+        zbg = next((z for z, pat in ZBG_RULES if pat.search(name)), None)
+    if core and zbg:
+        return "%s_%s" % (core, zbg)
+    return None
 
+
+def scaffold_expr(class_id):
+    core, zbg = class_id.split("_", 1)
+    expr = "(%s AND %s)" % (CORES[core][0], ZBGS[zbg][0])
+    label = "%s %s" % (CORES[core][1], ZBGS[zbg][1])
+    return expr, label
+
+
+def screen_alias(name):
+    if name in SCREEN_ALIASES:
+        return SCREEN_ALIASES[name]
+    m = re.match(r"^gal_C(\d+)_(\w+)$", name)
+    if m:
+        return "gallic acid" if m.group(2) == "gallic" else "%s gallate" % m.group(2)
+    return name.replace("_", " ")
+
+
+def literal_list(path, var):
+    tree = ast.parse(open(path).read())
+    for node in tree.body:
+        if isinstance(node, ast.Assign) and any(isinstance(t, ast.Name) and t.id == var for t in node.targets):
+            return ast.literal_eval(node.value)
+    raise SystemExit("no assignment to %s found in %s" % (var, path))
+
+
+def subjects_census(args):
     names = []
     if args.compounds:
         names = [c.strip() for c in args.compounds.split(",") if c.strip()]
@@ -510,91 +344,315 @@ def main():
                 if comp not in best or d < best[comp]:
                     best[comp] = d
             names = [c for c, _ in sorted(best.items(), key=lambda t: t[1])][: args.top]
-            print("selected %d chelator-bearing compounds by closest approach" % len(names))
         else:
             names = sorted(strong)[: args.top]
-            print("no distance file; taking %d chelator-bearing compounds by name" % len(names))
+    return [{"subject": n, "type": "named_compound", "basis": "name", "term": clean_name(n), "smiles": "", "klass": None, "note": ""}
+            for n in names]
 
-    if not names:
-        sys.exit("no compounds selected")
 
-    cache = {}
-    if os.path.exists(args.cache):
-        try:
-            cache = json.load(open(args.cache))
-        except ValueError:
-            cache = {}
+def subjects_screen(args):
+    out = []
+    for name, smi, cls, src in literal_list(args.screen_py, "LIB"):
+        out.append({"subject": name, "type": "named_compound", "basis": "name", "term": screen_alias(name),
+                    "smiles": smi, "klass": None, "note": "screening set, purchasable list"})
+    if os.path.exists(args.gallate_csv):
+        for r in csv.DictReader(open(args.gallate_csv)):
+            out.append({"subject": r["name"], "type": "named_compound", "basis": "name", "term": screen_alias(r["name"]),
+                        "smiles": r.get("smiles", ""), "klass": None, "note": "screening set, gallate series"})
+    return out
 
+
+def subjects_designs(args):
+    out = []
+    for path in args.design_csv:
+        for r in csv.DictReader(open(path)):
+            name = r["name"].strip()
+            smi = r.get("smiles", "")
+            if name in CONTROL_NAMES:
+                out.append({"subject": name, "type": "named_compound", "basis": "name", "term": CONTROL_NAMES[name],
+                            "smiles": smi, "klass": None, "note": "control, known compound, queried by name"})
+                continue
+            klass = classify(name, r.get("zbg", ""))
+            out.append({"subject": name, "type": "designed_compound", "basis": "scaffold" if klass else "none",
+                        "term": "", "smiles": smi, "klass": klass,
+                        "note": "from " + os.path.basename(path) if klass else "NOT QUERIED: no scaffold rule matches this name"})
+    if args.design_names_from and os.path.exists(args.design_names_from):
+        for r in csv.DictReader(open(args.design_names_from)):
+            if r.get("src") != args.design_src:
+                continue
+            name = re.sub(r"^\d+_", "", r["name"].strip())
+            klass = classify(name)
+            out.append({"subject": name, "type": "designed_compound", "basis": "scaffold" if klass else "none",
+                        "term": "", "smiles": "", "klass": klass,
+                        "note": "from %s src=%s, no SMILES on this machine" % (os.path.basename(args.design_names_from), args.design_src)
+                        if klass else "NOT QUERIED: no scaffold rule matches this name"})
+    seen, dedup = set(), []
+    for s in out:
+        key = (s["subject"], s["type"])
+        if key not in seen:
+            seen.add(key)
+            dedup.append(s)
+    return dedup
+
+
+def tally(recs):
+    known = {l: r["total"] for l, r in recs.items() if r.get("status") == "ok"}
+    unknown = [l for l, r in recs.items() if r.get("status") == "unknown"]
+    pending = [l for l, r in recs.items() if r.get("status") not in ("ok", "unknown")]
+    return known, unknown, pending
+
+
+def verdict_named(recs):
+    known, unknown, pending = tally(recs)
+    open_labels = [l for l in VERDICT_LABELS if l in unknown or l in pending]
+    top = next((l for l in VERDICT_LABELS if known.get(l)), None)
+    if top:
+        higher = [l for l in open_labels if VERDICT_LABELS.index(l) < VERDICT_LABELS.index(top)]
+        text = VERDICT_TEXT[top]
+        if higher:
+            text += " (at least; %s query not completed)" % ", ".join(higher)
+        return text
+    if open_labels:
+        kind = "UNKNOWN" if unknown else "NOT RUN"
+        return "%s - %d of %d queries did not complete (%s)" % (kind, len(open_labels), len(VERDICT_LABELS), ", ".join(open_labels))
+    return "no hits in name query (title and abstract only, synonyms not searched)"
+
+
+def verdict_scaffold(recs):
+    known, unknown, pending = tally(recs)
+    open_labels = [l for l in VERDICT_LABELS if l in unknown or l in pending]
+    hit = [l for l in VERDICT_LABELS if known.get(l)]
+    if hit:
+        text = "scaffold-class literature exists (%s); this describes the class, not this molecule" % ", ".join(hit)
+        if open_labels:
+            text += "; incomplete: " + ", ".join(open_labels)
+        return text
+    if open_labels:
+        kind = "UNKNOWN" if unknown else "NOT RUN"
+        return "%s - %d of %d scaffold queries did not complete (%s)" % (kind, len(open_labels), len(VERDICT_LABELS), ", ".join(open_labels))
+    return "NO SCAFFOLD-LEVEL HITS - UNINFORMATIVE FOR A DESIGNED COMPOUND, NOT EVIDENCE OF NOVELTY"
+
+
+def cell(rec):
+    if rec is None:
+        return NOT_RUN
+    if rec.get("status") == "ok":
+        return rec["total"]
+    if rec.get("status") == "unknown":
+        return UNKNOWN
+    return NOT_RUN
+
+
+def structure_cell(rec):
+    if rec is None:
+        return "not queried"
+    if rec.get("status") == "ok":
+        return "exact connectivity registered in PubChem (CID %s)" % ", ".join(str(c) for c in rec["cids"][:3]) if rec["match"] \
+            else "no exact-connectivity match in PubChem (absence is not evidence of novelty)"
+    if rec.get("status") == "unknown":
+        return UNKNOWN
+    return NOT_RUN
+
+
+def run_subjects(subjects, runner, args):
     rows = []
-    print()
-    for name in names:
-        term = clean_name(name)
-        print("%s" % name)
-        if term != name:
-            print("  searched as: %s" % term)
-        row = {"compound": name, "search_term": term}
-        flagged = []
-        for label, context in CONTEXTS:
-            key = "%s||%s" % (term.lower(), label)
-            if key in cache:
-                total, hits = cache[key]["total"], cache[key]["hits"]
-            else:
-                try:
-                    total, hits = parse(query(term, context, args.timeout, args.email))
-                except Exception as exc:
-                    print("  %-14s QUERY FAILED: %s" % (label, exc))
-                    row["n_" + label] = ""
-                    continue
-                cache[key] = {"total": total, "hits": hits}
-                time.sleep(args.sleep)
-            row["n_" + label] = total
-            if total:
-                flagged.append(label)
-            print("  %-14s %4d hit%s" % (label, total, "" if total == 1 else "s"))
-            for h in hits[:3]:
-                if h["title"]:
-                    print("      %s (%s %s)" % (h["title"][:78], h["journal"][:28], h["year"]))
-        row["flagged"] = ";".join(flagged)
-        na = row.get("n_antibacterial") or 0
-        ns = row.get("n_staph") or 0
-        nl = row.get("n_autolysin") or 0
-        if nl:
-            row["verdict"] = "PRIOR ART - autolysin context"
-        elif ns:
-            row["verdict"] = "PRIOR ART - Staphylococcus"
-        elif na:
-            row["verdict"] = "prior art - antibacterial, other organisms"
+    scaffold_cache = {}
+    for s in subjects:
+        row = {"subject": s["subject"], "subject_type": s["type"], "query_basis": s["basis"],
+               "query_text": "", "scaffold_class": s["klass"] or "", "pubchem_exact": "not queried",
+               "n_antibacterial": NOT_RUN, "n_staph": NOT_RUN, "n_autolysin": NOT_RUN, "n_zinc": NOT_RUN,
+               "n_scaffold_any": "", "verdict": "", "interpretation": "", "note": s["note"]}
+        recs = {}
+        if s["basis"] == "name":
+            row["query_text"] = s["term"]
+            for label, ctx in CONTEXTS:
+                recs[label] = runner.epmc(label, name_query(s["term"], ctx))
+            row["verdict"] = verdict_named(recs)
+            row["interpretation"] = "name query on a known compound; a nonzero count means the name appears in an abstract on that topic"
+        elif s["basis"] == "scaffold":
+            expr, label_text = scaffold_expr(s["klass"])
+            row["query_text"] = "scaffold: " + label_text
+            if s["klass"] not in scaffold_cache:
+                block = {}
+                for label, ctx in CONTEXTS:
+                    block[label] = runner.epmc(label, scaffold_query(expr, ctx))
+                block["scaffold_any"] = runner.epmc("scaffold_any", scaffold_query(expr, None))
+                scaffold_cache[s["klass"]] = block
+            recs = {l: r for l, r in scaffold_cache[s["klass"]].items() if l != "scaffold_any"}
+            row["n_scaffold_any"] = cell(scaffold_cache[s["klass"]]["scaffold_any"])
+            row["verdict"] = verdict_scaffold(recs)
+            row["interpretation"] = "scaffold-level only; a zero-hit result for a designed compound is uninformative and is not evidence of novelty"
         else:
-            row["verdict"] = "clear"
-        print("  -> %s" % row["verdict"])
-        print()
+            for label, _ in CONTEXTS:
+                row["n_" + label] = "-"
+            row["verdict"] = "NOT QUERIED"
+            row["interpretation"] = "no query was made for this compound"
+        for label, rec in recs.items():
+            row["n_" + label] = cell(rec)
+        if args.structure and s["smiles"] and s["basis"] in ("name", "scaffold"):
+            row["pubchem_exact"] = structure_cell(runner.identity(s["smiles"]))
         rows.append(row)
+    return rows, scaffold_cache
 
-    d = os.path.dirname(args.cache)
+
+FIELDS = ["subject", "subject_type", "query_basis", "query_text", "scaffold_class", "pubchem_exact",
+          "n_antibacterial", "n_staph", "n_autolysin", "n_zinc", "n_scaffold_any", "verdict", "interpretation", "note"]
+
+READ_THIS = [
+    "READ THIS BEFORE USING THE VERDICT COLUMN",
+    "1. UNKNOWN means a query did not complete (timeout, rate limit, server error or an unreadable reply). It is never zero hits and must not be read as a clear result.",
+    "2. NAMED compounds were queried by name. A designed compound has no name in the literature, so designed compounds were queried only by SCAFFOLD CLASS, never by their own structure.",
+    "3. A zero-hit result for a designed compound is uninformative. It does not show the molecule is novel, because a title-and-abstract text search cannot see an unpublished structure.",
+    "4. The PubChem column, where present, tests exact connectivity only. A match shows the structure is already registered. No match is not evidence of novelty either.",
+    "5. All text queries are restricted to title and abstract in Europe PMC, with no synonym expansion.",
+]
+
+
+def write_csv(path, rows):
+    d = os.path.dirname(path)
     if d:
         os.makedirs(d, exist_ok=True)
-    json.dump(cache, open(args.cache, "w"))
-
-    fields = ["compound", "search_term", "n_antibacterial", "n_staph", "n_autolysin",
-              "n_zinc", "flagged", "verdict"]
-    with open(args.out, "w", newline="") as h:
-        w = csv.DictWriter(h, fieldnames=fields, lineterminator="\n", extrasaction="ignore")
+    with open(path, "w", newline="") as h:
+        w = csv.DictWriter(h, fieldnames=FIELDS, lineterminator="\n", extrasaction="ignore")
         w.writeheader()
         for r in rows:
             w.writerow(r)
-    print("wrote %s and %s" % (args.out, args.cache))
+
+
+def write_md(path, args, rows, scaffold_cache, counts, status):
+    d = os.path.dirname(path)
+    if d:
+        os.makedirs(d, exist_ok=True)
+    lines = ["# Prior-art search, source: %s" % args.source, "",
+             "Run status: %s. Generated %s." % (status, now()), "",
+             "Queries this run: %d network, %d answered from cache, %d completed, %d unknown, %d not run." % (
+                 counts["network"], counts["cached"], counts["ok"], counts["unknown"], counts["not_run"]), ""]
+    lines += ["## " + READ_THIS[0], ""] + ["- " + t for t in READ_THIS[1:]] + [""]
+    if scaffold_cache:
+        lines += ["## Scaffold classes queried", "", "| class | label | antibacterial | staph | autolysin | zinc | scaffold alone |", "|---|---|---|---|---|---|---|"]
+        for klass, block in sorted(scaffold_cache.items()):
+            lines.append("| %s | %s | %s | %s | %s | %s | %s |" % (
+                klass, scaffold_expr(klass)[1], cell(block["antibacterial"]), cell(block["staph"]),
+                cell(block["autolysin"]), cell(block["zinc"]), cell(block["scaffold_any"])))
+        lines.append("")
+    lines += ["## Per compound, what was queried and how", "",
+              "| compound | type | queried by | query | scaffold class | PubChem exact | antibacterial | staph | autolysin | zinc | verdict |",
+              "|---|---|---|---|---|---|---|---|---|---|---|"]
+    for r in rows:
+        lines.append("| %s | %s | %s | %s | %s | %s | %s | %s | %s | %s | %s |" % (
+            r["subject"], r["subject_type"], r["query_basis"], r["query_text"] or "-", r["scaffold_class"] or "-",
+            r["pubchem_exact"], r["n_antibacterial"], r["n_staph"], r["n_autolysin"], r["n_zinc"], r["verdict"]))
+    lines.append("")
+    with open(path, "w") as h:
+        h.write("\n".join(lines))
+
+
+def summarise(rows):
     print()
-    for tag in ("PRIOR ART - autolysin context", "PRIOR ART - Staphylococcus",
-                "prior art - antibacterial, other organisms", "clear"):
-        sel = [r for r in rows if r["verdict"] == tag]
-        if sel:
-            print("%-44s %2d: %s" % (tag, len(sel),
-                                     ", ".join(r["compound"][:26] for r in sel)))
+    groups = {}
+    for r in rows:
+        groups.setdefault((r["subject_type"], r["verdict"]), []).append(r["subject"])
+    for (kind, verdict), names in sorted(groups.items()):
+        print("%-18s %-90s %3d: %s" % (kind, verdict[:90], len(names), ", ".join(n[:30] for n in names[:8]) + (" ..." if len(names) > 8 else "")))
     print()
-    print("queries are restricted to title and abstract, so a hit means the compound")
-    print("is named in the abstract of a paper about that topic. still read the titles:")
-    print("a review that mentions the compound in passing will match.")
+    for t in READ_THIS:
+        print(t)
+
+
+def offline_parse(path):
+    out = {"code": 200, "body": open(path).read(), "reason": "", "timed_out": False}
+    rec = epmc_parser(out)
+    if rec["status"] != "ok":
+        print("offline parse: UNKNOWN (%s)" % rec["reason"])
+        return
+    print("offline parse: hitCount %d, %d records" % (rec["total"], len(rec["hits"])))
+    for h in rec["hits"]:
+        print("  %s (%s %s) cited=%s" % (h["title"][:70], h["journal"], h["year"], h["cited"]))
+
+
+def build_parser():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--source", choices=["census", "compounds", "screen", "designs"], default="census")
+    ap.add_argument("--census", default="results/zbg_census.csv")
+    ap.add_argument("--dist", default="results/zn_distances.csv")
+    ap.add_argument("--map", default="library/ligand_map.csv")
+    ap.add_argument("--compounds", default="")
+    ap.add_argument("--top", type=int, default=20)
+    ap.add_argument("--screen-py", default="scripts/library_safe.py")
+    ap.add_argument("--gallate-csv", default="library/gallate_neutral.csv")
+    ap.add_argument("--design-csv", nargs="*", default=["library/designs_r4.csv"])
+    ap.add_argument("--design-names-from", default="results/pose_metrics.csv")
+    ap.add_argument("--design-src", default="r6")
+    ap.add_argument("--structure", action="store_true")
+    ap.add_argument("--only", default="")
+    ap.add_argument("--cache", default="results/prior_art_v2_cache.json")
+    ap.add_argument("--out", default="")
+    ap.add_argument("--md", default="")
+    ap.add_argument("--sleep", type=float, default=0.5)
+    ap.add_argument("--timeout", type=int, default=30)
+    ap.add_argument("--retries", type=int, default=4)
+    ap.add_argument("--backoff", type=float, default=2.0)
+    ap.add_argument("--max-backoff", type=float, default=60.0)
+    ap.add_argument("--abort-after", type=int, default=8)
+    ap.add_argument("--max-queries", type=int, default=0)
+    ap.add_argument("--no-retry-unknown", dest="retry_unknown", action="store_false")
+    ap.add_argument("--no-network", action="store_true")
+    ap.add_argument("--email", default="")
+    ap.add_argument("--offline", default="")
+    return ap
+
+
+def main(argv=None):
+    args = build_parser().parse_args(argv)
+    if args.offline:
+        offline_parse(args.offline)
+        return 0
+    if args.compounds and args.source == "census":
+        args.source = "compounds"
+    builders = {"census": subjects_census, "compounds": subjects_census, "screen": subjects_screen, "designs": subjects_designs}
+    subjects = builders[args.source](args)
+    if args.only:
+        subjects = [s for s in subjects if args.only.lower() in s["subject"].lower()]
+    if not subjects:
+        sys.exit("no compounds selected")
+    out = args.out or "results/prior_art_v2_%s.csv" % args.source
+    md = args.md or "docs/prior_art_%s.md" % args.source
+
+    kinds = {}
+    for s in subjects:
+        kinds[(s["type"], s["basis"])] = kinds.get((s["type"], s["basis"]), 0) + 1
+    print("source %s: %d subjects" % (args.source, len(subjects)))
+    for (kind, basis), n in sorted(kinds.items()):
+        print("  %-18s queried by %-9s %d" % (kind, basis, n))
+
+    cache = load_cache(args.cache)
+    runner = Runner(args, cache)
+    status = "complete"
+    rows, scaffold_cache = [], {}
+    try:
+        rows, scaffold_cache = run_subjects(subjects, runner, args)
+    except KeyboardInterrupt:
+        status = "INTERRUPTED, partial; finished queries are in the cache, run the same command again to resume"
+    except NetworkDown as exc:
+        status = "STOPPED, network looks down (%s); finished queries are in the cache" % exc
+    save_cache(args.cache, cache)
+    counts = dict(runner.stats)
+    counts["network"] = runner.network
+    if status != "complete":
+        args.no_network = True
+        rows, scaffold_cache = run_subjects(subjects, runner, args)
+    write_csv(out, rows)
+    write_md(md, args, rows, scaffold_cache, counts, status)
+    for r in rows:
+        print("%-44s %-18s %s" % (r["subject"][:44], r["query_basis"], r["verdict"]))
+    summarise(rows)
+    print()
+    print("run status: %s" % status)
+    print("network queries %d, from cache %d, completed %d, unknown %d, not run %d" % (
+        counts["network"], counts["cached"], counts["ok"], counts["unknown"], counts["not_run"]))
+    print("wrote %s, %s and %s" % (out, md, args.cache))
+    return 0 if status == "complete" else 130 if status.startswith("INTERRUPTED") else 2
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

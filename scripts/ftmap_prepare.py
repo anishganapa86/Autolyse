@@ -1,168 +1,167 @@
 import argparse
-import collections
 import hashlib
 import json
 import os
-import shutil
+import subprocess
 import sys
+import time
+from collections import Counter
 
 import numpy as np
-
-SRC_9DGX = "structures/rec_9dgx_nowat_h.pdb"
-SRC_3LAT = "structures/3LAT.pdb"
-OUT_DIR = "results/ftmap/upload"
-CAT_ZN_3LAT = "ZN A 215"
-SECOND_ZN_3LAT = "ZN A 216"
-
-
-def atoms_of(path):
-    rows = []
-    for ln, line in enumerate(open(path)):
-        if line.startswith(("ATOM", "HETATM")):
-            rows.append((ln, line.rstrip("\n")))
-    return rows
 
 
 def element(line):
     e = line[76:78].strip().upper()
     if e:
         return e
-    nm = line[12:16].strip()
-    for ch in nm:
-        if ch.isalpha():
-            return ch.upper()
-    return ""
+    name = line[12:16].strip()
+    return name[:1].upper() if name else ""
+
+
+def sha256(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        h.update(f.read())
+    return h.hexdigest()
+
+
+def git_head():
+    try:
+        out = subprocess.run(["git", "rev-parse", "--short", "HEAD"], capture_output=True, text=True, timeout=10)
+        return out.stdout.strip() or "unknown"
+    except Exception:
+        return "unknown"
 
 
 def xyz(line):
     return np.array([float(line[30:38]), float(line[38:46]), float(line[46:54])])
 
 
-def sha(path):
-    h = hashlib.sha256()
-    with open(path, "rb") as fh:
-        h.update(fh.read())
-    return h.hexdigest()
-
-
-def inventory(path, label):
-    rows = atoms_of(path)
-    c = collections.Counter()
-    for _, l in rows:
-        c[(l[:6].strip(), l[21], l[17:20].strip())] += 1
-    print("")
-    print("%s: %s" % (label, path))
-    print("  ATOM/HETATM lines found before any filtering: %d" % len(rows))
-    for (rec, ch, rn), n in sorted(c.items(), key=lambda kv: (kv[0][0], kv[0][1], kv[0][2])):
-        if rec == "HETATM" or rn in ("HOH",):
-            print("    %-6s chain %s %-4s %5d" % (rec, ch or "-", rn, n))
-    prot = collections.Counter(l[21] for _, l in rows if l.startswith("ATOM"))
-    for ch, n in sorted(prot.items()):
-        print("    ATOM   chain %s protein atoms %5d" % (ch or "-", n))
-    nh = sum(1 for _, l in rows if element(l) == "H")
-    print("  hydrogens: %d" % nh)
-    return rows
-
-
-def write_pdb(path, lines):
-    with open(path, "w") as fh:
-        for l in lines:
-            fh.write(l + "\n")
-        fh.write("TER\nEND\n")
-
-
-def prep_9dgx(out):
-    rows = inventory(SRC_9DGX, "9DGX receptor")
-    asis = os.path.join(out, "9dgx_as_is.pdb")
-    shutil.copyfile(SRC_9DGX, asis)
-    keep, dropped_h, dropped_het = [], 0, collections.Counter()
-    for _, l in rows:
-        if l.startswith("HETATM"):
-            dropped_het[l[17:20].strip()] += 1
+def read_structure(path, chain, keep_altlocs):
+    kept = []
+    zincs = []
+    removed = Counter()
+    for line in open(path):
+        rec = line[:6].strip()
+        if rec not in ("ATOM", "HETATM"):
             continue
-        if element(l) == "H":
-            dropped_h += 1
+        ch = line[21]
+        resn = line[17:20].strip()
+        if rec == "HETATM":
+            if ch == chain and resn == "ZN":
+                zincs.append(line.rstrip("\n"))
+            else:
+                removed["HETATM %s chain %s" % (resn, ch)] += 1
             continue
-        keep.append(l)
-    fb = os.path.join(out, "9dgx_fallback_noH_noZn.pdb")
-    write_pdb(fb, keep)
-    print("  wrote %s (byte copy, sha256 %s)" % (asis, sha(asis)[:16]))
-    print("  wrote %s: kept %d heavy-atom ATOM lines, removed %d hydrogens, HETATM %s"
-          % (fb, len(keep), dropped_h, dict(dropped_het)))
+        if ch != chain:
+            removed["ATOM other chain %s" % ch] += 1
+            continue
+        if element(line) == "H":
+            removed["hydrogen"] += 1
+            continue
+        alt = line[16]
+        if alt not in keep_altlocs:
+            removed["altloc %s" % alt] += 1
+            continue
+        kept.append(line[:16] + " " + line[17:].rstrip("\n"))
+    return kept, zincs, removed
+
+
+def zinc_row(line):
     return {
-        "as_is": {"path": asis, "sha256": sha(asis), "removed": "nothing"},
-        "fallback": {"path": fb, "sha256": sha(fb), "kept_atom_lines": len(keep),
-                     "removed_hydrogens": dropped_h, "removed_hetatm": dict(dropped_het)},
+        "serial": int(line[6:11]),
+        "resseq": int(line[22:26]),
+        "occupancy": float(line[54:60]),
+        "xyz": [round(float(v), 3) for v in xyz(line)],
     }
 
 
-def prep_3lat(out):
-    rows = inventory(SRC_3LAT, "3LAT")
-    zn = {}
-    for _, l in rows:
-        if l.startswith("HETATM") and l[17:20].strip() == "ZN":
-            zn["%s %s %s" % (l[17:20].strip(), l[21], l[22:26].strip())] = (xyz(l), float(l[54:60]))
-    print("  zinc atoms found (all chains):")
-    for k, (p, occ) in sorted(zn.items()):
-        print("    %-10s occ %.2f  %8.3f %8.3f %8.3f" % (k, occ, p[0], p[1], p[2]))
-    cat, sec = zn.get(CAT_ZN_3LAT), zn.get(SECOND_ZN_3LAT)
-    d_sec = None
-    if cat and sec:
-        d_sec = float(np.linalg.norm(cat[0] - sec[0]))
-        print("  chain A ZN 216 (occ %.2f) to catalytic ZN 215: %.2f A" % (sec[1], d_sec))
-    keep = []
-    removed = collections.Counter()
-    altloc_b = 0
-    alt_res = set()
-    for _, l in rows:
-        if l[21] != "A":
-            removed["chain %s %s" % (l[21], l[17:20].strip())] += 1
-            continue
-        if l.startswith("HETATM"):
-            removed["chain A HETATM %s" % l[17:20].strip()] += 1
-            continue
-        alt = l[16]
-        if alt not in (" ", "A"):
-            altloc_b += 1
-            alt_res.add((l[22:26].strip(), l[17:20].strip()))
-            continue
-        if alt == "A":
-            alt_res.add((l[22:26].strip(), l[17:20].strip()))
-            l = l[:16] + " " + l[17:]
-        keep.append(l)
-    path = os.path.join(out, "3lat_chainA.pdb")
-    write_pdb(path, keep)
-    chain_other = sum(v for k, v in removed.items() if k.startswith("chain B"))
-    print("  wrote %s: kept %d chain A ATOM lines (alternate location A, label blanked)" % (path, len(keep)))
-    print("  removed: chain B %d lines; chain A HETATM %s; alternate-location B %d lines over %d residues"
-          % (chain_other,
-             {k.replace("chain A HETATM ", ""): v for k, v in removed.items() if k.startswith("chain A HETATM")},
-             altloc_b, len(alt_res)))
-    return {
-        "path": path, "sha256": sha(path), "kept_atom_lines": len(keep),
-        "removed": dict(removed), "altloc_B_lines_removed": altloc_b,
-        "residues_with_altlocs": len(alt_res),
-        "chainA_second_zinc_to_catalytic_A": d_sec,
-        "chainA_zinc_atoms": {k: {"occupancy": v[1], "xyz": [round(float(x), 3) for x in v[0]]}
-                              for k, v in zn.items() if k.startswith("ZN A")},
-    }
+def write_pdb(path, atoms, zinc_line):
+    with open(path, "w") as f:
+        for a in atoms:
+            f.write(a + "\n")
+        f.write("TER\n")
+        if zinc_line:
+            f.write(zinc_line + "\n")
+        f.write("END\n")
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--out", default=OUT_DIR)
+    ap.add_argument("--rec", default="structures/rec_9dgx_nowat_h.pdb")
+    ap.add_argument("--lat", default="structures/3LAT.pdb")
+    ap.add_argument("--chain", default="A")
+    ap.add_argument("--outdir", default="results/ftmap/upload")
     args = ap.parse_args()
-    for p in (SRC_9DGX, SRC_3LAT):
+
+    for p in (args.rec, args.lat):
         if not os.path.exists(p):
-            sys.exit("missing %s; run from the repository root" % p)
-    os.makedirs(args.out, exist_ok=True)
-    ledger = {"9dgx": prep_9dgx(args.out), "3lat_chainA": prep_3lat(args.out),
-              "sources": {SRC_9DGX: sha(SRC_9DGX), SRC_3LAT: sha(SRC_3LAT)}}
-    lp = os.path.join(args.out, "ledger.json")
-    with open(lp, "w") as fh:
-        json.dump(ledger, fh, indent=2, sort_keys=True)
-    print("")
-    print("wrote %s" % lp)
+            sys.exit("missing " + p)
+    os.makedirs(args.outdir, exist_ok=True)
+
+    record = {
+        "script": os.path.basename(__file__),
+        "argv": sys.argv[1:],
+        "utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "git_head": git_head(),
+        "outputs": {},
+    }
+
+    sources = [
+        ("rec_9dgx", args.rec, {" "}, None),
+        ("3LAT_A", args.lat, {" ", "A"}, 1.0),
+    ]
+    zinc_xyz = {}
+    for tag, path, alts, zocc in sources:
+        atoms, zincs, removed = read_structure(path, args.chain, alts)
+        if not atoms:
+            sys.exit("no protein atoms read from %s chain %s" % (path, args.chain))
+        rows = [zinc_row(z) for z in zincs]
+        print("%s: %d protein heavy atoms kept from %s chain %s" % (tag, len(atoms), path, args.chain))
+        print("  zinc records in chain %s: %d" % (args.chain, len(rows)))
+        for r in rows:
+            print("    serial %d resseq %d occupancy %.2f xyz %s" % (r["serial"], r["resseq"], r["occupancy"], r["xyz"]))
+        print("  removed:")
+        for k, n in sorted(removed.items()):
+            print("    %-28s %d" % (k, n))
+
+        if zocc is None:
+            pick = zincs
+        else:
+            pick = [z for z, r in zip(zincs, rows) if abs(r["occupancy"] - zocc) < 1e-6]
+        if len(pick) != 1:
+            sys.exit("%s: expected exactly one zinc to keep, found %d" % (tag, len(pick)))
+        zrow = zinc_row(pick[0])
+        zinc_xyz[tag] = np.array(zrow["xyz"])
+
+        plain = os.path.join(args.outdir, "%s_protein.pdb" % tag)
+        withzn = os.path.join(args.outdir, "%s_protein_zn.pdb" % tag)
+        write_pdb(plain, atoms, None)
+        write_pdb(withzn, atoms, pick[0])
+        for out, has_zn in ((plain, False), (withzn, True)):
+            n_atom = sum(1 for l in open(out) if l.startswith("ATOM"))
+            n_het = sum(1 for l in open(out) if l.startswith("HETATM"))
+            record["outputs"][os.path.basename(out)] = {
+                "source": path,
+                "chain": args.chain,
+                "altlocs_kept": sorted(alts),
+                "atom_records": n_atom,
+                "hetatm_records": n_het,
+                "zinc_kept": zrow if has_zn else None,
+                "zinc_records_in_source_chain": rows,
+                "removed": dict(removed),
+                "sha256": sha256(out),
+            }
+            print("  wrote %s  (%d ATOM, %d HETATM)" % (out, n_atom, n_het))
+
+    gap = float(np.linalg.norm(zinc_xyz["rec_9dgx"] - zinc_xyz["3LAT_A"]))
+    record["catalytic_zinc_separation_between_structures_A"] = round(gap, 3)
+    print("catalytic zinc, rec_9dgx against 3LAT chain A: %.3f A apart" % gap)
+
+    jpath = os.path.join(args.outdir, "PREPARATION.json")
+    with open(jpath, "w") as f:
+        json.dump(record, f, indent=2)
+    print("wrote %s" % jpath)
 
 
 if __name__ == "__main__":
