@@ -278,15 +278,15 @@ def main():
             "survey Zn-O\nwindow\n%.1f–%.1f Å" % (COORD_LO, COORD_HI), fontsize=7.5, color="#1f5758", ha="center", va="top")
     closest = min(dists)
     ax.axvline(closest, color="#c53030", ls="--", lw=1.1)
-    ax.annotate("closest approach\nin %d poses: %.2f A" % (len(dists), closest),
+    ax.annotate("closest approach\nin %d poses: %.2f Å" % (len(dists), closest),
                 xy=(closest, max(counts) * 0.72), xytext=(closest + 0.55, max(counts) * 0.92),
                 fontsize=7.5, color="#c53030", ha="left", va="top",
                 arrowprops=dict(arrowstyle="-", color="#c53030", lw=0.8))
-    ax.set_xlabel("Nearest ligand O/N/S to catalytic zinc (A)")
-    ax.set_ylabel("Docked compounds")
+    ax.set_xlabel("Nearest ligand O/N/S to catalytic zinc (Å)")
+    ax.set_ylabel("Top-ranked poses")
     ax.set_title("A   Where docking puts the nearest polar atom", loc="left", fontsize=10, fontweight="bold")
     if offscale:
-        ax.text(0.985, 0.955, "%d poses beyond %.0f A not shown" % (offscale, edges[-1]),
+        ax.text(0.985, 0.955, "%d poses beyond %.0f Å not shown" % (offscale, edges[-1]),
                 transform=ax.transAxes, fontsize=7, color="#4a5568", ha="right", va="top")
     ax.spines[["top", "right"]].set_visible(False)
 
@@ -314,8 +314,8 @@ def main():
         ax.axvline(value, color=color, ls=":", lw=1.0)
     left = min([COORD_LO] + [min(v) for _, v in trimmed]) - 0.2 if trimmed else 1.7
     ax.set_xlim(left, approach + 0.15)
-    ax.set_xlabel("Nearest ligand O/N/S to catalytic zinc (A)")
-    ax.set_title("B   Closest approach by functional group, poses within %.0f A" % approach,
+    ax.set_xlabel("Nearest ligand O/N/S to catalytic zinc (Å)")
+    ax.set_title("B   Closest approach by functional group, poses within %.0f Å" % approach,
                  loc="left", fontsize=10, fontweight="bold")
     ax.legend(handles=[
         plt.Line2D([], [], color="#1f5758", ls=":", lw=1.0, label="Zn-O in 2Y2B product state %.2f Å" % REF_ZN_O),
@@ -329,8 +329,8 @@ def main():
         headline = ("Docking never reaches zinc coordination distance, and the floor is the same "
                     "whatever the functional group")
     elif coord_share < 2 and floor_spread < 0.8:
-        headline = ("Only %.1f%% of poses reach Zn-O coordination distance, and closest approach "
-                    "barely depends on functional group" % coord_share)
+        headline = ("Only %.1f%% of top poses fall in the %.1f–%.1f Å Zn-O window, and closest approach "
+                    "barely depends on functional group" % (coord_share, COORD_LO, COORD_HI))
     elif coord_share >= 25:
         headline = "A substantial fraction of poses reach true Zn-O coordination distance"
     else:

@@ -172,7 +172,7 @@ def main():
     print("target medians for actives in the %.1f-%.1f A band: %d of %d; at or inside %.2f A: %d"
           % (BAND_LO, BAND_HI, n_band, len(rows), REF, n_inside))
     fig.text(0.013, 0.925,
-             "Median closest approach of known actives: %d of %d targets in the %.1f–%.1f Å band, %d at or inside %.2f Å."
+             "Median closest approach of known actives: %d of %d benchmark sets in the %.1f–%.1f Å band, %d at or inside %.2f Å."
              % (n_band, len(rows), BAND_LO, BAND_HI, n_inside, REF),
              fontsize=9.5, color=INK_SOFT, ha="left", va="top")
     gap_items = ["%s %.2f Å" % (r["label"], r["dec"] - r["act"]) for r in sorted(rows, key=lambda r: -(r["dec"] - r["act"]))]
