@@ -5,11 +5,11 @@
     "fig_shell_across_targets.png"
   ],
   "script": "scripts/fig_benchmark_summary.py",
-  "script_sha256": "f3e9d46eb3e29ee697e1a44249e66b79710e0a610046d88d0fc6c9ec21fec42a",
+  "script_sha256": "e819574dc315129f6e6541f3614c18cb5fd7aff1e55d88ea3b27d01b23faf95b",
   "argv": [],
-  "git_commit": "d4acd1442b69456a7fe99ff1a03a8f32ca79c5bd",
-  "script_differs_from_commit": true,
-  "run_utc": "2026-11-29T01:32:17Z",
+  "git_commit": "da713c28c5e45199f6a4516ef99c3cc36e38d49c",
+  "script_differs_from_commit": false,
+  "run_utc": "2026-12-08T15:44:00Z",
   "python": "3.14.6",
   "matplotlib": "3.11.2",
   "inputs_read": [
@@ -77,12 +77,12 @@
   "inputs_total": 12,
   "numbers": {},
   "text_on_figure": [
-    "Known zinc binders land just outside coordination distance",
-    "Median closest approach of known actives: 2.40\u20132.75 \u00c5 on 5 of 6 targets, 3.33 \u00c5 on QPCT.\n42 of 300 actives have a pose inside the 2.24 \u00c5 reference.",
-    "Each point is the median over that target's compounds, taking each compound's closest pose. October protocol: CNN rescoring, no metal term.\nThe gap between the two points is what distance-based ranking can detect: 4.25 \u00c5 on HDAC8 (DUD-E) and 0.12 \u00c5 on ACE.",
+    "Closest approach to the catalytic zinc, known actives against decoys",
+    "Median closest approach of known actives: 5 of 6 benchmark sets in the 2.4\u20132.8 \u00c5 band, 0 at or inside 2.24 \u00c5.",
+    "Each point is the median over that target's compounds, taking each compound's top-ranked pose.\nDecoy minus active median, which is what distance-based ranking can detect:\nHDAC8 (DUD-E) 4.25 \u00c5; HDAC8 (DEKOIS) 0.89 \u00c5; ADAM17 0.62 \u00c5;\nQPCT 0.44 \u00c5; ACE2 0.16 \u00c5; ACE 0.12 \u00c5.\nQPCT = glutaminyl-peptide cyclotransferase; ACE, ACE2 = angiotensin-converting enzyme 1, 2; ADAM17 = ADAM metallopeptidase 17.\nDUD-E = Directory of Useful Decoys, Enhanced; DEKOIS = Demanding Evaluation Kits for Objective In Silico Screening.",
     "median closest ligand O/N/S to the catalytic zinc (\u00c5)",
     "2.4\u20132.8 \u00c5",
-    "Zn\u2013O 2.24 \u00c5\n(2Y2B cleaved-product complex)",
+    "Zn\u2013O in 2Y2B product state, 2.24 \u00c5",
     "2.40",
     "6.65",
     "2.48",
@@ -104,8 +104,8 @@
     "HDAC8 (DEKOIS)   actives  2.50 (n=40)   decoys  3.39 (n=1200)",
     "ACE              actives  2.75 (n=40)   decoys  2.87 (n=1200)",
     "QPCT             actives  3.33 (n=40)   decoys  3.77 (n=1200)",
-    "Median closest approach of known actives: 2.40\u20132.75 \u00c5 on 5 of 6 targets, 3.33 \u00c5 on QPCT.",
-    "42 of 300 actives have a pose inside the 2.24 \u00c5 reference.",
+    "target medians for actives in the 2.4-2.8 A band: 5 of 6; at or inside 2.24 A: 0",
+    "decoy minus active median, per target: HDAC8 (DUD-E) 4.25 \u00c5; HDAC8 (DEKOIS) 0.89 \u00c5; ADAM17 0.62 \u00c5; QPCT 0.44 \u00c5; ACE2 0.16 \u00c5; ACE 0.12 \u00c5",
     "",
     "wrote figures/fig_shell_across_targets.png and figures/fig_shell_across_targets.pdf"
   ]
