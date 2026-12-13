@@ -1,0 +1,1 @@
+Method used: custom GNINA scoring file (configs/score_zn_w050.txt). Decided by: AutoDock4Zn arm not done; 0 of 3 zinc-coordinating complexes with top-pose RMSD of 2 A or less in at least 3 of 5 seeds for the custom file, PoseBusters pass rate not defined (no complex succeeded).

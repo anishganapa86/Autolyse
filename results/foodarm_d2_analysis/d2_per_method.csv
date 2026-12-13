@@ -1,0 +1,2 @@
+method,complexes_run,complexes_success_3of5,complex_success_ci_low,complex_success_ci_high,seed_top_success,seed_n,seed_top_ci_low,seed_top_ci_high,seed_best9_success,seed_best9_ci_low,seed_best9_ci_high,pb_pass_in_successful_complexes,pb_n_in_successful_complexes,pb_rate,pb_pass_all_top_poses,pb_n_all_top_poses
+gnina,3,0,0.0,0.7075982261787133,1,15,0.0016864302413527028,0.3194845665783033,10,0.383803732541154,0.8817588966331192,0,0,,15,15
