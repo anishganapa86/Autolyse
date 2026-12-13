@@ -297,11 +297,11 @@ git for-each-ref --format='%(refname:short) %(taggerdate:iso8601-strict)' refs/t
 Fill in the lines below after step 11, then commit this file and push. None of these lines changes the protocol or its hash.
 
 - Signed tag: foodarm-protocol-v1
-- Tag date:
-- Tagged commit:
-- Signing key fingerprint:
-- OSF registration URL:
-- OSF registration date:
+- Tag date: 2026-12-12T18:48:13-08:00
+- Tagged commit: 8563553a545137cbdabf97451aff468d1501c4f4
+- Signing key fingerprint: SHA256:G4BjkS7UTEhHgIXuv0DKdqfesYewGNwERbwMt4FoJFg (ED25519)
+- OSF registration URL: not filed
+- OSF registration date: not filed
 
 ## Before the first new run
 
