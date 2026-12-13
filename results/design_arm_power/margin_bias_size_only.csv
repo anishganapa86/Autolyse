@@ -1,0 +1,6 @@
+n_designs,n_null_arm,reps,raw_closest_clause_designs_win,raw_median_clause_designs_win,resample_closest_designs_win,resample_median_designs_win
+9,8,1000,0.2,0.113,0.2,0.071
+9,16,1000,0.049,0.072,0.151,0.051
+9,32,1000,0.003,0.041,0.042,0.034
+9,64,1000,0.0,0.033,0.005,0.028
+9,73,1000,0.0,0.033,0.0,0.032

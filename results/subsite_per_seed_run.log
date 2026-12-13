@@ -1,0 +1,61 @@
+versions python 3.14.6 rdkit 2026.03.6 numpy 2.5.3
+script per_seed_gate_subsite.py sha256 7f04eb63afd3f2b10f20f8311d03c1f128390d019fba8c46ff3c0e99fb4965b1
+zinc [9.021, 63.041, 95.849] gate reference [3.91, 67.319, 92.752]
+seeds [0, 1, 2, 3, 4] results root results tables root results
+purchasables seed 0 results/subsite_s0 | results.csv yes rows 38 status {'ok': 38} | pose dir yes files 38 | run_info files 1
+    run_info run_info_20261108_165530.json: seed 0; cnn_scoring none; exhaustiveness 8; num_modes 9; n_ligands 38; receptor structures/rec_9dgx_nowat_h.pdb; ligands results/library_safe.sdf; gnina_version gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+    ids in results.csv with no pose file 0; pose files not in results.csv (name taken by stripping the index prefix) 0; names in more than one file 0; files with no readable pose 0
+purchasables seed 1 results/subsite_s1 | results.csv yes rows 38 status {'ok': 38} | pose dir yes files 38 | run_info files 1
+    run_info run_info_20261108_165647.json: seed 1; cnn_scoring none; exhaustiveness 8; num_modes 9; n_ligands 38; receptor structures/rec_9dgx_nowat_h.pdb; ligands results/library_safe.sdf; gnina_version gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+    ids in results.csv with no pose file 0; pose files not in results.csv (name taken by stripping the index prefix) 0; names in more than one file 0; files with no readable pose 0
+purchasables seed 2 results/subsite_s2 | results.csv yes rows 38 status {'ok': 38} | pose dir yes files 38 | run_info files 1
+    run_info run_info_20261108_165759.json: seed 2; cnn_scoring none; exhaustiveness 8; num_modes 9; n_ligands 38; receptor structures/rec_9dgx_nowat_h.pdb; ligands results/library_safe.sdf; gnina_version gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+    ids in results.csv with no pose file 0; pose files not in results.csv (name taken by stripping the index prefix) 0; names in more than one file 0; files with no readable pose 0
+purchasables seed 3 results/subsite_s3 | results.csv yes rows 38 status {'ok': 38} | pose dir yes files 38 | run_info files 1
+    run_info run_info_20261108_165914.json: seed 3; cnn_scoring none; exhaustiveness 8; num_modes 9; n_ligands 38; receptor structures/rec_9dgx_nowat_h.pdb; ligands results/library_safe.sdf; gnina_version gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+    ids in results.csv with no pose file 0; pose files not in results.csv (name taken by stripping the index prefix) 0; names in more than one file 0; files with no readable pose 0
+purchasables seed 4 results/subsite_s4 | results.csv yes rows 38 status {'ok': 38} | pose dir yes files 38 | run_info files 1
+    run_info run_info_20261108_170028.json: seed 4; cnn_scoring none; exhaustiveness 8; num_modes 9; n_ligands 38; receptor structures/rec_9dgx_nowat_h.pdb; ligands results/library_safe.sdf; gnina_version gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+    ids in results.csv with no pose file 0; pose files not in results.csv (name taken by stripping the index prefix) 0; names in more than one file 0; files with no readable pose 0
+gallates     seed 0 results/subsite_gal_s0 | results.csv yes rows 8 status {'ok': 8} | pose dir yes files 8 | run_info files 1
+    run_info run_info_20261109_183223.json: seed 0; cnn_scoring none; exhaustiveness 8; num_modes 9; n_ligands 8; receptor structures/rec_9dgx_nowat_h.pdb; ligands library/gallate_neutral_3d.sdf; gnina_version gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+    ids in results.csv with no pose file 0; pose files not in results.csv (name taken by stripping the index prefix) 0; names in more than one file 0; files with no readable pose 0
+gallates     seed 1 results/subsite_gal_s1 | results.csv yes rows 8 status {'ok': 8} | pose dir yes files 8 | run_info files 1
+    run_info run_info_20261109_183325.json: seed 1; cnn_scoring none; exhaustiveness 8; num_modes 9; n_ligands 8; receptor structures/rec_9dgx_nowat_h.pdb; ligands library/gallate_neutral_3d.sdf; gnina_version gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+    ids in results.csv with no pose file 0; pose files not in results.csv (name taken by stripping the index prefix) 0; names in more than one file 0; files with no readable pose 0
+gallates     seed 2 results/subsite_gal_s2 | results.csv yes rows 8 status {'ok': 8} | pose dir yes files 8 | run_info files 1
+    run_info run_info_20261109_183426.json: seed 2; cnn_scoring none; exhaustiveness 8; num_modes 9; n_ligands 8; receptor structures/rec_9dgx_nowat_h.pdb; ligands library/gallate_neutral_3d.sdf; gnina_version gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+    ids in results.csv with no pose file 0; pose files not in results.csv (name taken by stripping the index prefix) 0; names in more than one file 0; files with no readable pose 0
+gallates     seed 3 results/subsite_gal_s3 | results.csv yes rows 8 status {'ok': 8} | pose dir yes files 8 | run_info files 1
+    run_info run_info_20261109_183527.json: seed 3; cnn_scoring none; exhaustiveness 8; num_modes 9; n_ligands 8; receptor structures/rec_9dgx_nowat_h.pdb; ligands library/gallate_neutral_3d.sdf; gnina_version gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+    ids in results.csv with no pose file 0; pose files not in results.csv (name taken by stripping the index prefix) 0; names in more than one file 0; files with no readable pose 0
+gallates     seed 4 results/subsite_gal_s4 | results.csv yes rows 8 status {'ok': 8} | pose dir yes files 8 | run_info files 1
+    run_info run_info_20261109_183627.json: seed 4; cnn_scoring none; exhaustiveness 8; num_modes 9; n_ligands 8; receptor structures/rec_9dgx_nowat_h.pdb; ligands library/gallate_neutral_3d.sdf; gnina_version gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+    ids in results.csv with no pose file 0; pose files not in results.csv (name taken by stripping the index prefix) 0; names in more than one file 0; files with no readable pose 0
+round6       seed 0 results/subsite_r6_s0 | results.csv yes rows 9 status {'ok': 9} | pose dir yes files 9 | run_info files 1
+    run_info run_info_20261109_183246.json: seed 0; cnn_scoring none; exhaustiveness 8; num_modes 9; n_ligands 9; receptor structures/rec_9dgx_nowat_h.pdb; ligands results/designs_r6.sdf; gnina_version gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+    ids in results.csv with no pose file 0; pose files not in results.csv (name taken by stripping the index prefix) 0; names in more than one file 0; files with no readable pose 0
+round6       seed 1 results/subsite_r6_s1 | results.csv yes rows 9 status {'ok': 9} | pose dir yes files 9 | run_info files 1
+    run_info run_info_20261109_183347.json: seed 1; cnn_scoring none; exhaustiveness 8; num_modes 9; n_ligands 9; receptor structures/rec_9dgx_nowat_h.pdb; ligands results/designs_r6.sdf; gnina_version gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+    ids in results.csv with no pose file 0; pose files not in results.csv (name taken by stripping the index prefix) 0; names in more than one file 0; files with no readable pose 0
+round6       seed 2 results/subsite_r6_s2 | results.csv yes rows 9 status {'ok': 9} | pose dir yes files 9 | run_info files 1
+    run_info run_info_20261109_183448.json: seed 2; cnn_scoring none; exhaustiveness 8; num_modes 9; n_ligands 9; receptor structures/rec_9dgx_nowat_h.pdb; ligands results/designs_r6.sdf; gnina_version gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+    ids in results.csv with no pose file 0; pose files not in results.csv (name taken by stripping the index prefix) 0; names in more than one file 0; files with no readable pose 0
+round6       seed 3 results/subsite_r6_s3 | results.csv yes rows 9 status {'ok': 9} | pose dir yes files 9 | run_info files 1
+    run_info run_info_20261109_183549.json: seed 3; cnn_scoring none; exhaustiveness 8; num_modes 9; n_ligands 9; receptor structures/rec_9dgx_nowat_h.pdb; ligands results/designs_r6.sdf; gnina_version gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+    ids in results.csv with no pose file 0; pose files not in results.csv (name taken by stripping the index prefix) 0; names in more than one file 0; files with no readable pose 0
+round6       seed 4 results/subsite_r6_s4 | results.csv yes rows 9 status {'ok': 9} | pose dir yes files 9 | run_info files 1
+    run_info run_info_20261109_183649.json: seed 4; cnn_scoring none; exhaustiveness 8; num_modes 9; n_ligands 9; receptor structures/rec_9dgx_nowat_h.pdb; ligands results/designs_r6.sdf; gnina_version gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+    ids in results.csv with no pose file 0; pose files not in results.csv (name taken by stripping the index prefix) 0; names in more than one file 0; files with no readable pose 0
+pose files found 275, read 275, files whose Vina scores are not in best-first order 0
+poses per ligand-seed: {9: 275}
+seeds per ligand: {5: 55} over 55 ligand rows
+purchasables ligands 38, with a ring 30, ring-less 8: acetohydroxamic_acid, citric_acid, edta, farnesol, malic_acid, n_acetylcysteine, tartaric_acid, xylitol
+gallates     ligands 8, with a ring 8, ring-less 0: none
+round6       ligands 9, with a ring 9, ring-less 0: none
+self-check purchasables vs murnac_gate_library_safe.csv: 38 compared, 38 ligands in table, 38 ligands in new data, 0 mismatches
+self-check gallates     vs murnac_gate_gallates.csv: 8 compared, 8 ligands in table, 8 ligands in new data, 0 mismatches
+self-check round6       vs murnac_gate_designs_r6.csv: 9 compared, 9 ligands in table, 9 ligands in new data, 0 mismatches
+wrote results/subsite_per_seed_poses.csv rows 2475 bytes 147076 sha256 56f90dcd4cd726474f6926a58825b499ae4600096eb1f68a0071d3903bd6c4e9
+wrote results/subsite_per_seed_seeds.csv rows 275 bytes 24181 sha256 67288e7bdc7d9f21981f54dcad6ad14a2cd1923b3d570a805df45860a97bf75e
+wrote results/subsite_per_seed_ligands.csv rows 55 bytes 4615 sha256 7bd66531e852aabbf6a4c3d08e3efe296f22a25aaedf86c4d83d8cf52d49c494

@@ -1,0 +1,96 @@
+seed SD of all_best by band (ring ligands): [{'band': '<=12', 'n': 13, 'mean_sd': 0.24, 'median_sd': 0.213, 'max_sd': 0.635}, {'band': '13-18', 'n': 13, 'mean_sd': 0.191, 'median_sd': 0.184, 'max_sd': 0.456}, {'band': '19-25', 'n': 18, 'mean_sd': 0.24, 'median_sd': 0.165, 'max_sd': 0.643}, {'band': '>=26', 'n': 3, 'mean_sd': 0.934, 'median_sd': 1.084, 'max_sd': 1.314}]
+HA>=19: pooled RMS seed SD 0.481, share with SD above 1 A 0.095
+per-seed file results/subsite_per_seed_ligands.csv: 47 ligands with a ring; mean seed SD all 0.271, HA>=19 0.339; library proxy band 19-25 0.520
+tail scenario: seed noise 0.934 over 3 ligands with 26 or more heavy atoms; SD of a paired difference 0.883
+seed noise sigma_b 0.339 (direct per-seed SD, 21 ligands with 19 or more heavy atoms); SD of a paired difference of two all_best values 0.321
+library sigma_b proxy by band {'<=12': np.float64(0.334), '13-18': np.float64(0.472), '19-25': np.float64(0.52), '>=26': np.float64(0.539)}; SD of all_best within band {'<=12': np.float64(0.787), '13-18': np.float64(0.817), '19-25': np.float64(0.814), '>=26': np.float64(1.538)}
+round-4 matched pairs: n 20, mean d -0.363, SD 0.247 (acyl minus deacyl median gate, A)
+zinc criterion base rate in the canonical library screen: 0.335 over 1342 compounds; by band {'<=12': 0.277, '13-18': 0.375, '19-25': 0.357, '>=26': 0.423}
+ring-bearing counts {'library': 882, 'purchasables': 30, 'gallates': 8, 'round-6': 9, 'round-4': 109}
+size-only test, no true difference, 9 designs and a null arm drawn from the 19-25 band (rate at which designs are called closer):
+ n_designs  n_null_arm  reps  raw_closest_clause_designs_win  raw_median_clause_designs_win  resample_closest_designs_win  resample_median_designs_win
+         9           8  1000                           0.200                          0.113                         0.200                        0.071
+         9          16  1000                           0.049                          0.072                         0.151                        0.051
+         9          32  1000                           0.003                          0.041                         0.042                        0.034
+         9          64  1000                           0.000                          0.033                         0.005                        0.028
+         9          73  1000                           0.000                          0.033                         0.000                        0.032
+observed design sets against each null arm, size-matched by heavy-atom band:
+design_set band_counts     null_arm  design_closest  arm_closest  resampled_min_p05  resampled_min_median  p_closest  resample_closest_designs_closer  raw_closest_clause_designs_closer  design_median  resampled_median_median  p_median  resample_median_designs_closer  raw_median_clause_designs_closer  pool_limited
+   round-6     0/0/7/2      library           1.385        0.403              0.403                 1.039     0.8159                            False                              False          2.174                    2.349    0.3533                           False                              True         False
+   round-6     0/0/7/2 purchasables           1.385        1.185              1.185                 1.185     0.7761                            False                              False          2.174                    1.964    0.8386                           False                              True          True
+   round-6     0/0/7/2     gallates           1.385        2.680              2.680                 2.680     0.0000                             True                               True          2.174                    2.799    0.0000                            True                              True          True
+   round-4   8/68/33/0      library           0.736        0.403              0.580                 0.736     0.5326                            False                              False          2.237                    2.878    0.0000                            True                              True         False
+   round-4   8/68/33/0 purchasables           0.736        1.185              1.185                 1.185     0.0000                            False                              False          2.237                    2.837    0.0000                            True                              True          True
+   round-4   8/68/33/0     gallates           0.736        2.680              2.680                 2.680     0.0000                             True                               True          2.237                    2.797    0.0000                            True                              True          True
+series level, smallest true shift (A) with power 0.80, resample_closest: gallates n=9: 0; gallates n=15: 0; gallates n=25: 0; gallates n=40: 0; library n=9: 1; library n=15: 1; library n=25: 1.5; library n=40: 1; purchasables n=9: 0.75; purchasables n=15: 0.5; purchasables n=25: 0.5; purchasables n=40: 0.25
+series level, smallest true shift (A) with power 0.80, resample_median: gallates n=9: 0.5; gallates n=15: 0.5; gallates n=25: 0.5; gallates n=40: 0.25; library n=9: 1; library n=15: 0.75; library n=25: 0.75; library n=40: 0.75; purchasables n=9: 1.5; purchasables n=15: 1.5; purchasables n=25: 1.5; purchasables n=40: 1
+series level, smallest true shift (A) with power 0.80, raw_both_clauses: gallates n=9: 0.5; gallates n=15: 0.5; gallates n=25: 0.25; gallates n=40: 0.25; library n=9: >grid; library n=15: >grid; library n=25: >grid; library n=40: >grid; purchasables n=9: 0.75; purchasables n=15: 0.5; purchasables n=25: 0.5; purchasables n=40: 0.25
+series level, designs called closer when there is no true shift (false-call rate):
+    null_arm  n_designs  resample_closest  resample_median  raw_closest_clause  raw_median_clause  raw_both_clauses  pool_limited
+     library          9             0.000            0.051               0.000              0.837             0.000         False
+     library         15             0.000            0.020               0.000              0.898             0.000         False
+     library         25             0.000            0.005               0.000              0.950             0.000         False
+     library         40             0.000            0.001               0.000              0.978             0.000         False
+purchasables          9             0.239            0.010               0.239              0.514             0.142          True
+purchasables         15             0.331            0.001               0.331              0.509             0.180          True
+purchasables         25             0.556            0.000               0.556              0.556             0.330          True
+purchasables         40             0.707            0.000               0.707              0.520             0.380          True
+    gallates          9             0.996            0.368               0.996              0.468             0.468          True
+    gallates         15             1.000            0.442               1.000              0.442             0.442          True
+    gallates         25             1.000            0.307               1.000              0.477             0.477          True
+    gallates         40             1.000            0.328               1.000              0.416             0.416          True
+P1 main (SD of one pair 0.32 A), smallest true paired effect (A) with power 0.80 at alpha 0.025, test and margin 0.50: 4 heads: >grid; 5 heads: >grid; 6 heads: 0.75; 8 heads: 0.75; 10 heads: 0.75; 13 heads: 0.75
+P1 noisier (SD of one pair 0.48 A), smallest true paired effect (A) with power 0.80 at alpha 0.025, test and margin 0.50: 4 heads: >grid; 5 heads: >grid; 6 heads: 0.75; 8 heads: 0.75; 10 heads: 0.75; 13 heads: 0.75
+P1 tail (SD of one pair 0.88 A), smallest true paired effect (A) with power 0.80 at alpha 0.025, test and margin 0.50: 4 heads: >grid; 5 heads: >grid; 6 heads: 1.5; 8 heads: 1; 10 heads: 1; 13 heads: 0.75
+P1 type I at zero effect, test and margin, alpha 0.025: {4: 0.0, 5: 0.0, 6: 0.0, 8: 0.0, 10: 0.0, 13: 0.0}
+P1 exact test alone at zero effect, 20000 repetitions, rate of p at or below 0.025: {4: 0.0, 5: 0.0, 6: 0.0138, 8: 0.0263, 10: 0.0269, 13: 0.0257}
+P2 within-band SD 0.61 A, smallest true advantage over random pairs (A) with power 0.80 at alpha 0.025: 4 heads: >grid; 5 heads: >grid; 6 heads: 1; 8 heads: 0.75; 10 heads: 0.75; 13 heads: 0.75
+P2 within-band SD 0.81 A, smallest true advantage over random pairs (A) with power 0.80 at alpha 0.025: 4 heads: >grid; 5 heads: >grid; 6 heads: 1.25; 8 heads: 1; 10 heads: 1; 13 heads: 0.75
+P2 within-band SD 1.02 A, smallest true advantage over random pairs (A) with power 0.80 at alpha 0.025: 4 heads: >grid; 5 heads: >grid; 6 heads: 2; 8 heads: 1.25; 10 heads: 1; 13 heads: 1
+probability of superiority to angstrom: SD 0.61 PS 0.6 = 0.22 A; SD 0.61 PS 0.7 = 0.45 A; SD 0.61 PS 0.8 = 0.73 A; SD 0.81 PS 0.6 = 0.29 A; SD 0.81 PS 0.7 = 0.60 A; SD 0.81 PS 0.8 = 0.97 A; SD 1.02 PS 0.6 = 0.36 A; SD 1.02 PS 0.7 = 0.76 A; SD 1.02 PS 0.8 = 1.21 A
+P3 control rate 0.335, smallest true difference in the proportion meeting the zinc criterion with power 0.80 at alpha 0.05: 4 heads: >grid; 5 heads: >grid; 6 heads: >grid; 8 heads: 0.55; 10 heads: 0.55; 13 heads: 0.4
+D2 rule, chance that AD4Zn replaces the custom file (needs 2 more successes, then PoseBusters not lower):
+ extra_successes_needed  complexes             scenario  p_custom  p_ad4zn  p_pb_not_lower  switch_by_count_rule  switch_with_posebusters_condition
+                      2          6                equal       0.6      0.6            0.60                0.1074                             0.0644
+                      2          6  ad4zn_better_by_0.2       0.6      0.8            0.85                0.3881                             0.3298
+                      2          6  ad4zn_better_by_0.3       0.5      0.8            0.85                0.5846                             0.4969
+                      2          6 custom_better_by_0.2       0.8      0.6            0.40                0.0073                             0.0029
+                      2          8                equal       0.6      0.6            0.60                0.1479                             0.0887
+                      2          8  ad4zn_better_by_0.2       0.6      0.8            0.85                0.5240                             0.4454
+                      2          8  ad4zn_better_by_0.3       0.5      0.8            0.85                0.7383                             0.6276
+                      2          8 custom_better_by_0.2       0.8      0.6            0.40                0.0075                             0.0030
+                      2         10                equal       0.6      0.6            0.60                0.1699                             0.1020
+                      2         10  ad4zn_better_by_0.2       0.6      0.8            0.85                0.6161                             0.5237
+                      2         10  ad4zn_better_by_0.3       0.5      0.8            0.85                0.8213                             0.6981
+                      2         10 custom_better_by_0.2       0.8      0.6            0.40                0.0073                             0.0029
+                      3          6                equal       0.6      0.6            0.60                0.0206                             0.0124
+                      3          6  ad4zn_better_by_0.2       0.6      0.8            0.85                0.1365                             0.1160
+                      3          6  ad4zn_better_by_0.3       0.5      0.8            0.85                0.2839                             0.2414
+                      3          6 custom_better_by_0.2       0.8      0.6            0.40                0.0006                             0.0003
+                      3          8                equal       0.6      0.6            0.60                0.0387                             0.0232
+                      3          8  ad4zn_better_by_0.2       0.6      0.8            0.85                0.2482                             0.2110
+                      3          8  ad4zn_better_by_0.3       0.5      0.8            0.85                0.4633                             0.3938
+                      3          8 custom_better_by_0.2       0.8      0.6            0.40                0.0013                             0.0005
+                      3         10                equal       0.6      0.6            0.60                0.0604                             0.0362
+                      3         10  ad4zn_better_by_0.2       0.6      0.8            0.85                0.3659                             0.3110
+                      3         10  ad4zn_better_by_0.3       0.5      0.8            0.85                0.6138                             0.5217
+                      3         10 custom_better_by_0.2       0.8      0.6            0.40                0.0012                             0.0005
+D7 rule, 1500 production frames, contact needed in at least 0.80 of them, 2 of 3 replicas:
+ true_contact_fraction  mean_contact_dwell_frames  production_frames  replica_persists  ligand_passes_2_of_3
+                  0.30                        100               1500            0.0008                0.0000
+                  0.50                        100               1500            0.0072                0.0002
+                  0.70                        100               1500            0.1344                0.0493
+                  0.80                        100               1500            0.5258                0.5387
+                  0.85                        100               1500            0.8398                0.9312
+                  0.90                        100               1500            0.9964                1.0000
+                  0.95                        100               1500            1.0000                1.0000
+                  0.99                        100               1500            1.0000                1.0000
+                  0.30                        500               1500            0.0616                0.0109
+                  0.50                        500               1500            0.1542                0.0640
+                  0.70                        500               1500            0.3554                0.2891
+                  0.80                        500               1500            0.5492                0.5736
+                  0.85                        500               1500            0.7250                0.8147
+                  0.90                        500               1500            0.9028                0.9735
+                  0.95                        500               1500            0.9948                0.9999
+                  0.99                        500               1500            1.0000                1.0000
+wrote 11 tables and power_run.json to results/design_arm_power

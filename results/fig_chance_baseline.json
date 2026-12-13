@@ -1,0 +1,182 @@
+{
+  "figmeta": 1,
+  "outputs": [
+    "fig_chance_baseline.png"
+  ],
+  "script": "scripts/fig_chance_baseline.py",
+  "script_sha256": "6e394c404b040e964ccaf5dd1852534908d1e093113a4334d710478ba4f8a295",
+  "argv": [
+    "--results",
+    "results",
+    "--out",
+    "results/fig_chance_baseline.png"
+  ],
+  "git_commit": "bbe91e53d194c851a147ff143b4a00678106d2ec",
+  "script_differs_from_commit": false,
+  "run_utc": "2026-12-13T00:40:06Z",
+  "python": "3.14.6",
+  "matplotlib": "3.11.2",
+  "inputs_read": [
+    {
+      "path": "results/gate_comparison.csv",
+      "bytes": 132224,
+      "sha256": "274db3ea933f542c7c071b092e1e267a416906e1605ab76d279f669ae6221962"
+    },
+    {
+      "path": "results/fig_chance_baseline.png",
+      "bytes": 228516,
+      "sha256": "dc8bb519233e5ddbed6146e8227ff820991053bb11f8261a0b60be6b0ce2ec3e"
+    }
+  ],
+  "inputs_total": 2,
+  "numbers": {
+    "bands_heavy_atoms": "12 or fewer, 13 to 18, 19 to 25, 26 or more",
+    "random_draws_per_curve": 4000,
+    "seed": 20261215,
+    "threshold_A": 2.5,
+    "by_band": {
+      "library_band_0": {
+        "compounds_with_ring": 327,
+        "closest": 1.926,
+        "closest_heavy_atoms": 10,
+        "median_of_closest_n9": 2.721,
+        "p05_p95_of_closest_n9": [
+          2.061,
+          3.133
+        ]
+      },
+      "round-4 designs_band_0": {
+        "compounds_with_ring": 8,
+        "closest": 1.913,
+        "closest_heavy_atoms": 11
+      },
+      "purchasables_band_0": {
+        "compounds_with_ring": 12,
+        "closest": 2.203,
+        "closest_heavy_atoms": 12
+      },
+      "gallate series_band_0": {
+        "compounds_with_ring": 1,
+        "closest": 3.649,
+        "closest_heavy_atoms": 12
+      },
+      "library_band_1": {
+        "compounds_with_ring": 458,
+        "closest": 0.58,
+        "closest_heavy_atoms": 16,
+        "median_of_closest_n9": 2.051,
+        "p05_p95_of_closest_n9": [
+          1.345,
+          2.565
+        ]
+      },
+      "round-4 designs_band_1": {
+        "compounds_with_ring": 68,
+        "closest": 1.056,
+        "closest_heavy_atoms": 18
+      },
+      "purchasables_band_1": {
+        "compounds_with_ring": 8,
+        "closest": 2.016,
+        "closest_heavy_atoms": 14
+      },
+      "gallate series_band_1": {
+        "compounds_with_ring": 5,
+        "closest": 2.711,
+        "closest_heavy_atoms": 14
+      },
+      "library_band_2": {
+        "compounds_with_ring": 73,
+        "closest": 0.736,
+        "closest_heavy_atoms": 21,
+        "median_of_closest_n9": 1.193,
+        "p05_p95_of_closest_n9": [
+          0.736,
+          2.06
+        ]
+      },
+      "round-6 designs_band_2": {
+        "compounds_with_ring": 7,
+        "closest": 1.817,
+        "closest_heavy_atoms": 24
+      },
+      "round-4 designs_band_2": {
+        "compounds_with_ring": 33,
+        "closest": 0.736,
+        "closest_heavy_atoms": 20
+      },
+      "purchasables_band_2": {
+        "compounds_with_ring": 9,
+        "closest": 1.185,
+        "closest_heavy_atoms": 21
+      },
+      "gallate series_band_2": {
+        "compounds_with_ring": 2,
+        "closest": 2.68,
+        "closest_heavy_atoms": 24
+      },
+      "library_band_3": {
+        "compounds_with_ring": 24,
+        "closest": 0.403,
+        "closest_heavy_atoms": 27,
+        "median_of_closest_n9": 0.522,
+        "p05_p95_of_closest_n9": [
+          0.403,
+          1.089
+        ]
+      },
+      "round-6 designs_band_3": {
+        "compounds_with_ring": 2,
+        "closest": 1.385,
+        "closest_heavy_atoms": 35
+      },
+      "purchasables_band_3": {
+        "compounds_with_ring": 1,
+        "closest": 1.87,
+        "closest_heavy_atoms": 27
+      }
+    }
+  },
+  "text_on_figure": [
+    "Drawing more compounds moves the closest distance toward zero by chance alone",
+    "12 or fewer heavy atoms, 327 compounds",
+    "Closest gate distance (\u00c5)",
+    "HA 11",
+    "HA 12",
+    "HA 12",
+    "13 to 18 heavy atoms, 458 compounds",
+    "HA 18",
+    "HA 14",
+    "HA 14",
+    "19 to 25 heavy atoms, 73 compounds",
+    "Library compounds drawn at random (log scale)",
+    "Closest gate distance (\u00c5)",
+    "HA 24",
+    "HA 20",
+    "HA 21",
+    "HA 24",
+    "26 or more heavy atoms, 24 compounds",
+    "Library compounds drawn at random (log scale)",
+    "HA 35",
+    "HA 27"
+  ],
+  "extra": {},
+  "printed_lines": [
+    "12 or fewer heavy atoms: 327 library compounds with a ring, closest 1.926 A (HA 10); 9 random draws: median closest 2.721 A, 5th to 95th 2.061 to 3.133 A",
+    "  round-4 designs    8 compounds in the band, closest 1.913 A (HA 11)",
+    "  purchasables      12 compounds in the band, closest 2.203 A (HA 12)",
+    "  gallate series     1 compounds in the band, closest 3.649 A (HA 12)",
+    "13 to 18 heavy atoms: 458 library compounds with a ring, closest 0.580 A (HA 16); 9 random draws: median closest 2.051 A, 5th to 95th 1.345 to 2.565 A",
+    "  round-4 designs   68 compounds in the band, closest 1.056 A (HA 18)",
+    "  purchasables       8 compounds in the band, closest 2.016 A (HA 14)",
+    "  gallate series     5 compounds in the band, closest 2.711 A (HA 14)",
+    "19 to 25 heavy atoms: 73 library compounds with a ring, closest 0.736 A (HA 21); 9 random draws: median closest 1.193 A, 5th to 95th 0.736 to 2.060 A",
+    "  round-6 designs    7 compounds in the band, closest 1.817 A (HA 24)",
+    "  round-4 designs   33 compounds in the band, closest 0.736 A (HA 20)",
+    "  purchasables       9 compounds in the band, closest 1.185 A (HA 21)",
+    "  gallate series     2 compounds in the band, closest 2.680 A (HA 24)",
+    "26 or more heavy atoms: 24 library compounds with a ring, closest 0.403 A (HA 27); 9 random draws: median closest 0.522 A, 5th to 95th 0.403 to 1.089 A",
+    "  round-6 designs    2 compounds in the band, closest 1.385 A (HA 35)",
+    "  purchasables       1 compounds in the band, closest 1.870 A (HA 27)"
+  ]
+}
