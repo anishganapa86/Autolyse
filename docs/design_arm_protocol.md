@@ -536,6 +536,21 @@ Rules. The registered text is never edited in place. Each change is a new dated 
 | Entry | Date | What changed | SHA-256 before | Outputs that existed | Signed tag |
 |---|---|---|---|---|---|
 | none | | | | | |
+| A1 | 2026-12-12 | Custom scoring file retained. Engine and C5 unchanged. | 51943a6b039a83502c8ae0fda4e88fc7771b7045379ae334543ca756f727e705 | results/foodarm_d2, results/foodarm_d2_gnina and results/foodarm_d2_analysis, listed in docs/design_arm_manifest_2026-12-12.txt | foodarm-protocol-v1-a1 |
+
+### A1. D2 engine decision, 2026-12-12
+
+The custom scoring file (configs/score_zn_w050.txt, GNINA v1.3.3, SHA-256 39be5dadbb52196c81b1690f8324616f6976737ac201a1040990fc32066de42a) stays. The docking engine and the protonation convention C5 are unchanged for every design group. The row "none" above is the registered state of version 1 and is left as it was.
+
+Basis. Section 9.1 keeps the status quo when fewer than 6 zinc-coordinating complexes can be redocked. Three could: 2Y2B (chain A), 3HS4 and HDAC8. The five DEKOIS receptors were left out because their receptor.pdb files hold no co-crystal ligand. For three complexes the rule fixes the outcome, so this entry does not wait on AutoDock4Zn.
+
+Custom file on the three complexes. Pose set foodarm_d2_gnina, seeds 0 to 4, 15 pose files (archive d2_poses_gnina.tgz, SHA-256 3dbb232191d63368bfd05537dd9181d77262e6e24a4c8093ebdf8d1c9e65aeaa). Inputs bundle SHA-256 6ac24d1db1a92098110d031b520b33cba1ce00b1300697fc61de84c0269ea3f1. Table results/foodarm_d2_analysis/d2_table_gnina_arm.csv, SHA-256 fce2199f2d6ea8ccc0324fe20791696870d27b57c6c6b988eebe761203d38f08. The top-ranked pose was within 2 Å of the crystal ligand in at least 3 of 5 seeds on 0 of 3 complexes. By seed, the top pose was within 2 Å in 1 of 15 runs and the best of nine poses in 10 of 15. Every top pose passed every counted PoseBusters test. The test minimum_distance_to_protein is excluded for both methods because the 2Y2B crystal ligand fails it.
+
+AutoDock4Zn was not run when this entry was written. If it is run before any design is docked, its result is reported in the D2 report as context and does not change this entry.
+
+The line D2 writes: "Method used: custom GNINA scoring file (configs/score_zn_w050.txt). Decided by: AutoDock4Zn arm not done; 0 of 3 zinc-coordinating complexes with top-pose RMSD of 2 A or less in at least 3 of 5 seeds for the custom file, PoseBusters pass rate not defined (no complex succeeded)."
+
+Outputs that existed on this date: results/foodarm_d2 (inputs), results/foodarm_d2_gnina (redock poses) and results/foodarm_d2_analysis (tables and figures), listed with every other top level entry in docs/design_arm_manifest_2026-12-12.txt. No design has been docked and no AutoDock4Zn output exists.
 
 ## Appendix A. Docking checklist built from Bender and colleagues (2021)
 

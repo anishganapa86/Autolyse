@@ -1,0 +1,288 @@
+{
+ "2y2b": {
+  "receptor": {
+   "source": "structures/2y2b.pdb",
+   "protein_atoms": 1408,
+   "protein_residues": 179,
+   "hetero_groups_dropped": [
+    "AH0",
+    "HOH",
+    "MHI"
+   ],
+   "zinc": [
+    "A",
+    203,
+    [
+     -37.807,
+     22.009,
+     4.263
+    ]
+   ],
+   "zinc_first_shell_protein": [
+    [
+     "HIS",
+     "A",
+     34,
+     "ND1",
+     2.04
+    ],
+    [
+     "HIS",
+     "A",
+     154,
+     "ND1",
+     2.05
+    ],
+    [
+     "ASP",
+     "A",
+     164,
+     "OD1",
+     2.47
+    ],
+    [
+     "ASP",
+     "A",
+     164,
+     "OD2",
+     1.96
+    ]
+   ],
+   "zinc_residue_states_set": {
+    "A34": "HIE",
+    "A154": "HIE"
+   },
+   "heavy_atoms_in": 1408,
+   "heavy_atoms_out": 1409,
+   "hydrogens_added": 1343,
+   "histidine_and_cym_states_out": {
+    "A18": "HIS",
+    "A34": "HIE",
+    "A61": "HIS",
+    "A69": "HIS",
+    "A75": "HIS",
+    "A96": "HIS",
+    "A154": "HIE"
+   }
+  },
+  "ligand": {
+   "source": "2y2b AH0 A201 from structures/2y2b.pdb plus the RCSB chemical component template",
+   "heavy_atoms": 19,
+   "formal_charge_crystal": 0,
+   "formal_charge_start": 0,
+   "atoms_neutralised": [],
+   "donors_within_2_5_A_of_zinc_in_crystal": [
+    [
+     18,
+     "O",
+     2.25
+    ]
+   ],
+   "start_conformer": "ETKDG seed 7, MMFF94 minimised, hydrogens added",
+   "smiles_start": "CC(=O)N[C@H]1[C@@H]2OC[C@@H](O2)[C@@H](O)[C@@H]1O[C@@H](C)C(=O)O"
+  },
+  "box": {
+   "centre": [
+    -37.807,
+    22.009,
+    4.263
+   ],
+   "side_A": 26.0,
+   "centred_on": "the zinc that binds the crystal ligand"
+  },
+  "files": {
+   "AH0_ideal.sdf": "60fe0e6feaf1f3c237d86d7f2c17768bad6b6f8a6d0ce7b60d071edf7b837104",
+   "box.txt": "3144a4c677e7969288391d46b0ad3dcffb4cb22bf7bf1631ccc351c192593abf",
+   "crystal_ligand.sdf": "3736392fe8fcac49ef4e42ede6a13573677139f6ddabac5dc8365b60e2211525",
+   "receptor.pdb": "9dedff3df99c7e3ad483f203da08e6a7fb7937f8a3acf4603ac6f885a31c70b3",
+   "start_ligand.sdf": "3db258f5306bbbb08ebc3e464a0fa2efb8af1fcd820fb9bce7dffff9a08b262c"
+  }
+ },
+ "3hs4": {
+  "receptor": {
+   "source": "results/gpdock_control_3hs4/3hs4.pdb",
+   "protein_atoms": 2049,
+   "protein_residues": 257,
+   "hetero_groups_dropped": [
+    "AZM",
+    "GOL",
+    "HOH"
+   ],
+   "zinc": [
+    "A",
+    301,
+    [
+     -6.72,
+     -1.684,
+     15.288
+    ]
+   ],
+   "zinc_first_shell_protein": [
+    [
+     "HIS",
+     "A",
+     94,
+     "NE2",
+     1.99
+    ],
+    [
+     "HIS",
+     "A",
+     96,
+     "NE2",
+     1.99
+    ],
+    [
+     "HIS",
+     "A",
+     119,
+     "ND1",
+     2.01
+    ]
+   ],
+   "zinc_residue_states_set": {
+    "A94": "HID",
+    "A96": "HID",
+    "A119": "HIE"
+   },
+   "heavy_atoms_in": 2049,
+   "heavy_atoms_out": 2049,
+   "hydrogens_added": 2006,
+   "histidine_and_cym_states_out": {
+    "A4": "HIS",
+    "A10": "HIS",
+    "A15": "HIS",
+    "A17": "HIS",
+    "A36": "HIS",
+    "A64": "HIS",
+    "A94": "HID",
+    "A96": "HID",
+    "A107": "HIS",
+    "A119": "HIE",
+    "A122": "HIS"
+   }
+  },
+  "ligand": {
+   "source": "results/gpdock_control_3hs4/crystal_ligand.mol2",
+   "heavy_atoms": 13,
+   "formal_charge_crystal": 0,
+   "formal_charge_start": 0,
+   "atoms_neutralised": [],
+   "donors_within_2_5_A_of_zinc_in_crystal": [
+    [
+     4,
+     "N",
+     1.94
+    ]
+   ],
+   "start_conformer": "ETKDG seed 7, MMFF94 minimised, hydrogens added",
+   "smiles_start": "CC(=O)Nc1nnc(S(N)(=O)=O)s1"
+  },
+  "box": {
+   "centre": [
+    -6.72,
+    -1.684,
+    15.288
+   ],
+   "side_A": 26.0,
+   "centred_on": "the zinc that binds the crystal ligand"
+  },
+  "files": {
+   "box.txt": "a269b0d8ab0b09676ec49cc6ed7025cd3306b4b3a343c545945769da20415729",
+   "crystal_ligand.sdf": "f9bd8548f6587de7fcfcef2493322cc7c55545049c01b428c3251d0c51c5da42",
+   "receptor.pdb": "7262d321d81f0de3957230701f09c9e9bd6f2367a57a219fd722289d46355b75",
+   "start_ligand.sdf": "be8b85db6d9b7416278f9d41242857e6fb2e912c7d10254a798fb4d9b65d47e9"
+  }
+ },
+ "hdac8": {
+  "receptor": {
+   "source": "benchmark/hdac8/receptor_clean.pdb",
+   "protein_atoms": 3151,
+   "protein_residues": 334,
+   "hetero_groups_dropped": [],
+   "zinc": [
+    "A",
+    1075,
+    [
+     -30.594,
+     25.035,
+     -40.928
+    ]
+   ],
+   "zinc_first_shell_protein": [
+    [
+     "ASP",
+     "A",
+     166,
+     "OD1",
+     2.04
+    ],
+    [
+     "HIS",
+     "A",
+     168,
+     "ND1",
+     2.05
+    ],
+    [
+     "ASP",
+     "A",
+     255,
+     "OD1",
+     2.08
+    ]
+   ],
+   "zinc_residue_states_set": {
+    "A168": "HIE"
+   },
+   "heavy_atoms_in": 2611,
+   "heavy_atoms_out": 2612,
+   "hydrogens_added": 2570,
+   "histidine_and_cym_states_out": {
+    "A30": "HIS",
+    "A39": "HIS",
+    "A59": "HIS",
+    "A66": "HID",
+    "A78": "HIE",
+    "A130": "HIS",
+    "A131": "HIS",
+    "A168": "HIE",
+    "A169": "HIS",
+    "A189": "HIS",
+    "A322": "HIS",
+    "A348": "HIS"
+   }
+  },
+  "ligand": {
+   "source": "benchmark/hdac8/crystal_ligand.mol2",
+   "heavy_atoms": 21,
+   "formal_charge_crystal": 0,
+   "formal_charge_start": 0,
+   "atoms_neutralised": [],
+   "donors_within_2_5_A_of_zinc_in_crystal": [
+    [
+     19,
+     "O",
+     2.41
+    ]
+   ],
+   "start_conformer": "ETKDG seed 7, MMFF94 minimised, hydrogens added",
+   "smiles_start": "Cn1cc(C(=O)Cc2ccccc2)cc1CCC(=O)NO"
+  },
+  "box": {
+   "centre": [
+    -30.594,
+    25.035,
+    -40.928
+   ],
+   "side_A": 26.0,
+   "centred_on": "the zinc that binds the crystal ligand"
+  },
+  "files": {
+   "box.txt": "4b182a8c404bcd33fe67d8cdc8e1b67f14a0cfe25b639f2c1046050e9480c6d5",
+   "crystal_ligand.sdf": "eba1ab8e51102821eba11158c43ec2c45c2cb2c642610580eba691e9858a39ec",
+   "receptor.pdb": "eee76516891027415ed9b27adf36a93f51c43e0df315602085b08cf206c29150",
+   "start_ligand.sdf": "2fff955f0a22cf81797ee4603dea60d676ed64661ac879965d0a327b995d0f47"
+  }
+ }
+}

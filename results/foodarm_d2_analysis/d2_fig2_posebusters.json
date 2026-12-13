@@ -1,0 +1,35 @@
+{
+ "pose_set": "GNINA custom file, foodarm_d2_gnina seeds 0-4, archive d2_poses_gnina.tgz sha256 3dbb2321",
+ "data_file": "d2_fig2_posebusters.csv",
+ "methods": [
+  "gnina"
+ ],
+ "rmsd_cut_A": 2.0,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "posebusters_tests_crystal_failed": [
+  "minimum_distance_to_protein"
+ ],
+ "pose_files": {
+  "gnina/2y2b/s0": "results/foodarm_d2_gnina/2y2b/s0/poses/00001_2y2b.sdf.gz",
+  "gnina/2y2b/s1": "results/foodarm_d2_gnina/2y2b/s1/poses/00001_2y2b.sdf.gz",
+  "gnina/2y2b/s2": "results/foodarm_d2_gnina/2y2b/s2/poses/00001_2y2b.sdf.gz",
+  "gnina/2y2b/s3": "results/foodarm_d2_gnina/2y2b/s3/poses/00001_2y2b.sdf.gz",
+  "gnina/2y2b/s4": "results/foodarm_d2_gnina/2y2b/s4/poses/00001_2y2b.sdf.gz",
+  "gnina/3hs4/s0": "results/foodarm_d2_gnina/3hs4/s0/poses/00001_3hs4.sdf.gz",
+  "gnina/3hs4/s1": "results/foodarm_d2_gnina/3hs4/s1/poses/00001_3hs4.sdf.gz",
+  "gnina/3hs4/s2": "results/foodarm_d2_gnina/3hs4/s2/poses/00001_3hs4.sdf.gz",
+  "gnina/3hs4/s3": "results/foodarm_d2_gnina/3hs4/s3/poses/00001_3hs4.sdf.gz",
+  "gnina/3hs4/s4": "results/foodarm_d2_gnina/3hs4/s4/poses/00001_3hs4.sdf.gz",
+  "gnina/hdac8/s0": "results/foodarm_d2_gnina/hdac8/s0/poses/00001_hdac8.sdf.gz",
+  "gnina/hdac8/s1": "results/foodarm_d2_gnina/hdac8/s1/poses/00001_hdac8.sdf.gz",
+  "gnina/hdac8/s2": "results/foodarm_d2_gnina/hdac8/s2/poses/00001_hdac8.sdf.gz",
+  "gnina/hdac8/s3": "results/foodarm_d2_gnina/hdac8/s3/poses/00001_hdac8.sdf.gz",
+  "gnina/hdac8/s4": "results/foodarm_d2_gnina/hdac8/s4/poses/00001_hdac8.sdf.gz"
+ }
+}
