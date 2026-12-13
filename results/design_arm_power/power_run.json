@@ -1,0 +1,68 @@
+{
+  "script": "design_arm_power.py",
+  "script_sha256": "e47d4a8fdc5c4298351c1833802b320059001a1ab218fcc56de5f142285427f2",
+  "args": {
+    "results": "results",
+    "out_dir": "results/design_arm_power",
+    "per_seed": "results/subsite_per_seed_ligands.csv",
+    "reps": 2000,
+    "boot": 20000,
+    "seed": 20261215,
+    "margin": 0.5,
+    "alpha": 0.05,
+    "ps_rel": 0.7,
+    "zn_rel": 0.25,
+    "k_random": 20
+  },
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "pandas": "3.0.5",
+  "python": "3.13.18",
+  "sigma_design": 0.33937709157477086,
+  "sigma_source": "direct per-seed SD, 21 ligands with 19 or more heavy atoms",
+  "seed_spread": {
+    "bands": [
+      {
+        "band": "<=12",
+        "n": 13,
+        "mean_sd": 0.24,
+        "median_sd": 0.213,
+        "max_sd": 0.635
+      },
+      {
+        "band": "13-18",
+        "n": 13,
+        "mean_sd": 0.191,
+        "median_sd": 0.184,
+        "max_sd": 0.456
+      },
+      {
+        "band": "19-25",
+        "n": 18,
+        "mean_sd": 0.24,
+        "median_sd": 0.165,
+        "max_sd": 0.643
+      },
+      {
+        "band": ">=26",
+        "n": 3,
+        "mean_sd": 0.934,
+        "median_sd": 1.084,
+        "max_sd": 1.314
+      }
+    ],
+    "ha19_pooled_rms_sd": 0.481,
+    "ha19_share_sd_over_1": 0.095
+  },
+  "sd_pair": 0.3210507286297332,
+  "sigma_tail": 0.9337898928673424,
+  "n_tail": 3,
+  "sd_pair_tail": 0.8833652386525058,
+  "zinc_base_rate": 0.334575260804769,
+  "inputs": {
+    "gate_comparison.csv": "274db3ea933f542c7c071b092e1e267a416906e1605ab76d279f669ae6221962",
+    "murnac_gate_library_screen.csv": "577eaa2e7b3e65ae0a30e862fe581aec0f160a7033234cc03edb102120e22528",
+    "round4_matched_pairs.csv": "b464b60649a8d5c009dc4189685aa3fc13ad5e5b9be61d0f194f40d1eeaf17fc",
+    "subsite_per_seed_ligands.csv": "7bd66531e852aabbf6a4c3d08e3efe296f22a25aaedf86c4d83d8cf52d49c494"
+  }
+}
