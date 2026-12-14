@@ -1,0 +1,51 @@
+{
+ "pose_set": "foodarm_d2_v2_gnina and foodarm_d2_v2_ad4zn, seeds 0 to 4, exhaustiveness 8, 9 modes requested, rebuilt receptors (d2_prepare_v2.py)",
+ "data_file": "d2_fig2_posebusters.csv",
+ "methods": [
+  "gnina",
+  "ad4zn"
+ ],
+ "rmsd_cut_A": 2.0,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "posebusters_tests_crystal_failed": [
+  "minimum_distance_to_protein"
+ ],
+ "pose_files": {
+  "gnina/2y2b/s0": "/home/claude/work/v2_stage/poses/foodarm_d2_gnina/2y2b/s0/poses/00001_2y2b.sdf.gz",
+  "gnina/2y2b/s1": "/home/claude/work/v2_stage/poses/foodarm_d2_gnina/2y2b/s1/poses/00001_2y2b.sdf.gz",
+  "gnina/2y2b/s2": "/home/claude/work/v2_stage/poses/foodarm_d2_gnina/2y2b/s2/poses/00001_2y2b.sdf.gz",
+  "gnina/2y2b/s3": "/home/claude/work/v2_stage/poses/foodarm_d2_gnina/2y2b/s3/poses/00001_2y2b.sdf.gz",
+  "gnina/2y2b/s4": "/home/claude/work/v2_stage/poses/foodarm_d2_gnina/2y2b/s4/poses/00001_2y2b.sdf.gz",
+  "gnina/3hs4/s0": "/home/claude/work/v2_stage/poses/foodarm_d2_gnina/3hs4/s0/poses/00001_3hs4.sdf.gz",
+  "gnina/3hs4/s1": "/home/claude/work/v2_stage/poses/foodarm_d2_gnina/3hs4/s1/poses/00001_3hs4.sdf.gz",
+  "gnina/3hs4/s2": "/home/claude/work/v2_stage/poses/foodarm_d2_gnina/3hs4/s2/poses/00001_3hs4.sdf.gz",
+  "gnina/3hs4/s3": "/home/claude/work/v2_stage/poses/foodarm_d2_gnina/3hs4/s3/poses/00001_3hs4.sdf.gz",
+  "gnina/3hs4/s4": "/home/claude/work/v2_stage/poses/foodarm_d2_gnina/3hs4/s4/poses/00001_3hs4.sdf.gz",
+  "gnina/hdac8/s0": "/home/claude/work/v2_stage/poses/foodarm_d2_gnina/hdac8/s0/poses/00001_hdac8.sdf.gz",
+  "gnina/hdac8/s1": "/home/claude/work/v2_stage/poses/foodarm_d2_gnina/hdac8/s1/poses/00001_hdac8.sdf.gz",
+  "gnina/hdac8/s2": "/home/claude/work/v2_stage/poses/foodarm_d2_gnina/hdac8/s2/poses/00001_hdac8.sdf.gz",
+  "gnina/hdac8/s3": "/home/claude/work/v2_stage/poses/foodarm_d2_gnina/hdac8/s3/poses/00001_hdac8.sdf.gz",
+  "gnina/hdac8/s4": "/home/claude/work/v2_stage/poses/foodarm_d2_gnina/hdac8/s4/poses/00001_hdac8.sdf.gz",
+  "ad4zn/2y2b/s0": "/home/claude/work/v2_stage/poses/foodarm_d2_ad4zn/2y2b/s0/out.sdf",
+  "ad4zn/2y2b/s1": "/home/claude/work/v2_stage/poses/foodarm_d2_ad4zn/2y2b/s1/out.sdf",
+  "ad4zn/2y2b/s2": "/home/claude/work/v2_stage/poses/foodarm_d2_ad4zn/2y2b/s2/out.sdf",
+  "ad4zn/2y2b/s3": "/home/claude/work/v2_stage/poses/foodarm_d2_ad4zn/2y2b/s3/out.sdf",
+  "ad4zn/2y2b/s4": "/home/claude/work/v2_stage/poses/foodarm_d2_ad4zn/2y2b/s4/out.sdf",
+  "ad4zn/3hs4/s0": "/home/claude/work/v2_stage/poses/foodarm_d2_ad4zn/3hs4/s0/out.sdf",
+  "ad4zn/3hs4/s1": "/home/claude/work/v2_stage/poses/foodarm_d2_ad4zn/3hs4/s1/out.sdf",
+  "ad4zn/3hs4/s2": "/home/claude/work/v2_stage/poses/foodarm_d2_ad4zn/3hs4/s2/out.sdf",
+  "ad4zn/3hs4/s3": "/home/claude/work/v2_stage/poses/foodarm_d2_ad4zn/3hs4/s3/out.sdf",
+  "ad4zn/3hs4/s4": "/home/claude/work/v2_stage/poses/foodarm_d2_ad4zn/3hs4/s4/out.sdf",
+  "ad4zn/hdac8/s0": "/home/claude/work/v2_stage/poses/foodarm_d2_ad4zn/hdac8/s0/out.sdf",
+  "ad4zn/hdac8/s1": "/home/claude/work/v2_stage/poses/foodarm_d2_ad4zn/hdac8/s1/out.sdf",
+  "ad4zn/hdac8/s2": "/home/claude/work/v2_stage/poses/foodarm_d2_ad4zn/hdac8/s2/out.sdf",
+  "ad4zn/hdac8/s3": "/home/claude/work/v2_stage/poses/foodarm_d2_ad4zn/hdac8/s3/out.sdf",
+  "ad4zn/hdac8/s4": "/home/claude/work/v2_stage/poses/foodarm_d2_ad4zn/hdac8/s4/out.sdf"
+ }
+}
