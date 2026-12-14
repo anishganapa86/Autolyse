@@ -537,6 +537,7 @@ Rules. The registered text is never edited in place. Each change is a new dated 
 |---|---|---|---|---|---|
 | none | | | | | |
 | A1 | 2026-12-12 | Custom scoring file retained. Engine and C5 unchanged. | 51943a6b039a83502c8ae0fda4e88fc7771b7045379ae334543ca756f727e705 | results/foodarm_d2, results/foodarm_d2_gnina and results/foodarm_d2_analysis, listed in docs/design_arm_manifest_2026-12-12.txt | foodarm-protocol-v1-a1 |
+| A2 | 2026-12-13 | D2 redocks rerun on rebuilt receptors under new foodarm_d2_v2 names. Custom scoring file retained. Engine and C5 unchanged. | 270fa18d9c9a096585698ee332dfabe65989e6b3a198139ae177c4d762d89951 | results/foodarm_d2, results/foodarm_d2_gnina and results/foodarm_d2_analysis (A1, kept and labelled superseded for results), results/foodarm_d2_v2, results/foodarm_d2_v2_gnina, results/foodarm_d2_v2_ad4zn and results/foodarm_d2_v2_analysis, listed in docs/design_arm_manifest_2026-12-13.txt | foodarm-protocol-v1-a2 |
 
 ### A1. D2 engine decision, 2026-12-12
 
@@ -551,6 +552,43 @@ AutoDock4Zn was not run when this entry was written. If it is run before any des
 The line D2 writes: "Method used: custom GNINA scoring file (configs/score_zn_w050.txt). Decided by: AutoDock4Zn arm not done; 0 of 3 zinc-coordinating complexes with top-pose RMSD of 2 A or less in at least 3 of 5 seeds for the custom file, PoseBusters pass rate not defined (no complex succeeded)."
 
 Outputs that existed on this date: results/foodarm_d2 (inputs), results/foodarm_d2_gnina (redock poses) and results/foodarm_d2_analysis (tables and figures), listed with every other top level entry in docs/design_arm_manifest_2026-12-12.txt. No design has been docked and no AutoDock4Zn output exists.
+
+### A2. D2 rerun on rebuilt receptors, 2026-12-13
+
+The custom scoring file (configs/score_zn_w050.txt, GNINA v1.3.3, SHA-256 39be5dadbb52196c81b1690f8324616f6976737ac201a1040990fc32066de42a) stays. The docking engine and the protonation convention C5 are unchanged for every design group. This entry changes no rule, test, comparator, number or piece of verdict wording, and it is dated before any design is docked. It follows the rule above for a bug found later: the output is rerun in full under new foodarm_ names, the entry says what changed, and the earlier output is kept and labelled. That rule names the docking wrapper. The fault here was in the receptor preparation step of the D2 redocks, and this entry treats it the same way.
+
+What was wrong. The receptor files behind the A1 redocks (results/foodarm_d2/inputs, inputs bundle SHA-256 6ac24d1db1a92098110d031b520b33cba1ce00b1300697fc61de84c0269ea3f1) came from pdb2pqr with its default hydrogen optimisation and debumping. The preparation script never compared the crystal zinc first shell with its output. The AutoDock4Zn pre-flight found the fault on 2026-12-13. In the 3HS4 receptor the His94 ring was flipped: the crystal NE2 lies 1.99 Å from the zinc and the prepared NE2 lay 2.74 Å away, so only two nitrogen binders stood within 2.5 Å and the zinc pseudo atom step wrote none. Comparing the three receptors with their crystal files then showed two more faults in the first shell. In HDAC8 the OD1 and OD2 labels of Asp255 were swapped and a proton sat on the zinc-binding oxygen (2.08 Å from the zinc). In 2Y2B the His34 ring atoms had shifted by 0.12 to 0.29 Å. A comparison of every heavy atom of the three original receptors with the crystal files found moves of more than 0.05 Å in His18, His34, His75 and Gln86 of 2Y2B, His15, His94 and His122 of 3HS4, and His39, His59, Asn124 and His322 of HDAC8. Only the His94 change was confirmed as a ring flip. The other moves were not classified.
+
+What changed. scripts/d2_prepare_v2.py (SHA-256 95d1b6a410e56c1052f24f41e10d80c23c9007a3b5928f9e8706c452e932a728) runs pdb2pqr with --noopt and --nodebump and removes the protons from zinc-binding Asp and Glu oxygens within 2.8 Å of the zinc. It stops if any heavy atom of a zinc-shell residue (a residue with a nitrogen, oxygen or sulfur atom within 2.8 Å of the zinc) moves more than 0.05 Å from the crystal, or if a first-shell distance differs from the crystal. The tolerance of 0.05 Å and the radius of 2.8 Å were set by this session, Anish to confirm. The rebuilt first-shell distances equal the crystal values: 2Y2B 1.96, 2.04, 2.05 and 2.47 Å; 3HS4 1.99, 1.99 and 2.01 Å; HDAC8 2.04, 2.05 and 2.08 Å. Only the three receptor files changed. The ligand files, the boxes and AH0_ideal.sdf are byte for byte the same as in A1, checked by SHA-256. The rebuilt inputs are in results/foodarm_d2_v2/inputs (bundle d2_inputs_v2.tar.gz, SHA-256 c75a4304ce6312400ffa7a85a70227d62f14f5662456f46229e10a55328ba7bf; checksum list SHA256SUMS, SHA-256 9b01275bea347d55a181025cab0e7ab0331a60314dfb449e936b35c817b73338). The record of the rebuild is docs/d2_v2_input_rebuild.md.
+
+| Complex | receptor.pdb SHA-256, A1 inputs | receptor.pdb SHA-256, rebuilt inputs |
+|---|---|---|
+| 2Y2B | 9dedff3df99c7e3ad483f203da08e6a7fb7937f8a3acf4603ac6f885a31c70b3 | 710800bf94708594660cc49f5a7283d77ea6c954e6c33f80d917a028c0d53630 |
+| 3HS4 | 7262d321d81f0de3957230701f09c9e9bd6f2367a57a219fd722289d46355b75 | 2488df72b238c2d833e6a132f51f6f4e092041c1de30d7a5ad31b69d036bf248 |
+| HDAC8 | eee76516891027415ed9b27adf36a93f51c43e0df315602085b08cf206c29150 | 3c71ac29fac951c7486627d29a3ac1ab224c84e862c4c2a8aef405d03910aef2 |
+
+Rerun. Both methods were run on the three complexes, seeds 0 to 4, with nine modes requested. The custom file ran under the A1 settings (GNINA v1.3.3, no CNN, exhaustiveness 8; scripts/d2_run_gnina_v2.sh, SHA-256 1fd10b8dd2ab63af4af323669eec1e82327dab7d3cc30e271cf922f18f6c847c). AutoDock4Zn ran as Vina 1.2.7 with --scoring ad4 on AutoGrid maps, with zinc pseudo atoms from the example scripts of the AutoDock Vina repository at commit 728bdfc6303d2afa230bec14fac7a403b9627ff9, at exhaustiveness 8 to match the GNINA arm (set by this session, Anish to confirm; scripts/d2_run_ad4zn_v2.sh, SHA-256 293aff4edad7adcf4e95a5a2c5d6fce566887d5420e0a0096c3c06ed32b03ed6). Vina returned 5 modes per seed for 3HS4 and 9 for the other two, so best of nine for 3HS4 is best of five. The pose sets are results/foodarm_d2_v2_gnina (archive d2_v2_poses_gnina.tgz, SHA-256 edde3eea4314407b7606a80eae382c1ddc32ee49602e49dcb31eef725f11b002) and results/foodarm_d2_v2_ad4zn (archive d2_v2_poses_ad4zn.tgz, SHA-256 12682b377718762b9e9686a229277ce8f84ca9b7d0f537f7b1d85cf501b0c7a2). The analysis is results/foodarm_d2_v2_analysis (bundle d2_v2_analysis.tgz, SHA-256 bb134f1ce43601c4a8b60df815fc1ba83078d50ca2ba4775116260faad448e95). It was made with scripts/d2_analyze.py (SHA-256 f455bef00a86b91d1d7dc10a71ed9f0916d6712fdff704bf26f9d26c15894870) and scripts/d2_figures.py (SHA-256 2e7601f794777f146d1cec3d58430f55f51aeed4b60d6c3071bb2a2797d87fa3), unchanged from A1. The results record is docs/d2_v2_results.md (SHA-256 69e9d454057ee495af5907af888ff4ebd8c0cad0318e975fca07f1ac7315b1f8).
+
+| Method | Complexes with top pose within 2 Å in at least 3 of 5 seeds | Runs with top pose within 2 Å | Runs with best pose within 2 Å | PoseBusters pass rate in those complexes |
+|---|---|---|---|---|
+| Custom GNINA file | 0 of 3 | 0 of 15 | 10 of 15 | not defined |
+| AutoDock4Zn | 1 of 3 (3HS4) | 5 of 15 | 10 of 15 | 5 of 5 |
+
+| Complex (ligand heavy atoms) | Custom file, top-pose RMSD median (range), Å | AutoDock4Zn, top-pose RMSD median (range), Å |
+|---|---|---|
+| 2Y2B (19) | 3.96 (3.91 to 4.01) | 5.09 (5.08 to 5.10) |
+| 3HS4 (13) | 5.43 (5.41 to 5.50) | 1.77 (1.72 to 1.81) |
+| HDAC8 (21) | 3.04 (2.55 to 8.35) | 8.47 (8.18 to 8.76) |
+
+PoseBusters. Every top pose of both methods passes every counted test (15 of 15 each). The 2Y2B crystal ligand fails minimum_distance_to_protein, also on the rebuilt receptor, as in A1, and that test is excluded for both methods. The pass rate therefore does not separate the methods.
+
+Effect on A1. The A1 decision and its basis stand. Section 9.1 fixes the status quo when fewer than 6 zinc-coordinating complexes can be redocked. Three could be, and AutoDock4Zn succeeds on 1 more complex than the custom file where the rule needs 3 more. The A1 text is not edited. Its pose statements for the custom file came from the receptors with the faults above. On the rebuilt receptors the custom file gives 0 of 3 complexes, 0 of 15 runs with the top pose within 2 Å (A1 stated 1 of 15) and 10 of 15 with the best pose within 2 Å (A1 stated 10 of 15). The folders results/foodarm_d2, results/foodarm_d2_gnina and results/foodarm_d2_analysis are kept as the record of what A1 was decided on and are labelled by this entry as superseded for results by the foodarm_d2_v2 folders. The AutoDock4Zn arm that A1 reported as not run is now done and is reported as context, as A1 said it would be.
+
+The line D2 writes: "Method used: custom GNINA scoring file (configs/score_zn_w050.txt). Decided by: only 3 zinc-coordinating complexes could be redocked, fewer than the 6 that D1 Section 9.1 needs before the method can change, so the status quo stands; 0 of 3 complexes with top-pose RMSD of 2 A or less in at least 3 of 5 seeds for the custom file against 1 of 3 for AutoDock4Zn, PoseBusters pass rate not defined (no complex succeeded) against 5 of 5."
+
+Not done. AutoDock4Zn was run at one exhaustiveness. A run at another value would be reported as context, labelled as made after these RMSDs were seen, and could not change the decision, because fewer than 6 complexes are available. Why AutoDock4Zn places the ligand donor far from the zinc on 2Y2B and HDAC8 was not examined, and its ligand preparation was not tested as a cause. Why the custom file fails to rank the near-crystal pose first on 3HS4 was not examined either, and the receptor fault is excluded as the cause, because the 3HS4 top pose is still about 5.4 Å from the crystal pose on the rebuilt receptor.
+
+Outputs that existed on this date: results/foodarm_d2, results/foodarm_d2_gnina, results/foodarm_d2_analysis, results/foodarm_d2_v2, results/foodarm_d2_v2_gnina, results/foodarm_d2_v2_ad4zn and results/foodarm_d2_v2_analysis, listed with every other top level entry in docs/design_arm_manifest_2026-12-13.txt. No design has been docked.
 
 ## Appendix A. Docking checklist built from Bender and colleagues (2021)
 
