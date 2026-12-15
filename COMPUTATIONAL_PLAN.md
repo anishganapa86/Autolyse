@@ -127,8 +127,20 @@ science-fair work, because 1 ns cannot support a stability claim.
 
 ## Explicitly not doing
 
-- **AutoDock4Zn** — 43–46% redocking success with 26% false positives in two
-  benchmarks.
+- **AutoDock4Zn** stays out of the design arm engine. In D2 the custom scoring
+  file and AutoDock4Zn each redocked three zinc complexes (2Y2B chain A, 3HS4
+  and HDAC8, five seeds each; details in `docs/d2_v2_results.md`), on receptors
+  rebuilt after a preparation fault was found (protocol Section 14, A2). The
+  count of complexes with the top-ranked pose within 2 Å of the crystal ligand
+  in at least 3 of 5 seeds was 0 of 3 for the custom file and 1 of 3 for
+  AutoDock4Zn. Every top pose of both methods passed PoseBusters, so the pass
+  rate did not separate them. Both methods placed a pose within 2 Å among the
+  poses written (at most nine) in 10 of 15 seed runs, so most failures were
+  failures of ranking. With three eligible complexes, fewer than the six the
+  registered rule needs, the custom file stays, and three complexes cannot
+  separate the methods. The earlier literature figures for AutoDock4Zn (43 to 46
+  percent redocking success, 26 percent false positives) come from other
+  benchmarks and are not a result of this project.
 - **Larger conformer ensembles** — verdicts already reproduce.
 - **Whole-food or extract screening** — the counter-screen shows chelation does
   not discriminate between zinc metalloenzymes, so adding more polyphenol
