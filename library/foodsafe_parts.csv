@@ -1,0 +1,54 @@
+part_id,name,cas,smiles,role,attach_via,inventory_status,inventory_name,notes
+Z01,protocatechuic acid,99-50-3,OC(=O)c1ccc(O)c(O)c1,zinc_binder,COOH (catechol stays free),in_repo_inventory,"3,4-DIHYDROXYBENZOIC ACID",catechol alert expected; accept and report
+Z02,L-malic acid,97-67-6,OC(=O)CC(O)C(=O)O,zinc_binder,one COOH,in_repo_inventory,L-MALIC ACID,weak carboxylate/hydroxyl binder; stereo not encoded
+Z03,citric acid,77-92-9,OC(=O)CC(O)(CC(=O)O)C(=O)O,zinc_binder,one or two COOH,in_repo_inventory,CITRIC ACID,weak binder
+Z04,L-tartaric acid,87-69-4,OC(=O)C(O)C(O)C(=O)O,zinc_binder,one COOH,in_repo_inventory,"TARTARIC ACID, L",weak binder; stereo not encoded
+Z05,lactic acid,50-21-5,CC(O)C(=O)O,zinc_binder,COOH,in_repo_inventory,LACTIC ACID,weak binder; stereo not encoded
+Z06,pyruvic acid,127-17-3,CC(=O)C(=O)O,zinc_binder,COOH,in_repo_inventory,PYRUVIC ACID,alpha-keto acid; hydrates in water
+Z07,L-histidine,71-00-1,NC(Cc1cnc[nH]1)C(=O)O,zinc_binder,COOH or NH2 (imidazole stays free),in_repo_inventory,L-HISTIDINE,imidazole is the zinc ligand; stereo not encoded
+Z08,L-cysteine,52-90-4,NC(CS)C(=O)O,zinc_binder,COOH or NH2 (thiol stays free),in_repo_inventory,L-CYSTEINE,thiol alert; oxidizes to cystine; stereo not encoded
+Z09,salicylic acid,69-72-7,OC(=O)c1ccccc1O,zinc_binder,COOH,in_repo_inventory,SALICYLIC ACID,listed for specific uses; check limits
+Z10,maltol,118-71-8,Cc1occc(=O)c1O,zinc_binder,none (the chelating OH is the binder),in_repo_inventory,MALTOL,standalone only; esterifying the OH masks the binder
+Z11,ethyl maltol,4940-11-8,CCc1occc(=O)c1O,zinc_binder,none (the chelating OH is the binder),in_repo_inventory,ETHYL MALTOL,standalone only; esterifying the OH masks the binder
+Z12,propyl gallate,121-79-9,CCCOC(=O)c1cc(O)c(O)c(O)c1,zinc_binder,pre-built ester,in_repo_inventory,PROPYL GALLATE,hydrolysis product gallic acid is NOT in the repo inventory; eligibility pending
+Z13,octyl gallate,1034-01-1,CCCCCCCCOC(=O)c1cc(O)c(O)c(O)c1,zinc_binder,pre-built ester,in_repo_inventory,OCTYL GALLATE,membrane-active; same gallic acid caveat
+Z14,dodecyl gallate,1166-52-5,CCCCCCCCCCCCOC(=O)c1cc(O)c(O)c(O)c1,zinc_binder,pre-built ester,in_repo_inventory,DODECYL GALLATE,membrane-active; same gallic acid caveat
+Z15,D-gluconic acid,526-95-4,OCC(O)C(O)C(O)C(O)C(=O)O,zinc_binder,COOH,in_repo_inventory,D-GLUCONIC ACID,polyol acid; stereo not encoded
+F01,thymol,89-83-8,CC(C)c1ccc(C)cc1O,hydrophobic,phenol OH,in_repo_inventory,THYMOL,
+F02,carvacrol,499-75-2,Cc1ccc(C(C)C)cc1O,hydrophobic,phenol OH,in_repo_inventory,CARVACROL,
+F03,eugenol,97-53-0,C=CCc1ccc(O)c(OC)c1,hydrophobic,phenol OH,in_repo_inventory,EUGENOL,
+F04,vanillin,121-33-5,COc1cc(C=O)ccc1O,hydrophobic,phenol OH,in_repo_inventory,VANILLIN,aldehyde alert
+F05,cinnamic acid,621-82-9,OC(=O)C=Cc1ccccc1,hydrophobic,COOH,in_repo_inventory,CINNAMIC ACID,Michael acceptor alert
+F06,benzoic acid,65-85-0,OC(=O)c1ccccc1,hydrophobic,COOH,in_repo_inventory,BENZOIC ACID,
+F07,vanillic acid,121-34-6,COc1cc(C(=O)O)ccc1O,hydrophobic,COOH or phenol OH,in_repo_inventory,VANILLIC ACID,
+F08,sorbic acid,110-44-1,CC=CC=CC(=O)O,hydrophobic,COOH,in_repo_inventory,SORBIC ACID,
+F09,lauric acid,143-07-7,CCCCCCCCCCCC(=O)O,hydrophobic,COOH,in_repo_inventory,LAURIC ACID,long chain; membrane effects likely confound any biofilm readout
+F10,L-phenylalanine,63-91-2,NC(Cc1ccccc1)C(=O)O,hydrophobic,COOH or NH2,in_repo_inventory,L-PHENYLALANINE,stereo not encoded
+F11,L-tyrosine,60-18-4,NC(Cc1ccc(O)cc1)C(=O)O,hydrophobic,COOH or NH2 or phenol OH,in_repo_inventory,L-TYROSINE,stereo not encoded
+F12,L-tryptophan,73-22-3,NC(Cc1c[nH]c2ccccc12)C(=O)O,hydrophobic,COOH or NH2,in_repo_inventory,L-TRYPTOPHAN,stereo not encoded
+L01,glycerin,56-81-5,OCC(O)CO,linker,OH,in_repo_inventory,GLYCERIN,
+L02,propylene glycol,57-55-6,CC(O)CO,linker,OH,in_repo_inventory,PROPYLENE GLYCOL,
+L03,ethanol,64-17-5,CCO,linker,OH,in_repo_inventory,ETHYL ALCOHOL,cap only
+L04,succinic acid,110-15-6,OC(=O)CCC(=O)O,linker,COOH,in_repo_inventory,SUCCINIC ACID,
+L05,fumaric acid,110-17-8,OC(=O)C=CC(=O)O,linker,COOH,in_repo_inventory,FUMARIC ACID,Michael acceptor alert
+L06,glycine,56-40-6,NCC(=O)O,linker,COOH or NH2,in_repo_inventory,GLYCINE,amide link does not hydrolyze like an ester
+L07,L-alanine,56-41-7,CC(N)C(=O)O,linker,COOH or NH2,in_repo_inventory,L-ALANINE,stereo not encoded
+L08,L-aspartic acid,56-84-8,NC(CC(=O)O)C(=O)O,linker,COOH or NH2,in_repo_inventory,L-ASPARTIC ACID,stereo not encoded
+L09,L-glutamic acid,56-86-0,NC(CCC(=O)O)C(=O)O,linker,COOH or NH2,in_repo_inventory,L-GLUTAMIC ACID,stereo not encoded
+X01,gallic acid,149-91-7,OC(=O)c1cc(O)c(O)c(O)c1,excluded,,not_found_in_repo_inventory,,most natural pyrogallol head; status needs primary-source check
+X02,methyl gallate,99-24-1,COC(=O)c1cc(O)c(O)c(O)c1,excluded,,not_found_in_repo_inventory,,published antibiofilm hit (Campbell 2020); status needs primary-source check
+X03,kojic acid,501-30-4,O=c1cc(CO)occ1O,excluded,,not_found_in_repo_inventory,,restricted in EU/UK cosmetics (endocrine concern); keep out
+X04,caffeic acid,331-39-5,OC(=O)C=Cc1ccc(O)c(O)c1,excluded,,not_found_in_repo_inventory,,
+X05,ferulic acid,537-98-4,COc1cc(C=CC(=O)O)ccc1O,excluded,,not_found_in_repo_inventory,,
+X06,p-coumaric acid,501-98-4,OC(=O)C=Cc1ccc(O)cc1,excluded,,not_found_in_repo_inventory,,only the ortho isomer is listed
+X07,D-glucosamine HCl,66-84-2,NC1C(O)OC(CO)C(O)C1O,excluded,,not_found_in_repo_inventory,,sold as a supplement; food-additive status not confirmed
+X08,N-acetylglucosamine,7512-17-6,CC(=O)NC1C(O)OC(CO)C(O)C1O,excluded,,not_found_in_repo_inventory,,
+X09,N-acetyl-L-cysteine,616-91-1,CC(=O)NC(CS)C(=O)O,excluded,,not_found_in_repo_inventory,,
+X10,quercetin,117-39-5,O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12,excluded,,not_found_in_repo_inventory,,
+X11,hydroxytyrosol,10597-60-1,OCCc1ccc(O)c(O)c1,excluded,,not_found_in_repo_inventory,,
+X12,monolaurin,142-18-7,CCCCCCCCCCCC(=O)OCC(O)CO,excluded,,not_found_in_repo_inventory,,
+X13,glycolic acid,79-14-1,OCC(=O)O,excluded,,not_found_in_repo_inventory,,
+X14,catechin,154-23-4,C1[C@@H]([C@H](OC2=CC(=CC(=C21)O)O)C3=CC(=C(C=C3)O)O)O,excluded,,not_found_in_repo_inventory,,"catechin: no entry in the repo inventory copy by CAS or name. ID provisional, added 2026-12-15; SMILES from PubChem CID 9064"
+X15,ellagic acid,476-66-4,C1=C2C3=C(C(=C1O)O)OC(=O)C4=CC(=C(C(=C43)OC2=O)O)O,excluded,,not_found_in_repo_inventory,,"ellagic acid: no entry in the repo inventory copy by CAS or name. ID provisional, added 2026-12-15; SMILES from PubChem CID 5281855"
+X16,phytic acid,83-86-3,C1(C(C(C(C(C1OP(=O)(O)O)OP(=O)(O)O)OP(=O)(O)O)OP(=O)(O)O)OP(=O)(O)O)OP(=O)(O)O,excluded,,not_found_in_repo_inventory,,"phytic acid: no entry for CAS 83-86-3 in the repo inventory copy; CALCIUM PHYTATE (7776-28-5) is a different substance. ID provisional, added 2026-12-15; SMILES from PubChem CID 890"
+X17,resveratrol,501-36-0,C1=CC(=CC=C1/C=C/C2=CC(=CC(=C2)O)O)O,excluded,,not_found_in_repo_inventory,,"resveratrol: no entry in the repo inventory copy by CAS or name. ID provisional, added 2026-12-15; SMILES from PubChem CID 445154"
