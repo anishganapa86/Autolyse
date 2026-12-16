@@ -1,0 +1,339 @@
+
+       _______________________________________________________
+
+__________//____________________________/////_________________/________
+_________/__/____________/_____________/______________/_______/________
+________/____/___________/_____________/______________________/________
+________/____/__/_____/_/////___/////__/__////_/_///__/__////_/________
+_______/______/_/_____/__/_____/_____/_/_____/_//___/_/_/____//________
+_______////////_/_____/__/_____/_____/_/_____/_/______/_/_____/________
+_______/______/_/____//__/___/_/_____/_/_____/_/______/_/____//________
+_______/______/__////_/___///___/////___/////__/______/__////_/________
+
+       _______________________________________________________
+
+                                ______
+                               /      \
+                              /        \
+                             /          \
+                             \    /\    /
+                              \  /  \  /
+                               \/ /\ \/
+                                 /  \
+                                /____\
+
+
+                ______________________________________ 
+               |                                      |
+               |            AutoGrid 4.2.7.x.2019-07-11         |
+               |                                      |
+               |        Garrett M. Morris, TSRI       |
+               |            Ruth Huey, TSRI           |
+               |        David S. Goodsell, TSRI       |
+               |         Arthur J. Olson, TSRI        |
+               |     (MODIFIED VERSION DUAL HB)       |
+               |                                      |
+               |        (C) 1989-2009, TSRI           |
+               |   The Scripps Research Institute     |
+               |______________________________________|
+
+                ______________________________________ 
+               |                                      |
+               | Calculation of van der Waals, H-Bond,|
+               |   Electrostatic Potential Energy, &  |
+               |   Desolvation Free Energy Grid Maps  |
+               |             for AutoDock             |
+               | For help, email autodock@scripps.edu |
+               |______________________________________|
+
+
+
+
+                           $Revision: 1.145 $
+Compilation parameters:  NUM_RECEPTOR_TYPES=20 NEINT=2048
+  AG_MAX_ATOMS=100000  MAX_MAPS=128 NDIEL=16384 MAX_ATOM_TYPES=126
+        e_vdW_Hb table has 32514048 entries of size 8
+Maximum number of maps that can be computed = 128 (defined by MAX_MAPS in "autocomm.h").
+  Non-bond cutoff for internal energy calculation (NBC): 8.00
+  Optimize internal energy scoring (USE_8A_NBCUTOFF):  yes
+  Faster search for nearby atoms (USE_BHTREE):  yes
+  Run calculations in parallel if possible (_OPENMP):  yes
+This file was created at:			6:36 44" a.m., 12/14/2026
+                   using:			"Anish-PC"
+
+
+GPF> npts 70 70 70                        # num.grid points in xyz
+
+Number of grid points in x-direction:	71
+Number of grid points in y-direction:	71
+Number of grid points in z-direction:	71
+
+GPF> parameter_file AD4Zn.dat             # force field default parameter file
+Using read_parameter_library() to try to open and read "AD4Zn.dat".
+
+GPF> gridfld protein_tz.maps.fld          # grid_data_file
+
+Creating (AVS-readable) grid maps file : protein_tz.maps.fld
+
+Creating (AVS-readable) grid-coordinates extrema file : protein_tz.maps.xyz
+
+GPF> spacing 0.375                        # spacing(A)
+Grid Spacing :			0.375 Angstrom
+
+GPF> receptor_types A C TZ NA ZN OA N SA HD # receptor atom types
+GPF> ligand_types A C NA OA N S HD        # ligand atom types
+Allocated space for 10 gridmap objects
+16 CPU threads will be used for calculation
+
+Atom type names for ligand atom types 1-7 used for ligand-atom affinity grid maps:
+
+			Atom type number 0 corresponds to atom type name "A".
+			Atom type number 1 corresponds to atom type name "C".
+			Atom type number 2 corresponds to atom type name "NA".
+			Atom type number 3 corresponds to atom type name "OA".
+			Atom type number 4 corresponds to atom type name "N".
+			Atom type number 5 corresponds to atom type name "S".
+			Atom type number 6 corresponds to atom type name "HD".
+
+
+GPF> receptor protein_tz.pdbqt            # macromolecule
+
+Receptor Input File :	protein_tz.pdbqt
+
+Receptor Atom Type Assignments:
+
+
+Maximum partial atomic charge found = +0.349 e
+Minimum partial atomic charge found = -0.549 e
+
+Atom	Atom	Number of this Type
+Type	 ID 	 in Receptor
+____	____	___________________
+ 0	 A		   209
+ 1	 C		  1106
+ 2	 TZ		     1
+ 3	 NA		    11
+ 4	 ZN		     1
+ 5	 OA		   380
+ 6	 N		   341
+ 7	 SA		     2
+ 8	 HD		   448
+
+Total number of atoms :		2499 atoms 
+Total charge :			-0.00 e
+
+
+Receptor coordinates fit within the following volume:
+
+                   _______(16.4, 21.2, 43.7)
+                  /|     /|
+                 / |    / |
+                /______/  |
+                |  |___|__| Midpoint = (-7.0, -0.3, 16.4)
+                |  /   |  /
+                | /    | /
+                |/_____|/
+(-30.5, -21.8, -10.9)      
+
+Maximum coordinates :		(16.434, 21.224, 43.744)
+Minimum coordinates :		(-30.459, -21.794, -10.859)
+
+
+GPF> gridcenter -6.720 -1.684 15.288      # xyz-coordinates or auto
+
+Grid maps will be centered on user-defined coordinates:
+
+		(-6.720, -1.684, 15.288)
+
+Grid maps will cover the following volume:
+
+                   _______(6.4, 11.4, 28.4)
+                  /|     /|
+                 / |    / |
+                /______/  |
+                |  |___|__| Midpoint = (-6.7, -1.7, 15.3)
+                |  /   |  /
+                | /    | /
+                |/_____|/
+(-19.8, -14.8, 2.2)      
+
+Grid map x-dimension :		26.2 Angstroms
+Grid map y-dimension :		26.2 Angstroms
+Grid map z-dimension :		26.2 Angstroms
+
+Maximum coordinates :		(6.405, 11.441, 28.413)
+Minimum coordinates :		(-19.845, -14.809, 2.163)
+
+GPF> smooth 0.5                           # store minimum energy w/in rad(A)
+
+Potentials will be smoothed by: 0.500 Angstrom
+
+GPF> map protein_tz.A.map                 # atom-specific affinity map
+
+Output Grid Map 1:   protein_tz.A.map
+
+GPF> map protein_tz.C.map                 # atom-specific affinity map
+
+Output Grid Map 2:   protein_tz.C.map
+
+GPF> map protein_tz.NA.map                # atom-specific affinity map
+
+Output Grid Map 3:   protein_tz.NA.map
+
+GPF> map protein_tz.OA.map                # atom-specific affinity map
+
+Output Grid Map 4:   protein_tz.OA.map
+
+GPF> map protein_tz.N.map                 # atom-specific affinity map
+
+Output Grid Map 5:   protein_tz.N.map
+
+GPF> map protein_tz.S.map                 # atom-specific affinity map
+
+Output Grid Map 6:   protein_tz.S.map
+
+GPF> map protein_tz.HD.map                # atom-specific affinity map
+
+Output Grid Map 7:   protein_tz.HD.map
+
+GPF> elecmap protein_tz.e.map             # electrostatic potential map
+
+Output Electrostatic Potential Energy Grid Map: protein_tz.e.map
+
+GPF> dsolvmap protein_tz.d.map              # desolvation potential map
+
+Output Desolvation Free Energy Grid Map: protein_tz.d.map
+
+GPF> dielectric -0.1465                   # <0, AD4 distance-dep.diel;>0, constant
+
+Using *distance-dependent* dielectric function of Mehler and Solmajer, Prot.Eng.4, 903-910.
+
+GPF> nbp_r_eps 0.25 23.2135 12 6 NA TZ
+
+ nbp_r_eps or nbp_coeffs: map_index(NA)= 2  rec_index(TZ)= 2
+
+Overriding non-bonded interaction energies for docking calculation;
+GPF> nbp_r_eps 2.1   3.8453 12 6 OA Zn
+
+Overriding non-bonded interaction energies for docking calculation;
+GPF> nbp_r_eps 2.25  7.5914 12 6 SA Zn
+
+Overriding non-bonded interaction energies for docking calculation;
+GPF> nbp_r_eps 1.0   0.0    12 6 HD Zn
+
+Overriding non-bonded interaction energies for docking calculation;
+GPF> nbp_r_eps 2.0   0.0060 12 6 NA Zn
+
+Overriding non-bonded interaction energies for docking calculation;
+GPF> nbp_r_eps 2.0   0.2966 12 6  N Zn
+
+Overriding non-bonded interaction energies for docking calculation;
+
+>>> Closing the grid parameter file (GPF)... <<<
+
+________________________________________________________________________________
+
+
+
+Calculating Pairwise Interaction Energies
+Beginning grid calculations.
+
+Calculating 9 grids over 357911 elements, around 2499 receptor atoms.
+
+                    Percent   Estimated Time  Time/this plane
+XY-plane  Z-coord   Done      Remaining       Real, User, System
+            /Ang              /sec            /sec
+________  ________  ________  ______________  __________________________
+
+    -35      2.163     1.4%            7.00s  Real= 0.10,  CPU= 1.43,  System= 0.01
+    -34      2.538     2.8%            6.90s  Real= 0.10,  CPU= 1.55,  System= 0.01
+    -33      2.913     4.2%            6.80s  Real= 0.10,  CPU= 1.55,  System= 0.01
+    -32      3.288     5.6%            6.70s  Real= 0.10,  CPU= 1.56,  System= 0.01
+    -31      3.663     7.0%            7.26s  Real= 0.11,  CPU= 1.61,  System= 0.01
+    -30      4.038     8.5%            7.15s  Real= 0.11,  CPU= 1.61,  System= 0.01
+    -29      4.413     9.9%            7.04s  Real= 0.11,  CPU= 1.62,  System= 0.01
+    -28      4.788    11.3%            6.93s  Real= 0.11,  CPU= 1.62,  System= 0.01
+    -27      5.163    12.7%            6.82s  Real= 0.11,  CPU= 1.62,  System= 0.01
+    -26      5.538    14.1%            6.71s  Real= 0.11,  CPU= 1.62,  System= 0.01
+    -25      5.913    15.5%            6.60s  Real= 0.11,  CPU= 1.67,  System= 0.01
+    -24      6.288    16.9%            6.49s  Real= 0.11,  CPU= 1.67,  System= 0.01
+    -23      6.663    18.3%            6.38s  Real= 0.11,  CPU= 1.68,  System= 0.01
+    -22      7.038    19.7%            6.84s  Real= 0.12,  CPU= 1.73,  System= 0.01
+    -21      7.413    21.1%            6.72s  Real= 0.12,  CPU= 1.74,  System= 0.01
+    -20      7.788    22.5%            6.60s  Real= 0.12,  CPU= 1.80,  System= 0.01
+    -19      8.163    23.9%            5.40s  Real= 0.10,  CPU= 1.55,  System= 0.02
+    -18      8.538    25.4%            5.30s  Real= 0.10,  CPU= 1.55,  System= 0.02
+    -17      8.913    26.8%            5.72s  Real= 0.11,  CPU= 1.62,  System= 0.02
+    -16      9.288    28.2%            5.10s  Real= 0.10,  CPU= 1.56,  System= 0.02
+    -15      9.663    29.6%            5.00s  Real= 0.10,  CPU= 1.60,  System= 0.02
+    -14     10.038    31.0%            5.39s  Real= 0.11,  CPU= 1.67,  System= 0.02
+    -13     10.413    32.4%            4.80s  Real= 0.10,  CPU= 1.61,  System= 0.02
+    -12     10.788    33.8%            4.70s  Real= 0.10,  CPU= 1.61,  System= 0.02
+    -11     11.163    35.2%            5.06s  Real= 0.11,  CPU= 1.68,  System= 0.02
+    -10     11.538    36.6%            4.95s  Real= 0.11,  CPU= 1.73,  System= 0.02
+     -9     11.913    38.0%            4.84s  Real= 0.11,  CPU= 1.68,  System= 0.02
+     -8     12.288    39.4%            4.30s  Real= 0.10,  CPU= 1.67,  System= 0.02
+     -7     12.663    40.8%            4.62s  Real= 0.11,  CPU= 1.74,  System= 0.02
+     -6     13.038    42.3%            4.51s  Real= 0.11,  CPU= 1.75,  System= 0.02
+     -5     13.413    43.7%            4.80s  Real= 0.12,  CPU= 1.81,  System= 0.02
+     -4     13.788    45.1%            4.68s  Real= 0.12,  CPU= 1.80,  System= 0.03
+     -3     14.163    46.5%            3.80s  Real= 0.10,  CPU= 1.68,  System= 0.01
+     -2     14.538    47.9%            4.07s  Real= 0.11,  CPU= 1.63,  System= 0.01
+     -1     14.913    49.3%            3.60s  Real= 0.10,  CPU= 1.62,  System= 0.01
+      0     15.288    50.7%            3.50s  Real= 0.10,  CPU= 1.62,  System= 0.01
+      1     15.663    52.1%            3.74s  Real= 0.11,  CPU= 1.62,  System= 0.02
+      2     16.038    53.5%            3.63s  Real= 0.11,  CPU= 1.67,  System= 0.02
+      3     16.413    54.9%            3.52s  Real= 0.11,  CPU= 1.68,  System= 0.02
+      4     16.788    56.3%            3.41s  Real= 0.11,  CPU= 1.68,  System= 0.02
+      5     17.163    57.7%            3.00s  Real= 0.10,  CPU= 1.62,  System= 0.02
+      6     17.538    59.2%            2.90s  Real= 0.10,  CPU= 1.62,  System= 0.02
+      7     17.913    60.6%            2.80s  Real= 0.10,  CPU= 1.62,  System= 0.02
+      8     18.288    62.0%            3.24s  Real= 0.12,  CPU= 1.75,  System= 0.02
+      9     18.663    63.4%            2.86s  Real= 0.11,  CPU= 1.68,  System= 0.02
+     10     19.038    64.8%            3.00s  Real= 0.12,  CPU= 1.74,  System= 0.02
+     11     19.413    66.2%            2.64s  Real= 0.11,  CPU= 1.80,  System= 0.02
+     12     19.788    67.6%            2.53s  Real= 0.11,  CPU= 1.75,  System= 0.01
+     13     20.163    69.0%            2.42s  Real= 0.11,  CPU= 1.62,  System= 0.01
+     14     20.538    70.4%            2.10s  Real= 0.10,  CPU= 1.62,  System= 0.01
+     15     20.913    71.8%            2.00s  Real= 0.10,  CPU= 1.56,  System= 0.00
+     16     21.288    73.2%            2.09s  Real= 0.11,  CPU= 1.68,  System= 0.01
+     17     21.663    74.6%            1.98s  Real= 0.11,  CPU= 1.68,  System= 0.01
+     18     22.038    76.1%            1.70s  Real= 0.10,  CPU= 1.50,  System= 0.00
+     19     22.413    77.5%            1.60s  Real= 0.10,  CPU= 1.57,  System= 0.00
+     20     22.788    78.9%            1.50s  Real= 0.10,  CPU= 1.62,  System= 0.00
+     21     23.163    80.3%            1.54s  Real= 0.11,  CPU= 1.67,  System= 0.00
+     22     23.538    81.7%            1.43s  Real= 0.11,  CPU= 1.65,  System= 0.00
+     23     23.913    83.1%            1.32s  Real= 0.11,  CPU= 1.71,  System= 0.00
+     24     24.288    84.5%            1.10s  Real= 0.10,  CPU= 1.52,  System= 0.00
+     25     24.663    85.9%            0.90s  Real= 0.09,  CPU= 1.34,  System= 0.00
+     26     25.038    87.3%            0.90s  Real= 0.10,  CPU= 1.43,  System= 0.00
+     27     25.413    88.7%            0.80s  Real= 0.10,  CPU= 1.55,  System= 0.00
+     28     25.788    90.1%            0.77s  Real= 0.11,  CPU= 1.57,  System= 0.00
+     29     26.163    91.5%            0.36s  Real= 0.06,  CPU= 0.50,  System= 0.00
+     30     26.538    93.0%            0.30s  Real= 0.06,  CPU= 0.33,  System= 0.00
+     31     26.913    94.4%            0.24s  Real= 0.06,  CPU= 0.11,  System= 0.01
+     32     27.288    95.8%            0.18s  Real= 0.06,  CPU= 0.10,  System= 0.01
+     33     27.663    97.2%            0.12s  Real= 0.06,  CPU= 0.11,  System= 0.00
+     34     28.038    98.6%            0.05s  Real= 0.05,  CPU= 0.10,  System= 0.00
+     35     28.413   100.0%            0.00s  Real= 0.05,  CPU= 0.06,  System= 0.01
+
+Grid	Atom	Minimum   	Maximum
+Map 	Type	Energy    	Energy 
+		(kcal/mol)	(kcal/mol)
+____	____	_____________	_____________
+ 1	 A	   -0.95	 2.02e+05
+ 2	 C	   -1.06	 2.02e+05
+ 3	 NA	   -4.63	 2.01e+05
+ 4	 OA	   -2.18	 2.00e+05
+ 5	 N	   -1.02	 2.01e+05
+ 6	 S	   -1.32	 2.03e+05
+ 7	 HD	   -0.73	 1.13e+05
+ 8	 e	   -4.80	 2.83e+00	Electrostatic Potential
+ 9	 d	    0.00	 1.65e+00	Desolvation Potential
+
+
+ * Note:  Every pairwise-atomic interaction was clamped at 100000.00
+
+
+autogrid4: Successful Completion.
+Real= 0.75s,  CPU= 7.73s,  System= 0.08s

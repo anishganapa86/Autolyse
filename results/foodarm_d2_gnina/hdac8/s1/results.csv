@@ -1,0 +1,2 @@
+id,name,status,seconds,n_poses,top_cnn_score,top_cnn_affinity,top_vina,best_cnn_affinity,best_vina,error
+00001_hdac8,hdac8,ok,4.19,9,,,-7.15111,,-7.15111,

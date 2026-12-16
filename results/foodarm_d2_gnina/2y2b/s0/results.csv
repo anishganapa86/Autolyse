@@ -1,0 +1,2 @@
+id,name,status,seconds,n_poses,top_cnn_score,top_cnn_affinity,top_vina,best_cnn_affinity,best_vina,error
+00001_2y2b,2y2b,ok,3.15,9,,,-7.4135,,-7.4135,
