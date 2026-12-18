@@ -538,6 +538,8 @@ Rules. The registered text is never edited in place. Each change is a new dated 
 | none | | | | | |
 | A1 | 2026-12-12 | Custom scoring file retained. Engine and C5 unchanged. | 51943a6b039a83502c8ae0fda4e88fc7771b7045379ae334543ca756f727e705 | results/foodarm_d2, results/foodarm_d2_gnina and results/foodarm_d2_analysis, listed in docs/design_arm_manifest_2026-12-12.txt | foodarm-protocol-v1-a1 |
 | A2 | 2026-12-13 | D2 redocks rerun on rebuilt receptors under new foodarm_d2_v2 names. Custom scoring file retained. Engine and C5 unchanged. | 270fa18d9c9a096585698ee332dfabe65989e6b3a198139ae177c4d762d89951 | results/foodarm_d2, results/foodarm_d2_gnina and results/foodarm_d2_analysis (A1, kept and labelled superseded for results), results/foodarm_d2_v2, results/foodarm_d2_v2_gnina, results/foodarm_d2_v2_ad4zn and results/foodarm_d2_v2_analysis, listed in docs/design_arm_manifest_2026-12-13.txt | foodarm-protocol-v1-a2 |
+| F1 | 2026-12-17 | Freeze record. SHA-256 of library/foodsafe_parts.csv recorded. | 1a477d39c0ca0b245d3356fb2f4d6aa8b6d869894869596b8a673c2436f5cfa4 | Same as A2, plus results/foodarm_d4 (D4 build files, no docking output), listed in docs/design_arm_manifest_2026-12-17.txt | foodarm-protocol-v1-f1-f3 |
+| F3 | 2026-12-17 | Freeze record. SHA-256 of library/design_candidates.csv recorded. | 62d064d0929361ef4d263f398550d9164cfb8f9ee76c594975ed3a7304dd3dd5 | Same as A2, plus results/foodarm_d4 (D4 build files, no docking output), listed in docs/design_arm_manifest_2026-12-17.txt | foodarm-protocol-v1-f1-f3 |
 
 ### A1. D2 engine decision, 2026-12-12
 
@@ -589,6 +591,14 @@ The line D2 writes: "Method used: custom GNINA scoring file (configs/score_zn_w0
 Not done. AutoDock4Zn was run at one exhaustiveness. A run at another value would be reported as context, labelled as made after these RMSDs were seen, and could not change the decision, because fewer than 6 complexes are available. Why AutoDock4Zn places the ligand donor far from the zinc on 2Y2B and HDAC8 was not examined, and its ligand preparation was not tested as a cause. Why the custom file fails to rank the near-crystal pose first on 3HS4 was not examined either, and the receptor fault is excluded as the cause, because the 3HS4 top pose is still about 5.4 Å from the crystal pose on the rebuilt receptor.
 
 Outputs that existed on this date: results/foodarm_d2, results/foodarm_d2_gnina, results/foodarm_d2_analysis, results/foodarm_d2_v2, results/foodarm_d2_v2_gnina, results/foodarm_d2_v2_ad4zn and results/foodarm_d2_v2_analysis, listed with every other top level entry in docs/design_arm_manifest_2026-12-13.txt. No design has been docked.
+
+### F1, 2026-12-17
+
+SHA-256 of library/foodsafe_parts.csv: 8c5aa482208236f3df9e0f2efaedc32caffe5d28acf98d10eed57d9ace3d3151. The file has 53 rows, which is the 49 rows of the 2026-12-08 sheet plus excluded rows X14 to X17. D4 built its designs before this record was made, which is later than Section 13.3 asks. No design has been docked. The order is reported as a deviation under S9.
+
+### F3, 2026-12-17
+
+SHA-256 of library/design_candidates.csv: 3f50abf5de63fec6492a4966c92684106fb2fc0f53cc3a273b005df11803aa32 (13,587 rows). The one-row-per-molecule dock list library/design_candidates_dock.csv, SHA-256 10c72212d76600b37c726bf9edddd66dcf4039a7a4ef4b769716b1e911a11ba7 (4,010 rows), is recorded with it. Both were built by scripts/enumerate_foodarm_candidates.py (SHA-256 fad14d864c32ba09dc5b95cdb8cddaa3f1545b5cec9ab51cc53231ba229b9c43) with --named-stereo, from the F1 file and the D3 status file (SHA-256 a94e0e6bb807d7c4531226a75917efe0cff18560857dbefb27ee70dc3e20ca8f). Recorded before any design is docked.
 
 ## Appendix A. Docking checklist built from Bender and colleagues (2021)
 
