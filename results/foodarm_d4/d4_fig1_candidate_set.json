@@ -1,0 +1,58 @@
+{
+  "figmeta": 1,
+  "outputs": [
+    "d4_fig1_candidate_set.png"
+  ],
+  "script": "../anishganapa86/autolyse/scripts/d4_figures.py",
+  "script_sha256": "fa9a99362c6dfe6f4c9062bc7e6ca1825ebd29a39943db8cfb8dbc2a8d6e9218",
+  "argv": [
+    "--candidates",
+    "foodarm_d4_named/design_candidates.csv",
+    "--counts",
+    "foodarm_d4_named/d4_stage_counts.json",
+    "--out",
+    "foodarm_d4_clean"
+  ],
+  "git_commit": null,
+  "script_differs_from_commit": true,
+  "run_utc": "2026-12-18T02:38:48Z",
+  "python": "3.13.18",
+  "matplotlib": "3.11.2",
+  "inputs_read": [
+    {
+      "path": "foodarm_d4_named/design_candidates.csv",
+      "bytes": 6820354,
+      "sha256": "3f50abf5de63fec6492a4966c92684106fb2fc0f53cc3a273b005df11803aa32"
+    },
+    {
+      "path": "foodarm_d4_named/d4_stage_counts.json",
+      "bytes": 19948,
+      "sha256": "58aedf34e688fbd256d28889dda96644e30c54877535efe1a5978513386975b1"
+    }
+  ],
+  "inputs_total": 2,
+  "numbers": {
+    "n_ester_designs": 552,
+    "n_amide_designs": 904,
+    "n_head_swap_controls": 1401,
+    "n_random_pairings": 10694,
+    "n_parts": 36,
+    "stage_enumerated": 2034,
+    "stage_no_reaction_product": 0,
+    "stage_failed_sanitisation": 0,
+    "stage_built": 2034,
+    "stage_duplicates_by_inchikey": 578,
+    "stage_unique": 1456
+  },
+  "text_on_figure": [
+    "Molecules",
+    "Ester designs (main set), n = 552",
+    "Amide designs (weaker set), n = 904",
+    "Head-swap controls, n = 1401",
+    "Random pairings, n = 10694",
+    "Parts, n = 36",
+    "Heavy-atom count"
+  ],
+  "extra": {},
+  "printed_lines": []
+}
