@@ -1,0 +1,302 @@
+{
+ "checks": [
+  {
+   "check": "role values",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "mol_id unique",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "SMILES parse",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "heavy-atom count recomputed from SMILES",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "InChIKey recomputed from SMILES",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "ring count recomputed from SMILES",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "rotatable bonds recomputed from SMILES",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "ring-less flag",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "dup_of matches first row with the same InChIKey",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "heavy atoms = sum of part heavy atoms minus one per link",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "both or all hydrolysis products listed in part order",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "every part row: eligible tier docked alone, pending or gallate part held",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "design head is a zinc binder",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "dock status agrees with part tiers",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "N1 (19 to 35 heavy atoms), N2 (rotatable bonds up to 10), N3 (ring count at least 1)",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "E7: head zinc-binding motif still present and unjoined in the design",
+   "failures": 0,
+   "examples": [],
+   "detail": "heads checked: Z01,Z02,Z03,Z04,Z07,Z08"
+  },
+  {
+   "check": "link types match the link set (ester set: all ester; amide set: at least one amide)",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "ester set labelled main, amide set labelled weaker in evidence_strength",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "control belongs to a design that is docked or held",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "control keeps the design's linker and tail",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "control head differs from the design head",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "control head is not classed as a zinc binder in the frozen parts file",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "control head uses the same attachment group type",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "control within the heavy-atom tolerance",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "control size difference column",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "control has a ring",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "control uses the design's link chemistry",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "control tier and dock status",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "1 to 3 controls per design",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "random pairing belongs to a design that is docked or held",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "random pairing shares no part with the design",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "random pairing within the heavy-atom tolerance",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "random pairing size difference column",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "random pairing has a ring",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "random pairing uses the design's link chemistry",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "random pairing built from eligible-tier parts only",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "draw seed recorded",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "random pairing is not the design itself",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "at most 20 random pairings per design",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "a design's controls and random pairings are distinct molecules",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "dock list holds each eligible-tier molecule once",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  },
+  {
+   "check": "dock list names unique",
+   "failures": 0,
+   "examples": [],
+   "detail": ""
+  }
+ ],
+ "summary": {
+  "rows": 13587,
+  "rows_by_role": {
+   "random_pair": 10694,
+   "design": 1456,
+   "head_swap_control": 1401,
+   "part": 36
+  },
+  "designs_dock": 544,
+  "designs_hold_pending_D3": 0,
+  "dock_designs_without_control": [
+   "D1134",
+   "D1135",
+   "D1137",
+   "D1141",
+   "D1144",
+   "D1146"
+  ],
+  "dock_designs_with_fewer_than_k_min_random": [
+   "D0326",
+   "D1113",
+   "D1114",
+   "D1116",
+   "D1118",
+   "D1135"
+  ],
+  "csv_sha256": "3f50abf5de63fec6492a4966c92684106fb2fc0f53cc3a273b005df11803aa32",
+  "designs_dock_or_hold_by_link_types": {
+   "amide:amide": 25,
+   "amide:amide;amide": 117,
+   "amide:amide;ester": 202,
+   "ester:ester": 31,
+   "ester:ester;ester": 169
+  },
+  "unique_molecules_to_dock": 4010,
+  "unique_molecules_by_first_role": {
+   "random_pair": 3201,
+   "head_swap_control": 483,
+   "design": 293,
+   "part": 33
+  },
+  "unique_molecules_with_unspecified_stereo": 0,
+  "unspecified_stereo_examples": [],
+  "dock_list_rows": 4010,
+  "dock_list_sha256": "10c72212d76600b37c726bf9edddd66dcf4039a7a4ef4b769716b1e911a11ba7"
+ }
+}

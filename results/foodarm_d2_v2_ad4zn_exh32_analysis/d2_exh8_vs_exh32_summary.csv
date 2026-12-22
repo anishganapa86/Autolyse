@@ -1,0 +1,4 @@
+complex,ligand_heavy_atoms,top_rmsd_median_exh8,top_rmsd_min_exh8,top_rmsd_max_exh8,top_rmsd_median_exh32,top_rmsd_min_exh32,top_rmsd_max_exh32,seeds_top_le_2A_exh8,seeds_top_le_2A_exh32,seeds_written_pose_le_2A_exh8,seeds_written_pose_le_2A_exh32,poses_written_per_seed_exh8,poses_written_per_seed_exh32,mode3_minus_mode1_kcal_min_exh8,mode3_minus_mode1_kcal_max_exh8,mode3_minus_mode1_kcal_min_exh32,mode3_minus_mode1_kcal_max_exh32,top_donor_to_zinc_min_exh32,top_donor_to_zinc_max_exh32,closest_written_pose_rmsd_min_exh32
+2y2b,19,5.091,5.084,5.1,5.091,5.087,5.095,0,0,0,0,9/9/9/9/9,9/9/9/9/9,0.737,1.377,0.75,1.189,5.41,5.47,3.129
+3hs4,13,1.765,1.717,1.806,1.765,1.762,1.806,5,5,5,5,5/5/5/5/5,7/5/7/8/6,0.013,0.101,0.013,0.041,1.93,1.98,1.734
+hdac8,21,8.469,8.18,8.755,8.469,5.774,8.915,0,0,5,4,9/9/9/9/9,9/9/9/9/9,0.03,0.588,0.112,0.449,6.63,9.18,1.534

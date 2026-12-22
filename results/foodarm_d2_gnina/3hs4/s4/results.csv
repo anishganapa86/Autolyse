@@ -1,0 +1,2 @@
+id,name,status,seconds,n_poses,top_cnn_score,top_cnn_affinity,top_vina,best_cnn_affinity,best_vina,error
+00001_3hs4,3hs4,ok,2.44,9,,,-6.69839,,-6.69839,

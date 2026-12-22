@@ -1,0 +1,20 @@
+{
+  "started": "2026-12-13T14:20:56",
+  "gnina_version": "gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.",
+  "receptor": "results/foodarm_d2_v2/inputs/2y2b/receptor.pdb",
+  "ligands": "results/foodarm_d2_v2/inputs/2y2b/start_ligand.sdf",
+  "box": {
+    "center_x": "-37.807",
+    "center_y": "22.009",
+    "center_z": "4.263",
+    "size_x": "26",
+    "size_y": "26",
+    "size_z": "26"
+  },
+  "cnn_scoring": "none",
+  "exhaustiveness": 8,
+  "num_modes": 9,
+  "seed": 1,
+  "no_gpu": false,
+  "n_ligands": 1
+}

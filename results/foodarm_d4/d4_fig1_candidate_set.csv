@@ -1,0 +1,119 @@
+heavy_atoms,status,n,class
+16,other,6,Ester designs (main set)
+17,other,11,Ester designs (main set)
+18,other,16,Ester designs (main set)
+19,dock,6,Ester designs (main set)
+19,other,12,Ester designs (main set)
+20,dock,8,Ester designs (main set)
+20,other,13,Ester designs (main set)
+21,dock,13,Ester designs (main set)
+21,other,29,Ester designs (main set)
+22,dock,21,Ester designs (main set)
+22,other,28,Ester designs (main set)
+23,dock,28,Ester designs (main set)
+23,other,21,Ester designs (main set)
+24,dock,20,Ester designs (main set)
+24,other,31,Ester designs (main set)
+25,dock,24,Ester designs (main set)
+25,other,39,Ester designs (main set)
+26,dock,31,Ester designs (main set)
+26,other,21,Ester designs (main set)
+27,dock,23,Ester designs (main set)
+27,other,19,Ester designs (main set)
+28,dock,13,Ester designs (main set)
+28,other,34,Ester designs (main set)
+29,dock,7,Ester designs (main set)
+29,other,33,Ester designs (main set)
+30,dock,6,Ester designs (main set)
+30,other,15,Ester designs (main set)
+31,other,15,Ester designs (main set)
+32,other,9,Ester designs (main set)
+14,other,1,Amide designs (weaker set)
+15,other,1,Amide designs (weaker set)
+17,other,3,Amide designs (weaker set)
+18,other,7,Amide designs (weaker set)
+19,dock,4,Amide designs (weaker set)
+19,other,1,Amide designs (weaker set)
+20,dock,2,Amide designs (weaker set)
+20,other,10,Amide designs (weaker set)
+21,dock,9,Amide designs (weaker set)
+21,other,14,Amide designs (weaker set)
+22,dock,15,Amide designs (weaker set)
+22,other,13,Amide designs (weaker set)
+23,dock,19,Amide designs (weaker set)
+23,other,10,Amide designs (weaker set)
+24,dock,23,Amide designs (weaker set)
+24,other,28,Amide designs (weaker set)
+25,dock,44,Amide designs (weaker set)
+25,other,40,Amide designs (weaker set)
+26,dock,60,Amide designs (weaker set)
+26,other,27,Amide designs (weaker set)
+27,dock,44,Amide designs (weaker set)
+27,other,37,Amide designs (weaker set)
+28,dock,33,Amide designs (weaker set)
+28,other,57,Amide designs (weaker set)
+29,dock,41,Amide designs (weaker set)
+29,other,62,Amide designs (weaker set)
+30,dock,31,Amide designs (weaker set)
+30,other,58,Amide designs (weaker set)
+31,dock,10,Amide designs (weaker set)
+31,other,59,Amide designs (weaker set)
+32,dock,5,Amide designs (weaker set)
+32,other,60,Amide designs (weaker set)
+33,dock,2,Amide designs (weaker set)
+33,other,42,Amide designs (weaker set)
+34,dock,2,Amide designs (weaker set)
+34,other,18,Amide designs (weaker set)
+35,other,6,Amide designs (weaker set)
+36,other,6,Amide designs (weaker set)
+18,dock,3,Head-swap controls
+19,dock,9,Head-swap controls
+20,dock,33,Head-swap controls
+21,dock,45,Head-swap controls
+22,dock,66,Head-swap controls
+23,dock,116,Head-swap controls
+24,dock,166,Head-swap controls
+25,dock,156,Head-swap controls
+26,dock,180,Head-swap controls
+27,dock,184,Head-swap controls
+28,dock,155,Head-swap controls
+29,dock,88,Head-swap controls
+30,dock,91,Head-swap controls
+31,dock,68,Head-swap controls
+32,dock,20,Head-swap controls
+33,dock,11,Head-swap controls
+34,dock,6,Head-swap controls
+35,dock,4,Head-swap controls
+18,dock,30,Random pairings
+19,dock,97,Random pairings
+20,dock,317,Random pairings
+21,dock,380,Random pairings
+22,dock,530,Random pairings
+23,dock,920,Random pairings
+24,dock,1152,Random pairings
+25,dock,1362,Random pairings
+26,dock,1363,Random pairings
+27,dock,1402,Random pairings
+28,dock,1172,Random pairings
+29,dock,883,Random pairings
+30,dock,577,Random pairings
+31,dock,302,Random pairings
+32,dock,114,Random pairings
+33,dock,55,Random pairings
+34,dock,28,Random pairings
+35,dock,10,Random pairings
+3,dock,1,Parts
+5,dock,2,Parts
+6,dock,4,Parts
+7,dock,1,Parts
+8,dock,3,Parts
+9,dock,4,Parts
+10,dock,4,Parts
+11,dock,6,Parts
+12,dock,3,Parts
+13,dock,3,Parts
+14,dock,1,Parts
+15,dock,1,Parts
+15,hold_pending_D3,1,Parts
+20,hold_pending_D3,1,Parts
+24,hold_pending_D3,1,Parts
