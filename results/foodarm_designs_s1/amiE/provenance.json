@@ -1,0 +1,79 @@
+{
+  "written_utc": "2026-12-24T05:43:45+00:00",
+  "series": "designs",
+  "pose_set": "foodarm_designs_s1",
+  "seed": 1,
+  "registered_tag": "foodarm-protocol-v1-f1-f3",
+  "tag_object": "1c15fcd94e265dd422241c5f9dba65972209aee3",
+  "tag_commit": "d5bff77744c1e564334f82b1ccde32aefe0dd890",
+  "head_commit": "9c5bb6d47ad643138b0ee1b6080eeb92254c8ba1",
+  "tracked_files_modified": 5,
+  "tag_verify_returncode": 0,
+  "tag_verify_output": "object d5bff77744c1e564334f82b1ccde32aefe0dd890\ntype commit\ntag foodarm-protocol-v1-f1-f3\ntagger Anish Ganapa <anish.ganapa@gmail.com> 1797568823 -0800\n\nFreeze records F1 and F3, recorded 2026-12-18T04:40:23Z\n\ndocs/design_arm_protocol.md SHA-256 0856e825c55343536b8f2bcd735634a68c5994eec5166ea2c6fcbed85504397d\n\nNo design has been docked. D4 build files exist under results/foodarm_d4.\nGood \"git\" signature for anish.ganapa@gmail.com with ED25519 key SHA256:G4BjkS7UTEhHgIXuv0DKdqfesYewGNwERbwMt4FoJFg",
+  "gnina_version": "gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.",
+  "gnina_cli_version_output": "gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.",
+  "cnn_scoring": "none",
+  "exhaustiveness": 8,
+  "num_modes": 9,
+  "box": {
+    "center_x": "6.465",
+    "center_y": "65.180",
+    "center_z": "94.300",
+    "size_x": "18",
+    "size_y": "18",
+    "size_z": "18"
+  },
+  "receptor": {
+    "path": "structures/rec_9dgx_nowat_h.pdb",
+    "sha256": "04926643793c331b5ff6d47fc82b654ec94b0675f335c19018bcf1ac0fa3156a",
+    "bytes": 263743
+  },
+  "box_file": {
+    "path": "results/zn_term/box_mid18.txt",
+    "sha256": "b79cc2ac1905bb2fdece3c54ec8abe35d59d29fed9509e3b1a148d91778415d9",
+    "bytes": 89
+  },
+  "scoring_file": {
+    "path": "configs/score_zn_w050.txt",
+    "sha256": "39be5dadbb52196c81b1690f8324616f6976737ac201a1040990fc32066de42a",
+    "bytes": 359
+  },
+  "input_sdf": {
+    "path": "library/foodarm_series/foodarm_designs_3d.sdf",
+    "sha256": "f4985fad07d1957a0b190ec97b283c816ece8e15ced495eb909476771e3d8cc7",
+    "bytes": 2250630
+  },
+  "results_csv": {
+    "path": "results/foodarm_designs_s1/amiE/results.csv",
+    "sha256": "353da071e890a3dd8079d9fef8c00038539998fe2189f01a393d8ea27e390f9f",
+    "bytes": 29153
+  },
+  "protocol": {
+    "path": "docs/design_arm_protocol.md",
+    "sha256": "0856e825c55343536b8f2bcd735634a68c5994eec5166ea2c6fcbed85504397d",
+    "bytes": 90877
+  },
+  "scripts": {
+    "scripts/dock_batch.py": "f2b6edc2a5d7665339d7364c62bca757cbeb2e02a853b58656748bb815298b3d",
+    "scripts/run_foodarm.sh": "1ccd95b3d422a7deb678c2c913823c223dda2cdb4fb41a939a7a672b957a0c8c",
+    "scripts/foodarm_provenance.py": "867edab272f1e5ed26ebb28095a5ac591fd226e3901276cc1ac3618395ef6700",
+    "scripts/counterscreen_distances.py": "f299c7d98aec99731d6a551117d4ed99473dc5fe904ae0927af523dbd961e51c",
+    "scripts/prep_foodarm_neutral.py": "a61b393434fdf8f25700021c5140a692df30fd65fb79361aaa8cfbad0ce4c007"
+  },
+  "run_info_files": [
+    "run_info_20261219_202841.json",
+    "run_info_20261223_123444.json",
+    "run_info_20261223_210513.json"
+  ],
+  "run_started": [
+    "2026-12-19T20:28:41",
+    "2026-12-23T12:34:44",
+    "2026-12-23T21:05:13"
+  ],
+  "n_ligands": 544,
+  "result_status": {
+    "ok": 544
+  },
+  "python": "3.14.6",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.35"
+}

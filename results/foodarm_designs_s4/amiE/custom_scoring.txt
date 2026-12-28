@@ -1,0 +1,1 @@
+configs/score_zn_w050.txt
