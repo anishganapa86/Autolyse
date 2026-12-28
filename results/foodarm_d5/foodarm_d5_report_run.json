@@ -1,0 +1,15 @@
+{
+ "script_sha256": "2289ffc87736afa4795e36a7960619281ffc1ea4504923a9ebf39d394badac3f",
+ "argv": [
+  "scripts/foodarm_report.py",
+  "--osf",
+  "none"
+ ],
+ "osf": "none",
+ "summary_sha256": "406beb3db4649177939cde3d7fead153dbe41ca9751803d04939eb8488fb4898",
+ "protocol_sha256": "0856e825c55343536b8f2bcd735634a68c5994eec5166ea2c6fcbed85504397d",
+ "output": "docs/design_arm_results.md",
+ "output_sha256": "6c6239a878744e3edf393e37d0c45a1c58e4165491e50b000dcba68ce72958ab",
+ "verdict_ester": "V1",
+ "verdict_amide": "V1"
+}

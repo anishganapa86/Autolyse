@@ -142,8 +142,13 @@ def fig_gate_vs_size(frames, ser):
     ax.axhline(GATE_LINE, color=INK2, lw=0.8, ls=(0, (4, 3)), zorder=0)
     ester = frames["designs, ester set"]
     i = ester["d"].idxmin()
-    ax.annotate("best-ranked of %d\nester designs: %.2f Å,\n%d heavy atoms" % (len(ester), ester.loc[i, "d"], ester.loc[i, "ha"]),
-                xy=(ester.loc[i, "ha"], ester.loc[i, "d"]), xytext=(0.03, 0.06), textcoords="axes fraction", fontsize=SIZES[1], color=INK,
+    ax.annotate("best-ranked of %d ester\ndesigns: %.2f Å, %d heavy atoms" % (len(ester), ester.loc[i, "d"], ester.loc[i, "ha"]),
+                xy=(ester.loc[i, "ha"], ester.loc[i, "d"]), xytext=(1.04, 0.15), textcoords="axes fraction", fontsize=SIZES[1], color=INK,
+                arrowprops=dict(arrowstyle="-", color=INK2, lw=0.6, shrinkA=2, shrinkB=3), va="bottom", ha="left")
+    rnd = frames["random pairings"]
+    j = rnd["d"].idxmin()
+    ax.annotate("closest of %d random\npairings: %.2f Å, %d heavy atoms" % (len(rnd), rnd.loc[j, "d"], rnd.loc[j, "ha"]),
+                xy=(rnd.loc[j, "ha"], rnd.loc[j, "d"]), xytext=(1.04, 0.03), textcoords="axes fraction", fontsize=SIZES[1], color=INK,
                 arrowprops=dict(arrowstyle="-", color=INK2, lw=0.6, shrinkA=2, shrinkB=3), va="bottom", ha="left")
     ax.set_xlabel("Heavy-atom count")
     ax.set_ylabel("Gate distance, all_best (Å)\nlower is closer")
@@ -152,13 +157,13 @@ def fig_gate_vs_size(frames, ser):
     ax.set_yticklabels(["0", "1", "2", "2.5 gate", "3", "4", "5", "6", "7"])
     ax.set_ylim(-0.25, None)
     ax.margins(x=0.03)
-    ax.legend(handles=handles, loc="upper left", bbox_to_anchor=(1.03, 1.03), labelspacing=1.0, handletextpad=0.5, borderaxespad=0.0)
+    ax.legend(handles=handles, loc="upper left", bbox_to_anchor=(1.03, 1.03), labelspacing=0.55, handletextpad=0.5, borderaxespad=0.0)
     fig.subplots_adjust(left=0.1, right=0.6, bottom=0.12, top=0.97)
     return fig
 
 
 def fig_arms(vs, ser):
-    fig, axes = plt.subplots(1, 2, figsize=(6.8, 3.6), sharey=True)
+    fig, axes = plt.subplots(1, 2, figsize=(7.2, 3.6), sharey=True)
     sets = [s for s in SET_STYLE if s in set(vs["series"])]
     rows = []
     y = 0.0
@@ -189,7 +194,7 @@ def fig_arms(vs, ser):
             ax.scatter([r[stat]], [yy], s=26, marker=marker, zorder=3, facecolors=colour if filled else "white",
                        edgecolors="white" if filled else colour, linewidths=0.7)
             if decides:
-                txt = "p = %s%s" % (("%.4f" % r[pcol]) if r[pcol] >= 1e-4 else ("%.1e" % r[pcol]), ", pool-limited" if r["pool_limited"] else "")
+                txt = "p = %s%s" % (("%.4f" % r[pcol]) if r[pcol] >= 1e-4 else ("%.1e" % r[pcol]), " \u2020" if r["pool_limited"] else "")
                 ax.text(max(r[hi], r[stat], r[med]) + pad, yy, txt, va="center", ha="left", fontsize=SIZES[1], color=INK)
             figmeta.note("%s_%s_%s_p" % (stat, re.sub(r"\W+", "_", s), arm), float(r[pcol]))
             figmeta.note("%s_%s_%s_shift" % (stat, re.sub(r"\W+", "_", s), arm), float(r[shcol]))
@@ -209,7 +214,9 @@ def fig_arms(vs, ser):
                     fontsize=SIZES[0], color=INK)
         ax.set_title(title)
         ax.set_xlabel("Gate distance (Å)")
-        ax.margins(x=0.22)
+        ax.margins(x=0.04)
+        x0, x1 = ax.get_xlim()
+        ax.set_xlim(x0, x1 + (0.2 if k == 0 else 0.55) * (x1 - x0))
         ax.set_ylim(min(yy for _, _, yy in rows) - 0.7, max(yy for _, _, yy in rows) + 0.7)
         panel_letter(ax, "ab"[k])
     axes[0].set_yticks([yy for s, arm, yy in rows if arm != "header"])
@@ -223,7 +230,9 @@ def fig_arms(vs, ser):
                Line2D([0], [0], color=INK, lw=1.0, label="median of the draws"),
                Line2D([0], [0], marker="o", linestyle="none", markersize=4.6, markerfacecolor="#555555", markeredgecolor="white", label="observed value of the design set")]
     fig.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.5, 0.0), ncol=2, handlelength=1.8, columnspacing=1.6)
-    fig.subplots_adjust(left=0.14, right=0.99, bottom=0.18, top=0.9, wspace=0.06)
+    fig.text(0.5, -0.17, "A set is called closer only if p is at most 0.05 and its value lies at least 0.5 Å\nbelow the median of the draws (Section 8.6). \u2020 pool-limited: a library size band\nholds fewer compounds than the design set has there.",
+             ha="center", va="top", fontsize=SIZES[1], color=INK2)
+    fig.subplots_adjust(left=0.13, right=0.99, bottom=0.18, top=0.9, wspace=0.06)
     return fig
 
 
@@ -237,7 +246,7 @@ def fig_paired(des, summary):
         d["rand_med"] = np.where(d["ps_eligible"].astype(bool), d["random_all_best_median"], np.nan)
         d = d[d["all_best"].notna()]
         full = d["parts_best"].notna() & d["rand_med"].notna()
-        beats = full & (d["all_best"] < d["parts_best"]) & (d["all_best"] < d["rand_med"])
+        beats = full & d["beats_both"].astype(bool)
         groups = [("beats both", d[beats], blue, 0.18, 1.0), ("does not beat both", d[full & ~beats], orange, 0.30, 1.0),
                   ("one comparator missing", d[~full], grey, 0.30, 0.7)]
         for name, g, colour, alpha, lw in groups:
@@ -263,7 +272,7 @@ def fig_paired(des, summary):
         ax.set_xlim(-0.4, 2.55)
         ax.axhline(GATE_LINE, color=INK2, lw=0.7, ls=(0, (4, 3)), zorder=0)
         frac = nb / nfull if nfull else float("nan")
-        ax.text(0.5, 0.97, "%d of %d beat both (%.0f%%)" % (nb, nfull, 100 * frac) if nfull else "no design has both comparators",
+        ax.text(0.5, 0.97, "%d of %d evaluable beat both (%.0f%%)" % (nb, nfull, 100 * frac) if nfull else "no design has both comparators",
                 transform=ax.transAxes, ha="center", va="top", fontsize=SIZES[1], color=INK)
         panel_letter(ax, "ab"[k])
         figmeta.note("%s_designs" % lset, n)
@@ -275,9 +284,9 @@ def fig_paired(des, summary):
         figmeta.note("%s_missing_one_comparator" % lset, int((~full).sum()))
         print("%s: %d designs, %d with both comparators, %d beat both; medians parts %.3f design %.3f random %.3f" % (lset, n, nfull, nb, *meds))
     axes[0].set_ylabel("Gate distance, all_best (Å)\nlower is closer")
-    axes[0].set_ylim(-0.25, ymax * 1.08)
-    handles = [Line2D([0], [0], color=blue, lw=1.4, label="design closer than both comparators"),
-               Line2D([0], [0], color=orange, lw=1.4, label="design not closer than both"),
+    axes[0].set_ylim(-0.25, ymax * 1.16)
+    handles = [Line2D([0], [0], color=blue, lw=1.4, label="beats both: closer than its best part and than 70% or more of its random pairings"),
+               Line2D([0], [0], color=orange, lw=1.4, label="does not beat both"),
                Line2D([0], [0], color=grey, lw=1.4, label="a comparator is missing (no ring-bearing part, or fewer than 10 pairings)"),
                Line2D([0], [0], color=INK, lw=2.0, label="median over designs"),
                Line2D([0], [0], color=INK2, lw=0.8, ls=(0, (4, 3)), label="2.5 Å gate")]
