@@ -1,0 +1,19 @@
+scaffold_id,head_id,head_name,join_atom,join_site,binding_group,smiles,construction,parent_cip,scaffold_cip,undefined_centres_in_scaffold
+Z01_E,Z01,protocatechuic acid,ester,COOH,catechol,O=C(O[*:0])c1ccc(O)c(O)c1,ester_at_acid,none,none,0
+Z01_A,Z01,protocatechuic acid,amide,COOH,catechol,O=C(N[*:0])c1ccc(O)c(O)c1,amide_at_acid,none,none,0
+Z02_E_beta,Z02,L-malic acid,ester,COOH on CH2 side,carboxylate,O=C(C[C@H](O)C(=O)O)O[*:0],ester_at_acid,S,S,0
+Z02_A_beta,Z02,L-malic acid,amide,COOH on CH2 side,carboxylate,O=C(C[C@H](O)C(=O)O)N[*:0],amide_at_acid,S,S,0
+Z02_E_alpha,Z02,L-malic acid,ester,COOH on CHOH side,carboxylate,O=C(O)C[C@H](O)C(=O)O[*:0],ester_at_acid,S,S,0
+Z02_A_alpha,Z02,L-malic acid,amide,COOH on CHOH side,carboxylate,O=C(O)C[C@H](O)C(=O)N[*:0],amide_at_acid,S,S,0
+Z03_E_term,Z03,citric acid,ester,terminal COOH,carboxylate,O=C(O)CC(O)(CC(=O)O[*:0])C(=O)O,ester_at_acid,none,none,1
+Z03_A_term,Z03,citric acid,amide,terminal COOH,carboxylate,O=C(O)CC(O)(CC(=O)N[*:0])C(=O)O,amide_at_acid,none,none,1
+Z03_E_cent,Z03,citric acid,ester,central COOH,carboxylate,O=C(O)CC(O)(CC(=O)O)C(=O)O[*:0],ester_at_acid,none,none,0
+Z03_A_cent,Z03,citric acid,amide,central COOH,carboxylate,O=C(O)CC(O)(CC(=O)O)C(=O)N[*:0],amide_at_acid,none,none,0
+Z04_E,Z04,L-tartaric acid,ester,COOH,carboxylate,O=C(O)[C@H](O)[C@@H](O)C(=O)O[*:0],ester_at_acid,R/R,R/R,0
+Z04_A,Z04,L-tartaric acid,amide,COOH,carboxylate,O=C(O)[C@H](O)[C@@H](O)C(=O)N[*:0],amide_at_acid,R/R,R/R,0
+Z07_E,Z07,L-histidine,ester,COOH,imidazole,N[C@@H](Cc1cnc[nH]1)C(=O)O[*:0],ester_at_acid,S,S,0
+Z07_A,Z07,L-histidine,amide,COOH,imidazole,N[C@@H](Cc1cnc[nH]1)C(=O)N[*:0],amide_at_acid,S,S,0
+Z07_N,Z07,L-histidine,amide,NH2,imidazole,O=C(O)[C@H](Cc1cnc[nH]1)NC(=O)[*:0],amide_at_amine,S,S,0
+Z08_E,Z08,L-cysteine,ester,COOH,thiol,N[C@@H](CS)C(=O)O[*:0],ester_at_acid,R,R,0
+Z08_A,Z08,L-cysteine,amide,COOH,thiol,N[C@@H](CS)C(=O)N[*:0],amide_at_acid,R,R,0
+Z08_N,Z08,L-cysteine,amide,NH2,thiol,O=C(O)[C@H](CS)NC(=O)[*:0],amide_at_amine,R,R,0
