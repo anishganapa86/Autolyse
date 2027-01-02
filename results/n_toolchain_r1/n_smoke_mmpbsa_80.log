@@ -1,0 +1,394 @@
+n_mmpbsa_smoke 2026-12-31T07:45:16Z
+solvated_prmtop results/n_toolchain_r1/n_smoke_cplx.prmtop
+cpptraj_prmtop results/n_toolchain_r1/n_cpptraj_noc4_01/n_smoke_cplx_noc4.prmtop
+dcd results/n_toolchain_r1/n_smoke_md.dcd
+ligand_resname LIG
+strip_mask :WAT,Na+,Cl-
+mmpbsa_in configs/n_mmpbsa_smoke.in
+out_prefix results/n_toolchain_r1/n_smoke_mmpbsa_80
+
+[topology_pair]
+solvated_prmtop atoms=44853 c4_section=1
+cpptraj_prmtop atoms=44853 c4_section=0
+-rwxrwxrwx 1 anish anish      191 Dec 30 12:35 configs/n_mmpbsa_smoke.in
+-rw-r--r-- 1 anish anish  8069139 Dec 30 23:41 results/n_toolchain_r1/n_cpptraj_noc4_01/n_smoke_cplx_noc4.prmtop
+-rw-r--r-- 1 anish anish  8072968 Dec 30 11:59 results/n_toolchain_r1/n_smoke_cplx.prmtop
+-rw-r--r-- 1 anish anish 53831876 Dec 30 12:11 results/n_toolchain_r1/n_smoke_md.dcd
+
+[mmpbsa_input_as_used]
+&general
+   startframe=21,
+   endframe=100,
+   interval=1,
+   verbose=2,
+   keep_files=0,
+/
+&gb
+   igb=5,
+   saltcon=0.150,
+/
+&pb
+   istrng=0.150,
+   radiopt=0,
+   inp=2,
+   fillratio=4.0,
+/
+
+[cpptraj_convert]
+
+CPPTRAJ: Trajectory Analysis. V7.6.2 (AmberTools)
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 12/30/26 23:45:16
+| Available memory: 14.605 GB
+
+INPUT: Reading input from 'STDIN'
+  [parm results/n_toolchain_r1/n_cpptraj_noc4_01/n_smoke_cplx_noc4.prmtop]
+	Reading 'results/n_toolchain_r1/n_cpptraj_noc4_01/n_smoke_cplx_noc4.prmtop' as Amber Topology
+	Radius Set: modified Bondi radii (mbondi)
+  [trajin results/n_toolchain_r1/n_smoke_md.dcd]
+	Reading 'results/n_toolchain_r1/n_smoke_md.dcd' as Charmm DCD
+	NAMD unit cell detected.
+  [trajout results/n_toolchain_r1/n_smoke_mmpbsa_80_traj.nc netcdf]
+	Writing 'results/n_toolchain_r1/n_smoke_mmpbsa_80_traj.nc' as Amber NetCDF
+  [run]
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: n_smoke_cplx_noc4.prmtop, 44853 atoms, 14069 res, box: Truncated octahedron, 13863 mol, 13860 solvent
+
+INPUT TRAJECTORIES (1 total):
+ 0: 'n_smoke_md.dcd' is a CHARMM DCD file (coords) Little Endian 32 bit, Parm n_smoke_cplx_noc4.prmtop (Truncated octahedron box) (reading 100 of 100)
+  Coordinate processing will occur on 100 frames.
+
+OUTPUT TRAJECTORIES (1 total):
+  'n_smoke_mmpbsa_80_traj.nc' (100 frames) is a NetCDF (NetCDF3) AMBER trajectory
+
+BEGIN TRAJECTORY PROCESSING:
+Warning: CHARMM version is >= 22 but an option other than 'shape' was specified.
+Warning: Setting NetCDF variable compression requires compiling with HDF5 support.
+Warning: Setting NetCDF variable compression requires compiling with HDF5 support.
+Warning: Setting NetCDF frame chunk size requires compiling with HDF5 support.
+Warning: Setting NetCDF variable compression requires compiling with HDF5 support.
+Warning: Setting NetCDF frame chunk size requires compiling with HDF5 support.
+Warning: Setting NetCDF variable compression requires compiling with HDF5 support.
+Warning: Setting NetCDF frame chunk size requires compiling with HDF5 support.
+.....................................................
+ACTIVE OUTPUT TRAJECTORIES (1):
+  results/n_toolchain_r1/n_smoke_mmpbsa_80_traj.nc (coordinates, time, box)
+----- n_smoke_md.dcd (1-100, 1) -----
+ 0% 10% 20% 30% 40% 51% 61% 71% 81% 91% 100% Complete.
+
+Read 100 frames and processed 100 frames.
+TIME: Avg. throughput= 1302.2529 frames / second.
+
+ACTION OUTPUT:
+TIME: Analyses took 0.0000 seconds.
+
+RUN TIMING:
+TIME:		Init               : 0.0000 s (  0.01%)
+TIME:		Trajectory Process : 0.0768 s ( 99.78%)
+TIME:		Action Post        : 0.0000 s (  0.00%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 0.0000 s (  0.03%)
+TIME:		Other              : 0.0001 s (  0.00%)
+TIME:	Run Total 0.0770 s
+---------- RUN END ---------------------------------------------------
+  [quit]
+TIME: Total execution time: 0.1000 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+
+-rw-r--r-- 1 anish anish 53829628 Dec 30 23:45 results/n_toolchain_r1/n_smoke_mmpbsa_80_traj.nc
+
+[cpptraj_frame_count]
+ 0: 'n_smoke_mmpbsa_80_traj.nc' is a NetCDF (NetCDF3) AMBER trajectory with coordinates, time, box, Parm n_smoke_cplx_noc4.prmtop (Truncated octahedron box) (reading 100 of 100)
+  Coordinate processing will occur on 100 frames.
+Read 100 frames and processed 100 frames.
+TIME: Avg. throughput= 4177.2839 frames / second.
+
+[ante_mmpbsa]
+Stripping :WAT,Na+,Cl- (solvent) from original topology, output is results/n_toolchain_r1/n_smoke_mmpbsa_80_complex.prmtop
+Done stripping solvent!
+
+Creating receptor topology file by stripping :LIG from results/n_toolchain_r1/n_smoke_mmpbsa_80_complex.prmtop
+Done creating receptor topology file!
+
+Creating ligand topology file by stripping !(:LIG) from results/n_toolchain_r1/n_smoke_mmpbsa_80_complex.prmtop
+Done creating ligand topology file!
+
+ante_exit_code 0
+-rw-r--r-- 1 anish anish 1448981 Dec 30 23:45 results/n_toolchain_r1/n_smoke_mmpbsa_80_complex.prmtop
+-rw-r--r-- 1 anish anish   24167 Dec 30 23:45 results/n_toolchain_r1/n_smoke_mmpbsa_80_ligand.prmtop
+-rw-r--r-- 1 anish anish 1442533 Dec 30 23:45 results/n_toolchain_r1/n_smoke_mmpbsa_80_receptor.prmtop
+
+[prmtop_contents]
+results/n_toolchain_r1/n_smoke_mmpbsa_80_complex.prmtop atoms=3273 c4_section=1
+results/n_toolchain_r1/n_smoke_mmpbsa_80_receptor.prmtop atoms=3256 c4_section=1
+results/n_toolchain_r1/n_smoke_mmpbsa_80_ligand.prmtop atoms=17 c4_section=1
+
+[zinc_placement]
+  [atominfo :ZN]
+1 atoms selected.
+#Atom Name  #Res Name  #Mol Type   Charge     Mass GBradius El     rVDW     eVDW
+ 3256 ZN     208 ZN       2 Zn2+   2.0000  65.4000   1.5000 ZN   1.4550   0.0266
+  [atominfo :ZN]
+
+[mmpbsa_run]
+Loading and checking parameter files for compatibility...
+cpptraj found! Using /home/anish/miniforge3/envs/autolyse_md/bin/cpptraj
+mmpbsa_py_energy found! Using /home/anish/miniforge3/envs/autolyse_md/bin/mmpbsa_py_energy
+Preparing trajectories for simulation...
+80 frames were processed by cpptraj for use in calculation.
+
+Running calculations on normal system...
+
+Beginning GB calculations with /home/anish/miniforge3/envs/autolyse_md/bin/mmpbsa_py_energy
+  calculating complex contribution...
+  calculating receptor contribution...
+  calculating ligand contribution...
+
+Beginning PB calculations with /home/anish/miniforge3/envs/autolyse_md/bin/mmpbsa_py_energy
+  calculating complex contribution...
+  calculating receptor contribution...
+  calculating ligand contribution...
+
+Timing:
+Total setup time:                           0.004 min.
+Creating trajectories with cpptraj:        -0.009 min.
+Total calculation time:                    12.907 min.
+
+Total GB calculation time:                  0.993 min.
+Total PB calculation time:                 11.914 min.
+
+Statistics calculation & output writing:    0.000 min.
+Total time taken:                          12.902 min.
+
+
+MMPBSA.py Finished! Thank you for using. Please cite us if you publish this work with this paper:
+   Miller III, B. R., McGee Jr., T. D., Swails, J. M. Homeyer, N. Gohlke, H. and Roitberg, A. E.
+   J. Chem. Theory Comput., 2012, 8 (9) pp 3314--3321
+mmpbsa_exit_code 0
+mmpbsa_wall_seconds 774.708
+
+[results_file]
+| Run on Wed Dec 30 23:58:16 2026
+|
+|Input file:
+|--------------------------------------------------------------
+|&general
+|   startframe=21,
+|   endframe=100,
+|   interval=1,
+|   verbose=2,
+|   keep_files=0,
+|/
+|&gb
+|   igb=5,
+|   saltcon=0.150,
+|/
+|&pb
+|   istrng=0.150,
+|   radiopt=0,
+|   inp=2,
+|   fillratio=4.0,
+|/
+|--------------------------------------------------------------
+|MMPBSA.py Version=14.0
+|Solvated complex topology file:  results/n_toolchain_r1/n_cpptraj_noc4_01/n_smoke_cplx_noc4.prmtop
+|Complex topology file:           results/n_toolchain_r1/n_smoke_mmpbsa_80_complex.prmtop
+|Receptor topology file:          results/n_toolchain_r1/n_smoke_mmpbsa_80_receptor.prmtop
+|Ligand topology file:            results/n_toolchain_r1/n_smoke_mmpbsa_80_ligand.prmtop
+|Initial mdcrd(s):                results/n_toolchain_r1/n_smoke_mmpbsa_80_traj.nc
+|
+|Receptor mask:                  ":1-208"
+|Ligand mask:                    ":209"
+|Ligand residue name is "LIG"
+|
+|Calculations performed using 80.0 complex frames.
+|Poisson Boltzmann calculations performed using internal PBSA solver in mmpbsa_py_energy
+|
+|Generalized Born ESURF calculated using 'LCPO' surface areas
+|
+|All units are reported in kcal/mole.
+-------------------------------------------------------------------------------
+-------------------------------------------------------------------------------
+
+GENERALIZED BORN:
+
+Complex:
+Energy Component            Average              Std. Dev.   Std. Err. of Mean
+-------------------------------------------------------------------------------
+BOND                       617.8744               20.1224              2.2497
+ANGLE                     1642.9097               29.3756              3.2843
+DIHED                     2700.1492               18.6494              2.0851
+VDWAALS                  -1697.8992               15.8110              1.7677
+EEL                     -15422.1058               56.2380              6.2876
+1-4 VDW                    781.3420               11.1281              1.2442
+1-4 EEL                   8174.2996               32.4769              3.6310
+EGB                      -2285.5409               42.1063              4.7076
+ESURF                       65.0229                1.0921              0.1221
+
+G gas                    -3203.4300               61.2568              6.8487
+G solv                   -2220.5179               41.6730              4.6592
+
+TOTAL                    -5423.9480               42.7341              4.7778
+
+
+Receptor:
+Energy Component            Average              Std. Dev.   Std. Err. of Mean
+-------------------------------------------------------------------------------
+BOND                       614.2757               19.7342              2.2063
+ANGLE                     1638.3843               29.1747              3.2618
+DIHED                     2692.2687               18.4990              2.0683
+VDWAALS                  -1685.1862               15.7723              1.7634
+EEL                     -15325.3933               55.3665              6.1902
+1-4 VDW                    776.8414               11.0810              1.2389
+1-4 EEL                   8156.1126               32.3641              3.6184
+EGB                      -2304.0105               42.1535              4.7129
+ESURF                       66.1153                1.0779              0.1205
+
+G gas                    -3132.6968               61.0600              6.8267
+G solv                   -2237.8952               41.7316              4.6657
+
+TOTAL                    -5370.5920               42.3118              4.7306
+
+
+Ligand:
+Energy Component            Average              Std. Dev.   Std. Err. of Mean
+-------------------------------------------------------------------------------
+BOND                         3.5987                1.5132              0.1692
+ANGLE                        4.5254                1.6424              0.1836
+DIHED                        7.8805                1.7911              0.2002
+VDWAALS                      0.0957                0.3506              0.0392
+EEL                        -61.6189                1.8165              0.2031
+1-4 VDW                      4.5006                0.5518              0.0617
+1-4 EEL                     18.1869                1.8716              0.2092
+EGB                        -18.4376                0.6653              0.0744
+ESURF                        1.9703                0.0077              0.0009
+
+G gas                      -22.8311                2.6255              0.2935
+G solv                     -16.4673                0.6628              0.0741
+
+TOTAL                      -39.2983                2.3937              0.2676
+
+
+Differences (Complex - Receptor - Ligand):
+Energy Component            Average              Std. Dev.   Std. Err. of Mean
+-------------------------------------------------------------------------------
+BOND                        -0.0000                0.0000              0.0000
+ANGLE                       -0.0000                0.0001              0.0000
+DIHED                        0.0000                0.0000              0.0000
+VDWAALS                    -12.8087                2.6496              0.2962
+EEL                        -35.0935                4.8480              0.5420
+1-4 VDW                     -0.0000                0.0001              0.0000
+1-4 EEL                      0.0000                0.0000              0.0000
+EGB                         36.9073                2.2327              0.2496
+ESURF                       -3.0627                0.0813              0.0091
+
+DELTA G gas                -47.9022                3.5374              0.3955
+DELTA G solv                33.8446                2.2120              0.2473
+
+DELTA TOTAL                -14.0576                2.3235              0.2598
+
+
+-------------------------------------------------------------------------------
+-------------------------------------------------------------------------------
+
+POISSON BOLTZMANN:
+
+Complex:
+Energy Component            Average              Std. Dev.   Std. Err. of Mean
+-------------------------------------------------------------------------------
+BOND                       617.8744               20.1224              2.2497
+ANGLE                     1642.9097               29.3756              3.2843
+DIHED                     2700.1492               18.6494              2.0851
+VDWAALS                  -1697.8992               15.8110              1.7677
+EEL                     -15422.1058               56.2380              6.2876
+1-4 VDW                    781.3420               11.1281              1.2442
+1-4 EEL                   8174.2996               32.4769              3.6310
+EPB                      -2300.7028               39.6410              4.4320
+ENPOLAR                   1601.8626                6.9724              0.7795
+EDISPER                   -909.4809                5.5969              0.6258
+
+G gas                    -3203.4300               61.2568              6.8487
+G solv                   -1608.3211               38.3578              4.2885
+
+TOTAL                    -4811.7511               46.1167              5.1560
+
+
+Receptor:
+Energy Component            Average              Std. Dev.   Std. Err. of Mean
+-------------------------------------------------------------------------------
+BOND                       614.2757               19.7342              2.2063
+ANGLE                     1638.3843               29.1747              3.2618
+DIHED                     2692.2687               18.4990              2.0683
+VDWAALS                  -1685.1862               15.7723              1.7634
+EEL                     -15325.3933               55.3665              6.1902
+1-4 VDW                    776.8414               11.0810              1.2389
+1-4 EEL                   8156.1126               32.3641              3.6184
+EPB                      -2329.0963               39.9047              4.4615
+ENPOLAR                   1598.8405                6.9370              0.7756
+EDISPER                   -915.0522                5.5339              0.6187
+
+G gas                    -3132.6968               61.0600              6.8267
+G solv                   -1645.3080               38.7643              4.3340
+
+TOTAL                    -4778.0048               44.8254              5.0116
+
+
+Ligand:
+Energy Component            Average              Std. Dev.   Std. Err. of Mean
+-------------------------------------------------------------------------------
+BOND                         3.5987                1.5132              0.1692
+ANGLE                        4.5254                1.6424              0.1836
+DIHED                        7.8805                1.7911              0.2002
+VDWAALS                      0.0957                0.3506              0.0392
+EEL                        -61.6189                1.8165              0.2031
+1-4 VDW                      4.5006                0.5518              0.0617
+1-4 EEL                     18.1869                1.8716              0.2092
+EPB                        -17.3145                0.5233              0.0585
+ENPOLAR                     17.7871                0.0961              0.0107
+EDISPER                    -16.4794                0.1106              0.0124
+
+G gas                      -22.8311                2.6255              0.2935
+G solv                     -16.0068                0.5130              0.0573
+
+TOTAL                      -38.8378                2.3792              0.2660
+
+
+Differences (Complex - Receptor - Ligand):
+Energy Component            Average              Std. Dev.   Std. Err. of Mean
+-------------------------------------------------------------------------------
+BOND                        -0.0000                0.0000              0.0000
+ANGLE                       -0.0000                0.0001              0.0000
+DIHED                        0.0000                0.0000              0.0000
+VDWAALS                    -12.8087                2.6496              0.2962
+EEL                        -35.0935                4.8480              0.5420
+1-4 VDW                     -0.0000                0.0001              0.0000
+1-4 EEL                      0.0000                0.0000              0.0000
+EPB                         45.7080                4.3660              0.4881
+ENPOLAR                    -14.7650                0.4555              0.0509
+EDISPER                     22.0507                0.4723              0.0528
+
+DELTA G gas                -47.9022                3.5374              0.3955
+DELTA G solv                52.9937                4.4170              0.4938
+
+DELTA TOTAL                  5.0915                4.7471              0.5307
+
+
+-------------------------------------------------------------------------------
+-------------------------------------------------------------------------------
+
+[finiteness_check]
+blocks_found ['GB', 'PB']
+GB delta_total -14.0576 finite=True row=[-14.0576, 2.3235, 0.2598]
+PB delta_total 5.0915 finite=True row=[5.0915, 4.7471, 0.5307]
+wrote results/n_toolchain_r1/n_smoke_mmpbsa_80_mmpbsa.json
+all_finite True
+finiteness_exit_code 0

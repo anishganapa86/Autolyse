@@ -1,0 +1,27 @@
+
+CPPTRAJ: Trajectory Analysis. V7.6.2 (AmberTools)
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 12/30/26 23:41:36
+| Available memory: 15.157 GB
+
+INPUT: Reading input from 'results/n_toolchain_r1/n_cpptraj_noc4_01/n_noc4_strip_check.in'
+  [parm results/n_toolchain_r1/n_cpptraj_noc4_01/n_smoke_cplx_noc4.prmtop]
+	Reading 'results/n_toolchain_r1/n_cpptraj_noc4_01/n_smoke_cplx_noc4.prmtop' as Amber Topology
+	Radius Set: modified Bondi radii (mbondi)
+  [parmstrip :WAT]
+	Stripping atoms in mask [:WAT] (41580) from n_smoke_cplx_noc4.prmtop
+	Stripped parm: 3273 atoms, 209 res, box: Truncated octahedron, 3 mol
+  [parmwrite out results/n_toolchain_r1/n_cpptraj_noc4_01/n_noc4_strip_water.prmtop]
+	Writing topology 0 (n_smoke_cplx_noc4.prmtop) to 'results/n_toolchain_r1/n_cpptraj_noc4_01/n_noc4_strip_water.prmtop' with format Amber Topology
+	Memory used by full exclusion list: 71.232 kB
+  [quit]
+TIME: Total execution time: 0.0379 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+

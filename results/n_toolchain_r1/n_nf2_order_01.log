@@ -1,0 +1,219 @@
+seed 20261230
+sets_given_in_order ['hdac8', 'ace', 'ace2', 'adam17', 'qpct']
+set hdac8 directory benchmark/hdac8_dekois
+labels_file benchmark/hdac8_dekois/labels_stage1.csv bytes 18611 sha256 23bd31711c01e8974dddb4d3f76fce81f5ab0098992c1755cef19f0ed16cafb6
+labels_columns ['name', 'label'] id_column name label_column label
+labels_rows 1240 unique_ids 1240 label_values {"0": 1200, "1": 40}
+label_decoy_ids_first ['D_HDAC8_0708', 'D_HDAC8_0473', 'D_HDAC8_0449', 'D_HDAC8_0942'] last ['D_HDAC8_0484', 'D_HDAC8_0179']
+label_active_ids_first ['A_HDAC8_0009', 'A_HDAC8_0037', 'A_HDAC8_0005', 'A_HDAC8_0017'] last ['A_HDAC8_0003', 'A_HDAC8_0024']
+structure_file benchmark/hdac8_dekois/actives_final.sdf.gz bytes 19828 records 40 unparsable_after_repair 0 repaired 4 empty_names 0 duplicate_names 0
+  names_first ['HDAC8_0001', 'HDAC8_0002', 'HDAC8_0003', 'HDAC8_0004'] last ['HDAC8_0039', 'HDAC8_0040']
+  first_error_count 1 Explicit valence for atom # 21 N, 4, is greater than permitted
+  first_error_count 1 Explicit valence for atom # 17 N, 4, is greater than permitted
+  first_error_count 1 Explicit valence for atom # 20 N, 4, is greater than permitted
+  first_error_count 1 Explicit valence for atom # 29 N, 4, is greater than permitted
+  coverage rule=exact decoys_matched=0/1200 all_labels_matched=0/1240 ambiguous=0
+  coverage rule=prefix_stripped decoys_matched=40/1200 all_labels_matched=80/1240 ambiguous=0
+structure_file benchmark/hdac8_dekois/decoys_final.sdf.gz bytes 537994 records 1200 unparsable_after_repair 0 repaired 341 empty_names 0 duplicate_names 0
+  names_first ['HDAC8_0001', 'HDAC8_0002', 'HDAC8_0003', 'HDAC8_0004'] last ['HDAC8_1199', 'HDAC8_1200']
+  first_error_count 46 Explicit valence for atom # 0 N, 4, is greater than permitted
+  first_error_count 21 Explicit valence for atom # 10 N, 4, is greater than permitted
+  first_error_count 20 Explicit valence for atom # 8 N, 4, is greater than permitted
+  first_error_count 18 Explicit valence for atom # 13 N, 4, is greater than permitted
+  first_error_count 18 Explicit valence for atom # 12 N, 4, is greater than permitted
+  coverage rule=exact decoys_matched=0/1200 all_labels_matched=0/1240 ambiguous=0
+  coverage rule=prefix_stripped decoys_matched=1200/1200 all_labels_matched=1240/1240 ambiguous=0
+structure_file benchmark/hdac8_dekois/subset_stage1.sdf bytes 4149059 records 1240 unparsable_after_repair 0 repaired 345 empty_names 0 duplicate_names 0
+  names_first ['A_HDAC8_0009', 'A_HDAC8_0037', 'A_HDAC8_0005', 'A_HDAC8_0017'] last ['D_HDAC8_0484', 'D_HDAC8_0179']
+  first_error_count 46 Explicit valence for atom # 0 N, 4, is greater than permitted
+  first_error_count 21 Explicit valence for atom # 10 N, 4, is greater than permitted
+  first_error_count 20 Explicit valence for atom # 8 N, 4, is greater than permitted
+  first_error_count 18 Explicit valence for atom # 13 N, 4, is greater than permitted
+  first_error_count 18 Explicit valence for atom # 12 N, 4, is greater than permitted
+  coverage rule=exact decoys_matched=1200/1200 all_labels_matched=1240/1240 ambiguous=0
+  coverage rule=prefix_stripped decoys_matched=0/1200 all_labels_matched=0/1240 ambiguous=0
+source_choice set=hdac8 rule=exact file=benchmark/hdac8_dekois/subset_stage1.sdf
+set ace directory benchmark/ace_dekois
+labels_file benchmark/ace_dekois/labels_stage1.csv bytes 16131 sha256 8e0888a53d8da25652dde6a6efdca98c6f0b7ae8444af43e1a863c5358b6c8fe
+labels_columns ['name', 'label'] id_column name label_column label
+labels_rows 1240 unique_ids 1240 label_values {"0": 1200, "1": 40}
+label_decoy_ids_first ['D_ACE_0708', 'D_ACE_0473', 'D_ACE_0449', 'D_ACE_0942'] last ['D_ACE_0484', 'D_ACE_0179']
+label_active_ids_first ['A_ACE_0009', 'A_ACE_0037', 'A_ACE_0005', 'A_ACE_0017'] last ['A_ACE_0003', 'A_ACE_0024']
+structure_file benchmark/ace_dekois/actives_final.sdf.gz bytes 18284 records 40 unparsable_after_repair 0 repaired 22 empty_names 0 duplicate_names 0
+  names_first ['ACE_0001', 'ACE_0002', 'ACE_0003', 'ACE_0004'] last ['ACE_0039', 'ACE_0040']
+  first_error_count 5 Explicit valence for atom # 0 N, 4, is greater than permitted
+  first_error_count 5 Explicit valence for atom # 12 N, 4, is greater than permitted
+  first_error_count 3 Explicit valence for atom # 2 N, 4, is greater than permitted
+  first_error_count 2 Explicit valence for atom # 8 N, 4, is greater than permitted
+  first_error_count 1 Explicit valence for atom # 1 N, 4, is greater than permitted
+  coverage rule=exact decoys_matched=0/1200 all_labels_matched=0/1240 ambiguous=0
+  coverage rule=prefix_stripped decoys_matched=40/1200 all_labels_matched=80/1240 ambiguous=0
+structure_file benchmark/ace_dekois/decoys_final.sdf.gz bytes 559608 records 1200 unparsable_after_repair 0 repaired 286 empty_names 0 duplicate_names 0
+  names_first ['ACE_0001', 'ACE_0002', 'ACE_0003', 'ACE_0004'] last ['ACE_1199', 'ACE_1200']
+  first_error_count 27 Explicit valence for atom # 0 N, 4, is greater than permitted
+  first_error_count 17 Explicit valence for atom # 5 N, 4, is greater than permitted
+  first_error_count 16 Explicit valence for atom # 14 N, 4, is greater than permitted
+  first_error_count 13 Explicit valence for atom # 11 N, 4, is greater than permitted
+  first_error_count 12 Explicit valence for atom # 7 N, 4, is greater than permitted
+  coverage rule=exact decoys_matched=0/1200 all_labels_matched=0/1240 ambiguous=0
+  coverage rule=prefix_stripped decoys_matched=1200/1200 all_labels_matched=1240/1240 ambiguous=0
+structure_file benchmark/ace_dekois/subset_stage1.sdf bytes 4254434 records 1240 unparsable_after_repair 0 repaired 308 empty_names 0 duplicate_names 0
+  names_first ['A_ACE_0009', 'A_ACE_0037', 'A_ACE_0005', 'A_ACE_0017'] last ['D_ACE_0484', 'D_ACE_0179']
+  first_error_count 32 Explicit valence for atom # 0 N, 4, is greater than permitted
+  first_error_count 17 Explicit valence for atom # 14 N, 4, is greater than permitted
+  first_error_count 17 Explicit valence for atom # 5 N, 4, is greater than permitted
+  first_error_count 14 Explicit valence for atom # 12 N, 4, is greater than permitted
+  first_error_count 13 Explicit valence for atom # 11 N, 4, is greater than permitted
+  coverage rule=exact decoys_matched=1200/1200 all_labels_matched=1240/1240 ambiguous=0
+  coverage rule=prefix_stripped decoys_matched=0/1200 all_labels_matched=0/1240 ambiguous=0
+source_choice set=ace rule=exact file=benchmark/ace_dekois/subset_stage1.sdf
+set ace2 directory benchmark/ace2_dekois
+labels_file benchmark/ace2_dekois/labels_stage1.csv bytes 17371 sha256 4769f4eb0fb8406c123a4ec73a08946c8216a9fd34e2ef6e5c34933f1bc70458
+labels_columns ['name', 'label'] id_column name label_column label
+labels_rows 1240 unique_ids 1240 label_values {"0": 1200, "1": 40}
+label_decoy_ids_first ['D_ACE2_0708', 'D_ACE2_0473', 'D_ACE2_0449', 'D_ACE2_0942'] last ['D_ACE2_0484', 'D_ACE2_0179']
+label_active_ids_first ['A_ACE2_0009', 'A_ACE2_0037', 'A_ACE2_0005', 'A_ACE2_0017'] last ['A_ACE2_0003', 'A_ACE2_0024']
+structure_file benchmark/ace2_dekois/actives_final.sdf.gz bytes 18058 records 40 unparsable_after_repair 0 repaired 26 empty_names 0 duplicate_names 0
+  names_first ['ACE2_0001', 'ACE2_0002', 'ACE2_0003', 'ACE2_0004'] last ['ACE2_0039', 'ACE2_0040']
+  first_error_count 7 Explicit valence for atom # 5 N, 4, is greater than permitted
+  first_error_count 5 Explicit valence for atom # 8 N, 4, is greater than permitted
+  first_error_count 4 Explicit valence for atom # 22 N, 4, is greater than permitted
+  first_error_count 3 Explicit valence for atom # 0 N, 4, is greater than permitted
+  first_error_count 3 Explicit valence for atom # 6 N, 4, is greater than permitted
+  coverage rule=exact decoys_matched=0/1200 all_labels_matched=0/1240 ambiguous=0
+  coverage rule=prefix_stripped decoys_matched=40/1200 all_labels_matched=80/1240 ambiguous=0
+structure_file benchmark/ace2_dekois/decoys_final.sdf.gz bytes 632526 records 1200 unparsable_after_repair 0 repaired 184 empty_names 0 duplicate_names 0
+  names_first ['ACE2_0001', 'ACE2_0002', 'ACE2_0003', 'ACE2_0004'] last ['ACE2_1199', 'ACE2_1200']
+  first_error_count 22 Explicit valence for atom # 0 N, 4, is greater than permitted
+  first_error_count 15 Explicit valence for atom # 11 N, 4, is greater than permitted
+  first_error_count 13 Explicit valence for atom # 5 N, 4, is greater than permitted
+  first_error_count 12 Explicit valence for atom # 1 N, 4, is greater than permitted
+  first_error_count 9 Explicit valence for atom # 26 N, 4, is greater than permitted
+  coverage rule=exact decoys_matched=0/1200 all_labels_matched=0/1240 ambiguous=0
+  coverage rule=prefix_stripped decoys_matched=1200/1200 all_labels_matched=1240/1240 ambiguous=0
+structure_file benchmark/ace2_dekois/subset_stage1.sdf bytes 4755984 records 1240 unparsable_after_repair 0 repaired 210 empty_names 0 duplicate_names 0
+  names_first ['A_ACE2_0009', 'A_ACE2_0037', 'A_ACE2_0005', 'A_ACE2_0017'] last ['D_ACE2_0484', 'D_ACE2_0179']
+  first_error_count 25 Explicit valence for atom # 0 N, 4, is greater than permitted
+  first_error_count 20 Explicit valence for atom # 5 N, 4, is greater than permitted
+  first_error_count 15 Explicit valence for atom # 11 N, 4, is greater than permitted
+  first_error_count 12 Explicit valence for atom # 1 N, 4, is greater than permitted
+  first_error_count 9 Explicit valence for atom # 26 N, 4, is greater than permitted
+  coverage rule=exact decoys_matched=1200/1200 all_labels_matched=1240/1240 ambiguous=0
+  coverage rule=prefix_stripped decoys_matched=0/1200 all_labels_matched=0/1240 ambiguous=0
+source_choice set=ace2 rule=exact file=benchmark/ace2_dekois/subset_stage1.sdf
+set adam17 directory benchmark/adam17_dekois
+labels_file benchmark/adam17_dekois/labels_stage1.csv bytes 19851 sha256 e60467beb8227d304fa15b3fa74fa15a477001088dd15fc4d00b863970cf69cd
+labels_columns ['name', 'label'] id_column name label_column label
+labels_rows 1240 unique_ids 1240 label_values {"0": 1200, "1": 40}
+label_decoy_ids_first ['D_ADAM17_0708', 'D_ADAM17_0473', 'D_ADAM17_0449', 'D_ADAM17_0942'] last ['D_ADAM17_0484', 'D_ADAM17_0179']
+label_active_ids_first ['A_ADAM17_0009', 'A_ADAM17_0037', 'A_ADAM17_0005', 'A_ADAM17_0017'] last ['A_ADAM17_0003', 'A_ADAM17_0024']
+structure_file benchmark/adam17_dekois/actives_final.sdf.gz bytes 22248 records 40 unparsable_after_repair 0 repaired 1 empty_names 0 duplicate_names 0
+  names_first ['ADAM17_0001', 'ADAM17_0002', 'ADAM17_0003', 'ADAM17_0004'] last ['ADAM17_0039', 'ADAM17_0040']
+  first_error_count 1 Explicit valence for atom # 6 N, 4, is greater than permitted
+  coverage rule=exact decoys_matched=0/1200 all_labels_matched=0/1240 ambiguous=0
+  coverage rule=prefix_stripped decoys_matched=40/1200 all_labels_matched=80/1240 ambiguous=0
+structure_file benchmark/adam17_dekois/decoys_final.sdf.gz bytes 629724 records 1200 unparsable_after_repair 0 repaired 121 empty_names 0 duplicate_names 0
+  names_first ['ADAM17_0001', 'ADAM17_0002', 'ADAM17_0003', 'ADAM17_0004'] last ['ADAM17_1199', 'ADAM17_1200']
+  first_error_count 24 Explicit valence for atom # 0 N, 4, is greater than permitted
+  first_error_count 8 Explicit valence for atom # 25 N, 4, is greater than permitted
+  first_error_count 8 Explicit valence for atom # 11 N, 4, is greater than permitted
+  first_error_count 5 Explicit valence for atom # 1 N, 4, is greater than permitted
+  first_error_count 5 Explicit valence for atom # 23 N, 4, is greater than permitted
+  coverage rule=exact decoys_matched=0/1200 all_labels_matched=0/1240 ambiguous=0
+  coverage rule=prefix_stripped decoys_matched=1200/1200 all_labels_matched=1240/1240 ambiguous=0
+structure_file benchmark/adam17_dekois/subset_stage1.sdf bytes 4717684 records 1240 unparsable_after_repair 0 repaired 122 empty_names 0 duplicate_names 0
+  names_first ['A_ADAM17_0009', 'A_ADAM17_0037', 'A_ADAM17_0005', 'A_ADAM17_0017'] last ['D_ADAM17_0484', 'D_ADAM17_0179']
+  first_error_count 24 Explicit valence for atom # 0 N, 4, is greater than permitted
+  first_error_count 8 Explicit valence for atom # 11 N, 4, is greater than permitted
+  first_error_count 8 Explicit valence for atom # 25 N, 4, is greater than permitted
+  first_error_count 5 Explicit valence for atom # 16 N, 4, is greater than permitted
+  first_error_count 5 Explicit valence for atom # 12 N, 4, is greater than permitted
+  coverage rule=exact decoys_matched=1200/1200 all_labels_matched=1240/1240 ambiguous=0
+  coverage rule=prefix_stripped decoys_matched=0/1200 all_labels_matched=0/1240 ambiguous=0
+source_choice set=adam17 rule=exact file=benchmark/adam17_dekois/subset_stage1.sdf
+set qpct directory benchmark/qpct_dekois
+labels_file benchmark/qpct_dekois/labels_stage1.csv bytes 17371 sha256 c50dd4f2be682862e8a580d6677ec0aa69ec215f5db795e3a3328738ec9a1f1b
+labels_columns ['name', 'label'] id_column name label_column label
+labels_rows 1240 unique_ids 1240 label_values {"0": 1200, "1": 40}
+label_decoy_ids_first ['D_QPCT_0708', 'D_QPCT_0473', 'D_QPCT_0449', 'D_QPCT_0942'] last ['D_QPCT_0484', 'D_QPCT_0179']
+label_active_ids_first ['A_QPCT_0009', 'A_QPCT_0037', 'A_QPCT_0005', 'A_QPCT_0017'] last ['A_QPCT_0003', 'A_QPCT_0024']
+structure_file benchmark/qpct_dekois/actives_final.sdf.gz bytes 12069 records 40 unparsable_after_repair 0 repaired 0 empty_names 0 duplicate_names 0
+  names_first ['QPCT_0001', 'QPCT_0002', 'QPCT_0003', 'QPCT_0004'] last ['QPCT_0039', 'QPCT_0040']
+  coverage rule=exact decoys_matched=0/1200 all_labels_matched=0/1240 ambiguous=0
+  coverage rule=prefix_stripped decoys_matched=40/1200 all_labels_matched=80/1240 ambiguous=0
+structure_file benchmark/qpct_dekois/decoys_final.sdf.gz bytes 456220 records 1200 unparsable_after_repair 0 repaired 658 empty_names 0 duplicate_names 0
+  names_first ['QPCT_0001', 'QPCT_0002', 'QPCT_0003', 'QPCT_0004'] last ['QPCT_1199', 'QPCT_1200']
+  first_error_count 132 Explicit valence for atom # 0 N, 4, is greater than permitted
+  first_error_count 40 Explicit valence for atom # 12 N, 4, is greater than permitted
+  first_error_count 40 Explicit valence for atom # 8 N, 4, is greater than permitted
+  first_error_count 36 Explicit valence for atom # 13 N, 4, is greater than permitted
+  first_error_count 34 Explicit valence for atom # 5 N, 4, is greater than permitted
+  coverage rule=exact decoys_matched=0/1200 all_labels_matched=0/1240 ambiguous=0
+  coverage rule=prefix_stripped decoys_matched=1200/1200 all_labels_matched=1240/1240 ambiguous=0
+structure_file benchmark/qpct_dekois/subset_stage1.sdf bytes 3648650 records 1240 unparsable_after_repair 0 repaired 658 empty_names 0 duplicate_names 0
+  names_first ['A_QPCT_0009', 'A_QPCT_0037', 'A_QPCT_0005', 'A_QPCT_0017'] last ['D_QPCT_0484', 'D_QPCT_0179']
+  first_error_count 132 Explicit valence for atom # 0 N, 4, is greater than permitted
+  first_error_count 40 Explicit valence for atom # 8 N, 4, is greater than permitted
+  first_error_count 40 Explicit valence for atom # 12 N, 4, is greater than permitted
+  first_error_count 36 Explicit valence for atom # 13 N, 4, is greater than permitted
+  first_error_count 34 Explicit valence for atom # 5 N, 4, is greater than permitted
+  coverage rule=exact decoys_matched=1200/1200 all_labels_matched=1240/1240 ambiguous=0
+  coverage rule=prefix_stripped decoys_matched=0/1200 all_labels_matched=0/1240 ambiguous=0
+source_choice set=qpct rule=exact file=benchmark/qpct_dekois/subset_stage1.sdf
+smarts catechol [OX2H]-c:c-[OX2H]
+smarts free_carboxylate [CX3](=[OX1])[OX2H1]
+smarts imidazole_a c1c[nH]cn1
+smarts imidazole_b c1cnc[nH]1
+smarts thiol [SX2H]
+middle_band (25, 30) lowest_band (19, 24)
+set_summary {"decoys": 1200, "duplicates": 1, "name_rule": "exact", "qualifying_lowest": 471, "qualifying_middle": 371, "repaired": 341, "set": "hdac8", "source_file": "benchmark/hdac8_dekois/subset_stage1.sdf", "unparsable": 0}
+set_summary {"decoys": 1200, "duplicates": 2, "name_rule": "exact", "qualifying_lowest": 237, "qualifying_middle": 532, "repaired": 286, "set": "ace", "source_file": "benchmark/ace_dekois/subset_stage1.sdf", "unparsable": 0}
+set_summary {"decoys": 1200, "duplicates": 60, "name_rule": "exact", "qualifying_lowest": 21, "qualifying_middle": 403, "repaired": 184, "set": "ace2", "source_file": "benchmark/ace2_dekois/subset_stage1.sdf", "unparsable": 0}
+set_summary {"decoys": 1200, "duplicates": 5, "name_rule": "exact", "qualifying_lowest": 120, "qualifying_middle": 447, "repaired": 121, "set": "adam17", "source_file": "benchmark/adam17_dekois/subset_stage1.sdf", "unparsable": 0}
+set_summary {"decoys": 1200, "duplicates": 19, "name_rule": "exact", "qualifying_lowest": 737, "qualifying_middle": 322, "repaired": 658, "set": "qpct", "source_file": "benchmark/qpct_dekois/subset_stage1.sdf", "unparsable": 0}
+decoys_examined 6000
+decoys_repaired_by_charging_four_valent_nitrogen 1590
+decoys_unparsable_after_repair_non_qualifying 0
+duplicates_by_inchikey_skipped 87
+duplicate ('hdac8', 'D_HDAC8_0995', 'hdac8:D_HDAC8_1021')
+duplicate ('ace', 'D_ACE_0847', 'ace:D_ACE_0873')
+duplicate ('ace', 'D_ACE_0227', 'hdac8:D_HDAC8_0937')
+duplicate ('ace2', 'D_ACE2_0045', 'ace:D_ACE_0005')
+duplicate ('ace2', 'D_ACE2_0984', 'ace:D_ACE_0888')
+duplicate ('ace2', 'D_ACE2_1003', 'ace:D_ACE_0890')
+duplicate ('ace2', 'D_ACE2_0061', 'ace:D_ACE_0008')
+duplicate ('ace2', 'D_ACE2_0962', 'ace:D_ACE_0875')
+duplicate ('ace2', 'D_ACE2_0986', 'ace:D_ACE_0851')
+duplicate ('ace2', 'D_ACE2_0994', 'ace:D_ACE_0866')
+decoys_whose_group_result_changes_on_neutralising 0
+counts_by_set_band_qualifies {"ace2|lowest|no": 21, "ace2|lowest|qualifies": 21, "ace2|middle|no": 63, "ace2|middle|qualifies": 403, "ace2|other|no": 692, "ace|lowest|no": 18, "ace|lowest|qualifies": 237, "ace|middle|no": 29, "ace|middle|qualifies": 532, "ace|other|no": 384, "adam17|lowest|no": 11, "adam17|lowest|qualifies": 120, "adam17|middle|no": 6, "adam17|middle|qualifies": 447, "adam17|other|no": 616, "hdac8|lowest|no": 9, "hdac8|lowest|qualifies": 471, "hdac8|middle|no": 8, "hdac8|middle|qualifies": 371, "hdac8|other|no": 341, "qpct|lowest|no": 25, "qpct|lowest|qualifies": 737, "qpct|middle|no": 2, "qpct|middle|qualifies": 322, "qpct|other|no": 114}
+order middle qualifying 2075
+order_middle position=1 set=hdac8 id=D_HDAC8_0523 heavy=26 repaired=True undefined_stereocentres=1 inchikey=FKAGWSIDKAWKCS-UHFFFAOYSA-N smiles=CC1=CC(NC(=O)CN2CCN(C(=O)NCC3=CC=CNC3)CC2)NO1
+order_middle position=2 set=hdac8 id=D_HDAC8_0159 heavy=29 repaired=False undefined_stereocentres=0 inchikey=UUAPDPVSUSDFEA-UHFFFAOYSA-N smiles=COCCNC(=O)c1ccccc1NCC(=O)Nc1ccc(OC(F)(F)F)cc1
+order_middle position=3 set=hdac8 id=D_HDAC8_0435 heavy=29 repaired=True undefined_stereocentres=0 inchikey=RKTBOCIPVYTCAI-KRWDZBQOSA-N smiles=COc1ccc(C2=CCC(=O)N(CC(=O)NCCCN3CCCC[C@@H]3C)N2)cc1
+order_middle position=4 set=hdac8 id=D_HDAC8_1186 heavy=29 repaired=False undefined_stereocentres=0 inchikey=PCOCAPDRKKRWQS-QHCPKHFHSA-N smiles=Cc1cccc(C2(c3cccc(C)c3)C[C@H]2C(=O)NNCc2ccc(O)cc2)c1
+order_middle position=5 set=hdac8 id=D_HDAC8_0393 heavy=27 repaired=False undefined_stereocentres=0 inchikey=RUYMLYJXBMNGQC-GOSISDBHSA-N smiles=C=CCOc1c(Cl)cc([C@H]2C(C#N)=C(N)Oc3cc(O)ccc32)cc1OC
+order_middle position=6 set=hdac8 id=D_HDAC8_0649 heavy=29 repaired=False undefined_stereocentres=2 inchikey=LKOITHSYDRASGH-UHFFFAOYSA-N smiles=COc1cc(NC(=O)CCSC2NNC(NNCC3=CCNC=C3)N2)ccc1Cl
+order_middle position=7 set=hdac8 id=D_HDAC8_0480 heavy=30 repaired=True undefined_stereocentres=1 inchikey=FHHSQSSFHTUEID-VYRBHSGPSA-N smiles=CC1C([C@H](C)NCc2cn(CC(N)=O)c3ccccc23)=CNN1c1cccc(F)c1
+order_middle position=8 set=hdac8 id=D_HDAC8_0208 heavy=25 repaired=False undefined_stereocentres=1 inchikey=AYAJKHZBNNGVTA-MJTSIZKDSA-N smiles=CCN1c2ccccc2N(C[C@@H](O)COc2ccccc2OC)C1N
+order_middle position=9 set=hdac8 id=D_HDAC8_0394 heavy=26 repaired=False undefined_stereocentres=4 inchikey=FYLQWFCXLBRKEE-UHFFFAOYSA-N smiles=NC1NC(CSC2NCNc3sccc32)NC(Nc2ccc(F)cc2)N1
+order_middle position=10 set=hdac8 id=D_HDAC8_0124 heavy=29 repaired=False undefined_stereocentres=1 inchikey=NRDILXIZHDUVKT-UHFFFAOYSA-N smiles=COc1cc(CCNC2NC3=CC=CCC3=C(NCCO)N2)ccc1OC(F)F
+order lowest qualifying 1586
+order_lowest position=1 set=hdac8 id=D_HDAC8_0964 heavy=21 repaired=True undefined_stereocentres=1 inchikey=SKSYPDHEVOTGSH-UHFFFAOYSA-N smiles=CCN(CC)CCNC1=CC=C2NNC(C(F)(F)F)N2N1
+order_lowest position=2 set=hdac8 id=D_HDAC8_1055 heavy=21 repaired=False undefined_stereocentres=2 inchikey=CQNCASFAENYYBJ-UHFFFAOYSA-N smiles=CNC1=C(C(=O)NC2NC(c3ccc[nH]3)=CS2)C(C)NS1
+order_lowest position=3 set=hdac8 id=D_HDAC8_0031 heavy=20 repaired=True undefined_stereocentres=2 inchikey=GIDMAUKCQPQWFQ-WTIISPKJSA-N smiles=CC[C@H](C)N[C@@]1(N(C)C)NC(N(C)C)NC(N(C)C)O1
+order_lowest position=4 set=hdac8 id=D_HDAC8_0909 heavy=22 repaired=False undefined_stereocentres=2 inchikey=AQVNMCFSQMYQDN-UHFFFAOYSA-N smiles=C=COCCSC1NNC(NNCc2ccc(C)cc2)N1N
+order_lowest position=5 set=hdac8 id=D_HDAC8_0203 heavy=24 repaired=False undefined_stereocentres=1 inchikey=SORUPQQQDKKYIL-VPHXOMNUSA-N smiles=CC[C@H](Nc1cc(Cl)c(OC)cc1OC)C(=O)NC1C=C(C)ON1
+order_lowest position=6 set=hdac8 id=D_HDAC8_1078 heavy=22 repaired=False undefined_stereocentres=1 inchikey=GZLIZFFIRUFBQY-UHFFFAOYSA-N smiles=Cc1cccc(C(=O)NC2NC(c3ccc(N)cc3)=CS2)c1
+order_lowest position=7 set=hdac8 id=D_HDAC8_0566 heavy=23 repaired=False undefined_stereocentres=2 inchikey=NCLRMTYDLJGZTM-UHFFFAOYSA-N smiles=C=CCNC1NNC(SCC(=O)c2cc(C(=O)NC)n(C)c2)S1
+order_lowest position=8 set=hdac8 id=D_HDAC8_1022 heavy=21 repaired=False undefined_stereocentres=1 inchikey=QIBFUGWRUFJOIH-RAMGSTBQSA-N smiles=CC(C)CCOC[C@@H]1C[C@H](CC(C)NNC(N)=S)C(=O)O1
+order_lowest position=9 set=hdac8 id=D_HDAC8_1031 heavy=23 repaired=False undefined_stereocentres=0 inchikey=GPEOGXXVEOMMES-UHFFFAOYSA-N smiles=CCOCCCNC(=O)CCc1ccc(N2CCCC2)c(N)c1
+order_lowest position=10 set=hdac8 id=D_HDAC8_0182 heavy=22 repaired=False undefined_stereocentres=4 inchikey=RLZNGTJHLKJGRW-FMGYAWTPSA-N smiles=C[C@H](SC1NNC(SCC(N)=O)S1)C1NC(C(C)(C)C)NO1
+wrote results/n_toolchain_r1/n_nf2_order_01_candidates.csv sha256 f02e90a8dff5cda7c81b2df9b9b0b7ff62c71d94a8639cf55fac845936e7191d
+wrote results/n_toolchain_r1/n_nf2_order_01_order_middle.csv sha256 b021f4a079bb608b33ae359d3d92b8dc61e0fd7ba146a6bc46784a5b866b7584
+wrote results/n_toolchain_r1/n_nf2_order_01_order_lowest.csv sha256 4b56478b06abe5e4706f7525b3399150f1dc38cc1156c5c43841576e4c0892b9
+draw {"decoy_1": "hdac8:D_HDAC8_0523", "decoy_2": "hdac8:D_HDAC8_0159", "presumed_non_binder": "hdac8:D_HDAC8_0964"}
+drawn role=decoy_1 set=hdac8 id=D_HDAC8_0523 heavy=26 repaired=True undefined_stereocentres=1 smiles=CC1=CC(NC(=O)CN2CCN(C(=O)NCC3=CC=CNC3)CC2)NO1
+drawn role=decoy_2 set=hdac8 id=D_HDAC8_0159 heavy=29 repaired=False undefined_stereocentres=0 smiles=COCCNC(=O)c1ccccc1NCC(=O)Nc1ccc(OC(F)(F)F)cc1
+drawn role=presumed_non_binder set=hdac8 id=D_HDAC8_0964 heavy=21 repaired=True undefined_stereocentres=1 smiles=CCN(CC)CCNC1=CC=C2NNC(C(F)(F)F)N2N1
+wrote results/n_toolchain_r1/n_nf2_order_01_order.json sha256 d34249b2c21d3ef12d34c392966ff4bc88df137d78a3ae7fdf8198f72fdc8114

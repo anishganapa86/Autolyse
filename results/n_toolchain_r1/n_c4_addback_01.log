@@ -1,0 +1,328 @@
+n_c4_addback 2027-01-01T02:22:38Z
+frames 21 to 40 count 20
+ligand_resnum 209
+cpptraj_prmtop /home/anish/Autolyse/results/n_toolchain_r1/n_cpptraj_noc4_01/n_smoke_cplx_noc4.prmtop
+nc /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_traj.nc
+dry_complex /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_complex.prmtop
+dry_receptor /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_receptor.prmtop
+dry_ligand /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_ligand.prmtop
+results_dat /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_results.dat
+frame1_reference -1.2629
+cpptraj /home/anish/miniforge3/envs/autolyse_md/bin/cpptraj
+sander /home/anish/miniforge3/envs/autolyse_md/bin/sander
+mmpbsa_py_energy /home/anish/miniforge3/envs/autolyse_md/bin/mmpbsa_py_energy
+MMPBSA.py /home/anish/miniforge3/envs/autolyse_md/bin/MMPBSA.py
+sha256 38b28bcf0f5fcde36d108091e2805dc27133f6cb6050249870e05e44ddb5433d /home/anish/Autolyse/scripts/n_prmtop_c4.py
+sha256 9a317bca275c1c9a38d2dac9e6cc219e118296eb6c332ca888c64aebdce2bfb8 /home/anish/Autolyse/scripts/n_c4_addback.py
+
+[topologies]
+complex atoms=3273 c4_sections=1
+receptor atoms=3256 c4_sections=1
+ligand atoms=17 c4_sections=1
+complex drop_exit_code 0
+removed_lines 50
+c4_sections_out 0
+ok True
+receptor drop_exit_code 0
+removed_lines 50
+c4_sections_out 0
+ok True
+ligand drop_exit_code 0
+removed_lines 50
+c4_sections_out 0
+ok True
+
+[cpptraj_same_actions_as_mmpbsa_py]
+parm /home/anish/Autolyse/results/n_toolchain_r1/n_cpptraj_noc4_01/n_smoke_cplx_noc4.prmtop
+trajin /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_traj.nc 21 40 1
+noprogress
+autoimage
+strip :WAT,Cl*,CIO,Cs+,IB,K*,Li+,MG*,Na+,Rb+,CS,RB,NA,F,CL
+rmsd !(:WAT,Cl*,CIO,Cs+,IB,K*,Li+,MG*,Na+,Rb+,CS,RB,NA,F,CL) mass first
+outtraj complex.rst7 onlyframes 1 nobox restart
+outtraj complex.mdcrd nobox
+strip :209
+outtraj receptor.rst7 onlyframes 1 nobox restart
+outtraj receptor.mdcrd nobox
+unstrip
+strip :WAT,Cl*,CIO,Cs+,IB,K*,Li+,MG*,Na+,Rb+,CS,RB,NA,F,CL
+rmsd !(:WAT,Cl*,CIO,Cs+,IB,K*,Li+,MG*,Na+,Rb+,CS,RB,NA,F,CL) mass first
+strip :1-208
+outtraj ligand.rst7 onlyframes 1 nobox restart
+outtraj ligand.mdcrd nobox
+run
+quit
+cpptraj_exit_code 0
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+
+complex.mdcrd atoms=3273 lines=19641 expected_lines=19641
+receptor.mdcrd atoms=3256 lines=19541 expected_lines=19541
+ligand.mdcrd atoms=17 lines=121 expected_lines=121
+
+[first_frame_readback]
+readback_exit_code 0
+
+[mmpbsa_py_energy_on_replicated_coordinates]
+GB
+igb = 5
+extdiel = 78.3
+saltcon = 0.15
+surften = 0.0072
+rgbmax = 25.0
+complex exit_code 0 processing_frame_lines 20
+receptor exit_code 0 processing_frame_lines 20
+ligand exit_code 0 processing_frame_lines 20
+
+[sander_rescoring_inputs]
+--- sander5_with.in
+rescore
+ &cntrl
+  imin=5, maxcyc=1, ncyc=0, ntb=0, igb=0, cut=999.0, ntpr=1, ntx=1, lj1264=1,
+ /
+--- sander5_without.in
+rescore
+ &cntrl
+  imin=5, maxcyc=1, ncyc=0, ntb=0, igb=0, cut=999.0, ntpr=1, ntx=1,
+ /
+--- sander1_with.in
+single point
+ &cntrl
+  imin=1, maxcyc=0, ncyc=0, ntb=0, igb=0, cut=999.0, ntpr=1, ntx=1, lj1264=1,
+ /
+--- sander1_without.in
+single point
+ &cntrl
+  imin=1, maxcyc=0, ncyc=0, ntb=0, igb=0, cut=999.0, ntpr=1, ntx=1,
+ /
+
+[sander_rescoring_passes]
+complex with_section exit_code 0
+complex without_section exit_code 0
+receptor with_section exit_code 0
+receptor without_section exit_code 0
+ligand with_section exit_code 0
+ligand without_section exit_code 0
+--- first 60 lines of sander5_complex_with.out
+
+          -------------------------------------------------------
+          Amber 26 SANDER                              2026
+          -------------------------------------------------------
+
+| Run on 12/31/2026 at 18:22:54
+
+|   Executable path: sander
+| Working directory: /home/anish/Autolyse/results/n_toolchain_r1/n_c4_addback_01
+|          Hostname: Unknown
+  [-O]verwriting output
+
+File Assignments:
+|  MDIN: sander5_with.in                                                       
+| MDOUT: sander5_complex_with.out                                              
+|INPCRD: complex.rst7                                                          
+|  PARM: /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_complex.
+|RESTRT: sander5_complex_with_restrt.rst7                                      
+|  REFC: refc                                                                  
+| MDVEL: mdvel                                                                 
+| MDFRC: mdfrc                                                                 
+|  MDEN: mden                                                                  
+| MDCRD: mdcrd                                                                 
+|MDINFO: mdinfo                                                                
+|  MTMD: mtmd                                                                  
+|INPDIP: inpdip                                                                
+|RSTDIP: rstdip                                                                
+|INPTRA: complex.mdcrd                                                         
+
+
+ Here is the input file:
+
+rescore                                                                        
+ &cntrl                                                                        
+  imin=5, maxcyc=1, ncyc=0, ntb=0, igb=0, cut=999.0, ntpr=1, ntx=1, lj1264=1,  
+ /                                                                             
+
+--------------------------------------------------------------------------------
+   1.  RESOURCE   USE: 
+--------------------------------------------------------------------------------
+
+| Flags:                                                                        
+|    NONPERIODIC   ntb=0 and igb=0: Setting up nonperiodic simulation
+|  *** cutoff > system size, list only builds once
+|Largest sphere to fit in unit cell has radius =    52.037
+| New format PARM file being parsed.
+| Version =    1.000 Date = 12/30/26 Time = 23:41:50
+ NATOM  =    3273 NTYPES =      21 NBONH =    1580 MBONA  =    1742
+ NTHETH =    3563 MTHETA =    2371 NPHIH =    7513 MPHIA  =    7359
+ NHPARM =       0 NPARM  =       0 NNB   =   17981 NRES   =     209
+ NBONA  =    1742 NTHETA =    2371 NPHIA =    7359 NUMBND =      74
+ NUMANG =     167 NPTRA  =     195 NATYP =      41 NPHB   =       0
+ IFBOX  =       0 NMXRS  =      24 IFCAP =       0 NEXTRA =       0
+ NCOPY  =       0
+
+
+|     Memory Use     Allocated
+|     Real              960274
+|     Hollerith          10030
+|     Integer           808305
+--- vdwaals lines in sander5_complex_with.out: 20
+143: VDWAALS =    -1769.4304  EEL     =   -15493.9282  HBOND      =        0.0000
+160: VDWAALS =    -1753.1396  EEL     =   -15492.0077  HBOND      =        0.0000
+177: VDWAALS =    -1745.9719  EEL     =   -15447.9067  HBOND      =        0.0000
+194: VDWAALS =    -1762.5254  EEL     =   -15399.5423  HBOND      =        0.0000
+
+[sander_single_point_first_frame]
+with_section exit_code 0
+without_section exit_code 0
+
+[mmpbsa_py_gb_per_frame_file]
+&general
+ startframe=21, endframe=40, interval=1, verbose=2, keep_files=2,
+/
+&gb
+ igb=5, saltcon=0.150,
+/
+2-                 [-A [AUTOMEM ...]] [-i FILE] [-xvvfile XVVFILE] [-o FILE]
+3:                 [-do FILE] [-eo FILE] [-deo FILE] [-td <GBNSR6>]
+4-                 [-sp <Topology File>] [-cp <Topology File>]
+5-                 [-rp <Topology File>] [-lp <Topology File>]
+--
+46-                        (default: FINAL_DECOMP_MMPBSA.dat)
+47:  -eo FILE              CSV-format output of all energy terms for every frame
+48-                        in every calculation. File name forced to end in
+49-                        [.csv]. This file is only written when specified on
+mmpbsa_exit_code 0
+Total time taken:                          19.426 sec.
+
+
+MMPBSA.py Finished! Thank you for using. Please cite us if you publish this work with this paper:
+   Miller III, B. R., McGee Jr., T. D., Swails, J. M. Homeyer, N. Gohlke, H. and Roitberg, A. E.
+   J. Chem. Theory Comput., 2012, 8 (9) pp 3314--3321
+-rw-r--r-- 1 anish anish 1590761 Dec 31 18:23 _MMPBSA_complex.mdcrd.0
+-rw-r--r-- 1 anish anish  265204 Dec 31 18:23 _MMPBSA_complex.pdb
+-rw-r--r-- 1 anish anish   23543 Dec 31 18:23 _MMPBSA_complex_gb.mdout.0
+-rw-r--r-- 1 anish anish     462 Dec 31 18:23 _MMPBSA_complex_gb_surf.dat.0
+-rw-r--r-- 1 anish anish  119567 Dec 31 18:23 _MMPBSA_dummycomplex.inpcrd
+-rw-r--r-- 1 anish anish     723 Dec 31 18:23 _MMPBSA_dummyligand.inpcrd
+-rw-r--r-- 1 anish anish  118946 Dec 31 18:23 _MMPBSA_dummyreceptor.inpcrd
+-rw-r--r-- 1 anish anish      72 Dec 31 18:23 _MMPBSA_gb.mdin
+-rw-r--r-- 1 anish anish    3969 Dec 31 18:23 _MMPBSA_info
+-rw-r--r-- 1 anish anish    8361 Dec 31 18:23 _MMPBSA_ligand.mdcrd.0
+-rw-r--r-- 1 anish anish    1412 Dec 31 18:23 _MMPBSA_ligand.pdb
+-rw-r--r-- 1 anish anish   23521 Dec 31 18:23 _MMPBSA_ligand_gb.mdout.0
+-rw-r--r-- 1 anish anish     462 Dec 31 18:23 _MMPBSA_ligand_gb_surf.dat.0
+-rw-r--r-- 1 anish anish   10390 Dec 31 18:23 _MMPBSA_normal_traj_cpptraj.out
+-rw-r--r-- 1 anish anish 1582501 Dec 31 18:23 _MMPBSA_receptor.mdcrd.0
+-rw-r--r-- 1 anish anish  263799 Dec 31 18:23 _MMPBSA_receptor.pdb
+-rw-r--r-- 1 anish anish   23545 Dec 31 18:23 _MMPBSA_receptor_gb.mdout.0
+-rw-r--r-- 1 anish anish     462 Dec 31 18:23 _MMPBSA_receptor_gb_surf.dat.0
+-rw-r--r-- 1 anish anish   15081 Dec 31 18:23 per_frame.csv
+-rw-r--r-- 1 anish anish    5948 Dec 31 18:23 results.dat
+--- first 30 lines of per_frame.csv
+GENERALIZED BORN:
+Complex Energy Terms
+Frame #,BOND,ANGLE,DIHED,UB,IMP,CMAP,VDWAALS,EEL,1-4 VDW,1-4 EEL,EGB,ESURF,G gas,G solv,TOTAL
+0,592.0861,1607.381,2704.2977,0.0,0.0,0.0,-1706.0512,-15493.9555,795.3801,8175.8876,-2243.6609,61.617321360000005,-3324.9742000000006,-2182.04357864,-5507.01777864
+1,617.3441,1601.2298,2759.7303,0.0,0.0,0.0,-1685.9193,-15492.0331,779.0581,8199.2194,-2261.7066,62.39984616,-3221.3706999999995,-2199.30675384,-5420.677453839999
+2,607.7853,1615.2386,2704.7432,0.0,0.0,0.0,-1679.3956,-15447.9337,777.7443,8176.2365,-2278.8043,65.18513592,-3245.5814,-2213.61916408,-5459.20056408
+3,667.3396,1633.5841,2692.2476,0.0,0.0,0.0,-1692.3339,-15399.5697,794.0742,8168.6326,-2322.412,64.14368544,-3136.0255000000006,-2258.26831456,-5394.29381456
+4,634.8179,1630.1953,2681.2063,0.0,0.0,0.0,-1696.5575,-15452.2402,783.7233,8109.8713,-2250.7599,63.46567655999999,-3308.9836000000005,-2187.29422344,-5496.27782344
+5,620.1785,1668.2086,2662.7032,0.0,0.0,0.0,-1665.2172,-15513.697,774.9895,8134.7069,-2197.7123,65.11786128,-3318.1274999999996,-2132.59443872,-5450.721938719999
+6,593.4251,1670.6742,2709.0458,0.0,0.0,0.0,-1719.6888,-15393.7502,783.3271,8111.6917,-2266.7418,62.963015760000005,-3245.2751,-2203.77878424,-5449.053884239999
+7,648.8228,1654.9879,2712.2419,0.0,0.0,0.0,-1710.5733,-15460.5626,773.7011,8150.0864,-2231.8706,63.94133591999999,-3231.295799999998,-2167.9292640800004,-5399.225064079998
+8,638.3082,1683.6668,2708.982,0.0,0.0,0.0,-1651.4807,-15550.6595,784.9977,8184.6348,-2197.1636,63.75082103999999,-3201.5507,-2133.4127789599997,-5334.9634789599995
+9,639.3125,1611.0868,2696.4662,0.0,0.0,0.0,-1672.3564,-15454.9589,793.4003,8159.5154,-2240.9479,65.11510007999999,-3227.534099999999,-2175.83279992,-5403.366899919999
+10,584.5429,1684.5268,2708.4634,0.0,0.0,0.0,-1690.6317,-15425.7793,778.2634,8107.8081,-2235.4544,66.25191887999999,-3252.8063999999995,-2169.20248112,-5422.00888112
+11,609.6674,1608.2214,2721.917,0.0,0.0,0.0,-1713.0977,-15485.7872,800.9093,8162.1055,-2204.9191,63.72211104,-3296.064300000002,-2141.19698896,-5437.261288960002
+12,642.4142,1650.2728,2689.9906,0.0,0.0,0.0,-1717.3143,-15381.593,788.7744,8094.5838,-2275.5879,64.70168543999999,-3232.8714999999993,-2210.88621456,-5443.75771456
+13,601.3367,1634.5347,2689.9327,0.0,0.0,0.0,-1687.7926,-15376.7971,787.752,8123.4604,-2298.5856,64.55371392,-3227.573199999999,-2234.03188608,-5461.60508608
+14,617.6427,1708.2455,2683.7332,0.0,0.0,0.0,-1684.9282,-15425.846,794.5702,8151.8204,-2291.0788,64.03171968000001,-3154.7622,-2227.0470803199996,-5381.809280320001
+15,601.4825,1651.1662,2666.856,0.0,0.0,0.0,-1686.3925,-15372.2665,789.8193,8165.7864,-2326.2826,65.24171351999999,-3183.548600000001,-2261.04088648,-5444.58948648
+16,594.093,1607.8623,2729.2935,0.0,0.0,0.0,-1688.7614,-15437.1899,794.8708,8177.0632,-2248.8071,63.765264959999996,-3222.768499999999,-2185.04183504,-5407.810335039999
+17,616.7863,1614.6092,2669.9864,0.0,0.0,0.0,-1690.9701,-15397.3768,785.0187,8143.4094,-2281.0051,66.28904928,-3258.5369,-2214.7160507199997,-5473.25295072
+18,611.125,1601.8988,2665.6876,0.0,0.0,0.0,-1681.5896,-15472.295,782.765,8150.1246,-2210.7789,64.2817944,-3342.2836000000016,-2146.4971056,-5488.780705600002
+19,591.3426,1631.8283,2725.5749,0.0,0.0,0.0,-1696.2684,-15457.2347,805.1234,8171.1838,-2261.7279,64.25079768,-3228.450100000001,-2197.47710232,-5425.927202320001
+
+Receptor Energy Terms
+Frame #,BOND,ANGLE,DIHED,UB,IMP,CMAP,VDWAALS,EEL,1-4 VDW,1-4 EEL,EGB,ESURF,G gas,G solv,TOTAL
+0,589.0529,1602.8875,2695.0853,0.0,0.0,0.0,-1692.205,-15392.675,790.1915,8154.7453,-2259.7205,62.83284335999999,-3252.9174999999987,-2196.88765664,-5449.805156639999
+1,615.118,1597.1395,2749.5389,0.0,0.0,0.0,-1671.9131,-15400.9081,774.0325,8177.9109,-2274.8796,63.428628239999995,-3159.0814,-2211.4509717600004,-5370.53237176
+2,605.23,1612.0616,2696.8741,0.0,0.0,0.0,-1666.7017,-15349.0607,773.0867,8157.9201,-2297.1119,66.23679672,-3170.5899,-2230.87510328,-5401.46500328
+3,662.0533,1627.9083,2682.7609,0.0,0.0,0.0,-1677.5321,-15298.2115,790.5948,8153.7866,-2342.9075,65.35556208,-3058.639699999999,-2277.55193792,-5336.191637919999
+replicated_coordinates_identical_to_mmpbsa_py complex yes
+replicated_coordinates_identical_to_mmpbsa_py receptor yes
+replicated_coordinates_identical_to_mmpbsa_py ligand yes
+
+[summary]
+complex_mdcrd frames_read=20 natom=3273 expected_frames=20
+closed_form zinc_atom=3256 ligand_atoms=17 unmapped_pairs=0 nonzero_c4_values=14
+values mpe_complex file=mpe_complex.out vdwaals_matches=20 expected_frames=20
+values sander5_complex_with_section file=sander5_complex_with.out vdwaals_matches=20 expected_frames=20
+values sander5_complex_without_section file=sander5_complex_without.out vdwaals_matches=20 expected_frames=20
+values mpe_receptor file=mpe_receptor.out vdwaals_matches=20 expected_frames=20
+values sander5_receptor_with_section file=sander5_receptor_with.out vdwaals_matches=20 expected_frames=20
+values sander5_receptor_without_section file=sander5_receptor_without.out vdwaals_matches=20 expected_frames=20
+values mpe_ligand file=mpe_ligand.out vdwaals_matches=20 expected_frames=20
+values sander5_ligand_with_section file=sander5_ligand_with.out vdwaals_matches=20 expected_frames=20
+values sander5_ligand_without_section file=sander5_ligand_without.out vdwaals_matches=20 expected_frames=20
+
+frame delta_c4_sander delta_c4_closed difference c4_complex c4_receptor c4_ligand zn_nearest_ligand_atom zn_nearest_ligand_name zn_nearest_NOS
+    1     -1.2629     -1.2629  -0.00002   -63.3792   -62.1163   0.0000    4.497     H6    5.038
+    2     -1.3176     -1.3175  -0.00008   -67.2203   -65.9027   0.0000    4.528     H6    4.751
+    3     -1.5980     -1.5980   0.00002   -66.5763   -64.9783   0.0000    4.216     H6    4.494
+    4     -1.5831     -1.5832   0.00006   -70.1915   -68.6084   0.0000    4.273     H6    4.486
+    5     -1.3539     -1.3539   0.00002   -66.6577   -65.3038   0.0000    4.429     H6    4.908
+    6     -1.3249     -1.3249  -0.00003   -66.6606   -65.3357   0.0000    4.535     H6    4.710
+    7     -1.6007     -1.6008   0.00007   -67.6694   -66.0687   0.0000    4.224     H6    4.541
+    8     -1.2674     -1.2674   0.00000   -68.1845   -66.9171   0.0000    4.564     H6    4.851
+    9     -1.4803     -1.4803   0.00000   -70.4179   -68.9376   0.0000    4.420     H6    4.523
+   10     -1.5727     -1.5727   0.00000   -71.2812   -69.7085   0.0000    4.268     H6    4.425
+   11     -1.4839     -1.4838  -0.00007   -68.8301   -67.3462   0.0000    4.378     H6    4.501
+   12     -1.4445     -1.4445   0.00001   -67.8091   -66.3646   0.0000    4.432     O3    4.432
+   13     -1.6806     -1.6807   0.00008   -65.7120   -64.0314   0.0000    4.124     H6    4.416
+   14     -1.3327     -1.3327  -0.00002   -66.2981   -64.9654   0.0000    4.461     H6    4.748
+   15     -1.0978     -1.0978  -0.00004   -66.7756   -65.6778   0.0000    4.725     H6    5.252
+   16     -1.1936     -1.1937   0.00006   -67.0312   -65.8376   0.0000    4.593     H6    5.111
+   17     -1.1748     -1.1748  -0.00000   -70.1752   -69.0004   0.0000    4.726     H6    4.902
+   18     -1.0902     -1.0902  -0.00002   -68.3690   -67.2788   0.0000    4.736     H6    5.143
+   19     -1.3037     -1.3037   0.00000   -71.7864   -70.4827   0.0000    4.646     H6    4.802
+   20     -1.4574     -1.4574   0.00003   -68.5564   -67.0990   0.0000    4.411     H6    4.546
+
+check sander without section equals mmpbsa_py_energy, complex    PASS max_abs_diff=0.000000 tolerance=0.0010
+check sander without section equals mmpbsa_py_energy, receptor   PASS max_abs_diff=0.000000 tolerance=0.0010
+check sander without section equals mmpbsa_py_energy, ligand     PASS max_abs_diff=0.000000 tolerance=0.0010
+check sander delta C4 equals closed form, all frames             PASS max_abs_diff=0.000082 tolerance=0.0010
+frame_1 delta_c4_sander=-1.2629 delta_c4_closed=-1.2629 reference=-1.2629
+check frame 1 reproduces the single-frame reference              PASS max_abs_diff=0.000000 tolerance=0.0010
+values sander1_complex_with_section_frame1 file=sander1_complex_with.out vdwaals_matches=2 expected_frames=1
+values sander1_complex_with_section_frame1 two_matches_per_frame max_pair_difference=0.000000
+values sander1_complex_without_section_frame1 file=sander1_complex_without.out vdwaals_matches=2 expected_frames=1
+values sander1_complex_without_section_frame1 two_matches_per_frame max_pair_difference=0.000000
+check rescoring input matches single-point input, frame 1        PASS max_abs_diff=0.000000 tolerance=0.0010
+
+mean_over_frames mpe_complex=-1690.8660 mpe_receptor=-1678.3574 mpe_ligand=-0.0805
+mean_over_frames mpe_delta_vdwaals=-12.4282
+earlier_results_file /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_results.dat vdwaals_average_rows=-1690.8660 -1678.3574 -0.0805 -12.4282
+check replicated coordinates reproduce earlier MMPBSA.py averages PASS max_abs_diff=0.000045 tolerance=0.0010
+eo_parse ok sections=complex:20,receptor:20,ligand:20,delta:20
+check per-frame file from MMPBSA.py equals replicated coordinates PASS max_abs_diff=0.000000 tolerance=0.0010
+
+timing mpe_complex                        seconds=7.072 per_frame=0.3536
+timing mpe_receptor                       seconds=7.020 per_frame=0.3510
+timing mpe_ligand                         seconds=0.426 per_frame=0.0213
+timing sander5_complex_with               seconds=2.984 per_frame=0.1492
+timing sander5_complex_without            seconds=2.860 per_frame=0.1430
+timing sander5_receptor_with              seconds=2.983 per_frame=0.1492
+timing sander5_receptor_without           seconds=2.959 per_frame=0.1479
+timing sander5_ligand_with                seconds=0.441 per_frame=0.0221
+timing sander5_ligand_without             seconds=0.439 per_frame=0.0220
+timing mmpbsa_gb_run                      seconds=19.951 per_frame=0.9976
+sander_four_passes_per_frame_seconds 0.5893
+projected_seconds_per_replica frames=84 four_passes=49.5
+projected_seconds_per_replica frames=500 four_passes=294.6
+
+checks_run 8 failed 0
+verdict all_checks_pass
+report_exit_code 0

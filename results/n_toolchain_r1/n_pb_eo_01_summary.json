@@ -1,0 +1,51 @@
+{
+  "addback_log": {
+    "path": "results/n_toolchain_r1/n_c4_addback_01.log",
+    "sha256": "955d749e0f3ed320c4c3a5c1b46292926261d95979d5d9cf0547ecc1adb4b8d3"
+  },
+  "c4": {
+    "path": "results/n_toolchain_r1/n_c4_addback_01/n_c4_addback_frames.csv",
+    "sha256": "d7c0fe0e4201035341d332357f0b4a4cabba84586bc1e5bf658fa1ff8220d112"
+  },
+  "checks_failed": [],
+  "checks_run": 22,
+  "column_2_usable": true,
+  "eo": {
+    "path": "results/n_toolchain_r1/n_pb_eo_01/per_frame.csv",
+    "sha256": "0ac87ae95984a84677ab61468fcced98146d6d9c1d48923a1a337bd88ccf138a"
+  },
+  "frames_expected": 20,
+  "methods": {},
+  "ref_eo": {
+    "path": "results/n_toolchain_r1/n_c4_addback_01/mmpbsa_gb/per_frame.csv",
+    "sha256": "f3ab548c152bf13fdc7c3382b27e3b892b0506f81fba19d1a9a99d661f221fe6"
+  },
+  "replica": [
+    {
+      "col1_mean": -15.417718699999543,
+      "col1_sd_ddof1": 2.6158833054120683,
+      "col1_sem": 0.5849292892108228,
+      "col2_mean": -16.798753699999544,
+      "col2_sd_ddof1": 2.616025074156922,
+      "col2_sem": 0.5849609896658806,
+      "delta_c4_mean": -1.381035,
+      "frames": 20,
+      "method": "GB"
+    },
+    {
+      "col1_mean": 1.1107300000003193,
+      "col1_sd_ddof1": 4.632839717324971,
+      "col1_sem": 1.0359344536799544,
+      "col2_mean": -0.27030499999968083,
+      "col2_sd_ddof1": 4.543643643768212,
+      "col2_sem": 1.015989605300056,
+      "delta_c4_mean": -1.381035,
+      "frames": 20,
+      "method": "PB"
+    }
+  ],
+  "results": {
+    "path": "results/n_toolchain_r1/n_pb_eo_01/results.dat",
+    "sha256": "87809412d23cd775e846823f81a4b3e26048c2d3e103a8645ef83058ab2c228a"
+  }
+}

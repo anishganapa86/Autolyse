@@ -1,0 +1,542 @@
+n_c4_energy_probe 2026-12-31T19:20:26Z
+mode parts
+frame 21
+ligand_resnum 209
+cpptraj_prmtop /home/anish/Autolyse/results/n_toolchain_r1/n_cpptraj_noc4_01/n_smoke_cplx_noc4.prmtop
+nc /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_traj.nc
+dry_complex /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_complex.prmtop
+dry_receptor /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_receptor.prmtop
+dry_ligand /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_ligand.prmtop
+cpptraj /home/anish/miniforge3/envs/autolyse_md/bin/cpptraj
+sander /home/anish/miniforge3/envs/autolyse_md/bin/sander
+mmpbsa_py_energy /home/anish/miniforge3/envs/autolyse_md/bin/mmpbsa_py_energy
+MMPBSA.py /home/anish/miniforge3/envs/autolyse_md/bin/MMPBSA.py
+
+[installed_call_sites]
+mmpbsa_mods_dir /home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods
+--- files
+API.py __init__.py __pycache__ alamdcrd.py amber_outputs.py calculation.py commandlineparser.py createinput.py exceptions.py fake_mpi.py findprogs.py infofile.py input_parser.py main.py make_trajs.py output_file.py parm_setup.py postprocess_mms.py timer.py utils.py 
+--- lines with command_args
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:107:      self.command_args = [self.program]
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:145:         for i in range(len(self.command_args)):
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:146:            self.command_args[i] = str(self.command_args[i])
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:147:            if '%d' in self.command_args[i]:
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:148:               self.command_args[i] = self.command_args[i] % rank
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:150:         process = Popen(self.command_args, stdin=None, stdout=process_stdout,
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:210:         self.command_args = self.internal_args.copy()
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:211:         self.command_args.extend(('-o', './' + self.temp_directory + self.output % (rank, i)))
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:212:         self.command_args.extend(('-c', './' + self.temp_directory + self.inptraj % (self.incrd, rank, i)))
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:231:      self.command_args.append('-O')                    # overwrite flag
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:232:      self.command_args.extend(('-i', self.input_file)) # input file flag
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:233:      self.command_args.extend(('-p', self.prmtop))     # prmtop flag
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:234:      self.command_args.extend(('-c', self.incrd))      # input coordinate flag
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:235:      self.command_args.extend(('-y', self.inptraj))    # input trajectory flag
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:236:      self.command_args.extend(('-o', self.output))     # output file flag
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:238:         self.command_args.extend(('-r', self.restrt))  # restart file flag
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:299:      self.command_args.extend( ('--xvv', self.xvvfile, 
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:310:         self.command_args.extend(('--ng', self.ng))
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:312:         self.command_args.extend(('--solvbox', self.solvbox))
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:314:         self.command_args.extend(['--polarDecomp'])
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:316:         self.command_args.extend(['--gf'])
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:358:      self.command_args.extend((self.incrd, self.prmtop, self.maxcyc, self.drms,
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:412:      self.command_args.extend((self.prmtop, self.input_file))
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:460:         for i in range(len(self.command_args)):
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:461:            self.command_args[i] = str(self.command_args[i])
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:462:            if '%d' in self.command_args[i]:
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:463:               self.command_args[i] = self.command_args[i] % rank
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:465:         process = Popen(self.command_args, stdin=None, stdout=PIPE,
+--- first GB call site of EnergyCalculation
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/main.py:358:         c = EnergyCalculation(progs['gb'], parm_system.complex_prmtop,
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/main.py-359-                               incrd % 'complex',
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/main.py-360-                               '%scomplex.%s.%%d' % (prefix, trj_sfx),
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/main.py-361-                               mdin, '%scomplex_gb.mdout.%%d' % (prefix),
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/main.py-362-                               self.pre + 'restrt.%d')
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/main.py-363-         self.calc_list.append(c, '  calculating complex contribution...',
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/main.py-364-                               timer_key='gb')
+--
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/main.py:387:               c = EnergyCalculation(progs['gb'], parm_system.receptor_prmtop,
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/main.py-388-                                     incrd % 'receptor',
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/main.py-389-                                     '%sreceptor.%s.%%d' % (prefix, trj_sfx),
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/main.py-390-                                     mdin, '%sreceptor_gb.mdout.%%d' % (prefix),
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/main.py-391-                                     self.pre + 'restrt.%d')
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/main.py-392-               self.calc_list.append(c,'  calculating receptor contribution...',
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/main.py-393-                                     timer_key='gb')
+--
+--- count of lines with mmpbsa_py_energy
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/calculation.py:2
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/createinput.py:7
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/findprogs.py:1
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/main.py:4
+/home/anish/miniforge3/envs/autolyse_md/lib/python3.12/site-packages/MMPBSA_mods/output_file.py:2
+
+[c4_in_dry_topologies]
+file /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_complex.prmtop
+flags 42
+c4_sections 1
+natom 3273 ntypes 21
+c4_length 231 acoef_length 231 expected_from_ntypes 231
+c4_nonzero 19
+zinc_types [15]
+c4_pair slot=105 value=174.822715 types=1,15 names=N,N2,N3,NA,NB|Zn2+ atoms=290,1 touches_zinc=True
+c4_pair slot=106 value=62.070083 types=2,15 names=H|Zn2+ atoms=339,1 touches_zinc=True
+c4_pair slot=107 value=170.171468 types=3,15 names=2C,3C,C8,CT,CX|Zn2+ atoms=592,1 touches_zinc=True
+c4_pair slot=108 value=62.070083 types=4,15 names=HP|Zn2+ atoms=23,1 touches_zinc=True
+c4_pair slot=109 value=62.070083 types=5,15 names=H1|Zn2+ atoms=314,1 touches_zinc=True
+c4_pair slot=110 value=102.167036 types=6,15 names=OH|Zn2+ atoms=46,1 touches_zinc=True
+c4_pair slot=112 value=216.844321 types=8,15 names=C,C*,CA,CB,CC,CN,CO,CR,CV,CW|Zn2+ atoms=473,1 touches_zinc=True
+c4_pair slot=113 value=91.260665 types=9,15 names=O,O2|Zn2+ atoms=277,1 touches_zinc=True
+c4_pair slot=114 value=62.070083 types=10,15 names=HC|Zn2+ atoms=706,1 touches_zinc=True
+c4_pair slot=115 value=62.070083 types=11,15 names=HA|Zn2+ atoms=127,1 touches_zinc=True
+c4_pair slot=116 value=481.163435 types=12,15 names=S|Zn2+ atoms=3,1 touches_zinc=True
+c4_pair slot=117 value=62.070083 types=13,15 names=H5|Zn2+ atoms=8,1 touches_zinc=True
+c4_pair slot=118 value=62.070083 types=14,15 names=H4|Zn2+ atoms=11,1 touches_zinc=True
+c4_pair slot=119 value=55.173407 types=15,15 names=Zn2+|Zn2+ atoms=1,1 touches_zinc=True
+c4_pair slot=134 value=216.844321 types=15,16 names=Zn2+|c,ca atoms=1,7 touches_zinc=True
+c4_pair slot=150 value=102.167036 types=15,17 names=Zn2+|oh atoms=1,3 touches_zinc=True
+c4_pair slot=185 value=91.260665 types=15,19 names=Zn2+|o atoms=1,1 touches_zinc=True
+c4_pair slot=204 value=62.070083 types=15,20 names=Zn2+|ha atoms=1,3 touches_zinc=True
+c4_pair slot=224 value=231.600000 types=15,21 names=Zn2+| atoms=1,0 touches_zinc=True
+every_nonzero_pair_touches_zinc True
+
+file /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_receptor.prmtop
+flags 42
+c4_sections 1
+natom 3256 ntypes 21
+c4_length 231 acoef_length 231 expected_from_ntypes 231
+c4_nonzero 19
+zinc_types [15]
+c4_pair slot=105 value=174.822715 types=1,15 names=N,N2,N3,NA,NB|Zn2+ atoms=290,1 touches_zinc=True
+c4_pair slot=106 value=62.070083 types=2,15 names=H|Zn2+ atoms=339,1 touches_zinc=True
+c4_pair slot=107 value=170.171468 types=3,15 names=2C,3C,C8,CT,CX|Zn2+ atoms=592,1 touches_zinc=True
+c4_pair slot=108 value=62.070083 types=4,15 names=HP|Zn2+ atoms=23,1 touches_zinc=True
+c4_pair slot=109 value=62.070083 types=5,15 names=H1|Zn2+ atoms=314,1 touches_zinc=True
+c4_pair slot=110 value=102.167036 types=6,15 names=OH|Zn2+ atoms=46,1 touches_zinc=True
+c4_pair slot=112 value=216.844321 types=8,15 names=C,C*,CA,CB,CC,CN,CO,CR,CV,CW|Zn2+ atoms=473,1 touches_zinc=True
+c4_pair slot=113 value=91.260665 types=9,15 names=O,O2|Zn2+ atoms=277,1 touches_zinc=True
+c4_pair slot=114 value=62.070083 types=10,15 names=HC|Zn2+ atoms=706,1 touches_zinc=True
+c4_pair slot=115 value=62.070083 types=11,15 names=HA|Zn2+ atoms=127,1 touches_zinc=True
+c4_pair slot=116 value=481.163435 types=12,15 names=S|Zn2+ atoms=3,1 touches_zinc=True
+c4_pair slot=117 value=62.070083 types=13,15 names=H5|Zn2+ atoms=8,1 touches_zinc=True
+c4_pair slot=118 value=62.070083 types=14,15 names=H4|Zn2+ atoms=11,1 touches_zinc=True
+c4_pair slot=119 value=55.173407 types=15,15 names=Zn2+|Zn2+ atoms=1,1 touches_zinc=True
+c4_pair slot=134 value=216.844321 types=15,16 names=Zn2+| atoms=1,0 touches_zinc=True
+c4_pair slot=150 value=102.167036 types=15,17 names=Zn2+| atoms=1,0 touches_zinc=True
+c4_pair slot=185 value=91.260665 types=15,19 names=Zn2+| atoms=1,0 touches_zinc=True
+c4_pair slot=204 value=62.070083 types=15,20 names=Zn2+| atoms=1,0 touches_zinc=True
+c4_pair slot=224 value=231.600000 types=15,21 names=Zn2+| atoms=1,0 touches_zinc=True
+every_nonzero_pair_touches_zinc True
+
+file /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_ligand.prmtop
+flags 42
+c4_sections 1
+natom 17 ntypes 21
+c4_length 231 acoef_length 231 expected_from_ntypes 231
+c4_nonzero 19
+zinc_types []
+c4_pair slot=105 value=174.822715 types=1,15 names=| atoms=0,0 touches_zinc=False
+c4_pair slot=106 value=62.070083 types=2,15 names=| atoms=0,0 touches_zinc=False
+c4_pair slot=107 value=170.171468 types=3,15 names=| atoms=0,0 touches_zinc=False
+c4_pair slot=108 value=62.070083 types=4,15 names=| atoms=0,0 touches_zinc=False
+c4_pair slot=109 value=62.070083 types=5,15 names=| atoms=0,0 touches_zinc=False
+c4_pair slot=110 value=102.167036 types=6,15 names=| atoms=0,0 touches_zinc=False
+c4_pair slot=112 value=216.844321 types=8,15 names=| atoms=0,0 touches_zinc=False
+c4_pair slot=113 value=91.260665 types=9,15 names=| atoms=0,0 touches_zinc=False
+c4_pair slot=114 value=62.070083 types=10,15 names=| atoms=0,0 touches_zinc=False
+c4_pair slot=115 value=62.070083 types=11,15 names=| atoms=0,0 touches_zinc=False
+c4_pair slot=116 value=481.163435 types=12,15 names=| atoms=0,0 touches_zinc=False
+c4_pair slot=117 value=62.070083 types=13,15 names=| atoms=0,0 touches_zinc=False
+c4_pair slot=118 value=62.070083 types=14,15 names=| atoms=0,0 touches_zinc=False
+c4_pair slot=119 value=55.173407 types=15,15 names=| atoms=0,0 touches_zinc=False
+c4_pair slot=134 value=216.844321 types=15,16 names=|c,ca atoms=0,7 touches_zinc=False
+c4_pair slot=150 value=102.167036 types=15,17 names=|oh atoms=0,3 touches_zinc=False
+c4_pair slot=185 value=91.260665 types=15,19 names=|o atoms=0,1 touches_zinc=False
+c4_pair slot=204 value=62.070083 types=15,20 names=|ha atoms=0,3 touches_zinc=False
+c4_pair slot=224 value=231.600000 types=15,21 names=| atoms=0,0 touches_zinc=False
+every_nonzero_pair_touches_zinc not_checked_no_ZN_residue
+
+[net_charge_from_dry_prmtops]
+file /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_complex.prmtop charges=3273 net_charge_e=0.0010
+file /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_receptor.prmtop charges=3256 net_charge_e=-0.0000
+file /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_ligand.prmtop charges=17 net_charge_e=0.0010
+
+[coordinates]
+cpptraj_exit_code 0
+  [quit]
+TIME: Total execution time: 0.0621 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+
+complex.rst7 atoms=3273
+complex.mdcrd lines=983
+receptor.rst7 atoms=3256
+receptor.mdcrd lines=978
+ligand.rst7 atoms=17
+ligand.mdcrd lines=7
+dry_complex atoms=3273 dry_receptor atoms=3256 dry_ligand atoms=17
+complex.mdcrd expected_lines=983
+receptor.mdcrd expected_lines=978
+ligand.mdcrd expected_lines=7
+
+[prmtop_copies_without_c4_section]
+flags_in 42
+c4_sections_in 1
+removed_lines 50
+final_newline_in True final_newline_out True
+flags_out 41
+c4_sections_out 0
+flag_names_identical True
+flag_bodies_identical True
+first_line_identical True
+sha256_in afb30ae4fd7756576ce3ad034e987a0950086e43d26b9d69d279c6faeee83943
+sha256_out 481212f3f4c83fcaca947a9aaed26e2411a4e0c784ffc7fe3368d620f2ad7fce
+ok True
+flags_in 42
+c4_sections_in 1
+removed_lines 50
+final_newline_in True final_newline_out True
+flags_out 41
+c4_sections_out 0
+flag_names_identical True
+flag_bodies_identical True
+first_line_identical True
+sha256_in fe179368d34ad28f6de6cd9aca04c2fb6480f07bc44ba90d6c9af390c7999d25
+sha256_out 525c3f6b349d18786db00ccc6da4bc28da66c6fa3ba2209d3c366019cc5378ae
+ok True
+flags_in 42
+c4_sections_in 1
+removed_lines 50
+final_newline_in True final_newline_out True
+flags_out 41
+c4_sections_out 0
+flag_names_identical True
+flag_bodies_identical True
+first_line_identical True
+sha256_in 738a87a67cc201b0403b577eb146c04df03a281ceeafc8f0a0906ae46b6e3b4d
+sha256_out 52923ef18b758c79f8e0b3baebb3e0dafdf76280a27b5b7d932ad5aff48fc4e3
+ok True
+
+[mdcrd_readback_for_sander]
+complex readback_exit_code 0
+complex_rt.rst7 atoms=3273
+receptor readback_exit_code 0
+receptor_rt.rst7 atoms=3256
+ligand readback_exit_code 0
+ligand_rt.rst7 atoms=17
+
+[mmpbsa_py_energy complex_with_section]
+command mmpbsa_py_energy -O -i gb.mdin -p /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_complex.prmtop -c complex.rst7 -y complex.mdcrd -o mpe_complex_with_section.out -r mpe_complex_with_section.rst7
+exit_code 0
+vdwaals_lines_in_output 1
+Reading parm file (/home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_complex.prmtop)
+title:
+default_name
+	mm_options:  e_debug=2
+	mm_options:  gb=5
+	mm_options:  rgbmax=25.000000
+	mm_options:  gbsa=0
+	mm_options:  surften=0.007200
+	mm_options:  cut=999.000000
+	mm_options:  epsext=78.300000
+	mm_options:  kappa=0.127315
+Processing ASCII trajectory (complex.mdcrd)
+
+Processing frame 1
+      iter    Total       bad      vdW     elect   nonpolar   genBorn      frms
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2672) enb14 -->   795.380
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2673) eel14 -->  8175.888
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2731) enb --> -1706.051
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2732) eel --> -15493.955
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2733) e_gb --> -2243.661
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2734) esurf -->     0.000
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2735) evdwnp -->     0.000
+ff:     0  -5568.64   4903.76   -910.67  -7318.07      0.00  -2243.66  1.74e+01
+ BOND    =      592.0861  ANGLE   =     1607.3810  DIHED      =     2704.2977
+ VDWAALS =    -1706.0512  EEL     =   -15493.9555  EGB        =    -2243.6609
+ 1-4 VDW =      795.3801  1-4 EEL =     8175.8876  RESTRAINT  =        0.0000
+ ESURF   =        0.0000
+
+MM/GBSA processing done!
+
+[mmpbsa_py_energy complex_without_section]
+command mmpbsa_py_energy -O -i gb.mdin -p complex_noc4.prmtop -c complex.rst7 -y complex.mdcrd -o mpe_complex_without_section.out -r mpe_complex_without_section.rst7
+exit_code 0
+vdwaals_lines_in_output 1
+Reading parm file (complex_noc4.prmtop)
+title:
+default_name
+	mm_options:  e_debug=2
+	mm_options:  gb=5
+	mm_options:  rgbmax=25.000000
+	mm_options:  gbsa=0
+	mm_options:  surften=0.007200
+	mm_options:  cut=999.000000
+	mm_options:  epsext=78.300000
+	mm_options:  kappa=0.127315
+Processing ASCII trajectory (complex.mdcrd)
+
+Processing frame 1
+      iter    Total       bad      vdW     elect   nonpolar   genBorn      frms
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2672) enb14 -->   795.380
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2673) eel14 -->  8175.888
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2731) enb --> -1706.051
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2732) eel --> -15493.955
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2733) e_gb --> -2243.661
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2734) esurf -->     0.000
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2735) evdwnp -->     0.000
+ff:     0  -5568.64   4903.76   -910.67  -7318.07      0.00  -2243.66  1.74e+01
+ BOND    =      592.0861  ANGLE   =     1607.3810  DIHED      =     2704.2977
+ VDWAALS =    -1706.0512  EEL     =   -15493.9555  EGB        =    -2243.6609
+ 1-4 VDW =      795.3801  1-4 EEL =     8175.8876  RESTRAINT  =        0.0000
+ ESURF   =        0.0000
+
+MM/GBSA processing done!
+
+[sander complex_with_section_lj_unset]
+exit_code 0
+ VDWAALS =    -1769.4755  EEL     =   -15493.7657  HBOND      =        0.0000
+ VDWAALS =    -1769.4755  EEL     =   -15493.7657  HBOND      =        0.0000
+
+[sander complex_with_section_lj_1]
+exit_code 0
+ VDWAALS =    -1769.4755  EEL     =   -15493.7657  HBOND      =        0.0000
+ VDWAALS =    -1769.4755  EEL     =   -15493.7657  HBOND      =        0.0000
+
+[sander complex_without_section_lj_unset]
+exit_code 0
+ VDWAALS =    -1706.1064  EEL     =   -15493.7657  HBOND      =        0.0000
+ VDWAALS =    -1706.1064  EEL     =   -15493.7657  HBOND      =        0.0000
+
+[sander complex_rt_with_section_lj_1]
+exit_code 0
+ VDWAALS =    -1769.4304  EEL     =   -15493.9282  HBOND      =        0.0000
+ VDWAALS =    -1769.4304  EEL     =   -15493.9282  HBOND      =        0.0000
+
+[sander complex_rt_without_section_lj_unset]
+exit_code 0
+ VDWAALS =    -1706.0512  EEL     =   -15493.9282  HBOND      =        0.0000
+ VDWAALS =    -1706.0512  EEL     =   -15493.9282  HBOND      =        0.0000
+
+[mmpbsa_py_energy receptor_with_section]
+command mmpbsa_py_energy -O -i gb.mdin -p /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_receptor.prmtop -c receptor.rst7 -y receptor.mdcrd -o mpe_receptor_with_section.out -r mpe_receptor_with_section.rst7
+exit_code 0
+vdwaals_lines_in_output 1
+Reading parm file (/home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_receptor.prmtop)
+title:
+default_name
+	mm_options:  e_debug=2
+	mm_options:  gb=5
+	mm_options:  rgbmax=25.000000
+	mm_options:  gbsa=0
+	mm_options:  surften=0.007200
+	mm_options:  cut=999.000000
+	mm_options:  epsext=78.300000
+	mm_options:  kappa=0.127315
+Processing ASCII trajectory (receptor.mdcrd)
+
+Processing frame 1
+      iter    Total       bad      vdW     elect   nonpolar   genBorn      frms
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2672) enb14 -->   790.191
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2673) eel14 -->  8154.745
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2731) enb --> -1692.205
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2732) eel --> -15392.675
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2733) e_gb --> -2259.720
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2734) esurf -->     0.000
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2735) evdwnp -->     0.000
+ff:     0  -5512.64   4887.03   -902.01  -7237.93      0.00  -2259.72  1.74e+01
+ BOND    =      589.0529  ANGLE   =     1602.8875  DIHED      =     2695.0853
+ VDWAALS =    -1692.2050  EEL     =   -15392.6750  EGB        =    -2259.7205
+ 1-4 VDW =      790.1915  1-4 EEL =     8154.7453  RESTRAINT  =        0.0000
+ ESURF   =        0.0000
+
+MM/GBSA processing done!
+
+[mmpbsa_py_energy receptor_without_section]
+command mmpbsa_py_energy -O -i gb.mdin -p receptor_noc4.prmtop -c receptor.rst7 -y receptor.mdcrd -o mpe_receptor_without_section.out -r mpe_receptor_without_section.rst7
+exit_code 0
+vdwaals_lines_in_output 1
+Reading parm file (receptor_noc4.prmtop)
+title:
+default_name
+	mm_options:  e_debug=2
+	mm_options:  gb=5
+	mm_options:  rgbmax=25.000000
+	mm_options:  gbsa=0
+	mm_options:  surften=0.007200
+	mm_options:  cut=999.000000
+	mm_options:  epsext=78.300000
+	mm_options:  kappa=0.127315
+Processing ASCII trajectory (receptor.mdcrd)
+
+Processing frame 1
+      iter    Total       bad      vdW     elect   nonpolar   genBorn      frms
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2672) enb14 -->   790.191
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2673) eel14 -->  8154.745
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2731) enb --> -1692.205
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2732) eel --> -15392.675
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2733) e_gb --> -2259.720
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2734) esurf -->     0.000
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2735) evdwnp -->     0.000
+ff:     0  -5512.64   4887.03   -902.01  -7237.93      0.00  -2259.72  1.74e+01
+ BOND    =      589.0529  ANGLE   =     1602.8875  DIHED      =     2695.0853
+ VDWAALS =    -1692.2050  EEL     =   -15392.6750  EGB        =    -2259.7205
+ 1-4 VDW =      790.1915  1-4 EEL =     8154.7453  RESTRAINT  =        0.0000
+ ESURF   =        0.0000
+
+MM/GBSA processing done!
+
+[mmpbsa_py_energy ligand_with_section]
+command mmpbsa_py_energy -O -i gb.mdin -p /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_ligand.prmtop -c ligand.rst7 -y ligand.mdcrd -o mpe_ligand_with_section.out -r mpe_ligand_with_section.rst7
+exit_code 0
+vdwaals_lines_in_output 1
+Reading parm file (/home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_ligand.prmtop)
+title:
+default_name
+	mm_options:  e_debug=2
+	mm_options:  gb=5
+	mm_options:  rgbmax=25.000000
+	mm_options:  gbsa=0
+	mm_options:  surften=0.007200
+	mm_options:  cut=999.000000
+	mm_options:  epsext=78.300000
+	mm_options:  kappa=0.127315
+Processing ASCII trajectory (ligand.mdcrd)
+
+Processing frame 1
+      iter    Total       bad      vdW     elect   nonpolar   genBorn      frms
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2672) enb14 -->     5.189
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2673) eel14 -->    21.142
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2731) enb -->    -0.319
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2732) eel -->   -64.473
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2733) e_gb -->   -18.294
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2734) esurf -->     0.000
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2735) evdwnp -->     0.000
+ff:     0    -40.02     16.74      4.87    -43.33      0.00    -18.29  1.98e+01
+ BOND    =        3.0332  ANGLE   =        4.4935  DIHED      =        9.2124
+ VDWAALS =       -0.3193  EEL     =      -64.4727  EGB        =      -18.2937
+ 1-4 VDW =        5.1886  1-4 EEL =       21.1423  RESTRAINT  =        0.0000
+ ESURF   =        0.0000
+
+MM/GBSA processing done!
+
+[mmpbsa_py_energy ligand_without_section]
+command mmpbsa_py_energy -O -i gb.mdin -p ligand_noc4.prmtop -c ligand.rst7 -y ligand.mdcrd -o mpe_ligand_without_section.out -r mpe_ligand_without_section.rst7
+exit_code 0
+vdwaals_lines_in_output 1
+Reading parm file (ligand_noc4.prmtop)
+title:
+default_name
+	mm_options:  e_debug=2
+	mm_options:  gb=5
+	mm_options:  rgbmax=25.000000
+	mm_options:  gbsa=0
+	mm_options:  surften=0.007200
+	mm_options:  cut=999.000000
+	mm_options:  epsext=78.300000
+	mm_options:  kappa=0.127315
+Processing ASCII trajectory (ligand.mdcrd)
+
+Processing frame 1
+      iter    Total       bad      vdW     elect   nonpolar   genBorn      frms
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2672) enb14 -->     5.189
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2673) eel14 -->    21.142
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2731) enb -->    -0.319
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2732) eel -->   -64.473
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2733) e_gb -->   -18.294
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2734) esurf -->     0.000
+/home/conda/feedstock_root/build_artifacts/ambertools_1794006695363/work/AmberTools/src/sff/eff.c(2735) evdwnp -->     0.000
+ff:     0    -40.02     16.74      4.87    -43.33      0.00    -18.29  1.98e+01
+ BOND    =        3.0332  ANGLE   =        4.4935  DIHED      =        9.2124
+ VDWAALS =       -0.3193  EEL     =      -64.4727  EGB        =      -18.2937
+ 1-4 VDW =        5.1886  1-4 EEL =       21.1423  RESTRAINT  =        0.0000
+ ESURF   =        0.0000
+
+MM/GBSA processing done!
+
+[sander receptor_with_section_lj_1]
+exit_code 0
+ VDWAALS =    -1754.3596  EEL     =   -15392.5589  HBOND      =        0.0000
+ VDWAALS =    -1754.3596  EEL     =   -15392.5589  HBOND      =        0.0000
+
+[sander ligand_with_section_lj_1]
+exit_code 0
+ VDWAALS =       -0.3183  EEL     =      -64.4847  HBOND      =        0.0000
+ VDWAALS =       -0.3183  EEL     =      -64.4847  HBOND      =        0.0000
+
+[sander receptor_without_section_lj_unset]
+exit_code 0
+ VDWAALS =    -1692.2531  EEL     =   -15392.5589  HBOND      =        0.0000
+ VDWAALS =    -1692.2531  EEL     =   -15392.5589  HBOND      =        0.0000
+
+[sander ligand_without_section_lj_unset]
+exit_code 0
+ VDWAALS =       -0.3183  EEL     =      -64.4847  HBOND      =        0.0000
+ VDWAALS =       -0.3183  EEL     =      -64.4847  HBOND      =        0.0000
+
+[sander receptor_rt_with_section_lj_1]
+exit_code 0
+ VDWAALS =    -1754.3213  EEL     =   -15392.6750  HBOND      =        0.0000
+ VDWAALS =    -1754.3213  EEL     =   -15392.6750  HBOND      =        0.0000
+
+[sander ligand_rt_with_section_lj_1]
+exit_code 0
+ VDWAALS =       -0.3193  EEL     =      -64.4894  HBOND      =        0.0000
+ VDWAALS =       -0.3193  EEL     =      -64.4894  HBOND      =        0.0000
+
+[sander receptor_rt_without_section_lj_unset]
+exit_code 0
+ VDWAALS =    -1692.2050  EEL     =   -15392.6750  HBOND      =        0.0000
+ VDWAALS =    -1692.2050  EEL     =   -15392.6750  HBOND      =        0.0000
+
+[sander ligand_rt_without_section_lj_unset]
+exit_code 0
+ VDWAALS =       -0.3193  EEL     =      -64.4894  HBOND      =        0.0000
+ VDWAALS =       -0.3193  EEL     =      -64.4894  HBOND      =        0.0000
+
+[summary]
+vdwaals_complex_mpe_with                                       -1706.0512
+vdwaals_complex_mpe_without                                    -1706.0512
+vdwaals_complex_sander_rt_with                                 -1769.4304
+vdwaals_complex_sander_rt_without                              -1706.0512
+vdwaals_complex_sander_rst7_with                               -1769.4755
+vdwaals_complex_sander_rst7_without                            -1706.1064
+vdwaals_receptor_mpe_with                                      -1692.2050
+vdwaals_receptor_mpe_without                                   -1692.2050
+vdwaals_receptor_sander_rt_with                                -1754.3213
+vdwaals_receptor_sander_rt_without                             -1692.2050
+vdwaals_receptor_sander_rst7_with                              -1754.3596
+vdwaals_receptor_sander_rst7_without                           -1692.2531
+vdwaals_ligand_mpe_with                                        -0.3193
+vdwaals_ligand_mpe_without                                     -0.3193
+vdwaals_ligand_sander_rt_with                                  -0.3193
+vdwaals_ligand_sander_rt_without                               -0.3193
+vdwaals_ligand_sander_rst7_with                                -0.3183
+vdwaals_ligand_sander_rst7_without                             -0.3183
+
+coord_roundtrip_max_abs_diff_angstrom complex 0.000500 n=9819
+coord_roundtrip_max_abs_diff_angstrom receptor 0.000500 n=9768
+coord_roundtrip_max_abs_diff_angstrom ligand 0.000493 n=51
+
+c4_term_complex_mpe_kcal_per_mol                               0.0000
+c4_term_complex_sander_rt_kcal_per_mol                         -63.3792
+c4_term_complex_sander_rst7_kcal_per_mol                       -63.3691
+c4_term_receptor_mpe_kcal_per_mol                              0.0000
+c4_term_receptor_sander_rt_kcal_per_mol                        -62.1163
+c4_term_receptor_sander_rst7_kcal_per_mol                      -62.1065
+c4_term_ligand_mpe_kcal_per_mol                                0.0000
+c4_term_ligand_sander_rt_kcal_per_mol                          0.0000
+c4_term_ligand_sander_rst7_kcal_per_mol                        0.0000
+
+mmpbsa_py_energy_output_changes_with_section no
+sander_output_changes_with_section yes
+complex_mpe_with_minus_sander_rt_with                          63.3792
+complex_mpe_without_minus_sander_rt_without                    0.0000
+mmpbsa_py_energy_matches_sander_with_section no
+mmpbsa_py_energy_matches_sander_without_section yes
+tolerance_kcal_per_mol 0.0010
+
+delta_vdwaals_mpe with_section=-13.5269 without_section=-13.5269 difference=0.0000
+delta_vdwaals_sander_rt with_section=-14.7898 without_section=-13.5269 difference=-1.2629
+delta_vdwaals_sander_rst7 with_section=-14.7976 without_section=-13.5350 difference=-1.2626

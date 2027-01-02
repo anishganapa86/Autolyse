@@ -1,0 +1,41 @@
+eo_file results/n_toolchain_r1/n_pb_eo_01/per_frame.csv sha256 0ac87ae95984a84677ab61468fcced98146d6d9c1d48923a1a337bd88ccf138a
+sections_found GB:complex,GB:receptor,GB:ligand,GB:delta,PB:complex,PB:receptor,PB:ligand,PB:delta lines_not_recognised 0
+frames GB counts {'complex': 20, 'receptor': 20, 'ligand': 20} first 0 last 19
+check GB frame count equals the number requested, all three parts        PASS max_abs_diff=0.000000 tolerance=0.0000
+check GB frame numbers identical in complex, receptor and ligand         PASS max_abs_diff=0.000000 tolerance=0.0000
+frames PB counts {'complex': 20, 'receptor': 20, 'ligand': 20} first 0 last 19
+check PB frame count equals the number requested, all three parts        PASS max_abs_diff=0.000000 tolerance=0.0000
+check PB frame numbers identical in complex, receptor and ligand         PASS max_abs_diff=0.000000 tolerance=0.0000
+note GB delta section present but not comparable columns BOND,ANGLE,DIHED,UB,IMP,CMAP,VDWAALS,EEL,1-4 VDW,1-4 EEL,EGB,ESURF,DELTA G gas,DELTA G solv,DELTA TOTAL rows 20
+note PB delta section present but not comparable columns BOND,ANGLE,DIHED,UB,IMP,CMAP,VDWAALS,EEL,1-4 VDW,1-4 EEL,EPB,ENPOLAR,EDISPER,DELTA G gas,DELTA G solv,DELTA TOTAL rows 20
+check PB and GB van der Waals energies agree per frame, complex          PASS max_abs_diff=0.000000 tolerance=0.0010
+check PB and GB van der Waals energies agree per frame, receptor         PASS max_abs_diff=0.000000 tolerance=0.0010
+check PB and GB van der Waals energies agree per frame, ligand           PASS max_abs_diff=0.000000 tolerance=0.0010
+check PB and GB gas-phase energies agree per frame, complex              PASS max_abs_diff=0.000000 tolerance=0.0010
+check PB and GB gas-phase energies agree per frame, receptor             PASS max_abs_diff=0.000000 tolerance=0.0010
+check PB and GB gas-phase energies agree per frame, ligand               PASS max_abs_diff=0.000000 tolerance=0.0010
+ref_eo_file results/n_toolchain_r1/n_c4_addback_01/mmpbsa_gb/per_frame.csv sha256 f3ab548c152bf13fdc7c3382b27e3b892b0506f81fba19d1a9a99d661f221fe6
+check GB complex VDWAALS equals the reference run frame by frame         PASS max_abs_diff=0.000000 tolerance=0.0010
+check GB complex TOTAL equals the reference run frame by frame           PASS max_abs_diff=0.000000 tolerance=0.0010
+check GB receptor VDWAALS equals the reference run frame by frame        PASS max_abs_diff=0.000000 tolerance=0.0010
+check GB receptor TOTAL equals the reference run frame by frame          PASS max_abs_diff=0.000000 tolerance=0.0010
+check GB ligand VDWAALS equals the reference run frame by frame          PASS max_abs_diff=0.000000 tolerance=0.0010
+check GB ligand TOTAL equals the reference run frame by frame            PASS max_abs_diff=0.000000 tolerance=0.0010
+results_file results/n_toolchain_r1/n_pb_eo_01/results.dat sha256 87809412d23cd775e846823f81a4b3e26048c2d3e103a8645ef83058ab2c228a delta_total_blocks GB,PB
+results_dat GB delta_total average -15.4177 sd 2.5496 sem 0.5701 per_frame mean -15.4177 sd_ddof0 2.5496 sd_ddof1 2.6159
+check GB mean delta TOTAL equals the results file                        PASS max_abs_diff=0.000019 tolerance=0.0010
+results_dat PB delta_total average 1.1107 sd 4.5155 sem 1.0097 per_frame mean 1.1107 sd_ddof0 4.5155 sd_ddof1 4.6328
+check PB mean delta TOTAL equals the results file                        PASS max_abs_diff=0.000030 tolerance=0.0010
+c4_file results/n_toolchain_r1/n_c4_addback_01/n_c4_addback_frames.csv sha256 d7c0fe0e4201035341d332357f0b4a4cabba84586bc1e5bf658fa1ff8220d112 rows 20
+check add-back frame count equals the number requested                   PASS max_abs_diff=0.000000 tolerance=0.0000
+check add-back frames are numbered 1 to N in order                       PASS max_abs_diff=0.000000 tolerance=0.0000
+check add-back sander route equals the closed form, every frame          PASS max_abs_diff=0.000082 tolerance=0.0010
+addback_log results/n_toolchain_r1/n_c4_addback_01.log sha256 955d749e0f3ed320c4c3a5c1b46292926261d95979d5d9cf0547ecc1adb4b8d3
+addback_log checks_run_lines [('8', '0')] verdict_all_checks_pass True
+check add-back run reports every check passed                            PASS max_abs_diff=0.000000 tolerance=0.0000
+replica GB frames 20 col1_mean -15.4177 delta_c4_mean -1.3810 col2_mean -16.7988 col1_sd 2.6159 col2_sd 2.6160
+replica PB frames 20 col1_mean 1.1107 delta_c4_mean -1.3810 col2_mean -0.2703 col1_sd 4.6328 col2_sd 4.5436
+wrote results/n_toolchain_r1/n_pb_eo_01_frames.csv sha256 4b3df2524dadef8fa0522b98d0a05ce4128f45971ed355ee3f045474f8e9ca3e
+checks_run 22 failed 0
+wrote results/n_toolchain_r1/n_pb_eo_01_summary.json sha256 8f4e34ec5a36663e5a423d0042b5cf191e0a57b7c9013c42eafa786c28d6f32c
+verdict all_checks_pass

@@ -1,0 +1,67 @@
+== scripts/dock_batch.py
+printed_in_block_12 f2b6edc2a5d7665339d7364c62bca757cbeb2e02a853b58656748bb815298b3d
+working_tree f2b6edc2a5d7665339d7364c62bca757cbeb2e02a853b58656748bb815298b3d
+at_774c39b f2b6edc2a5d7665339d7364c62bca757cbeb2e02a853b58656748bb815298b3d
+git_status_of_path []
+last_commit_touching_path 9228738 2026-11-26 Tasks 1 to 4 and 6: round-4 capture, refs, w000, screen re-run, statistics
+files_under_docs_and_results_that_contain_the_hash:
+results/foodarm_random_s3/amiE/provenance.json
+results/foodarm_parts_s3/amiE/provenance.json
+results/foodarm_designs_s0/amiE/provenance.json
+results/foodarm_parts_s0/amiE/provenance.json
+results/foodarm_controls_s4/amiE/provenance.json
+results/foodarm_controls_s3/amiE/provenance.json
+results/foodarm_controls_s2/amiE/provenance.json
+results/foodarm_parts_s2/amiE/provenance.json
+== scripts/generate_conformers.py
+printed_in_block_12 9123079f0a12e9a3869c4079bb82d7db21097912fdc4d7399a0871f9ec8d9f91
+working_tree 9123079f0a12e9a3869c4079bb82d7db21097912fdc4d7399a0871f9ec8d9f91
+at_774c39b 9123079f0a12e9a3869c4079bb82d7db21097912fdc4d7399a0871f9ec8d9f91
+git_status_of_path []
+last_commit_touching_path e8d28fe 2026-10-06 Remove comments, docstrings and commentary output from all scripts
+files_under_docs_and_results_that_contain_the_hash:
+== configs/score_zn_w050.txt
+printed_in_block_12 39be5dadbb52196c81b1690f8324616f6976737ac201a1040990fc32066de42a
+working_tree 39be5dadbb52196c81b1690f8324616f6976737ac201a1040990fc32066de42a
+at_774c39b 39be5dadbb52196c81b1690f8324616f6976737ac201a1040990fc32066de42a
+git_status_of_path []
+last_commit_touching_path 9cc3cb5 2026-11-06 Rebuild substrate reference from crystallography; add figure and analysis pipeline
+files_under_docs_and_results_that_contain_the_hash:
+docs/design_arm_protocol.md
+docs/d2_v2_results.md
+results/foodarm_random_s3/amiE/provenance.json
+results/foodarm_parts_s3/amiE/provenance.json
+results/foodarm_designs_s0/amiE/provenance.json
+results/foodarm_parts_s0/amiE/provenance.json
+results/foodarm_controls_s4/amiE/provenance.json
+results/foodarm_controls_s3/amiE/provenance.json
+== results/zn_term/box_mid18.txt
+printed_in_block_12 b79cc2ac1905bb2fdece3c54ec8abe35d59d29fed9509e3b1a148d91778415d9
+working_tree b79cc2ac1905bb2fdece3c54ec8abe35d59d29fed9509e3b1a148d91778415d9
+at_774c39b b79cc2ac1905bb2fdece3c54ec8abe35d59d29fed9509e3b1a148d91778415d9
+git_status_of_path []
+last_commit_touching_path 9cc3cb5 2026-11-06 Rebuild substrate reference from crystallography; add figure and analysis pipeline
+files_under_docs_and_results_that_contain_the_hash:
+results/foodarm_random_s3/amiE/provenance.json
+results/foodarm_parts_s3/amiE/provenance.json
+results/foodarm_designs_s0/amiE/provenance.json
+results/foodarm_parts_s0/amiE/provenance.json
+results/foodarm_controls_s4/amiE/provenance.json
+results/foodarm_controls_s3/amiE/provenance.json
+results/foodarm_controls_s2/amiE/provenance.json
+results/foodarm_parts_s2/amiE/provenance.json
+== structures/rec_9dgx_nowat_h.pdb
+printed_in_block_12 04926643793c331b5ff6d47fc82b654ec94b0675f335c19018bcf1ac0fa3156a
+working_tree 04926643793c331b5ff6d47fc82b654ec94b0675f335c19018bcf1ac0fa3156a
+at_774c39b 04926643793c331b5ff6d47fc82b654ec94b0675f335c19018bcf1ac0fa3156a
+git_status_of_path []
+last_commit_touching_path 9cc3cb5 2026-11-06 Rebuild substrate reference from crystallography; add figure and analysis pipeline
+files_under_docs_and_results_that_contain_the_hash:
+results/foodarm_random_s3/amiE/provenance.json
+results/foodarm_parts_s3/amiE/provenance.json
+results/foodarm_designs_s0/amiE/provenance.json
+results/foodarm_parts_s0/amiE/provenance.json
+results/fig_two_arm.provenance.json
+results/foodarm_controls_s4/amiE/provenance.json
+results/fig_over_burial.json
+results/foodarm_controls_s3/amiE/provenance.json

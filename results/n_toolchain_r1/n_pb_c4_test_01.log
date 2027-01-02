@@ -1,0 +1,189 @@
+n_pb_c4_test 2027-01-01T02:22:04Z
+frame 21
+cpptraj_prmtop /home/anish/Autolyse/results/n_toolchain_r1/n_cpptraj_noc4_01/n_smoke_cplx_noc4.prmtop
+nc /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_traj.nc
+dry_complex /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_complex.prmtop
+dry_receptor /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_receptor.prmtop
+dry_ligand /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_ligand.prmtop
+MMPBSA.py /home/anish/miniforge3/envs/autolyse_md/bin/MMPBSA.py
+sha256 38b28bcf0f5fcde36d108091e2805dc27133f6cb6050249870e05e44ddb5433d /home/anish/Autolyse/scripts/n_prmtop_c4.py
+sha256 9a317bca275c1c9a38d2dac9e6cc219e118296eb6c332ca888c64aebdce2bfb8 /home/anish/Autolyse/scripts/n_c4_addback.py
+
+[topologies]
+complex c4_sections=1
+receptor c4_sections=1
+ligand c4_sections=1
+cpptraj_prmtop c4_sections=0
+
+[section_free_copies]
+complex drop_exit_code 0
+removed_lines 50
+c4_sections_out 0
+ok True
+receptor drop_exit_code 0
+removed_lines 50
+c4_sections_out 0
+ok True
+ligand drop_exit_code 0
+removed_lines 50
+c4_sections_out 0
+ok True
+
+[mmpbsa_input_as_used]
+&general
+ startframe=21, endframe=21, interval=1, verbose=2, keep_files=0,
+/
+&gb
+ igb=5, saltcon=0.150,
+/
+&pb
+ istrng=0.150, radiopt=0, inp=2, fillratio=4.0,
+/
+
+[pb_with_c4_section_in_topologies]
+mmpbsa_exit_code 0
+wall_seconds 16.738
+
+MMPBSA.py Finished! Thank you for using. Please cite us if you publish this work with this paper:
+   Miller III, B. R., McGee Jr., T. D., Swails, J. M. Homeyer, N. Gohlke, H. and Roitberg, A. E.
+   J. Chem. Theory Comput., 2012, 8 (9) pp 3314--3321
+poisson_boltzmann_solver_line |Poisson Boltzmann calculations performed using internal PBSA solver in mmpbsa_py_energy
+--- poisson boltzmann block
+POISSON BOLTZMANN:
+
+Complex:
+Energy Component            Average              Std. Dev.   Std. Err. of Mean
+-------------------------------------------------------------------------------
+BOND                       592.0861                0.0000              0.0000
+ANGLE                     1607.3810                0.0000              0.0000
+DIHED                     2704.2977                0.0000              0.0000
+VDWAALS                  -1706.0512                0.0000              0.0000
+EEL                     -15493.9555                0.0000              0.0000
+1-4 VDW                    795.3801                0.0000              0.0000
+1-4 EEL                   8175.8876                0.0000              0.0000
+EPB                      -2251.5613                0.0000              0.0000
+ENPOLAR                   1583.9029                0.0000              0.0000
+EDISPER                   -893.7876                0.0000              0.0000
+
+G gas                    -3324.9742                0.0000              0.0000
+G solv                   -1561.4460                0.0000              0.0000
+
+TOTAL                    -4886.4202                0.0000              0.0000
+
+
+Receptor:
+Energy Component            Average              Std. Dev.   Std. Err. of Mean
+-------------------------------------------------------------------------------
+BOND                       589.0529                0.0000              0.0000
+ANGLE                     1602.8875                0.0000              0.0000
+DIHED                     2695.0853                0.0000              0.0000
+VDWAALS                  -1692.2050                0.0000              0.0000
+EEL                     -15392.6750                0.0000              0.0000
+1-4 VDW                    790.1915                0.0000              0.0000
+1-4 EEL                   8154.7453                0.0000              0.0000
+EPB                      -2274.8421                0.0000              0.0000
+ENPOLAR                   1581.3844                0.0000              0.0000
+EDISPER                   -899.7898                0.0000              0.0000
+
+G gas                    -3252.9175                0.0000              0.0000
+G solv                   -1593.2475                0.0000              0.0000
+
+TOTAL                    -4846.1650                0.0000              0.0000
+
+
+Ligand:
+Energy Component            Average              Std. Dev.   Std. Err. of Mean
+-------------------------------------------------------------------------------
+BOND                         3.0332                0.0000              0.0000
+ANGLE                        4.4935                0.0000              0.0000
+DIHED                        9.2124                0.0000              0.0000
+VDWAALS                     -0.3193                0.0000              0.0000
+EEL                        -64.4727                0.0000              0.0000
+1-4 VDW                      5.1886                0.0000              0.0000
+1-4 EEL                     21.1423                0.0000              0.0000
+EPB                        -17.4423                0.0000              0.0000
+ENPOLAR                     17.7402                0.0000              0.0000
+EDISPER                    -16.5299                0.0000              0.0000
+
+G gas                      -21.7220                0.0000              0.0000
+G solv                     -16.2320                0.0000              0.0000
+
+TOTAL                      -37.9540                0.0000              0.0000
+
+[pb_with_c4_section_deleted_from_topologies]
+mmpbsa_exit_code 0
+wall_seconds 16.194
+
+MMPBSA.py Finished! Thank you for using. Please cite us if you publish this work with this paper:
+   Miller III, B. R., McGee Jr., T. D., Swails, J. M. Homeyer, N. Gohlke, H. and Roitberg, A. E.
+   J. Chem. Theory Comput., 2012, 8 (9) pp 3314--3321
+poisson_boltzmann_solver_line |Poisson Boltzmann calculations performed using internal PBSA solver in mmpbsa_py_energy
+--- poisson boltzmann block
+POISSON BOLTZMANN:
+
+Complex:
+Energy Component            Average              Std. Dev.   Std. Err. of Mean
+-------------------------------------------------------------------------------
+BOND                       592.0861                0.0000              0.0000
+ANGLE                     1607.3810                0.0000              0.0000
+DIHED                     2704.2977                0.0000              0.0000
+VDWAALS                  -1706.0512                0.0000              0.0000
+EEL                     -15493.9555                0.0000              0.0000
+1-4 VDW                    795.3801                0.0000              0.0000
+1-4 EEL                   8175.8876                0.0000              0.0000
+EPB                      -2251.5613                0.0000              0.0000
+ENPOLAR                   1583.9029                0.0000              0.0000
+EDISPER                   -893.7876                0.0000              0.0000
+
+G gas                    -3324.9742                0.0000              0.0000
+G solv                   -1561.4460                0.0000              0.0000
+
+TOTAL                    -4886.4202                0.0000              0.0000
+
+
+Receptor:
+Energy Component            Average              Std. Dev.   Std. Err. of Mean
+-------------------------------------------------------------------------------
+BOND                       589.0529                0.0000              0.0000
+ANGLE                     1602.8875                0.0000              0.0000
+DIHED                     2695.0853                0.0000              0.0000
+VDWAALS                  -1692.2050                0.0000              0.0000
+EEL                     -15392.6750                0.0000              0.0000
+1-4 VDW                    790.1915                0.0000              0.0000
+1-4 EEL                   8154.7453                0.0000              0.0000
+EPB                      -2274.8421                0.0000              0.0000
+ENPOLAR                   1581.3844                0.0000              0.0000
+EDISPER                   -899.7898                0.0000              0.0000
+
+G gas                    -3252.9175                0.0000              0.0000
+G solv                   -1593.2475                0.0000              0.0000
+
+TOTAL                    -4846.1650                0.0000              0.0000
+
+
+Ligand:
+Energy Component            Average              Std. Dev.   Std. Err. of Mean
+-------------------------------------------------------------------------------
+BOND                         3.0332                0.0000              0.0000
+ANGLE                        4.4935                0.0000              0.0000
+DIHED                        9.2124                0.0000              0.0000
+VDWAALS                     -0.3193                0.0000              0.0000
+EEL                        -64.4727                0.0000              0.0000
+1-4 VDW                      5.1886                0.0000              0.0000
+1-4 EEL                     21.1423                0.0000              0.0000
+EPB                        -17.4423                0.0000              0.0000
+ENPOLAR                     17.7402                0.0000              0.0000
+EDISPER                    -16.5299                0.0000              0.0000
+
+G gas                      -21.7220                0.0000              0.0000
+G solv                     -16.2320                0.0000              0.0000
+
+TOTAL                      -37.9540                0.0000              0.0000
+
+[comparison]
+lines_compared 168 168
+lines_that_differ 0
+numeric_entries_compared 300
+max_abs_numeric_difference 0.000000
+results_files_identical_outside_header yes
+resultsdiff_exit_code 0

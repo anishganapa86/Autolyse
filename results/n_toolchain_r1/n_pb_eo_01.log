@@ -1,0 +1,77 @@
+n_pb_eo_run 2027-01-01T04:40:39Z
+frames 21 to 40 count 20
+cpptraj_prmtop /home/anish/Autolyse/results/n_toolchain_r1/n_cpptraj_noc4_01/n_smoke_cplx_noc4.prmtop
+nc /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_traj.nc
+dry_complex /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_complex.prmtop
+dry_receptor /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_receptor.prmtop
+dry_ligand /home/anish/Autolyse/results/n_toolchain_r1/n_smoke_mmpbsa_20_ligand.prmtop
+MMPBSA.py /home/anish/miniforge3/envs/autolyse_md/bin/MMPBSA.py
+sha256 dd9cded2990cfa9d50101d8140d58e75a604173c0623f139467c48385f552bcb /home/anish/Autolyse/scripts/n_mmpbsa_frames.py
+
+[topologies]
+complex c4_sections=1
+receptor c4_sections=1
+ligand c4_sections=1
+cpptraj_prmtop c4_sections=0
+
+[mmpbsa_input_as_used]
+&general
+ startframe=21, endframe=40, interval=1, verbose=2, keep_files=2,
+/
+&gb
+ igb=5, saltcon=0.150,
+/
+&pb
+ istrng=0.150, radiopt=0, inp=2, fillratio=4.0,
+/
+
+[mmpbsa_run]
+mmpbsa_exit_code 0
+wall_seconds 202.193 per_frame_seconds 10.110
+
+MMPBSA.py Finished! Thank you for using. Please cite us if you publish this work with this paper:
+   Miller III, B. R., McGee Jr., T. D., Swails, J. M. Homeyer, N. Gohlke, H. and Roitberg, A. E.
+   J. Chem. Theory Comput., 2012, 8 (9) pp 3314--3321
+
+[outputs]
+-rw-r--r-- 1 anish anish 30592 Dec 31 20:44 per_frame.csv
+-rw-r--r-- 1 anish anish 11053 Dec 31 20:44 results.dat
+per_frame_csv_lines 188
+--- title and header lines of per_frame.csv
+1:GENERALIZED BORN:
+2:Complex Energy Terms
+3:Frame #,BOND,ANGLE,DIHED,UB,IMP,CMAP,VDWAALS,EEL,1-4 VDW,1-4 EEL,EGB,ESURF,G gas,G solv,TOTAL
+24:
+25:Receptor Energy Terms
+26:Frame #,BOND,ANGLE,DIHED,UB,IMP,CMAP,VDWAALS,EEL,1-4 VDW,1-4 EEL,EGB,ESURF,G gas,G solv,TOTAL
+47:
+48:Ligand Energy Terms
+49:Frame #,BOND,ANGLE,DIHED,UB,IMP,CMAP,VDWAALS,EEL,1-4 VDW,1-4 EEL,EGB,ESURF,G gas,G solv,TOTAL
+70:
+71:DELTA Energy Terms
+72:Frame #,BOND,ANGLE,DIHED,UB,IMP,CMAP,VDWAALS,EEL,1-4 VDW,1-4 EEL,EGB,ESURF,DELTA G gas,DELTA G solv,DELTA TOTAL
+93:
+94:
+95:POISSON BOLTZMANN:
+96:Complex Energy Terms
+97:Frame #,BOND,ANGLE,DIHED,UB,IMP,CMAP,VDWAALS,EEL,1-4 VDW,1-4 EEL,EPB,ENPOLAR,EDISPER,G gas,G solv,TOTAL
+118:
+119:Receptor Energy Terms
+120:Frame #,BOND,ANGLE,DIHED,UB,IMP,CMAP,VDWAALS,EEL,1-4 VDW,1-4 EEL,EPB,ENPOLAR,EDISPER,G gas,G solv,TOTAL
+141:
+142:Ligand Energy Terms
+143:Frame #,BOND,ANGLE,DIHED,UB,IMP,CMAP,VDWAALS,EEL,1-4 VDW,1-4 EEL,EPB,ENPOLAR,EDISPER,G gas,G solv,TOTAL
+164:
+165:DELTA Energy Terms
+166:Frame #,BOND,ANGLE,DIHED,UB,IMP,CMAP,VDWAALS,EEL,1-4 VDW,1-4 EEL,EPB,ENPOLAR,EDISPER,DELTA G gas,DELTA G solv,DELTA TOTAL
+187:
+188:
+--- first data row after each header
+4-0,592.0861,1607.381,2704.2977,0.0,0.0,0.0,-1706.0512,-15493.9555,795.3801,8175.8876,-2243.6609,61.617321360000005,-3324.9742000000006,-2182.04357864,-5507.01777864
+27-0,589.0529,1602.8875,2695.0853,0.0,0.0,0.0,-1692.205,-15392.675,790.1915,8154.7453,-2259.7205,62.83284335999999,-3252.9174999999987,-2196.88765664,-5449.805156639999
+50-0,3.0332,4.4935,9.2124,0.0,0.0,0.0,-0.3193,-64.4727,5.1886,21.1423,-18.2937,1.9673906399999999,-21.722,-16.32630936,-38.048309360000005
+73-0,-3.4638958368304884e-14,3.9968028886505635e-14,-1.1191048088221578e-13,0.0,0.0,0.0,-13.52690000000018,-36.80780000000075,-4.884981308350689e-14,4.334310688136611e-13,34.35330000000005,-3.1829126399999854,-50.33470000000191,31.17038736000008,-19.164312640000915
+98-0,592.0861,1607.381,2704.2977,0.0,0.0,0.0,-1706.0512,-15493.9555,795.3801,8175.8876,-2251.5613,1583.9029,-893.7876,-3324.9742000000006,-1561.446,-4886.4202
+121-0,589.0529,1602.8875,2695.0853,0.0,0.0,0.0,-1692.205,-15392.675,790.1915,8154.7453,-2274.8421,1581.3844,-899.7898,-3252.9174999999987,-1593.2475,-4846.164999999999
+144-0,3.0332,4.4935,9.2124,0.0,0.0,0.0,-0.3193,-64.4727,5.1886,21.1423,-17.4423,17.7402,-16.5299,-21.722,-16.232,-37.95399999999999
+167-0,-3.4638958368304884e-14,3.9968028886505635e-14,-1.1191048088221578e-13,0.0,0.0,0.0,-13.52690000000018,-36.80780000000075,-4.884981308350689e-14,4.334310688136611e-13,40.7231,-15.22169999999987,22.532100000000018,-50.33470000000191,48.03350000000003,-2.30120000000052

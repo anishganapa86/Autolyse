@@ -1,0 +1,42 @@
+selftest d0523_as_supplied expected True got True ok ring_CCCNO_h_removed_2;ring_CCCCNC_h_removed_2;aminal_carbons_3
+selftest d0964_as_supplied expected True got True ok ring_CCCCNNCNN_h_removed_3_cation
+selftest d0649_as_supplied expected True got True ok ring_CNNCN_h_removed_4;ring_CCCNCC_h_removed_2;aminal_carbons_11,14
+selftest d0208_as_supplied expected True got True ok ring_NCCCCCCNC_h_removed_1_cation;aminal_carbons_23
+selftest d0523_aromatic_parent expected False got False ok -
+selftest d0208_imine_neutral expected False got False ok -
+selftest piperidine expected False got False ok -
+selftest benzoylpiperazine expected False got False ok -
+selftest tetrahydroquinoline expected False got False ok -
+selftest indoline expected False got False ok -
+selftest morpholine expected False got False ok -
+selftest pyrazoline expected False got False ok -
+selftest hantzsch_dhp expected False got False ok -
+selftest imidazole expected False got False ok -
+selftest benzimidazole expected False got False ok -
+selftest aminobenzimidazole expected False got False ok -
+selftest pyridone expected False got False ok -
+selftest pyrrolidine expected False got False ok -
+selftest tetralin expected False got False ok -
+selftest cyclohexane expected False got False ok -
+selftest quinuclidine expected False got False ok -
+selftest methylpiperidine expected False got False ok -
+selftest pyridylmethylamine expected False got False ok -
+selftest aminothiazole expected False got False ok -
+selftest tetrahydroisoquinoline expected False got False ok -
+selftest tetrahydrobetacarboline expected False got False ok -
+selftest oxazolidinone expected False got False ok -
+selftest pyrrolidinone expected False got False ok -
+selftest piperazinone expected False got False ok -
+selftest hydantoin expected False got False ok -
+selftest dihydrouracil expected False got False ok -
+selftest thiomorpholine expected False got False ok -
+selftest chromanone expected False got False ok -
+selftest dioxolane expected False got False ok -
+selftest tetrahydrofuran expected False got False ok -
+selftest diketopiperazine expected False got False ok -
+selftest lactam_benzazepine expected False got False ok -
+selftest_known_ambiguous imidazoline got False -
+selftest_known_ambiguous biginelli_dhpm got True ring_CNCCCN_h_removed_2
+selftest_known_ambiguous thiazolidine got False -
+selftest_known_ambiguous imidazolidine got True aminal_carbons_3
+selftest_cases 37 selftest_mismatches 0

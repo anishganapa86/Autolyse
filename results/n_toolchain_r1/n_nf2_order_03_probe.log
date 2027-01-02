@@ -1,0 +1,58 @@
+rdkit 2026.09.3
+probe_record D_HDAC8_0159 block_sha256 f475f8827ff21df1923d8cd9eec575e2a742cbe7f505738eed50e706e4dc4cdc
+  molblock atoms 32 bonds 33 bonds_with_stereo_flag 0
+  atom_block_parity_nonzero (atom, element, parity) []
+  conformer_is_3d True
+  tags_at_parse_unsanitised [(29, 'TETRAHEDRAL_CW')]
+  build_mol repaired False first_error -
+  tags_after_sanitise [(29, 'TETRAHEDRAL_CW')]
+  tags_after_neutral_form [(26, 'TETRAHEDRAL_CW')]
+  stereo_flag_begin_atoms []
+  centres_after_neutral_form (atom, label) []
+  smiles_after_repair_before_neutralising COCCNC(=O)c1ccccc1NCC(=O)Nc1ccc(OC(F)(F)F)cc1
+  smiles_as_in_order_file COCCNC(=O)c1ccccc1NCC(=O)Nc1ccc(OC(F)(F)F)cc1
+  smiles_from_3d_coordinates COCCNC(=O)c1ccccc1NCC(=O)Nc1ccc(OC(F)(F)F)cc1
+  centres_from_3d (atom, label) []
+  inchikey_order_file UUAPDPVSUSDFEA-UHFFFAOYSA-N
+  inchikey_from_3d UUAPDPVSUSDFEA-UHFFFAOYSA-N
+  order_file_smiles_equals_3d_smiles True
+  isomer_1 smiles COCCNC(=O)c1ccccc1NCC(=O)Nc1ccc(OC(F)(F)F)cc1 labels [] equals_3d True
+probe_record D_HDAC8_0435 block_sha256 83c75ccdcf3f5adfdf833cc5dc4a04b0a33b004ca6ec7c0417f81115f49edc54
+  molblock atoms 32 bonds 34 bonds_with_stereo_flag 1
+  stereo_bond 18-19 order 1 flag 6 (1 wedge, 6 hash, 4 either)
+  atom_block_parity_nonzero (atom, element, parity) [(18, 'C', 1)]
+  conformer_is_3d True
+  tags_at_parse_unsanitised [(17, 'TETRAHEDRAL_CCW'), (18, 'TETRAHEDRAL_CCW')]
+  build_mol repaired True first_error Explicit valence for atom # 16 N, 4, is greater than permitted
+  tags_after_sanitise [(17, 'TETRAHEDRAL_CCW'), (18, 'TETRAHEDRAL_CCW')]
+  tags_after_neutral_form [(15, 'TETRAHEDRAL_CW'), (16, 'TETRAHEDRAL_CCW')]
+  stereo_flag_begin_atoms [18]
+  centres_after_neutral_form (atom, label) [(16, 'S')]
+  centre 16 label S wedge no_flag | atom 16 C degree 3 explicit_h 0 total_h 1 heavy_neighbours 17C:1.0,15N:1.0,18C:1.0 signed_volume_a3 2.695
+  flag_begin_atom_not_a_stereocentre 18 | atom 18 C degree 2 explicit_h 0 total_h 2 heavy_neighbours 16C:1.0,19C:1.0 signed_volume_a3 na
+  smiles_after_repair_before_neutralising COc1ccc(C2=CCC(=O)N(CC(=O)NCCC[N@H+]3CCCC[C@@H]3C)N2)cc1
+  smiles_as_in_order_file COc1ccc(C2=CCC(=O)N(CC(=O)NCCCN3CCCC[C@@H]3C)N2)cc1
+  smiles_from_3d_coordinates COc1ccc(C2=CCC(=O)N(CC(=O)NCCCN3CCCC[C@@H]3C)N2)cc1
+  centres_from_3d (atom, label) [(16, 'S')]
+  inchikey_order_file RKTBOCIPVYTCAI-KRWDZBQOSA-N
+  inchikey_from_3d RKTBOCIPVYTCAI-KRWDZBQOSA-N
+  order_file_smiles_equals_3d_smiles True
+  isomer_1 smiles COc1ccc(C2=CCC(=O)N(CC(=O)NCCCN3CCCC[C@@H]3C)N2)cc1 labels [(15, 'S')] equals_3d True
+probe_record D_HDAC8_1031 block_sha256 483ecad53155e67a9382b29a080fbde34ceec3dfbc59c6b322c6ad543b9de767
+  molblock atoms 26 bonds 27 bonds_with_stereo_flag 0
+  atom_block_parity_nonzero (atom, element, parity) []
+  conformer_is_3d True
+  tags_at_parse_unsanitised []
+  build_mol repaired False first_error -
+  tags_after_sanitise []
+  tags_after_neutral_form []
+  stereo_flag_begin_atoms []
+  centres_after_neutral_form (atom, label) []
+  smiles_after_repair_before_neutralising CCOCCCNC(=O)CCc1ccc(N2CCCC2)c(N)c1
+  smiles_as_in_order_file CCOCCCNC(=O)CCc1ccc(N2CCCC2)c(N)c1
+  smiles_from_3d_coordinates CCOCCCNC(=O)CCc1ccc(N2CCCC2)c(N)c1
+  centres_from_3d (atom, label) []
+  inchikey_order_file GPEOGXXVEOMMES-UHFFFAOYSA-N
+  inchikey_from_3d GPEOGXXVEOMMES-UHFFFAOYSA-N
+  order_file_smiles_equals_3d_smiles True
+  isomer_1 smiles CCOCCCNC(=O)CCc1ccc(N2CCCC2)c(N)c1 labels [] equals_3d True

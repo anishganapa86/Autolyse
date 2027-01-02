@@ -1,0 +1,93 @@
+script n_decoy_redraw.py sha256 1a680234d361d52cc0e236ba0b4bef2ecde56d55f8900a852beb67f2b2e053c2
+script n_decoy_signature.py sha256 53c4fb13b8e65b5125d9fa812a2d83f9a0513502b159de0cab73d501f60595f0
+script n_decoy_order.py sha256 4dd0dd18fe8972e73d74d2d5fca5e2d5d126e9a92f0965142baa16335fa6feb5
+input candidates results/n_toolchain_r1/n_nf2_order_01_candidates.csv sha256 f02e90a8dff5cda7c81b2df9b9b0b7ff62c71d94a8639cf55fac845936e7191d
+input order_middle results/n_toolchain_r1/n_nf2_order_01_order_middle.csv sha256 b021f4a079bb608b33ae359d3d92b8dc61e0fd7ba146a6bc46784a5b866b7584
+input order_lowest results/n_toolchain_r1/n_nf2_order_01_order_lowest.csv sha256 4b56478b06abe5e4706f7525b3399150f1dc38cc1156c5c43841576e4c0892b9
+input records results/n_toolchain_r1/n_decoy_geometry_01_records.csv sha256 b7769888bca0d669a8c7177607abec64aa410658a9bee6034306d542acffb5f8
+records_rows 6200
+candidates_rows 6000
+smarts_registered catechol [OX2H]-c:c-[OX2H]
+smarts_registered free_carboxylate [CX3](=[OX1])[OX2H1]
+smarts_registered imidazole_a c1c[nH]cn1
+smarts_registered imidazole_b c1cnc[nH]1
+smarts_registered thiol [SX2H]
+smarts_report_only imidazole_any_bond_order [#6]1~[#6]~[#7;!H0]~[#6]~[#7]~1
+smarts_report_only thiocarbonyl [#6]=[SX1]
+smarts_report_only hydroxamate [CX3](=[OX1])[NX3][OX2H1]
+order_middle_01 rows 2075
+order_lowest_01 rows 1586
+order_rows_checked_against_records 3661
+inconsistent_rows 0
+band middle all_five rows_01 2075 removed 1222 rows_02 853
+band middle set hdac8 rows_01 371 removed 240 rows_02 131
+band middle set ace rows_01 532 removed 333 rows_02 199
+band middle set ace2 rows_01 403 removed 206 rows_02 197
+band middle set adam17 rows_01 447 removed 307 rows_02 140
+band middle set qpct rows_01 322 removed 136 rows_02 186
+band lowest all_five rows_01 1586 removed 885 rows_02 701
+band lowest set hdac8 rows_01 471 removed 288 rows_02 183
+band lowest set ace rows_01 237 removed 158 rows_02 79
+band lowest set ace2 rows_01 21 removed 10 rows_02 11
+band lowest set adam17 rows_01 120 removed 73 rows_02 47
+band lowest set qpct rows_01 737 removed 356 rows_02 381
+wrote results/n_toolchain_r1/n_nf2_order_03_order_middle.csv sha256 0a3a1fe83500afdf75f36be2addf4c83040ce03b03f13125eda9f8b11c6f0bc8
+wrote results/n_toolchain_r1/n_nf2_order_03_order_lowest.csv sha256 935b794c2bfe1bf8aaffab6fad3f08e1e72291175090c9a2b5dc9458241ff4fe
+wrote results/n_toolchain_r1/n_nf2_order_03_removed.csv sha256 da8cc2e0a3cb6cb03e44688e92d5d316209c7a6d77e8e9a17f5c778e3dcb6006
+wrote results/n_toolchain_r1/n_nf2_order_03_checks.csv sha256 f39e4c81597a515fdd86b20da7d01ecd1b8fe6773cc7ab8ae537f2f4184ba44a
+pool_rows_with_a_registered_group_on_recomputation 0
+report_only imidazole_any_bond_order band middle scope hdac8 pool 131 hits 2
+report_only imidazole_any_bond_order band middle scope all_five pool 853 hits 54
+report_only imidazole_any_bond_order band lowest scope hdac8 pool 183 hits 0
+report_only imidazole_any_bond_order band lowest scope all_five pool 701 hits 8
+report_only thiocarbonyl band middle scope hdac8 pool 131 hits 12
+report_only thiocarbonyl band middle scope all_five pool 853 hits 44
+report_only thiocarbonyl band lowest scope hdac8 pool 183 hits 25
+report_only thiocarbonyl band lowest scope all_five pool 701 hits 87
+report_only hydroxamate band middle scope hdac8 pool 131 hits 0
+report_only hydroxamate band middle scope all_five pool 853 hits 0
+report_only hydroxamate band lowest scope hdac8 pool 183 hits 0
+report_only hydroxamate band lowest scope all_five pool 701 hits 1
+imidazole_any_bond_order_hit_without_registered_match band middle position 35 set hdac8 id D_HDAC8_0426 heavy 27 smiles COc1cc(CNCCCN2C(=O)NC3(CCCC3)C2=O)cc(Cl)c1OC
+imidazole_any_bond_order_hit_without_registered_match band middle position 126 set hdac8 id D_HDAC8_0402 heavy 29 smiles Cc1[nH]c2ccc(C(=O)OCC(=O)C(C#N)=C3Nc4ccccc4N3)cc2c1C
+draw_02 role decoy_1 band middle set hdac8 id D_HDAC8_0159 position_02 1 position_01 2 heavy 29 repaired False undefined_stereocentres 0
+  smiles COCCNC(=O)c1ccccc1NCC(=O)Nc1ccc(OC(F)(F)F)cc1
+  inchikey UUAPDPVSUSDFEA-UHFFFAOYSA-N
+  detector ring_signature False aminal_signature False detail -
+  registered_6_2_groups none imidazole_a False imidazole_b False
+  report_only imidazole_any_bond_order False thiocarbonyl False hydroxamate False
+  flagged_rows_skipped_before_this_pick D_HDAC8_0523
+draw_02 role decoy_2 band middle set hdac8 id D_HDAC8_0435 position_02 2 position_01 3 heavy 29 repaired True undefined_stereocentres 0
+  smiles COc1ccc(C2=CCC(=O)N(CC(=O)NCCCN3CCCC[C@@H]3C)N2)cc1
+  inchikey RKTBOCIPVYTCAI-KRWDZBQOSA-N
+  detector ring_signature False aminal_signature False detail -
+  registered_6_2_groups none imidazole_a False imidazole_b False
+  report_only imidazole_any_bond_order False thiocarbonyl False hydroxamate False
+  flagged_rows_skipped_before_this_pick none
+draw_02 role presumed_non_binder band lowest set hdac8 id D_HDAC8_1031 position_02 1 position_01 9 heavy 23 repaired False undefined_stereocentres 0
+  smiles CCOCCCNC(=O)CCc1ccc(N2CCCC2)c(N)c1
+  inchikey GPEOGXXVEOMMES-UHFFFAOYSA-N
+  detector ring_signature False aminal_signature False detail -
+  registered_6_2_groups none imidazole_a False imidazole_b False
+  report_only imidazole_any_bond_order False thiocarbonyl False hydroxamate False
+  flagged_rows_skipped_before_this_pick D_HDAC8_0964,D_HDAC8_1055,D_HDAC8_0031,D_HDAC8_0909,D_HDAC8_0203,D_HDAC8_1078,D_HDAC8_0566,D_HDAC8_1022
+draw_01 role decoy_1 band middle set hdac8 id D_HDAC8_0523 position_01 1 heavy 26 flagged True detail ring_CCCON_h_removed_2;ring_CCNCCC_h_removed_2;aminal_carbons_13;geometry_short_single_NO_1 status removed_by_rule
+draw_01 role decoy_2 band middle set hdac8 id D_HDAC8_0159 position_01 2 heavy 29 flagged False detail - status kept
+draw_01 role presumed_non_binder band lowest set hdac8 id D_HDAC8_0964 position_01 1 heavy 21 flagged True detail ring_CCCCNNCNN_h_removed_3_cation;geometry_short_single_NN_1 status removed_by_rule
+order_02_middle position 1 position_01 2 set hdac8 id D_HDAC8_0159 heavy 29 imidazole_any_bond_order False thiocarbonyl False hydroxamate False smiles COCCNC(=O)c1ccccc1NCC(=O)Nc1ccc(OC(F)(F)F)cc1
+order_02_middle position 2 position_01 3 set hdac8 id D_HDAC8_0435 heavy 29 imidazole_any_bond_order False thiocarbonyl False hydroxamate False smiles COc1ccc(C2=CCC(=O)N(CC(=O)NCCCN3CCCC[C@@H]3C)N2)cc1
+order_02_middle position 3 position_01 5 set hdac8 id D_HDAC8_0393 heavy 27 imidazole_any_bond_order False thiocarbonyl False hydroxamate False smiles C=CCOc1c(Cl)cc([C@H]2C(C#N)=C(N)Oc3cc(O)ccc32)cc1OC
+order_02_middle position 4 position_01 15 set hdac8 id D_HDAC8_0468 heavy 30 imidazole_any_bond_order False thiocarbonyl False hydroxamate False smiles CCN(CC)CCN(Cc1cc2cccc(C)c2[nH]c1=O)C(=O)Nc1ccccc1
+order_02_middle position 5 position_01 16 set hdac8 id D_HDAC8_0111 heavy 30 imidazole_any_bond_order False thiocarbonyl False hydroxamate False smiles CCN(CCNC(=O)COC(=O)c1[nH]c(C)c(C(=O)OC)c1C)c1cccc(C)c1
+order_02_middle position 6 position_01 18 set hdac8 id D_HDAC8_0177 heavy 27 imidazole_any_bond_order False thiocarbonyl False hydroxamate False smiles CCOC(=O)c1c(NC(=O)CN(C)Cc2cccs2)sc(C(=O)NC)c1C
+order_02_middle position 7 position_01 21 set hdac8 id D_HDAC8_0170 heavy 30 imidazole_any_bond_order False thiocarbonyl False hydroxamate False smiles CCOC(=O)c1cc(NCC(=O)NCc2ccc(F)c(C)c2)cc(C(=O)OCC)c1
+order_02_middle position 8 position_01 23 set hdac8 id D_HDAC8_0005 heavy 29 imidazole_any_bond_order False thiocarbonyl False hydroxamate False smiles CCN(CC)CCOC(=O)c1ccc(NC(=O)Nc2ccc([N+](=O)[O-])cc2)cc1
+order_02_lowest position 1 position_01 9 set hdac8 id D_HDAC8_1031 heavy 23 imidazole_any_bond_order False thiocarbonyl False hydroxamate False smiles CCOCCCNC(=O)CCc1ccc(N2CCCC2)c(N)c1
+order_02_lowest position 2 position_01 15 set hdac8 id D_HDAC8_0215 heavy 21 imidazole_any_bond_order False thiocarbonyl False hydroxamate False smiles CCOC(=O)C(C(=N)NNCc1cccs1)C(=O)OCC
+order_02_lowest position 3 position_01 18 set hdac8 id D_HDAC8_0696 heavy 19 imidazole_any_bond_order False thiocarbonyl False hydroxamate False smiles Nc1cc2c(cc1Nc1ccc(Cl)cc1)OCCO2
+order_02_lowest position 4 position_01 20 set hdac8 id D_HDAC8_1148 heavy 21 imidazole_any_bond_order False thiocarbonyl False hydroxamate False smiles N#Cc1c(-c2ccc(F)cc2)cc(C2CC2)c(C#N)c1N
+order_02_lowest position 5 position_01 25 set hdac8 id D_HDAC8_0629 heavy 23 imidazole_any_bond_order False thiocarbonyl True hydroxamate False smiles COCCCNC(=S)NNC(=O)c1cc2c(C)cc(C)cc2[nH]1
+order_02_lowest position 6 position_01 31 set hdac8 id D_HDAC8_1049 heavy 22 imidazole_any_bond_order False thiocarbonyl True hydroxamate False smiles COC[C@H](C)NC(=S)NNC(=O)c1cc(C)n(C2CC2)c1C
+order_02_lowest position 7 position_01 33 set hdac8 id D_HDAC8_0767 heavy 22 imidazole_any_bond_order False thiocarbonyl True hydroxamate False smiles CCOc1ccc(NC(=S)NNC(=O)C2=COCCO2)cc1
+order_02_lowest position 8 position_01 35 set hdac8 id D_HDAC8_1107 heavy 21 imidazole_any_bond_order False thiocarbonyl False hydroxamate False smiles COC[C@@H](C)NC(=O)NC(=O)[C@H](C)OC(=O)c1ccoc1
+wrote results/n_toolchain_r1/n_nf2_order_03_draw.json sha256 67e6dab0d94307c9fa0c805d53bf23b4a506ac390b56c0ff4ef24c6a8e5b964d

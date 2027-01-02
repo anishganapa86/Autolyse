@@ -1,0 +1,62 @@
+rdkit 2026.09.3
+probe_record D_HDAC8_1022 block_sha256 6ce8012284885fef526e547b3f5a431ac2fddbb0f62b8a1633acfbd33ab855f1
+  molblock atoms 25 bonds 25 bonds_with_stereo_flag 3
+  stereo_bond 1-19 order 1 flag 6 (1 wedge, 6 hash, 4 either)
+  stereo_bond 3-7 order 1 flag 1 (1 wedge, 6 hash, 4 either)
+  stereo_bond 8-9 order 1 flag 6 (1 wedge, 6 hash, 4 either)
+  atom_block_parity_nonzero (atom, element, parity) [(1, 'C', 2), (3, 'C', 1), (8, 'C', 2)]
+  conformer_is_3d True
+  tags_at_parse_unsanitised [(1, 'TETRAHEDRAL_CW'), (3, 'TETRAHEDRAL_CCW'), (23, 'TETRAHEDRAL_CW')]
+  build_mol repaired False first_error -
+  tags_after_sanitise [(1, 'TETRAHEDRAL_CW'), (3, 'TETRAHEDRAL_CCW'), (23, 'TETRAHEDRAL_CW')]
+  tags_after_neutral_form [(1, 'TETRAHEDRAL_CW'), (3, 'TETRAHEDRAL_CCW'), (23, 'TETRAHEDRAL_CW')]
+  stereo_flag_begin_atoms [1, 3, 8]
+  centres_after_neutral_form (atom, label) [(1, 'S'), (3, 'S'), (8, '?')]
+  centre 1 label S wedge flag_begins_here | atom 1 C degree 3 explicit_h 0 total_h 1 heavy_neighbours 19C:1.0,6O:1.0,2C:1.0 signed_volume_a3 -2.740
+  centre 3 label S wedge flag_begins_here | atom 3 C degree 3 explicit_h 0 total_h 1 heavy_neighbours 2C:1.0,7C:1.0,4C:1.0 signed_volume_a3 2.845
+  centre 8 label ? wedge flag_begins_here | atom 8 C degree 3 explicit_h 0 total_h 1 heavy_neighbours 7C:1.0,9C:1.0,10N:1.0 signed_volume_a3 0.002
+  smiles_as_in_order_file CC(C)CCOC[C@@H]1C[C@H](CC(C)NNC(N)=S)C(=O)O1
+  smiles_from_3d_coordinates CC(C)CCOC[C@@H]1C[C@H](CC(C)NNC(N)=S)C(=O)O1
+  centres_from_3d (atom, label) [(1, 'S'), (3, 'S'), (8, '?')]
+  inchikey_order_file QIBFUGWRUFJOIH-RAMGSTBQSA-N
+  inchikey_from_3d QIBFUGWRUFJOIH-RAMGSTBQSA-N
+  order_file_smiles_equals_3d_smiles True
+  isomer_1 smiles CC(C)CCOC[C@@H]1C[C@H](C[C@H](C)NNC(N)=S)C(=O)O1 labels [(0, 'S'), (2, 'S'), (7, 'S')] equals_3d False
+  isomer_2 smiles CC(C)CCOC[C@@H]1C[C@H](C[C@@H](C)NNC(N)=S)C(=O)O1 labels [(0, 'S'), (2, 'S'), (7, 'R')] equals_3d False
+probe_record D_HDAC8_0435 block_sha256 83c75ccdcf3f5adfdf833cc5dc4a04b0a33b004ca6ec7c0417f81115f49edc54
+  molblock atoms 32 bonds 34 bonds_with_stereo_flag 1
+  stereo_bond 18-19 order 1 flag 6 (1 wedge, 6 hash, 4 either)
+  atom_block_parity_nonzero (atom, element, parity) [(18, 'C', 1)]
+  conformer_is_3d True
+  tags_at_parse_unsanitised [(17, 'TETRAHEDRAL_CCW'), (18, 'TETRAHEDRAL_CCW')]
+  build_mol repaired True first_error Explicit valence for atom # 16 N, 4, is greater than permitted
+  tags_after_sanitise [(17, 'TETRAHEDRAL_CCW'), (18, 'TETRAHEDRAL_CCW')]
+  tags_after_neutral_form [(17, 'TETRAHEDRAL_CCW'), (18, 'TETRAHEDRAL_CCW')]
+  stereo_flag_begin_atoms [18]
+  centres_after_neutral_form (atom, label) [(17, 'R'), (18, 'S')]
+  centre 17 label R wedge no_flag | atom 17 N degree 4 explicit_h 1 total_h 0 heavy_neighbours 16C:1.0,23C:1.0,18C:1.0 signed_volume_a3 -2.432
+  centre 18 label S wedge flag_begins_here | atom 18 C degree 3 explicit_h 0 total_h 1 heavy_neighbours 19C:1.0,17N:1.0,20C:1.0 signed_volume_a3 2.695
+  smiles_as_in_order_file COc1ccc(C2=CCC(=O)N(CC(=O)NCCC[N@H+]3CCCC[C@@H]3C)N2)cc1
+  smiles_from_3d_coordinates COc1ccc(C2=CCC(=O)N(CC(=O)NCCC[N@H+]3CCCC[C@@H]3C)N2)cc1
+  centres_from_3d (atom, label) [(17, 'R'), (18, 'S')]
+  inchikey_order_file RKTBOCIPVYTCAI-KRWDZBQOSA-O
+  inchikey_from_3d RKTBOCIPVYTCAI-KRWDZBQOSA-O
+  order_file_smiles_equals_3d_smiles True
+  isomer_1 smiles COc1ccc(C2=CCC(=O)N(CC(=O)NCCC[N@H+]3CCCC[C@@H]3C)N2)cc1 labels [(14, 'R'), (15, 'S')] equals_3d True
+probe_record D_HDAC8_0159 block_sha256 f475f8827ff21df1923d8cd9eec575e2a742cbe7f505738eed50e706e4dc4cdc
+  molblock atoms 32 bonds 33 bonds_with_stereo_flag 0
+  atom_block_parity_nonzero (atom, element, parity) []
+  conformer_is_3d True
+  tags_at_parse_unsanitised [(29, 'TETRAHEDRAL_CW')]
+  build_mol repaired False first_error -
+  tags_after_sanitise [(29, 'TETRAHEDRAL_CW')]
+  tags_after_neutral_form [(29, 'TETRAHEDRAL_CW')]
+  stereo_flag_begin_atoms []
+  centres_after_neutral_form (atom, label) []
+  smiles_as_in_order_file COCCNC(=O)c1ccccc1NCC(=O)Nc1ccc(OC(F)(F)F)cc1
+  smiles_from_3d_coordinates COCCNC(=O)c1ccccc1NCC(=O)Nc1ccc(OC(F)(F)F)cc1
+  centres_from_3d (atom, label) []
+  inchikey_order_file UUAPDPVSUSDFEA-UHFFFAOYSA-N
+  inchikey_from_3d UUAPDPVSUSDFEA-UHFFFAOYSA-N
+  order_file_smiles_equals_3d_smiles True
+  isomer_1 smiles COCCNC(=O)c1ccccc1NCC(=O)Nc1ccc(OC(F)(F)F)cc1 labels [] equals_3d True
