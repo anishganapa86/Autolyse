@@ -1,0 +1,198 @@
+script n_decoy_geometry.py sha256 883400e67eb11efe9ff506a809eea89a028ef6fb8e8cce04b1ac0b720a5481fe
+script n_decoy_signature.py sha256 53c4fb13b8e65b5125d9fa812a2d83f9a0513502b159de0cab73d501f60595f0
+threshold_source Allen FH, Kennard O, Watson DG, Brammer L, Orpen AG, Taylor R. J Chem Soc Perkin Trans 2 1987, S1-S19, Table 9.5.1.1 of International Tables for Crystallography vol C (https://it.iucr.org/Cb/ch9o5v0001)
+threshold_source nitro N-O 1.22 A: University of Zurich X-ray service table of bond lengths (https://chem.uzh.ch/en/research/services/xray/bond_lenghts.html)
+threshold pair CC double_mean 1.322 (C=C alkene (C*,H)2C=C-(C*,H)2 overall) single_mean 1.384 (aromatic C-C overall) midpoint 1.3530 used 1.35
+threshold pair CN double_mean 1.279 (C=N imine CarC=N-C) single_mean 1.321 (guanidinium C-N) midpoint 1.3000 used 1.30
+threshold pair CO double_mean 1.210 (C=O ketone (C*)2C=O) single_mean 1.336 (ester C*-C(=O)-O-C*) midpoint 1.2730 used 1.27
+threshold pair NN double_mean 1.255 (N=N azo CarN=N-Car) single_mean 1.366 (pyrazole N1-N2) midpoint 1.3105 used 1.31
+threshold pair NO double_mean 1.220 (nitro N-O) single_mean 1.394 (oxime C=N-OH N-O) midpoint 1.3070 used 1.31
+rule recorded single bond between heavy atoms of the listed pairs is short when its length in the raw coordinates is below the used value
+exclusions charged_end,carboxylate_like,nitro_like
+scan_file hdac8 benchmark/hdac8_dekois/subset_stage1.sdf records 1240 sha256 6e762e1c5202c7fc1dd5ea2f5a4df9a3d85de47aadc694a7a0dc721e9f4316e7
+  kind_rule labels_file benchmark/hdac8_dekois/labels_stage1.csv sha256 23bd31711c01e8974dddb4d3f76fce81f5ab0098992c1755cef19f0ed16cafb6 labelled_decoys 1200 labelled_actives 40 records_without_label 0
+scan_file ace benchmark/ace_dekois/subset_stage1.sdf records 1240 sha256 cc026f390979487a51eeacbadca52725d9303fcf1f6536e90a537fb8144d36e6
+  kind_rule labels_file benchmark/ace_dekois/labels_stage1.csv sha256 8e0888a53d8da25652dde6a6efdca98c6f0b7ae8444af43e1a863c5358b6c8fe labelled_decoys 1200 labelled_actives 40 records_without_label 0
+scan_file ace2 benchmark/ace2_dekois/subset_stage1.sdf records 1240 sha256 b244954cd32db3b5ae12af52e803fbb98b404fecbe71c2858d8ee51c7e06e438
+  kind_rule labels_file benchmark/ace2_dekois/labels_stage1.csv sha256 4769f4eb0fb8406c123a4ec73a08946c8216a9fd34e2ef6e5c34933f1bc70458 labelled_decoys 1200 labelled_actives 40 records_without_label 0
+scan_file adam17 benchmark/adam17_dekois/subset_stage1.sdf records 1240 sha256 53c83d99bf3c2eeddb7543e0152fd2136ec38b75497e4a913358e9177cd4d5a6
+  kind_rule labels_file benchmark/adam17_dekois/labels_stage1.csv sha256 e60467beb8227d304fa15b3fa74fa15a477001088dd15fc4d00b863970cf69cd labelled_decoys 1200 labelled_actives 40 records_without_label 0
+scan_file qpct benchmark/qpct_dekois/subset_stage1.sdf records 1240 sha256 a08207895816389d1234ad78ec9b4b4717c1f1bd491c5cc1b4e45623246bf199
+  kind_rule labels_file benchmark/qpct_dekois/labels_stage1.csv sha256 c50dd4f2be682862e8a580d6677ec0aa69ec215f5db795e3a3328738ec9a1f1b labelled_decoys 1200 labelled_actives 40 records_without_label 0
+previous_records results/n_toolchain_r1/n_decoy_signature_01_records.csv sha256 ca3f716c8405142a19a67c60816de752e3b5238cd215e7f153a139a2b2fc044d rows 6200
+previous_records_compared 6200 mismatches 0
+scan_counts set ace kind active records 40 not_parsed 0 geometry_not_3d 0 geometry_unparsable 0 ring_or_aminal 3 geometry 4 both 1 ring_or_aminal_only 2 geometry_only 3 flagged_any 6
+scan_counts set ace kind decoy records 1200 not_parsed 0 geometry_not_3d 0 geometry_unparsable 0 ring_or_aminal 696 geometry 328 both 271 ring_or_aminal_only 425 geometry_only 57 flagged_any 753
+scan_counts set ace2 kind active records 40 not_parsed 0 geometry_not_3d 0 geometry_unparsable 0 ring_or_aminal 0 geometry 10 both 0 ring_or_aminal_only 0 geometry_only 10 flagged_any 10
+scan_counts set ace2 kind decoy records 1200 not_parsed 0 geometry_not_3d 0 geometry_unparsable 0 ring_or_aminal 667 geometry 299 both 263 ring_or_aminal_only 404 geometry_only 36 flagged_any 703
+scan_counts set adam17 kind active records 40 not_parsed 0 geometry_not_3d 0 geometry_unparsable 0 ring_or_aminal 9 geometry 1 both 0 ring_or_aminal_only 9 geometry_only 1 flagged_any 10
+scan_counts set adam17 kind decoy records 1200 not_parsed 0 geometry_not_3d 0 geometry_unparsable 0 ring_or_aminal 748 geometry 304 both 258 ring_or_aminal_only 490 geometry_only 46 flagged_any 794
+scan_counts set hdac8 kind active records 40 not_parsed 0 geometry_not_3d 0 geometry_unparsable 0 ring_or_aminal 14 geometry 3 both 1 ring_or_aminal_only 13 geometry_only 2 flagged_any 16
+scan_counts set hdac8 kind decoy records 1200 not_parsed 0 geometry_not_3d 0 geometry_unparsable 0 ring_or_aminal 685 geometry 306 both 240 ring_or_aminal_only 445 geometry_only 66 flagged_any 751
+scan_counts set qpct kind active records 40 not_parsed 0 geometry_not_3d 20 geometry_unparsable 0 ring_or_aminal 40 geometry 7 both 7 ring_or_aminal_only 33 geometry_only 0 flagged_any 40
+scan_counts set qpct kind decoy records 1200 not_parsed 0 geometry_not_3d 0 geometry_unparsable 0 ring_or_aminal 499 geometry 256 both 197 ring_or_aminal_only 302 geometry_only 59 flagged_any 558
+refind_report kind decoy parsed 6000 ring_or_aminal_flags 3295 geometry_refinds 1229 refound_share 0.3730 ring_or_aminal_not_refound 2066 geometry_adds 264 geometry_flags_total 1493 flagged_any 3559
+refind_report kind active parsed 200 ring_or_aminal_flags 66 geometry_refinds 9 refound_share 0.1364 ring_or_aminal_not_refound 57 geometry_adds 16 geometry_flags_total 25 flagged_any 82
+bond_classes_tested {'CC_order_0': 49, 'CC_order_1': 64836, 'CC_order_2': 26827, 'CN_order_0': 452, 'CN_order_1': 42707, 'CN_order_2': 99, 'CO_order_1': 16016, 'CO_order_2': 10749, 'NN_order_1': 3058, 'NN_order_2': 11, 'NO_order_1': 488, 'NO_order_2': 969}
+single_bonds_flagged_by_pair {'CC': 80, 'CN': 479, 'CO': 71, 'NN': 1005, 'NO': 255}
+exclusion charged_end single_bonds_excluded 4 of_which_below_threshold 4
+exclusion carboxylate_like single_bonds_excluded 339 of_which_below_threshold 141
+exclusion nitro_like single_bonds_excluded 2 of_which_below_threshold 0
+hist_columns bin_start CC1 CN1 CO1 NN1 NO1 CC2 CN2 CO2 NN2 NO2
+hist 1.12 0 0 0 0 0 0 0 0 11 0
+hist 1.16 0 0 0 0 2 0 0 0 0 4
+hist 1.17 0 0 0 0 2 0 0 0 0 6
+hist 1.20 0 0 62 0 130 0 0 1047 0 0
+hist 1.21 0 0 92 1 123 0 0 9056 0 939
+hist 1.22 0 0 10 1 0 0 0 285 0 0
+hist 1.23 0 0 46 3 0 0 0 216 0 2
+hist 1.24 0 0 0 3 0 0 0 2 0 0
+hist 1.25 0 1 1 0 0 0 0 2 0 0
+hist 1.26 0 3 1 64 0 0 0 1 0 0
+hist 1.27 0 22 0 22 0 0 0 0 0 0
+hist 1.28 0 40 0 860 0 0 0 0 0 0
+hist 1.29 0 413 0 51 0 35 1 0 0 0
+hist 1.30 3 1828 0 0 2 121 6 0 0 0
+hist 1.31 4 3008 0 0 1 154 2 0 0 14
+hist 1.32 7 2634 0 2 0 66 5 0 0 0
+hist 1.33 11 1313 249 0 0 92 1 0 0 0
+hist 1.34 55 9504 3470 1 0 1128 8 108 0 0
+hist 1.35 271 1386 2422 0 0 1704 1 28 0 0
+hist 1.36 570 2406 957 142 0 1251 5 1 0 0
+hist 1.37 1947 1581 17 90 1 2115 52 0 0 0
+hist 1.38 12940 1812 7 4 3 13358 9 1 0 0
+hist 1.39 4405 2000 14 251 0 4522 6 2 0 0
+hist 1.40 2044 967 17 1549 28 1443 1 0 0 0
+hist 1.41 1621 96 9 6 180 489 0 0 0 4
+hist 1.42 146 24 5525 0 0 39 2 0 0 0
+hist 1.43 356 66 853 0 0 3 0 0 0 0
+hist 1.44 73 107 278 0 0 1 0 0 0 0
+hist 1.45 141 116 1961 6 0 8 0 0 0 0
+hist 1.46 1791 9669 11 2 15 133 0 0 0 0
+hist 1.47 3048 3017 0 0 1 70 0 0 0 0
+hist 1.48 559 479 4 0 0 17 0 0 0 0
+hist 1.49 310 87 0 0 0 4 0 0 0 0
+hist 1.50 12302 64 0 0 0 31 0 0 0 0
+hist 1.51 845 29 0 0 0 17 0 0 0 0
+hist 1.52 8043 11 0 0 0 0 0 0 0 0
+hist 1.53 10713 4 0 0 0 10 0 0 0 0
+hist 1.54 1875 2 0 0 0 15 0 0 0 0
+hist 1.55 497 1 0 0 0 1 0 0 0 0
+hist 1.56 102 5 0 0 0 0 0 0 0 0
+hist 1.57 49 3 1 0 0 0 0 0 0 0
+hist 1.58 30 7 0 0 0 0 0 0 0 0
+hist 1.59 23 1 0 0 0 0 0 0 0 0
+hist 1.60 9 0 0 0 0 0 0 0 0 0
+hist 1.61 1 0 0 0 0 0 0 0 0 0
+hist 1.63 19 1 0 0 0 0 0 0 0 0
+hist 1.64 2 0 0 0 0 0 0 0 0 0
+hist 1.66 2 0 0 0 0 0 0 0 0 0
+hist 1.68 1 0 0 0 0 0 0 0 0 0
+hist_below_1.10 0 0 0 0 0 0 0 0 0 0
+hist_at_or_above_1.70 21 0 9 0 0 0 0 0 0 0
+candidates_file results/n_toolchain_r1/n_nf2_order_01_candidates.csv sha256 f02e90a8dff5cda7c81b2df9b9b0b7ff62c71d94a8639cf55fac845936e7191d rows 6000
+qualifying_band middle sets hdac8 qualifying 371 ring_or_aminal 220 geometry_only 20 flagged_any 240 not_scanned 0 remaining_after_exclusion 131
+qualifying_band middle sets all_five qualifying 2075 ring_or_aminal 1137 geometry_only 85 flagged_any 1222 not_scanned 0 remaining_after_exclusion 853
+qualifying_band lowest sets hdac8 qualifying 471 ring_or_aminal 259 geometry_only 29 flagged_any 288 not_scanned 0 remaining_after_exclusion 183
+qualifying_band lowest sets all_five qualifying 1586 ring_or_aminal 804 geometry_only 81 flagged_any 885 not_scanned 0 remaining_after_exclusion 701
+order_middle_file results/n_toolchain_r1/n_nf2_order_01_order_middle.csv sha256 b021f4a079bb608b33ae359d3d92b8dc61e0fd7ba146a6bc46784a5b866b7584 rows 2075
+order_middle position 1 set hdac8 id D_HDAC8_0523 heavy 26 ring_or_aminal True geometry True flagged True detail ring_CCCON_h_removed_2;ring_CCNCCC_h_removed_2;aminal_carbons_13;geometry_short_single_NO_1 smiles CC1=CC(NC(=O)CN2CCN(C(=O)NCC3=CC=CNC3)CC2)NO1
+order_middle position 2 set hdac8 id D_HDAC8_0159 heavy 29 ring_or_aminal False geometry False flagged False detail - smiles COCCNC(=O)c1ccccc1NCC(=O)Nc1ccc(OC(F)(F)F)cc1
+order_middle position 3 set hdac8 id D_HDAC8_0435 heavy 29 ring_or_aminal False geometry False flagged False detail - smiles COc1ccc(C2=CCC(=O)N(CC(=O)NCCCN3CCCC[C@@H]3C)N2)cc1
+order_middle position 4 set hdac8 id D_HDAC8_1186 heavy 29 ring_or_aminal False geometry True flagged True detail geometry_short_single_CN_1 smiles Cc1cccc(C2(c3cccc(C)c3)C[C@H]2C(=O)NNCc2ccc(O)cc2)c1
+order_middle position 5 set hdac8 id D_HDAC8_0393 heavy 27 ring_or_aminal False geometry False flagged False detail - smiles C=CCOc1c(Cl)cc([C@H]2C(C#N)=C(N)Oc3cc(O)ccc32)cc1OC
+order_middle position 6 set hdac8 id D_HDAC8_0649 heavy 29 ring_or_aminal True geometry True flagged True detail ring_CNCNN_h_removed_4;ring_CCCNCC_h_removed_2;aminal_carbons_0,2;geometry_short_single_CN_1 smiles COc1cc(NC(=O)CCSC2NNC(NNCC3=CCNC=C3)N2)ccc1Cl
+order_middle position 7 set hdac8 id D_HDAC8_0480 heavy 30 ring_or_aminal True geometry False flagged True detail ring_CCNNC_h_removed_1_cation smiles CC1C([C@H](C)NCc2cn(CC(N)=O)c3ccccc23)=CNN1c1cccc(F)c1
+order_middle position 8 set hdac8 id D_HDAC8_0208 heavy 25 ring_or_aminal True geometry False flagged True detail ring_NCCCCCCNC_h_removed_1_cation;aminal_carbons_8 smiles CCN1c2ccccc2N(C[C@@H](O)COc2ccccc2OC)C1N
+order_middle position 9 set hdac8 id D_HDAC8_0394 heavy 26 ring_or_aminal True geometry False flagged True detail ring_CNCNCCSCC_h_removed_4;aminal_carbons_0,2,4,10 smiles NC1NC(CSC2NCNc3sccc32)NC(Nc2ccc(F)cc2)N1
+order_middle position 10 set hdac8 id D_HDAC8_0124 heavy 29 ring_or_aminal True geometry False flagged True detail aminal_carbons_0 smiles COc1cc(CCNC2NC3=CC=CCC3=C(NCCO)N2)ccc1OC(F)F
+order_middle position 11 set hdac8 id D_HDAC8_0794 heavy 30 ring_or_aminal True geometry True flagged True detail ring_NCNCCCCCCC_h_removed_1_cation;geometry_short_single_CN_1 smiles O=C1COc2cc([N+](=O)[O-])c(NC(=O)CN3CNc4cc(F)ccc4C3=O)cc2N1
+order_middle position 12 set hdac8 id D_HDAC8_0283 heavy 29 ring_or_aminal True geometry False flagged True detail ring_CNCCN_h_removed_2;aminal_carbons_6,16 smiles CC[C@H](SC1NC(C)=C(Cc2ccccc2)N1)C(=O)NC1NC2=C(CCCC2)S1
+order_middle position 13 set hdac8 id D_HDAC8_0495 heavy 25 ring_or_aminal True geometry False flagged True detail ring_CNCCCN_h_removed_4;aminal_carbons_15 smiles COC1=CC(OC)NC(NC(=O)COC(=O)c2cc(C)ccc2O)N1
+order_middle position 14 set hdac8 id D_HDAC8_0471 heavy 28 ring_or_aminal True geometry False flagged True detail ring_CNCCN_h_removed_1_cation smiles CN1C=CNC1[C@H](NC[C@@H](O)COc1ccc(C#N)cc1)c1ccc(Cl)cc1
+order_lowest_file results/n_toolchain_r1/n_nf2_order_01_order_lowest.csv sha256 4b56478b06abe5e4706f7525b3399150f1dc38cc1156c5c43841576e4c0892b9 rows 1586
+order_lowest position 1 set hdac8 id D_HDAC8_0964 heavy 21 ring_or_aminal True geometry True flagged True detail ring_CCCCNNCNN_h_removed_3_cation;geometry_short_single_NN_1 smiles CCN(CC)CCNC1=CC=C2NNC(C(F)(F)F)N2N1
+order_lowest position 2 set hdac8 id D_HDAC8_1055 heavy 21 ring_or_aminal True geometry False flagged True detail ring_CSCCN_h_removed_2;ring_CCNSC_h_removed_2;aminal_carbons_3 smiles CNC1=C(C(=O)NC2NC(c3ccc[nH]3)=CS2)C(C)NS1
+order_lowest position 3 set hdac8 id D_HDAC8_0031 heavy 20 ring_or_aminal True geometry False flagged True detail aminal_carbons_2 smiles CC[C@H](C)N[C@@]1(N(C)C)NC(N(C)C)NC(N(C)C)O1
+order_lowest position 4 set hdac8 id D_HDAC8_0909 heavy 22 ring_or_aminal True geometry True flagged True detail ring_CNNCN_h_removed_3_cation;aminal_carbons_0;geometry_short_single_CN_1 smiles C=COCCSC1NNC(NNCc2ccc(C)cc2)N1N
+order_lowest position 5 set hdac8 id D_HDAC8_0203 heavy 24 ring_or_aminal True geometry True flagged True detail ring_CNOCC_h_removed_2;aminal_carbons_6;geometry_short_single_NO_1 smiles CC[C@H](Nc1cc(Cl)c(OC)cc1OC)C(=O)NC1C=C(C)ON1
+order_lowest position 6 set hdac8 id D_HDAC8_1078 heavy 22 ring_or_aminal True geometry False flagged True detail ring_CNCCS_h_removed_2;aminal_carbons_0 smiles Cc1cccc(C(=O)NC2NC(c3ccc(N)cc3)=CS2)c1
+order_lowest position 7 set hdac8 id D_HDAC8_0566 heavy 23 ring_or_aminal True geometry False flagged True detail ring_CSCNN_h_removed_4;aminal_carbons_16 smiles C=CCNC1NNC(SCC(=O)c2cc(C(=O)NC)n(C)c2)S1
+order_lowest position 8 set hdac8 id D_HDAC8_1022 heavy 21 ring_or_aminal False geometry True flagged True detail geometry_short_single_CN_1 smiles CC(C)CCOC[C@@H]1C[C@H](CC(C)NNC(N)=S)C(=O)O1
+order_lowest position 9 set hdac8 id D_HDAC8_1031 heavy 23 ring_or_aminal False geometry False flagged False detail - smiles CCOCCCNC(=O)CCc1ccc(N2CCCC2)c(N)c1
+order_lowest position 10 set hdac8 id D_HDAC8_0182 heavy 22 ring_or_aminal True geometry True flagged True detail ring_CNNCS_h_removed_4;ring_CONCN_h_removed_4;aminal_carbons_11;geometry_short_single_CN_1;geometry_short_single_NO_1 smiles C[C@H](SC1NNC(SCC(N)=O)S1)C1NC(C(C)(C)C)NO1
+order_lowest position 11 set hdac8 id D_HDAC8_0227 heavy 22 ring_or_aminal True geometry False flagged True detail ring_CNCCCN_h_removed_4;aminal_carbons_4 smiles CCOC(=O)N[C@H](C(=O)NNC1NC=CC(OC)N1)C(C)C
+order_lowest position 12 set hdac8 id D_HDAC8_0986 heavy 22 ring_or_aminal True geometry False flagged True detail ring_CCNNC_h_removed_2 smiles C=CCNC(=O)COC(=O)C1=C(c2ccc(F)cc2)NNC1
+order_lowest position 13 set hdac8 id D_HDAC8_0874 heavy 21 ring_or_aminal True geometry True flagged True detail ring_CNNCN_h_removed_3_cation;ring_CNCSC_h_removed_2;aminal_carbons_9;geometry_short_single_NN_1 smiles CC(=O)NC1NC(CSC2NNC(C(F)(F)F)N2N)=CS1
+order_lowest position 14 set hdac8 id D_HDAC8_1090 heavy 19 ring_or_aminal True geometry False flagged True detail ring_CNCNN_h_removed_3_cation;aminal_carbons_0,2 smiles CCCCCC1NC(N)N(P(=O)(N(C)C)N(C)C)N1
+watch set hdac8 id D_HDAC8_0523 geometry_status ok ring_or_aminal True geometry_flag True flagged True tested_single_bonds 23
+  watch_single_bond atoms 21-22 pair NO length 1.209 threshold 1.31 short True excluded none
+  watch_single_bond atoms 17-22 pair CN length 1.308 threshold 1.30 short False excluded none
+  watch_single_bond atoms 28-27 pair CN length 1.318 threshold 1.30 short False excluded none
+  watch_single_bond atoms 27-26 pair CN length 1.320 threshold 1.30 short False excluded none
+  watch_single_bond atoms 19-21 pair CO length 1.340 threshold 1.27 short False excluded none
+  watch_single_bond atoms 7-4 pair CN length 1.347 threshold 1.30 short False excluded none
+  watch_single_bond atoms 13-14 pair CN length 1.347 threshold 1.30 short False excluded none
+  watch_single_bond atoms 9-7 pair CN length 1.348 threshold 1.30 short False excluded none
+watch set hdac8 id D_HDAC8_0208 geometry_status ok ring_or_aminal True geometry_flag False flagged True tested_single_bonds 21
+  watch_single_bond atoms 9-10 pair CN length 1.307 threshold 1.30 short False excluded none
+  watch_single_bond atoms 16-17 pair CO length 1.360 threshold 1.27 short False excluded none
+  watch_single_bond atoms 18-23 pair CO length 1.360 threshold 1.27 short False excluded none
+  watch_single_bond atoms 1-9 pair CN length 1.371 threshold 1.30 short False excluded none
+  watch_single_bond atoms 8-9 pair CN length 1.372 threshold 1.30 short False excluded none
+  watch_single_bond atoms 5-6 pair CC length 1.381 threshold 1.35 short False excluded none
+  watch_single_bond atoms 22-21 pair CC length 1.382 threshold 1.35 short False excluded none
+  watch_single_bond atoms 4-3 pair CC length 1.382 threshold 1.35 short False excluded none
+watch set hdac8 id D_HDAC8_0964 geometry_status ok ring_or_aminal True geometry_flag True flagged True tested_single_bonds 17
+  watch_single_bond atoms 5-7 pair NN length 1.288 threshold 1.31 short True excluded none
+  watch_single_bond atoms 7-9 pair CN length 1.311 threshold 1.30 short False excluded none
+  watch_single_bond atoms 11-1 pair CN length 1.313 threshold 1.30 short False excluded none
+  watch_single_bond atoms 5-4 pair CN length 1.323 threshold 1.30 short False excluded none
+  watch_single_bond atoms 9-10 pair CN length 1.349 threshold 1.30 short False excluded none
+  watch_single_bond atoms 3-2 pair CC length 1.359 threshold 1.35 short False excluded none
+  watch_single_bond atoms 4-10 pair CN length 1.372 threshold 1.30 short False excluded none
+  watch_single_bond atoms 1-13 pair CN length 1.390 threshold 1.30 short False excluded none
+watch set hdac8 id D_HDAC8_0159 geometry_status ok ring_or_aminal False geometry_flag False flagged False tested_single_bonds 19
+  watch_single_bond atoms 18-20 pair CN length 1.348 threshold 1.30 short False excluded none
+  watch_single_bond atoms 9-10 pair CN length 1.348 threshold 1.30 short False excluded none
+  watch_single_bond atoms 25-28 pair CO length 1.359 threshold 1.27 short False excluded none
+  watch_single_bond atoms 6-5 pair CC length 1.377 threshold 1.35 short False excluded none
+  watch_single_bond atoms 7-8 pair CC length 1.380 threshold 1.35 short False excluded none
+  watch_single_bond atoms 27-26 pair CC length 1.380 threshold 1.35 short False excluded none
+  watch_single_bond atoms 25-24 pair CC length 1.387 threshold 1.35 short False excluded none
+  watch_single_bond atoms 22-23 pair CC length 1.388 threshold 1.35 short False excluded none
+watch set hdac8 id D_HDAC8_0435 geometry_status ok ring_or_aminal False geometry_flag False flagged False tested_single_bonds 25
+  watch_single_bond atoms 2-1 pair CN length 1.344 threshold 1.30 short False excluded none
+  watch_single_bond atoms 11-10 pair CN length 1.348 threshold 1.30 short False excluded none
+  watch_single_bond atoms 31-28 pair CO length 1.359 threshold 1.27 short False excluded none
+  watch_single_bond atoms 29-30 pair CC length 1.379 threshold 1.35 short False excluded none
+  watch_single_bond atoms 28-27 pair CC length 1.388 threshold 1.35 short False excluded none
+  watch_single_bond atoms 25-26 pair CC length 1.394 threshold 1.35 short False excluded none
+  watch_single_bond atoms 6-7 pair CN length 1.395 threshold 1.30 short False excluded none
+  watch_single_bond atoms 1-7 pair NN length 1.400 threshold 1.31 short False excluded none
+watch set hdac8 id D_HDAC8_1022 geometry_status ok ring_or_aminal False geometry_flag True flagged True tested_single_bonds 19
+  watch_single_bond atoms 8-10 pair CN length 1.280 threshold 1.30 short True excluded none
+  watch_single_bond atoms 4-6 pair CO length 1.341 threshold 1.27 short False excluded none
+  watch_single_bond atoms 14-16 pair CN length 1.347 threshold 1.30 short False excluded none
+  watch_single_bond atoms 12-14 pair CN length 1.348 threshold 1.30 short False excluded none
+  watch_single_bond atoms 10-12 pair NN length 1.401 threshold 1.31 short False excluded none
+  watch_single_bond atoms 19-20 pair CO length 1.429 threshold 1.27 short False excluded none
+  watch_single_bond atoms 20-21 pair CO length 1.430 threshold 1.27 short False excluded none
+  watch_single_bond atoms 1-6 pair CO length 1.458 threshold 1.27 short False excluded none
+geometry_only_decoy_sample set hdac8 id D_HDAC8_0708 heavy 18 detail geometry_short_single_CN_1 smiles NC1=C2CN(c3cc(Cl)cc(Cl)c3)CCC2NN1
+geometry_only_decoy_sample set hdac8 id D_HDAC8_0806 heavy 29 detail geometry_short_single_CO_1 smiles CCOC(=O)NC1=CC2OC(O)=CC(CN3C(=O)N[C@@]4(CCSC4)C3=O)=C2C=C1
+geometry_only_decoy_sample set hdac8 id D_HDAC8_1067 heavy 25 detail geometry_short_single_CC_1 smiles COc1ccc(C2=C3C(C)NNC3OC(N)=C2C#N)c2ccccc12
+geometry_only_decoy_sample set hdac8 id D_HDAC8_1050 heavy 22 detail geometry_short_single_CN_1 smiles COc1ccc(CNNC(=S)NCCN2CCOCC2)cc1
+geometry_only_decoy_sample set hdac8 id D_HDAC8_0386 heavy 17 detail geometry_short_single_NO_1 smiles Cc1ccc(S(O)(O)OC[C@@H](N)CNO)cc1
+geometry_only_decoy_sample set hdac8 id D_HDAC8_1110 heavy 21 detail geometry_short_single_CN_1 smiles CC(C)(C)OC(=O)NNCc1ccc(OCC(N)=O)cc1
+geometry_only_decoy_sample set hdac8 id D_HDAC8_0157 heavy 30 detail geometry_short_single_CN_1 smiles CCOc1ccc([C@H](O)CCC(=O)NNCc2ccc(N(CC)CC)cc2O)cc1
+geometry_only_decoy_sample set hdac8 id D_HDAC8_0799 heavy 30 detail geometry_short_single_NN_1 smiles Cn1c2c(c(=O)n(C)c1=O)N/C(=C\NN/C=C1\Nc3c(n(C)c(=O)n(C)c3=O)N1)N2
+geometry_only_decoy_sample set hdac8 id D_HDAC8_0347 heavy 17 detail geometry_short_single_CN_1;geometry_short_single_NO_1 smiles CSc1sc(C(N)=O)c2c1C1NOC=C1CC2
+geometry_only_decoy_sample set hdac8 id D_HDAC8_0166 heavy 27 detail geometry_short_single_CN_2;geometry_short_single_NO_1 smiles CC(NOCC(=O)ONC(=N)COc1cccc(Cl)c1)c1ccc(Cl)cc1
+geometry_only_decoy_sample set hdac8 id D_HDAC8_0698 heavy 19 detail geometry_short_single_CN_1 smiles Cc1ccc(-n2cccc2CNNC(N)=O)cc1Cl
+geometry_only_decoy_sample set hdac8 id D_HDAC8_1189 heavy 29 detail geometry_short_single_CC_1 smiles Oc1ccccc1[C@@H]1Nc2ccc(OCCc3ccccc3)cc2[C@H]2CCC[C@H]21
+geometry_only_decoy_sample set hdac8 id D_HDAC8_0163 heavy 30 detail geometry_short_single_CN_1 smiles CCCCOc1ccccc1CNNC(=O)[C@H](C)NC(=O)Cc1ccc(OC)cc1
+geometry_only_decoy_sample set hdac8 id D_HDAC8_0762 heavy 22 detail geometry_short_single_NN_1 smiles Cn1c(O)c(NNC(=S)N(CCO)CCO)c2ccccc21
+geometry_only_decoy_sample set hdac8 id D_HDAC8_0028 heavy 27 detail geometry_short_single_CN_1 smiles CCOc1cc(CNNC(N)=S)ccc1OC(=O)c1cccc([N+](=O)[O-])c1
+wrote results/n_toolchain_r1/n_decoy_geometry_01_records.csv sha256 b7769888bca0d669a8c7177607abec64aa410658a9bee6034306d542acffb5f8
+wrote results/n_toolchain_r1/n_decoy_geometry_01_bonds.csv sha256 50098ae4d0968dccce5196710b498f2cbb319eb340fd114b2f42496e96d91883 rows 2035

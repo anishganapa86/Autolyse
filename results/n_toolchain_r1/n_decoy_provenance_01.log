@@ -1,0 +1,251 @@
+== repo head
+774c39b 2026-12-29 15:02:46 -0800 Register the N plan exploratory arm protocol v1 before any N output exists
+== per file
+== benchmark/hdac8_dekois/subset_stage1.sdf
+-rw-r--r-- 1 anish anish 4149059 2026-10-16 00:14:51.151022668 -0700 benchmark/hdac8_dekois/subset_stage1.sdf
+birth 2026-10-16 00:14:51.146668768 -0700 modify 2026-10-16 00:14:51.151022668 -0700
+6e762e1c5202c7fc1dd5ea2f5a4df9a3d85de47aadc694a7a0dc721e9f4316e7  benchmark/hdac8_dekois/subset_stage1.sdf
+tracked []
+ignored_by [.gitignore:9:benchmark/	benchmark/hdac8_dekois/subset_stage1.sdf]
+commits []
+== benchmark/hdac8_dekois/decoys_final.sdf.gz
+-rw-r--r-- 1 anish anish 537994 2026-10-16 00:14:47.378799441 -0700 benchmark/hdac8_dekois/decoys_final.sdf.gz
+birth 2026-10-16 00:14:46.923504766 -0700 modify 2026-10-16 00:14:47.378799441 -0700
+ed9c5ca04182a881bd0494108a765491aa5a422e76e9450c382607f22680b98d  benchmark/hdac8_dekois/decoys_final.sdf.gz
+tracked []
+ignored_by [.gitignore:9:benchmark/	benchmark/hdac8_dekois/decoys_final.sdf.gz]
+commits []
+== benchmark/hdac8_dekois/labels_stage1.csv
+-rw-r--r-- 1 anish anish 18611 2026-10-16 00:14:51.151022668 -0700 benchmark/hdac8_dekois/labels_stage1.csv
+birth 2026-10-16 00:14:51.146668768 -0700 modify 2026-10-16 00:14:51.151022668 -0700
+23bd31711c01e8974dddb4d3f76fce81f5ab0098992c1755cef19f0ed16cafb6  benchmark/hdac8_dekois/labels_stage1.csv
+tracked [benchmark/hdac8_dekois/labels_stage1.csv]
+ignored_by []
+commits [ca15024 2026-10-17 Add prepped DEKOIS benchmark targets;]
+benchmark/hdac8_dekois/decoys_final.sdf.gz: gzip compressed data, was "decoys_final.sdf", last modified: Fri Oct 16 07:14:46 2026, max compression, original size modulo 2^32 4007168
+== benchmark/ace_dekois/subset_stage1.sdf
+-rw-r--r-- 1 anish anish 4254434 2026-10-16 00:14:50.945552788 -0700 benchmark/ace_dekois/subset_stage1.sdf
+birth 2026-10-16 00:14:50.939547400 -0700 modify 2026-10-16 00:14:50.945552788 -0700
+cc026f390979487a51eeacbadca52725d9303fcf1f6536e90a537fb8144d36e6  benchmark/ace_dekois/subset_stage1.sdf
+tracked []
+ignored_by [.gitignore:9:benchmark/	benchmark/ace_dekois/subset_stage1.sdf]
+commits []
+== benchmark/ace_dekois/decoys_final.sdf.gz
+-rw-r--r-- 1 anish anish 559608 2026-10-16 00:14:43.487318550 -0700 benchmark/ace_dekois/decoys_final.sdf.gz
+birth 2026-10-16 00:14:43.019138179 -0700 modify 2026-10-16 00:14:43.487318550 -0700
+f99298605ce1b24cb1a11aaaa22bddd38316401bccaa2fab7d6893d813e2bb7b  benchmark/ace_dekois/decoys_final.sdf.gz
+tracked []
+ignored_by [.gitignore:9:benchmark/	benchmark/ace_dekois/decoys_final.sdf.gz]
+commits []
+== benchmark/ace_dekois/labels_stage1.csv
+-rw-r--r-- 1 anish anish 16131 2026-10-16 00:14:50.945552788 -0700 benchmark/ace_dekois/labels_stage1.csv
+birth 2026-10-16 00:14:50.939547400 -0700 modify 2026-10-16 00:14:50.945552788 -0700
+8e0888a53d8da25652dde6a6efdca98c6f0b7ae8444af43e1a863c5358b6c8fe  benchmark/ace_dekois/labels_stage1.csv
+tracked [benchmark/ace_dekois/labels_stage1.csv]
+ignored_by []
+commits [ca15024 2026-10-17 Add prepped DEKOIS benchmark targets;]
+benchmark/ace_dekois/decoys_final.sdf.gz: gzip compressed data, was "decoys_final.sdf", last modified: Fri Oct 16 07:14:43 2026, max compression, original size modulo 2^32 4116558
+== benchmark/ace2_dekois/subset_stage1.sdf
+-rw-r--r-- 1 anish anish 4755984 2026-10-17 18:12:13.066077357 -0700 benchmark/ace2_dekois/subset_stage1.sdf
+birth 2026-10-17 18:12:13.060300121 -0700 modify 2026-10-17 18:12:13.066077357 -0700
+b244954cd32db3b5ae12af52e803fbb98b404fecbe71c2858d8ee51c7e06e438  benchmark/ace2_dekois/subset_stage1.sdf
+tracked []
+ignored_by [.gitignore:9:benchmark/	benchmark/ace2_dekois/subset_stage1.sdf]
+commits []
+== benchmark/ace2_dekois/decoys_final.sdf.gz
+-rw-r--r-- 1 anish anish 632526 2026-10-17 18:07:44.700142523 -0700 benchmark/ace2_dekois/decoys_final.sdf.gz
+birth 2026-10-17 18:07:44.207645092 -0700 modify 2026-10-17 18:07:44.700142523 -0700
+48b3fc6ba2712d678325406d3a60fd4cfd4a420930526eabce3fe7e67ac35a2a  benchmark/ace2_dekois/decoys_final.sdf.gz
+tracked []
+ignored_by [.gitignore:9:benchmark/	benchmark/ace2_dekois/decoys_final.sdf.gz]
+commits []
+== benchmark/ace2_dekois/labels_stage1.csv
+-rw-r--r-- 1 anish anish 17371 2026-10-17 18:12:13.066077357 -0700 benchmark/ace2_dekois/labels_stage1.csv
+birth 2026-10-17 18:12:13.060300121 -0700 modify 2026-10-17 18:12:13.066077357 -0700
+4769f4eb0fb8406c123a4ec73a08946c8216a9fd34e2ef6e5c34933f1bc70458  benchmark/ace2_dekois/labels_stage1.csv
+tracked [benchmark/ace2_dekois/labels_stage1.csv]
+ignored_by []
+commits [ca15024 2026-10-17 Add prepped DEKOIS benchmark targets;]
+benchmark/ace2_dekois/decoys_final.sdf.gz: gzip compressed data, was "decoys_final.sdf", last modified: Sun Oct 18 01:07:44 2026, max compression, original size modulo 2^32 4601182
+== benchmark/adam17_dekois/subset_stage1.sdf
+-rw-r--r-- 1 anish anish 4717684 2026-10-16 00:14:51.009643286 -0700 benchmark/adam17_dekois/subset_stage1.sdf
+birth 2026-10-16 00:14:51.003975893 -0700 modify 2026-10-16 00:14:51.009643286 -0700
+53c83d99bf3c2eeddb7543e0152fd2136ec38b75497e4a913358e9177cd4d5a6  benchmark/adam17_dekois/subset_stage1.sdf
+tracked []
+ignored_by [.gitignore:9:benchmark/	benchmark/adam17_dekois/subset_stage1.sdf]
+commits []
+== benchmark/adam17_dekois/decoys_final.sdf.gz
+-rw-r--r-- 1 anish anish 629724 2026-10-16 00:14:44.810250243 -0700 benchmark/adam17_dekois/decoys_final.sdf.gz
+birth 2026-10-16 00:14:44.286231845 -0700 modify 2026-10-16 00:14:44.810250243 -0700
+c84b1bb6031f522eb92d8102617db755c2ff382412501d1ae903382cd202472e  benchmark/adam17_dekois/decoys_final.sdf.gz
+tracked []
+ignored_by [.gitignore:9:benchmark/	benchmark/adam17_dekois/decoys_final.sdf.gz]
+commits []
+== benchmark/adam17_dekois/labels_stage1.csv
+-rw-r--r-- 1 anish anish 19851 2026-10-16 00:14:51.009643286 -0700 benchmark/adam17_dekois/labels_stage1.csv
+birth 2026-10-16 00:14:51.003975893 -0700 modify 2026-10-16 00:14:51.009643286 -0700
+e60467beb8227d304fa15b3fa74fa15a477001088dd15fc4d00b863970cf69cd  benchmark/adam17_dekois/labels_stage1.csv
+tracked [benchmark/adam17_dekois/labels_stage1.csv]
+ignored_by []
+commits [ca15024 2026-10-17 Add prepped DEKOIS benchmark targets;]
+benchmark/adam17_dekois/decoys_final.sdf.gz: gzip compressed data, was "decoys_final.sdf", last modified: Fri Oct 16 07:14:44 2026, max compression, original size modulo 2^32 4561422
+== benchmark/qpct_dekois/subset_stage1.sdf
+-rw-r--r-- 1 anish anish 3648650 2026-10-17 18:12:12.992340326 -0700 benchmark/qpct_dekois/subset_stage1.sdf
+birth 2026-10-17 18:12:12.990948058 -0700 modify 2026-10-17 18:12:12.992340326 -0700
+a08207895816389d1234ad78ec9b4b4717c1f1bd491c5cc1b4e45623246bf199  benchmark/qpct_dekois/subset_stage1.sdf
+tracked []
+ignored_by [.gitignore:9:benchmark/	benchmark/qpct_dekois/subset_stage1.sdf]
+commits []
+== benchmark/qpct_dekois/decoys_final.sdf.gz
+-rw-r--r-- 1 anish anish 456220 2026-10-17 18:07:46.585539912 -0700 benchmark/qpct_dekois/decoys_final.sdf.gz
+birth 2026-10-17 18:07:46.215247880 -0700 modify 2026-10-17 18:07:46.585539912 -0700
+cc43e66f439829944c4a06ab5e9ac4167c0793cd4b7dda565e80b2d87638813c  benchmark/qpct_dekois/decoys_final.sdf.gz
+tracked []
+ignored_by [.gitignore:9:benchmark/	benchmark/qpct_dekois/decoys_final.sdf.gz]
+commits []
+== benchmark/qpct_dekois/labels_stage1.csv
+-rw-r--r-- 1 anish anish 17371 2026-10-17 18:12:12.992340326 -0700 benchmark/qpct_dekois/labels_stage1.csv
+birth 2026-10-17 18:12:12.990948058 -0700 modify 2026-10-17 18:12:12.992340326 -0700
+c50dd4f2be682862e8a580d6677ec0aa69ec215f5db795e3a3328738ec9a1f1b  benchmark/qpct_dekois/labels_stage1.csv
+tracked [benchmark/qpct_dekois/labels_stage1.csv]
+ignored_by []
+commits [ca15024 2026-10-17 Add prepped DEKOIS benchmark targets;]
+benchmark/qpct_dekois/decoys_final.sdf.gz: gzip compressed data, was "decoys_final.sdf", last modified: Sun Oct 18 01:07:46 2026, max compression, original size modulo 2^32 3532909
+== benchmark files
+18058 2026-10-17 benchmark/ace2_dekois/actives_final.sdf.gz
+95 2026-10-17 benchmark/ace2_dekois/box.txt
+632526 2026-10-17 benchmark/ace2_dekois/decoys_final.sdf.gz
+17371 2026-10-17 benchmark/ace2_dekois/labels_stage1.csv
+384892 2026-10-17 benchmark/ace2_dekois/receptor.pdb
+384892 2026-10-17 benchmark/ace2_dekois/receptor_clean.pdb
+4755984 2026-10-17 benchmark/ace2_dekois/subset_stage1.sdf
+18284 2026-10-16 benchmark/ace_dekois/actives_final.sdf.gz
+96 2026-10-16 benchmark/ace_dekois/box.txt
+559608 2026-10-16 benchmark/ace_dekois/decoys_final.sdf.gz
+16131 2026-10-16 benchmark/ace_dekois/labels_stage1.csv
+370988 2026-10-16 benchmark/ace_dekois/receptor.pdb
+370988 2026-10-16 benchmark/ace_dekois/receptor_clean.pdb
+4254434 2026-10-16 benchmark/ace_dekois/subset_stage1.sdf
+22248 2026-10-16 benchmark/adam17_dekois/actives_final.sdf.gz
+96 2026-10-16 benchmark/adam17_dekois/box.txt
+629724 2026-10-16 benchmark/adam17_dekois/decoys_final.sdf.gz
+19851 2026-10-16 benchmark/adam17_dekois/labels_stage1.csv
+159742 2026-10-16 benchmark/adam17_dekois/receptor.pdb
+159742 2026-10-16 benchmark/adam17_dekois/receptor_clean.pdb
+4717684 2026-10-16 benchmark/adam17_dekois/subset_stage1.sdf
+173554 2026-10-05 benchmark/hdac8/actives_final.sdf.gz
+98 2026-10-15 benchmark/hdac8/box.txt
+3918 2026-10-05 benchmark/hdac8/crystal_ligand.mol2
+3377 2026-10-06 benchmark/hdac8/crystal_ligand.sdf
+3377 2026-10-06 benchmark/hdac8/crystal_ligand_embedded.sdf
+7465751 2026-10-05 benchmark/hdac8/decoys_final.sdf.gz
+27217 2026-10-05 benchmark/hdac8/labels_stage1.csv
+173415 2026-10-05 benchmark/hdac8/receptor.pdb
+249012 2026-10-05 benchmark/hdac8/receptor_clean.pdb
+7837198 2026-10-05 benchmark/hdac8/subset_stage1.sdf
+19828 2026-10-16 benchmark/hdac8_dekois/actives_final.sdf.gz
+96 2026-10-16 benchmark/hdac8_dekois/box.txt
+537994 2026-10-16 benchmark/hdac8_dekois/decoys_final.sdf.gz
+18611 2026-10-16 benchmark/hdac8_dekois/labels_stage1.csv
+210460 2026-10-16 benchmark/hdac8_dekois/receptor.pdb
+210460 2026-10-16 benchmark/hdac8_dekois/receptor_clean.pdb
+4149059 2026-10-16 benchmark/hdac8_dekois/subset_stage1.sdf
+12069 2026-10-17 benchmark/qpct_dekois/actives_final.sdf.gz
+96 2026-10-17 benchmark/qpct_dekois/box.txt
+456220 2026-10-17 benchmark/qpct_dekois/decoys_final.sdf.gz
+17371 2026-10-17 benchmark/qpct_dekois/labels_stage1.csv
+206273 2026-10-17 benchmark/qpct_dekois/receptor.pdb
+206273 2026-10-17 benchmark/qpct_dekois/receptor_clean.pdb
+3648650 2026-10-17 benchmark/qpct_dekois/subset_stage1.sdf
+== paths named dekois or archives in the repo
+./benchmark/ace2_dekois
+./benchmark/ace_dekois
+./benchmark/adam17_dekois
+./benchmark/hdac8_dekois
+./benchmark/qpct_dekois
+./docs/dekois_panel.md
+./external/dekois2
+./external/dekois2/DEKOIS2_pdbqt.tar.gz
+./external/dekois2/extracted/DEKOIS2_pdbqt
+./figures/fig_zn_distance_ace2_dekois.pdf
+./figures/fig_zn_distance_ace2_dekois.png
+./figures/fig_zn_distance_hdac8_dekois.pdf
+./figures/fig_zn_distance_hdac8_dekois.png
+./figures/fig_zn_distance_qpct_dekois.pdf
+./figures/fig_zn_distance_qpct_dekois.png
+./figures/pymol/inputs/thp_diol_hydroxamate__anion_qpct_dekois.sdf
+./results/chainseries/ace2_dekois
+./results/chainseries/ace_dekois
+./results/chainseries/adam17_dekois
+./results/chainseries/hdac8_dekois
+./results/chainseries/qpct_dekois
+./results/chainseries_s0/ace2_dekois
+./results/chainseries_s0/ace_dekois
+./results/chainseries_s0/adam17_dekois
+./results/chainseries_s0/hdac8_dekois
+./results/chainseries_s0/qpct_dekois
+./results/chainseries_s1/ace2_dekois
+./results/chainseries_s1/ace_dekois
+./results/chainseries_s1/adam17_dekois
+./results/chainseries_s1/hdac8_dekois
+./results/chainseries_s1/qpct_dekois
+./results/chainseries_s2/ace2_dekois
+./results/chainseries_s2/ace_dekois
+./results/chainseries_s2/adam17_dekois
+./results/chainseries_s2/hdac8_dekois
+./results/chainseries_s2/qpct_dekois
+./results/chainseries_s3/ace2_dekois
+./results/chainseries_s3/ace_dekois
+./results/chainseries_s3/adam17_dekois
+./results/chainseries_s3/hdac8_dekois
+./results/chainseries_s3/qpct_dekois
+./results/chainseries_s4/ace2_dekois
+./results/chainseries_s4/ace_dekois
+./results/chainseries_s4/adam17_dekois
+./results/chainseries_s4/hdac8_dekois
+./results/chainseries_s4/qpct_dekois
+./results/counterscreen/ace2_dekois
+./results/counterscreen/ace_dekois
+./results/counterscreen/adam17_dekois
+./results/counterscreen/hdac8_dekois
+./results/counterscreen/qpct_dekois
+./results/dekois_panel_auc.csv
+./results/designs_s0/ace2_dekois
+./results/designs_s0/ace_dekois
+./results/designs_s0/adam17_dekois
+./results/designs_s0/hdac8_dekois
+./results/designs_s0/qpct_dekois
+./results/dock_ace2_dekois
+./results/dock_ace_dekois
+./results/dock_adam17_dekois
+== text that names these files
+docs/dekois_panel.md
+docs/n_plan_protocol.md
+scripts/prep_dude.py
+scripts/n_decoy_signature.py
+scripts/dekois_panel.py
+scripts/fig_benchmark.py.bak-20261126-134541
+scripts/n_decoy_order_superseded_01.py
+scripts/hdac8_join.py
+scripts/zn_distance_auc.py.bak-20261126-134541
+scripts/fig_benchmark.py
+scripts/patch_task6_auc.py
+scripts/n_decoy_order.py
+scripts/zn_distance_auc.py
+scripts/benchmark_toppose.py
+scripts/dekois_to_dude.py
+scripts/benchmark_toppose.py.bak-20261126-134541
+scripts/apply_calibrated_cutoff.py
+scripts/finish_remaining.py
+scripts/fig_benchmark_summary.py
+== docs/dekois_panel.md lines on source and preparation
+32:The earlier 0.900 (interval 0.868 to 0.929) was the minimum over protonation states, so it is not the same quantity as the pose-1 figure here. `docs/auc_record.md` gives 0.896 with an interval of 0.858 to 0.926. This panel's own bootstrap gives 0.861 to 0.924 for the same point estimate. The intervals differ because the resamples differ. Quote 0.896 and name the decoy set.
+== scripts that write subset_stage1
+scripts/fig_benchmark.py.bak-20261126-134541:301:    ap.add_argument("--bench-sdf", default="benchmark/hdac8/subset_stage1.sdf")
+scripts/fig_benchmark.py:286:    ap.add_argument("--bench-sdf", default="benchmark/hdac8/subset_stage1.sdf")
+scripts/n_decoy_order.py:33:PREFERRED_SOURCE = "subset_stage1.sdf"
+scripts/n_decoy_order.py:450:        "structure_source_rule": "per set, the structure file in which every decoy label id matches exactly one record name (exact, else leading letter and underscore stripped from the label id); most label ids matched, then subset_stage1.sdf, then path",
+== history of the name decoys_final
+e9deb94 2026-10-17 Add DEKOIS 2.0 benchmark adapters
+a5e86f0 2026-10-06 Add DUD-E benchmark scripts and HDAC8 target files
+== working tree state of benchmark

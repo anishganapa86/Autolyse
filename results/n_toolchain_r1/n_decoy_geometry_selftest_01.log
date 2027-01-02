@@ -1,0 +1,25 @@
+script n_decoy_geometry.py sha256 883400e67eb11efe9ff506a809eea89a028ef6fb8e8cce04b1ac0b720a5481fe
+script n_decoy_signature.py sha256 53c4fb13b8e65b5125d9fa812a2d83f9a0513502b159de0cab73d501f60595f0
+selftest_case thiosemicarbazide_default status ok flags {} excluded {} expected_flags {} expected_excluded {} ok
+selftest_case thiosemicarbazide_CN_1.28 status ok flags {'CN': 1} excluded {} expected_flags {'CN': 1} expected_excluded {} ok
+selftest_case thiosemicarbazide_CN_1.29 status ok flags {'CN': 1} excluded {} expected_flags {'CN': 1} expected_excluded {} ok
+selftest_case thiosemicarbazide_CN_1.31 status ok flags {} excluded {} expected_flags {} expected_excluded {} ok
+selftest_case thiosemicarbazide_NN_1.25 status ok flags {'NN': 1} excluded {} expected_flags {'NN': 1} expected_excluded {} ok
+selftest_case thiosemicarbazide_NN_1.32 status ok flags {} excluded {} expected_flags {} expected_excluded {} ok
+selftest_case amide_default status ok flags {} excluded {} expected_flags {} expected_excluded {} ok
+selftest_case amide_CN_1.29 status ok flags {'CN': 1} excluded {} expected_flags {'CN': 1} expected_excluded {} ok
+selftest_case ether_CO_1.26 status ok flags {'CO': 1} excluded {} expected_flags {'CO': 1} expected_excluded {} ok
+selftest_case ether_CO_1.28 status ok flags {} excluded {} expected_flags {} expected_excluded {} ok
+selftest_case propane_CC_1.34 status ok flags {'CC': 1} excluded {} expected_flags {'CC': 1} expected_excluded {} ok
+selftest_case propane_CC_1.36 status ok flags {} excluded {} expected_flags {} expected_excluded {} ok
+selftest_case hydroxylamine_NO_1.29 status ok flags {'NO': 1} excluded {} expected_flags {'NO': 1} expected_excluded {} ok
+selftest_case hydroxylamine_NO_1.33 status ok flags {} excluded {} expected_flags {} expected_excluded {} ok
+selftest_case acid_single_CO_1.25 status ok flags {} excluded {'carboxylate_like': 1} expected_flags {} expected_excluded {'carboxylate_like': 1} ok
+selftest_case carboxylate_single_CO_1.25 status ok flags {} excluded {'charged_end': 1} expected_flags {} expected_excluded {'charged_end': 1} ok
+selftest_case carboxylate_charges_removed status ok flags {} excluded {'carboxylate_like': 1} expected_flags {} expected_excluded {'carboxylate_like': 1} ok
+selftest_case nitro_single_NO_1.22 status ok flags {} excluded {'charged_end': 1} expected_flags {} expected_excluded {'charged_end': 1} ok
+selftest_case nitro_charges_removed status ok flags {} excluded {'nitro_like': 1} expected_flags {} expected_excluded {'nitro_like': 1} ok
+selftest_case pyridine_kekule status ok flags {} excluded {} expected_flags {} expected_excluded {} ok
+selftest_case alkene_double_short status ok flags {} excluded {} expected_flags {} expected_excluded {} ok
+selftest_case planar_2d_record status not_3d flags {} excluded {} expected_flags {} expected_excluded {} ok
+selftest_cases 22 mismatches 0

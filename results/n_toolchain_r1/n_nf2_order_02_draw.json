@@ -1,0 +1,214 @@
+{
+  "counts": {
+    "lowest": {
+      "per_set": {
+        "ace": {
+          "rows_01": 237,
+          "rows_02": 90
+        },
+        "ace2": {
+          "rows_01": 21,
+          "rows_02": 11
+        },
+        "adam17": {
+          "rows_01": 120,
+          "rows_02": 56
+        },
+        "hdac8": {
+          "rows_01": 471,
+          "rows_02": 212
+        },
+        "qpct": {
+          "rows_01": 737,
+          "rows_02": 413
+        }
+      },
+      "removed": 804,
+      "rows_01": 1586,
+      "rows_02": 782
+    },
+    "middle": {
+      "per_set": {
+        "ace": {
+          "rows_01": 532,
+          "rows_02": 223
+        },
+        "ace2": {
+          "rows_01": 403,
+          "rows_02": 210
+        },
+        "adam17": {
+          "rows_01": 447,
+          "rows_02": 153
+        },
+        "hdac8": {
+          "rows_01": 371,
+          "rows_02": 151
+        },
+        "qpct": {
+          "rows_01": 322,
+          "rows_02": 201
+        }
+      },
+      "removed": 1137,
+      "rows_01": 2075,
+      "rows_02": 938
+    }
+  },
+  "draw_01": {
+    "decoy_1": {
+      "band": "middle",
+      "detail": "ring_CCCON_h_removed_2;ring_CCNCCC_h_removed_2;aminal_carbons_13",
+      "flagged": true,
+      "heavy_atoms": "26",
+      "id": "D_HDAC8_0523",
+      "position_01": "1",
+      "set": "hdac8"
+    },
+    "decoy_2": {
+      "band": "middle",
+      "detail": "-",
+      "flagged": false,
+      "heavy_atoms": "29",
+      "id": "D_HDAC8_0159",
+      "position_01": "2",
+      "set": "hdac8"
+    },
+    "presumed_non_binder": {
+      "band": "lowest",
+      "detail": "ring_CCCCNNCNN_h_removed_3_cation",
+      "flagged": true,
+      "heavy_atoms": "21",
+      "id": "D_HDAC8_0964",
+      "position_01": "1",
+      "set": "hdac8"
+    }
+  },
+  "draw_02": {
+    "decoy_1": {
+      "aminal_signature": "False",
+      "band": "middle",
+      "detail": "-",
+      "heavy_atoms": "29",
+      "hydroxamate": false,
+      "id": "D_HDAC8_0159",
+      "imidazole_any_bond_order": false,
+      "inchikey": "UUAPDPVSUSDFEA-UHFFFAOYSA-N",
+      "neutral_smiles": "COCCNC(=O)c1ccccc1NCC(=O)Nc1ccc(OC(F)(F)F)cc1",
+      "position_01": "2",
+      "position_02": 1,
+      "registered_groups": "-",
+      "repaired": "False",
+      "ring_signature": "False",
+      "set": "hdac8",
+      "skipped_flagged_before_this_pick": [
+        "D_HDAC8_0523"
+      ],
+      "thiocarbonyl": false,
+      "undefined_stereocentres": "0"
+    },
+    "decoy_2": {
+      "aminal_signature": "False",
+      "band": "middle",
+      "detail": "-",
+      "heavy_atoms": "29",
+      "hydroxamate": false,
+      "id": "D_HDAC8_0435",
+      "imidazole_any_bond_order": false,
+      "inchikey": "RKTBOCIPVYTCAI-KRWDZBQOSA-N",
+      "neutral_smiles": "COc1ccc(C2=CCC(=O)N(CC(=O)NCCCN3CCCC[C@@H]3C)N2)cc1",
+      "position_01": "3",
+      "position_02": 2,
+      "registered_groups": "-",
+      "repaired": "True",
+      "ring_signature": "False",
+      "set": "hdac8",
+      "skipped_flagged_before_this_pick": [],
+      "thiocarbonyl": false,
+      "undefined_stereocentres": "0"
+    },
+    "presumed_non_binder": {
+      "aminal_signature": "False",
+      "band": "lowest",
+      "detail": "-",
+      "heavy_atoms": "21",
+      "hydroxamate": false,
+      "id": "D_HDAC8_1022",
+      "imidazole_any_bond_order": false,
+      "inchikey": "QIBFUGWRUFJOIH-RAMGSTBQSA-N",
+      "neutral_smiles": "CC(C)CCOC[C@@H]1C[C@H](CC(C)NNC(N)=S)C(=O)O1",
+      "position_01": "8",
+      "position_02": 1,
+      "registered_groups": "-",
+      "repaired": "False",
+      "ring_signature": "False",
+      "set": "hdac8",
+      "skipped_flagged_before_this_pick": [
+        "D_HDAC8_0964",
+        "D_HDAC8_1055",
+        "D_HDAC8_0031",
+        "D_HDAC8_0909",
+        "D_HDAC8_0203",
+        "D_HDAC8_1078",
+        "D_HDAC8_0566"
+      ],
+      "thiocarbonyl": true,
+      "undefined_stereocentres": "1"
+    }
+  },
+  "inputs": {
+    "candidates": {
+      "path": "results/n_toolchain_r1/n_nf2_order_01_candidates.csv",
+      "sha256": "f02e90a8dff5cda7c81b2df9b9b0b7ff62c71d94a8639cf55fac845936e7191d"
+    },
+    "order_lowest": {
+      "path": "results/n_toolchain_r1/n_nf2_order_01_order_lowest.csv",
+      "sha256": "4b56478b06abe5e4706f7525b3399150f1dc38cc1156c5c43841576e4c0892b9"
+    },
+    "order_middle": {
+      "path": "results/n_toolchain_r1/n_nf2_order_01_order_middle.csv",
+      "sha256": "b021f4a079bb608b33ae359d3d92b8dc61e0fd7ba146a6bc46784a5b866b7584"
+    },
+    "records": {
+      "path": "results/n_toolchain_r1/n_decoy_signature_01_records.csv",
+      "sha256": "ca3f716c8405142a19a67c60816de752e3b5238cd215e7f153a139a2b2fc044d"
+    }
+  },
+  "outputs": {
+    "checks": {
+      "path": "results/n_toolchain_r1/n_nf2_order_02_checks.csv",
+      "sha256": "58a7f481ea583a8fba556e0fa4d34698eb83d63c72ce2e4e0dc1bdb8d4bee457"
+    },
+    "order_lowest": {
+      "path": "results/n_toolchain_r1/n_nf2_order_02_order_lowest.csv",
+      "sha256": "9ede8fecc1d06f3d0423fcc30a374adf54c7c64d293fdef57862c7e88fa20b8d"
+    },
+    "order_middle": {
+      "path": "results/n_toolchain_r1/n_nf2_order_02_order_middle.csv",
+      "sha256": "3c12ca4b26e6fc5598c0a49c887656dc66b1f318cf1d37683c1cac5cf5046346"
+    },
+    "removed": {
+      "path": "results/n_toolchain_r1/n_nf2_order_02_removed.csv",
+      "sha256": "143135745b5983410dbde6a5c5e5c3409bbb78e60235fc88efff865555be46d1"
+    }
+  },
+  "registered_smarts": {
+    "catechol": "[OX2H]-c:c-[OX2H]",
+    "free_carboxylate": "[CX3](=[OX1])[OX2H1]",
+    "imidazole_a": "c1c[nH]cn1",
+    "imidazole_b": "c1cnc[nH]1",
+    "thiol": "[SX2H]"
+  },
+  "report_only_smarts": {
+    "hydroxamate": "[CX3](=[OX1])[NX3][OX2H1]",
+    "imidazole_any_bond_order": "[#6]1~[#6]~[#7;!H0]~[#6]~[#7]~1",
+    "thiocarbonyl": "[#6]=[SX1]"
+  },
+  "rule": "a decoy or presumed non-binder is eligible only if n_decoy_signature.py flags neither the ring signature nor the aminal signature on its record; flagged rows are skipped and every other row keeps its place in the seeded order of the first draw",
+  "scripts": {
+    "n_decoy_order.py": "4dd0dd18fe8972e73d74d2d5fca5e2d5d126e9a92f0965142baa16335fa6feb5",
+    "n_decoy_redraw.py": "1a680234d361d52cc0e236ba0b4bef2ecde56d55f8900a852beb67f2b2e053c2",
+    "n_decoy_signature.py": "53c4fb13b8e65b5125d9fa812a2d83f9a0513502b159de0cab73d501f60595f0"
+  },
+  "seed_and_order": "unchanged from the first draw: sets in registered order, then ascending SHA-256 of seed|band|set|id within a set"
+}

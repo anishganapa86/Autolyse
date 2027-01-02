@@ -1,0 +1,80 @@
+scan_file hdac8 benchmark/hdac8_dekois/subset_stage1.sdf records 1240 sha256 6e762e1c5202c7fc1dd5ea2f5a4df9a3d85de47aadc694a7a0dc721e9f4316e7
+  kind_rule labels_file benchmark/hdac8_dekois/labels_stage1.csv sha256 23bd31711c01e8974dddb4d3f76fce81f5ab0098992c1755cef19f0ed16cafb6 labelled_decoys 1200 labelled_actives 40 records_without_label 0
+scan_file ace benchmark/ace_dekois/subset_stage1.sdf records 1240 sha256 cc026f390979487a51eeacbadca52725d9303fcf1f6536e90a537fb8144d36e6
+  kind_rule labels_file benchmark/ace_dekois/labels_stage1.csv sha256 8e0888a53d8da25652dde6a6efdca98c6f0b7ae8444af43e1a863c5358b6c8fe labelled_decoys 1200 labelled_actives 40 records_without_label 0
+scan_file ace2 benchmark/ace2_dekois/subset_stage1.sdf records 1240 sha256 b244954cd32db3b5ae12af52e803fbb98b404fecbe71c2858d8ee51c7e06e438
+  kind_rule labels_file benchmark/ace2_dekois/labels_stage1.csv sha256 4769f4eb0fb8406c123a4ec73a08946c8216a9fd34e2ef6e5c34933f1bc70458 labelled_decoys 1200 labelled_actives 40 records_without_label 0
+scan_file adam17 benchmark/adam17_dekois/subset_stage1.sdf records 1240 sha256 53c83d99bf3c2eeddb7543e0152fd2136ec38b75497e4a913358e9177cd4d5a6
+  kind_rule labels_file benchmark/adam17_dekois/labels_stage1.csv sha256 e60467beb8227d304fa15b3fa74fa15a477001088dd15fc4d00b863970cf69cd labelled_decoys 1200 labelled_actives 40 records_without_label 0
+scan_file qpct benchmark/qpct_dekois/subset_stage1.sdf records 1240 sha256 a08207895816389d1234ad78ec9b4b4717c1f1bd491c5cc1b4e45623246bf199
+  kind_rule labels_file benchmark/qpct_dekois/labels_stage1.csv sha256 c50dd4f2be682862e8a580d6677ec0aa69ec215f5db795e3a3328738ec9a1f1b labelled_decoys 1200 labelled_actives 40 records_without_label 0
+wrote results/n_toolchain_r1/n_decoy_signature_01_records.csv sha256 ca3f716c8405142a19a67c60816de752e3b5238cd215e7f153a139a2b2fc044d
+scan_counts set ace kind active records 40 not_parsed 0 ring_signature 3 aminal_signature 1 flagged 3 flagged_share 0.075
+scan_counts set ace kind decoy records 1200 not_parsed 0 ring_signature 638 aminal_signature 347 flagged 696 flagged_share 0.580
+scan_counts set ace2 kind active records 40 not_parsed 0 ring_signature 0 aminal_signature 0 flagged 0 flagged_share 0.000
+scan_counts set ace2 kind decoy records 1200 not_parsed 0 ring_signature 599 aminal_signature 341 flagged 667 flagged_share 0.556
+scan_counts set adam17 kind active records 40 not_parsed 0 ring_signature 9 aminal_signature 2 flagged 9 flagged_share 0.225
+scan_counts set adam17 kind decoy records 1200 not_parsed 0 ring_signature 673 aminal_signature 338 flagged 748 flagged_share 0.623
+scan_counts set hdac8 kind active records 40 not_parsed 0 ring_signature 14 aminal_signature 4 flagged 14 flagged_share 0.350
+scan_counts set hdac8 kind decoy records 1200 not_parsed 0 ring_signature 578 aminal_signature 378 flagged 685 flagged_share 0.571
+scan_counts set qpct kind active records 40 not_parsed 0 ring_signature 40 aminal_signature 10 flagged 40 flagged_share 1.000
+scan_counts set qpct kind decoy records 1200 not_parsed 0 ring_signature 469 aminal_signature 187 flagged 499 flagged_share 0.416
+scan_counts_all_sets kind decoy parsed 6000 flagged 3295 flagged_share 0.549
+scan_counts_all_sets kind active parsed 200 flagged 66 flagged_share 0.330
+scan_repaired_by_flagged kind decoy {'plain flagged': 2629, 'plain not_flagged': 1781, 'repaired flagged': 666, 'repaired not_flagged': 924}
+scan_repaired_by_flagged kind active {'plain flagged': 62, 'plain not_flagged': 85, 'repaired flagged': 4, 'repaired not_flagged': 49}
+candidates_file results/n_toolchain_r1/n_nf2_order_01_candidates.csv sha256 f02e90a8dff5cda7c81b2df9b9b0b7ff62c71d94a8639cf55fac845936e7191d rows 6000
+qualifying_band middle sets hdac8 qualifying 371 flagged 220 not_scanned 0 remaining_after_exclusion 151
+qualifying_band middle sets all_five qualifying 2075 flagged 1137 not_scanned 0 remaining_after_exclusion 938
+qualifying_band lowest sets hdac8 qualifying 471 flagged 259 not_scanned 0 remaining_after_exclusion 212
+qualifying_band lowest sets all_five qualifying 1586 flagged 804 not_scanned 0 remaining_after_exclusion 782
+order_middle_file results/n_toolchain_r1/n_nf2_order_01_order_middle.csv sha256 b021f4a079bb608b33ae359d3d92b8dc61e0fd7ba146a6bc46784a5b866b7584 rows 2075
+order_middle position 1 set hdac8 id D_HDAC8_0523 heavy 26 flagged True detail ring_CCCON_h_removed_2;ring_CCNCCC_h_removed_2;aminal_carbons_13 smiles CC1=CC(NC(=O)CN2CCN(C(=O)NCC3=CC=CNC3)CC2)NO1
+order_middle position 2 set hdac8 id D_HDAC8_0159 heavy 29 flagged False detail - smiles COCCNC(=O)c1ccccc1NCC(=O)Nc1ccc(OC(F)(F)F)cc1
+order_middle position 3 set hdac8 id D_HDAC8_0435 heavy 29 flagged False detail - smiles COc1ccc(C2=CCC(=O)N(CC(=O)NCCCN3CCCC[C@@H]3C)N2)cc1
+order_middle position 4 set hdac8 id D_HDAC8_1186 heavy 29 flagged False detail - smiles Cc1cccc(C2(c3cccc(C)c3)C[C@H]2C(=O)NNCc2ccc(O)cc2)c1
+order_middle position 5 set hdac8 id D_HDAC8_0393 heavy 27 flagged False detail - smiles C=CCOc1c(Cl)cc([C@H]2C(C#N)=C(N)Oc3cc(O)ccc32)cc1OC
+order_middle position 6 set hdac8 id D_HDAC8_0649 heavy 29 flagged True detail ring_CNCNN_h_removed_4;ring_CCCNCC_h_removed_2;aminal_carbons_0,2 smiles COc1cc(NC(=O)CCSC2NNC(NNCC3=CCNC=C3)N2)ccc1Cl
+order_middle position 7 set hdac8 id D_HDAC8_0480 heavy 30 flagged True detail ring_CCNNC_h_removed_1_cation smiles CC1C([C@H](C)NCc2cn(CC(N)=O)c3ccccc23)=CNN1c1cccc(F)c1
+order_middle position 8 set hdac8 id D_HDAC8_0208 heavy 25 flagged True detail ring_NCCCCCCNC_h_removed_1_cation;aminal_carbons_8 smiles CCN1c2ccccc2N(C[C@@H](O)COc2ccccc2OC)C1N
+order_middle position 9 set hdac8 id D_HDAC8_0394 heavy 26 flagged True detail ring_CNCNCCSCC_h_removed_4;aminal_carbons_0,2,4,10 smiles NC1NC(CSC2NCNc3sccc32)NC(Nc2ccc(F)cc2)N1
+order_middle position 10 set hdac8 id D_HDAC8_0124 heavy 29 flagged True detail aminal_carbons_0 smiles COc1cc(CCNC2NC3=CC=CCC3=C(NCCO)N2)ccc1OC(F)F
+order_middle position 11 set hdac8 id D_HDAC8_0794 heavy 30 flagged True detail ring_NCNCCCCCCC_h_removed_1_cation smiles O=C1COc2cc([N+](=O)[O-])c(NC(=O)CN3CNc4cc(F)ccc4C3=O)cc2N1
+order_middle position 12 set hdac8 id D_HDAC8_0283 heavy 29 flagged True detail ring_CNCCN_h_removed_2;aminal_carbons_6,16 smiles CC[C@H](SC1NC(C)=C(Cc2ccccc2)N1)C(=O)NC1NC2=C(CCCC2)S1
+order_middle position 13 set hdac8 id D_HDAC8_0495 heavy 25 flagged True detail ring_CNCCCN_h_removed_4;aminal_carbons_15 smiles COC1=CC(OC)NC(NC(=O)COC(=O)c2cc(C)ccc2O)N1
+order_middle position 14 set hdac8 id D_HDAC8_0471 heavy 28 flagged True detail ring_CNCCN_h_removed_1_cation smiles CN1C=CNC1[C@H](NC[C@@H](O)COc1ccc(C#N)cc1)c1ccc(Cl)cc1
+order_lowest_file results/n_toolchain_r1/n_nf2_order_01_order_lowest.csv sha256 4b56478b06abe5e4706f7525b3399150f1dc38cc1156c5c43841576e4c0892b9 rows 1586
+order_lowest position 1 set hdac8 id D_HDAC8_0964 heavy 21 flagged True detail ring_CCCCNNCNN_h_removed_3_cation smiles CCN(CC)CCNC1=CC=C2NNC(C(F)(F)F)N2N1
+order_lowest position 2 set hdac8 id D_HDAC8_1055 heavy 21 flagged True detail ring_CSCCN_h_removed_2;ring_CCNSC_h_removed_2;aminal_carbons_3 smiles CNC1=C(C(=O)NC2NC(c3ccc[nH]3)=CS2)C(C)NS1
+order_lowest position 3 set hdac8 id D_HDAC8_0031 heavy 20 flagged True detail aminal_carbons_2 smiles CC[C@H](C)N[C@@]1(N(C)C)NC(N(C)C)NC(N(C)C)O1
+order_lowest position 4 set hdac8 id D_HDAC8_0909 heavy 22 flagged True detail ring_CNNCN_h_removed_3_cation;aminal_carbons_0 smiles C=COCCSC1NNC(NNCc2ccc(C)cc2)N1N
+order_lowest position 5 set hdac8 id D_HDAC8_0203 heavy 24 flagged True detail ring_CNOCC_h_removed_2;aminal_carbons_6 smiles CC[C@H](Nc1cc(Cl)c(OC)cc1OC)C(=O)NC1C=C(C)ON1
+order_lowest position 6 set hdac8 id D_HDAC8_1078 heavy 22 flagged True detail ring_CNCCS_h_removed_2;aminal_carbons_0 smiles Cc1cccc(C(=O)NC2NC(c3ccc(N)cc3)=CS2)c1
+order_lowest position 7 set hdac8 id D_HDAC8_0566 heavy 23 flagged True detail ring_CSCNN_h_removed_4;aminal_carbons_16 smiles C=CCNC1NNC(SCC(=O)c2cc(C(=O)NC)n(C)c2)S1
+order_lowest position 8 set hdac8 id D_HDAC8_1022 heavy 21 flagged False detail - smiles CC(C)CCOC[C@@H]1C[C@H](CC(C)NNC(N)=S)C(=O)O1
+order_lowest position 9 set hdac8 id D_HDAC8_1031 heavy 23 flagged False detail - smiles CCOCCCNC(=O)CCc1ccc(N2CCCC2)c(N)c1
+order_lowest position 10 set hdac8 id D_HDAC8_0182 heavy 22 flagged True detail ring_CNNCS_h_removed_4;ring_CONCN_h_removed_4;aminal_carbons_11 smiles C[C@H](SC1NNC(SCC(N)=O)S1)C1NC(C(C)(C)C)NO1
+order_lowest position 11 set hdac8 id D_HDAC8_0227 heavy 22 flagged True detail ring_CNCCCN_h_removed_4;aminal_carbons_4 smiles CCOC(=O)N[C@H](C(=O)NNC1NC=CC(OC)N1)C(C)C
+order_lowest position 12 set hdac8 id D_HDAC8_0986 heavy 22 flagged True detail ring_CCNNC_h_removed_2 smiles C=CCNC(=O)COC(=O)C1=C(c2ccc(F)cc2)NNC1
+order_lowest position 13 set hdac8 id D_HDAC8_0874 heavy 21 flagged True detail ring_CNNCN_h_removed_3_cation;ring_CNCSC_h_removed_2;aminal_carbons_9 smiles CC(=O)NC1NC(CSC2NNC(C(F)(F)F)N2N)=CS1
+order_lowest position 14 set hdac8 id D_HDAC8_1090 heavy 19 flagged True detail ring_CNCNN_h_removed_3_cation;aminal_carbons_0,2 smiles CCCCCC1NC(N)N(P(=O)(N(C)C)N(C)C)N1
+flagged_decoy_sample set hdac8 id D_HDAC8_0473 heavy 29 detail ring_CCNCCC_h_removed_2 smiles Cc1cc(CNCC2=CC=C(N3CCN(C)CC3)NC2)c(C)n1Cc1ccco1
+flagged_decoy_sample set hdac8 id D_HDAC8_0449 heavy 27 detail ring_CCCNCN_h_removed_2 smiles CCOC(=O)C1=C(COC(=O)c2cc(Cl)c(N)cc2OC)NC(=O)N[C@@H]1C
+flagged_decoy_sample set hdac8 id D_HDAC8_1140 heavy 44 detail ring_CCNCCCCCCCNCCC_h_removed_2;ring_CCCNCNCCCCCCCC_h_removed_2 smiles Cc1cccc2c1Nc1c(cccc1C(=O)NCCNCCNCCNC(=O)c1cccc3c1Nc1c(C)cccc1N3)N2
+flagged_decoy_sample set hdac8 id D_HDAC8_0381 heavy 18 detail ring_CCNCCCSN_h_removed_1_cation smiles NCCNC(=O)CSC1=C(C=O)N2C=CSC2N1
+flagged_decoy_sample set hdac8 id D_HDAC8_0608 heavy 23 detail ring_CNCCN_h_removed_1_cation smiles C=CCN1C(CO)=CNC1SCC(=O)NCc1ccc(C)cc1
+flagged_decoy_sample set hdac8 id D_HDAC8_1040 heavy 23 detail ring_CCNNC_h_removed_2 smiles COc1cc(OC)c(OC)cc1CNCCCC1=CNNC1C
+flagged_decoy_sample set hdac8 id D_HDAC8_0389 heavy 15 detail ring_NCCNC_h_removed_1_cation;aminal_carbons_5 smiles NCCC[C@H](O)CN1C=CNC1[N+](=O)[O-]
+flagged_decoy_sample set hdac8 id D_HDAC8_0622 heavy 23 detail ring_CNCNC_h_removed_2;aminal_carbons_9 smiles CCC1NC(C)=C(CN2CCN(CCC(C)C)[C@@H](CCO)C2)N1
+flagged_decoy_sample set hdac8 id D_HDAC8_1023 heavy 23 detail ring_CCNCN_h_removed_2;aminal_carbons_10 smiles CCCCC1NC=C(CN2CCN(CC(C)C)[C@@H](CCO)C2)N1
+flagged_decoy_sample set hdac8 id D_HDAC8_0984 heavy 20 detail ring_CCSCN_h_removed_2;ring_CCCNCC_h_removed_2;aminal_carbons_3 smiles CCOC(=O)CC1=CSC(NNCC2=CCNC=C2)N1
+flagged_decoy_sample set hdac8 id D_HDAC8_0828 heavy 17 detail ring_CCCNN_h_removed_2 smiles O=C(NCc1cccs1)C1C=C(C2CC2)NN1
+flagged_decoy_sample set hdac8 id D_HDAC8_0849 heavy 34 detail ring_CSCNN_h_removed_4;ring_CCCNCN_h_removed_2;aminal_carbons_21 smiles CCOC(=O)C1=C(CSC2NNC(Nc3ccc(C(C)C)cc3)S2)NC(=O)N[C@H]1c1ccco1
+flagged_active_sample set hdac8 id A_HDAC8_0009 heavy 24 detail ring_CCCON_h_removed_2 smiles O=C(/C=C/c1ccc(C2C=C(CN3CCOCC3)ON2)cc1)NO
+flagged_active_sample set hdac8 id A_HDAC8_0017 heavy 30 detail ring_CCNNN_h_removed_1_cation smiles O=C(CCCCCCC(=O)Nc1ccc(C2=CNNN2c2ccccc2)cc1)NO
+flagged_active_sample set hdac8 id A_HDAC8_0008 heavy 32 detail ring_CCCCCCCNCN_h_removed_4;aminal_carbons_17 smiles C#Cc1cccc(NC2=C3C=C(OCCCCCCC(=O)NO)C(OC)=CC3NCN2)c1
+flagged_active_sample set hdac8 id A_HDAC8_0004 heavy 29 detail ring_CNCCCN_h_removed_4;aminal_carbons_6 smiles O=C(NO)C1=CNC(N2CCN(S(=O)(=O)c3ccc4ccccc4c3)CC2)NC1
+flagged_active_sample set hdac8 id A_HDAC8_0001 heavy 29 detail ring_NCCCCNCCC_h_removed_1_cation smiles C[C@@H](c1ccccc1)N1c2ccccc2NC1c1cccc(/C=C/C(=O)NO)c1
+flagged_active_sample set hdac8 id A_HDAC8_0015 heavy 31 detail ring_CCNNN_h_removed_1_cation smiles O=C(CCCCCCC(=O)Nc1cccc(C2=CNNN2Cc2ccccc2)c1)NO
+flagged_active_sample set hdac8 id A_HDAC8_0040 heavy 27 detail ring_CNCCS_h_removed_2;aminal_carbons_0 smiles N.NNc1ccc(C2=CSC(NC(=O)CCCCCCC(=O)NO)N2)cc1
+flagged_active_sample set hdac8 id A_HDAC8_0036 heavy 30 detail ring_CCCCCCNCN_h_removed_1_cation smiles O=C(/C=C/c1ccc2c(c1)NC(CCc1ccccc1)N2CCN1CCCC1)NO

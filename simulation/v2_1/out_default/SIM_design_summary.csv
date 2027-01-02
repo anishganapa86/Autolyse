@@ -1,0 +1,7 @@
+layout,plate_type,compounds,wells,outer_pbs,compound,interference,spare_pbs,cells,dmso,medium,pos,pbs_inner,receives_cells,dye_added,data_origin
+1,growth,Pr+Me,96,36,30,8,7,6,3,3,0,3,39,0,simulated
+1,biofilm,Pr+Me,96,36,30,8,7,6,3,3,0,3,39,0,simulated
+1,membrane,Pr+Me,96,36,30,8,7,6,3,3,3,0,39,53,simulated
+2,growth,SH+Ta,96,36,30,8,7,6,3,3,0,3,39,0,simulated
+2,biofilm,SH+Ta,96,36,30,8,7,6,3,3,0,3,39,0,simulated
+2,membrane,SH+Ta,96,36,30,8,7,6,3,3,3,0,39,53,simulated

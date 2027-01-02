@@ -1,0 +1,109 @@
+layout,kind,scenario,within_head_correlation,rule A: at least 3 of 10 designs,rule B: 3 of 10 designs from at least 2 heads,rule C: at least 2 of 6 heads with a pass,rule D: at least 4 of 10 designs,rule E: at least 2 designs from at least 2 heads
+"expected 2,2,2,2,1,1",null,beats all 20 (1 of 21),0.0,0.00985,0.00985,0.073325,0.00092,0.073325
+"expected 2,2,2,2,1,1",null,beats all 20 (1 of 21),0.3,0.013565,0.013565,0.067575,0.001655,0.067575
+"expected 2,2,2,2,1,1",null,beats all 20 (1 of 21),0.6,0.019625,0.019625,0.061055,0.003315,0.061055
+"expected 2,2,2,2,1,1",null,nominal 0.05,0.0,0.011875,0.011875,0.079655,0.001145,0.079655
+"expected 2,2,2,2,1,1",null,nominal 0.05,0.3,0.01542,0.01542,0.073465,0.001865,0.073465
+"expected 2,2,2,2,1,1",null,nominal 0.05,0.6,0.02127,0.02127,0.064525,0.003625,0.064525
+"expected 2,2,2,2,1,1",null,beats 19 of 20 (2 of 21),0.0,0.061365,0.061365,0.228985,0.01072,0.228985
+"expected 2,2,2,2,1,1",null,beats 19 of 20 (2 of 21),0.3,0.071745,0.071745,0.211615,0.015435,0.211615
+"expected 2,2,2,2,1,1",null,beats 19 of 20 (2 of 21),0.6,0.08532,0.08532,0.18702,0.02195,0.18702
+"expected 2,2,2,2,1,1",alternative,pass probability 0.25,0.0,0.475085,0.475085,0.73158,0.22506,0.73158
+"expected 2,2,2,2,1,1",alternative,pass probability 0.25,0.3,0.46969,0.46969,0.68985,0.236725,0.68985
+"expected 2,2,2,2,1,1",alternative,pass probability 0.25,0.6,0.464255,0.464255,0.63566,0.24861,0.63566
+"expected 2,2,2,2,1,1",alternative,pass probability 0.50,0.0,0.945535,0.945535,0.985195,0.82912,0.985195
+"expected 2,2,2,2,1,1",alternative,pass probability 0.50,0.3,0.93068,0.93068,0.975915,0.807845,0.975915
+"expected 2,2,2,2,1,1",alternative,pass probability 0.50,0.6,0.91413,0.91413,0.960045,0.79067,0.960045
+"expected 2,2,2,2,1,1",alternative,pass probability 0.75,0.0,0.99957,0.99957,0.99997,0.99638,0.99997
+"expected 2,2,2,2,1,1",alternative,pass probability 0.75,0.3,0.99887,0.99887,0.999675,0.993645,0.999675
+"expected 2,2,2,2,1,1",alternative,pass probability 0.75,0.6,0.9981,0.9981,0.999345,0.990325,0.999345
+"worst 5,1,1,1,1,1",null,beats all 20 (1 of 21),0.0,0.010135,0.009355,0.06325,0.000855,0.06325
+"worst 5,1,1,1,1,1",null,beats all 20 (1 of 21),0.3,0.020145,0.01281,0.057185,0.004355,0.057185
+"worst 5,1,1,1,1,1",null,beats all 20 (1 of 21),0.6,0.033975,0.01496,0.04916,0.01438,0.04916
+"worst 5,1,1,1,1,1",null,nominal 0.05,0.0,0.01149,0.01046,0.068615,0.00104,0.068615
+"worst 5,1,1,1,1,1",null,nominal 0.05,0.3,0.02198,0.01408,0.06245,0.00469,0.06245
+"worst 5,1,1,1,1,1",null,nominal 0.05,0.6,0.036485,0.016275,0.05241,0.015005,0.05241
+"worst 5,1,1,1,1,1",null,beats 19 of 20 (2 of 21),0.0,0.062285,0.0577,0.200765,0.010925,0.200765
+"worst 5,1,1,1,1,1",null,beats 19 of 20 (2 of 21),0.3,0.083645,0.064715,0.179595,0.024835,0.179595
+"worst 5,1,1,1,1,1",null,beats 19 of 20 (2 of 21),0.6,0.099585,0.063345,0.155525,0.04645,0.155525
+"worst 5,1,1,1,1,1",alternative,pass probability 0.25,0.0,0.47482,0.450235,0.66973,0.223225,0.66973
+"worst 5,1,1,1,1,1",alternative,pass probability 0.25,0.3,0.454475,0.41373,0.621305,0.24962,0.621305
+"worst 5,1,1,1,1,1",alternative,pass probability 0.25,0.6,0.425125,0.37535,0.57526,0.26273,0.57526
+"worst 5,1,1,1,1,1",alternative,pass probability 0.50,0.0,0.945025,0.929155,0.96341,0.82727,0.96341
+"worst 5,1,1,1,1,1",alternative,pass probability 0.50,0.3,0.908135,0.89253,0.952505,0.77897,0.952505
+"worst 5,1,1,1,1,1",alternative,pass probability 0.50,0.6,0.86562,0.849475,0.93681,0.725345,0.93681
+"worst 5,1,1,1,1,1",alternative,pass probability 0.75,0.0,0.999565,0.998585,0.998935,0.99648,0.998935
+"worst 5,1,1,1,1,1",alternative,pass probability 0.75,0.3,0.99765,0.996715,0.99868,0.98733,0.99868
+"worst 5,1,1,1,1,1",alternative,pass probability 0.75,0.6,0.993205,0.99242,0.99831,0.97131,0.99831
+comparison 10 independent,null,beats all 20 (1 of 21),0.0,0.010125,0.010125,0.079325,0.00084,0.079325
+comparison 10 independent,null,beats all 20 (1 of 21),0.3,0.009875,0.009875,0.079045,0.000885,0.079045
+comparison 10 independent,null,beats all 20 (1 of 21),0.6,0.010025,0.010025,0.079485,0.00081,0.079485
+comparison 10 independent,null,nominal 0.05,0.0,0.01137,0.01137,0.08544,0.001005,0.08544
+comparison 10 independent,null,nominal 0.05,0.3,0.011165,0.011165,0.086095,0.000955,0.086095
+comparison 10 independent,null,nominal 0.05,0.6,0.01159,0.01159,0.08616,0.00094,0.08616
+comparison 10 independent,null,beats 19 of 20 (2 of 21),0.0,0.062295,0.062295,0.244585,0.01077,0.244585
+comparison 10 independent,null,beats 19 of 20 (2 of 21),0.3,0.06323,0.06323,0.246335,0.01073,0.246335
+comparison 10 independent,null,beats 19 of 20 (2 of 21),0.6,0.06307,0.06307,0.24603,0.01102,0.24603
+comparison 10 independent,alternative,pass probability 0.25,0.0,0.47482,0.47482,0.756165,0.224825,0.756165
+comparison 10 independent,alternative,pass probability 0.25,0.3,0.475495,0.475495,0.756965,0.22364,0.756965
+comparison 10 independent,alternative,pass probability 0.25,0.6,0.472655,0.472655,0.75459,0.22397,0.75459
+comparison 10 independent,alternative,pass probability 0.50,0.0,0.946225,0.946225,0.989555,0.830175,0.989555
+comparison 10 independent,alternative,pass probability 0.50,0.3,0.94564,0.94564,0.98913,0.828145,0.98913
+comparison 10 independent,alternative,pass probability 0.50,0.6,0.94564,0.94564,0.98915,0.829245,0.98915
+comparison 10 independent,alternative,pass probability 0.75,0.0,0.999605,0.999605,0.999965,0.996555,0.999965
+comparison 10 independent,alternative,pass probability 0.75,0.3,0.99963,0.99963,0.999975,0.9966,0.999975
+comparison 10 independent,alternative,pass probability 0.75,0.6,0.999615,0.999615,0.99996,0.99631,0.99996
+"reduced 8 designs 2,2,1,1,1,1",null,beats all 20 (1 of 21),0.0,0.005185,0.005185,0.04882,0.00033,0.04882
+"reduced 8 designs 2,2,1,1,1,1",null,beats all 20 (1 of 21),0.3,0.00652,0.00652,0.04703,0.00057,0.04703
+"reduced 8 designs 2,2,1,1,1,1",null,beats all 20 (1 of 21),0.6,0.00949,0.00949,0.04307,0.001075,0.04307
+"reduced 8 designs 2,2,1,1,1,1",null,nominal 0.05,0.0,0.005745,0.005745,0.05413,0.000355,0.05413
+"reduced 8 designs 2,2,1,1,1,1",null,nominal 0.05,0.3,0.007425,0.007425,0.05106,0.000595,0.05106
+"reduced 8 designs 2,2,1,1,1,1",null,nominal 0.05,0.6,0.010785,0.010785,0.04773,0.001095,0.04773
+"reduced 8 designs 2,2,1,1,1,1",null,beats 19 of 20 (2 of 21),0.0,0.03415,0.03415,0.16467,0.004115,0.16467
+"reduced 8 designs 2,2,1,1,1,1",null,beats 19 of 20 (2 of 21),0.3,0.03896,0.03896,0.154005,0.00585,0.154005
+"reduced 8 designs 2,2,1,1,1,1",null,beats 19 of 20 (2 of 21),0.6,0.046495,0.046495,0.1438,0.00873,0.1438
+"reduced 8 designs 2,2,1,1,1,1",alternative,pass probability 0.25,0.0,0.320005,0.320005,0.609285,0.11248,0.609285
+"reduced 8 designs 2,2,1,1,1,1",alternative,pass probability 0.25,0.3,0.32571,0.32571,0.586845,0.12495,0.586845
+"reduced 8 designs 2,2,1,1,1,1",alternative,pass probability 0.25,0.6,0.330495,0.330495,0.554895,0.13639,0.554895
+"reduced 8 designs 2,2,1,1,1,1",alternative,pass probability 0.50,0.0,0.85446,0.85446,0.956795,0.63474,0.956795
+"reduced 8 designs 2,2,1,1,1,1",alternative,pass probability 0.50,0.3,0.840965,0.840965,0.946565,0.6279,0.946565
+"reduced 8 designs 2,2,1,1,1,1",alternative,pass probability 0.50,0.6,0.82888,0.82888,0.932535,0.62293,0.932535
+"reduced 8 designs 2,2,1,1,1,1",alternative,pass probability 0.75,0.0,0.99577,0.99577,0.999405,0.97287,0.999405
+"reduced 8 designs 2,2,1,1,1,1",alternative,pass probability 0.75,0.3,0.993935,0.993935,0.99893,0.9653,0.99893
+"reduced 8 designs 2,2,1,1,1,1",alternative,pass probability 0.75,0.6,0.99129,0.99129,0.9982,0.95898,0.9982
+"reduced 6 designs 1,1,1,1,1,1",null,beats all 20 (1 of 21),0.0,0.001915,0.001915,0.03053,6.5e-05,0.03053
+"reduced 6 designs 1,1,1,1,1,1",null,beats all 20 (1 of 21),0.3,0.00196,0.00196,0.02979,5.5e-05,0.02979
+"reduced 6 designs 1,1,1,1,1,1",null,beats all 20 (1 of 21),0.6,0.002035,0.002035,0.030225,5e-05,0.030225
+"reduced 6 designs 1,1,1,1,1,1",null,nominal 0.05,0.0,0.00215,0.00215,0.03267,0.00011,0.03267
+"reduced 6 designs 1,1,1,1,1,1",null,nominal 0.05,0.3,0.002195,0.002195,0.03269,6.5e-05,0.03269
+"reduced 6 designs 1,1,1,1,1,1",null,nominal 0.05,0.6,0.002115,0.002115,0.03352,8e-05,0.03352
+"reduced 6 designs 1,1,1,1,1,1",null,beats 19 of 20 (2 of 21),0.0,0.01372,0.01372,0.104525,0.00097,0.104525
+"reduced 6 designs 1,1,1,1,1,1",null,beats 19 of 20 (2 of 21),0.3,0.01347,0.01347,0.104675,0.001175,0.104675
+"reduced 6 designs 1,1,1,1,1,1",null,beats 19 of 20 (2 of 21),0.6,0.014155,0.014155,0.105355,0.00109,0.105355
+"reduced 6 designs 1,1,1,1,1,1",alternative,pass probability 0.25,0.0,0.168535,0.168535,0.4643,0.037275,0.4643
+"reduced 6 designs 1,1,1,1,1,1",alternative,pass probability 0.25,0.3,0.168945,0.168945,0.466185,0.037635,0.466185
+"reduced 6 designs 1,1,1,1,1,1",alternative,pass probability 0.25,0.6,0.1697,0.1697,0.466215,0.03771,0.466215
+"reduced 6 designs 1,1,1,1,1,1",alternative,pass probability 0.50,0.0,0.656795,0.656795,0.891635,0.34418,0.891635
+"reduced 6 designs 1,1,1,1,1,1",alternative,pass probability 0.50,0.3,0.656175,0.656175,0.89229,0.342725,0.89229
+"reduced 6 designs 1,1,1,1,1,1",alternative,pass probability 0.50,0.6,0.65609,0.65609,0.89011,0.344705,0.89011
+"reduced 6 designs 1,1,1,1,1,1",alternative,pass probability 0.75,0.0,0.96266,0.96266,0.99533,0.830635,0.99533
+"reduced 6 designs 1,1,1,1,1,1",alternative,pass probability 0.75,0.3,0.961815,0.961815,0.99546,0.830675,0.99546
+"reduced 6 designs 1,1,1,1,1,1",alternative,pass probability 0.75,0.6,0.961845,0.961845,0.99538,0.82967,0.99538
+"reduced 3 designs 2,1",null,beats all 20 (1 of 21),0.0,0.0001,0.0001,0.00459,0.0,0.00459
+"reduced 3 designs 2,1",null,beats all 20 (1 of 21),0.3,0.000345,0.000345,0.004195,0.0,0.004195
+"reduced 3 designs 2,1",null,beats all 20 (1 of 21),0.6,0.000645,0.000645,0.0037,0.0,0.0037
+"reduced 3 designs 2,1",null,nominal 0.05,0.0,0.00014,0.00014,0.00494,0.0,0.00494
+"reduced 3 designs 2,1",null,nominal 0.05,0.3,0.000355,0.000355,0.004605,0.0,0.004605
+"reduced 3 designs 2,1",null,nominal 0.05,0.6,0.00075,0.00075,0.00429,0.0,0.00429
+"reduced 3 designs 2,1",null,beats 19 of 20 (2 of 21),0.0,0.00087,0.00087,0.01732,0.0,0.01732
+"reduced 3 designs 2,1",null,beats 19 of 20 (2 of 21),0.3,0.00197,0.00197,0.01623,0.0,0.01623
+"reduced 3 designs 2,1",null,beats 19 of 20 (2 of 21),0.6,0.00349,0.00349,0.01455,0.0,0.01455
+"reduced 3 designs 2,1",alternative,pass probability 0.25,0.0,0.01539,0.01539,0.10998,0.0,0.10998
+"reduced 3 designs 2,1",alternative,pass probability 0.25,0.3,0.023245,0.023245,0.100605,0.0,0.100605
+"reduced 3 designs 2,1",alternative,pass probability 0.25,0.6,0.033515,0.033515,0.091815,0.0,0.091815
+"reduced 3 designs 2,1",alternative,pass probability 0.50,0.0,0.126015,0.126015,0.375485,0.0,0.375485
+"reduced 3 designs 2,1",alternative,pass probability 0.50,0.3,0.149875,0.149875,0.350145,0.0,0.350145
+"reduced 3 designs 2,1",alternative,pass probability 0.50,0.6,0.17671,0.17671,0.323915,0.0,0.323915
+"reduced 3 designs 2,1",alternative,pass probability 0.75,0.0,0.42235,0.42235,0.70225,0.0,0.70225
+"reduced 3 designs 2,1",alternative,pass probability 0.75,0.3,0.44637,0.44637,0.678585,0.0,0.678585
+"reduced 3 designs 2,1",alternative,pass probability 0.75,0.6,0.475885,0.475885,0.649305,0.0,0.649305

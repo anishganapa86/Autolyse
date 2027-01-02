@@ -1,0 +1,1505 @@
+note: git could not confirm the tag signature here; run: git tag -v foodarm-protocol-v1-f1-f3
+protocol: foodarm-protocol-v1-f1-f3  object 1c15fcd94e265dd422241c5f9dba65972209aee3  commit d5bff77744c1e564334f82b1ccde32aefe0dd890
+          docs/design_arm_protocol.md  0856e825c55343536b8f2bcd735634a68c5994eec5166ea2c6fcbed85504397d
+settings: canonical  structures/rec_9dgx_nowat_h.pdb  results/zn_term/box_mid18.txt  configs/score_zn_w050.txt  --cnn-scoring none  exhaustiveness 8  modes 9
+series:   parts designs controls random    seeds: 0 1 2 3 4    molecules over all series: 4010
+estimate: about 22 h at 4 s per ligand per seed on one machine
+
+gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+receptor: structures/rec_9dgx_nowat_h.pdb
+ligands: 33 total, 0 already done, 33 to run
+[1/33] Z01                          ok           1.6s  cnn_aff None  (eta 0:00:51)
+[2/33] Z02                          ok           1.3s  cnn_aff None  (eta 0:00:45)
+[3/33] Z03                          ok           1.9s  cnn_aff None  (eta 0:00:48)
+[4/33] Z04                          ok           1.4s  cnn_aff None  (eta 0:00:45)
+[5/33] Z05                          ok           1.1s  cnn_aff None  (eta 0:00:40)
+[6/33] Z06                          ok           1.1s  cnn_aff None  (eta 0:00:37)
+[7/33] Z07                          ok           1.6s  cnn_aff None  (eta 0:00:37)
+[8/33] Z08                          ok           1.2s  cnn_aff None  (eta 0:00:35)
+[9/33] Z09                          ok           1.2s  cnn_aff None  (eta 0:00:33)
+[10/33] Z10                          ok           1.1s  cnn_aff None  (eta 0:00:31)
+[11/33] Z11                          ok           1.4s  cnn_aff None  (eta 0:00:29)
+[12/33] Z15                          ok           2.0s  cnn_aff None  (eta 0:00:29)
+[13/33] F01                          ok           1.3s  cnn_aff None  (eta 0:00:28)
+[14/33] F02                          ok           1.3s  cnn_aff None  (eta 0:00:26)
+[15/33] F03                          ok           1.5s  cnn_aff None  (eta 0:00:25)
+[16/33] F04                          ok           1.4s  cnn_aff None  (eta 0:00:23)
+[17/33] F05                          ok           1.4s  cnn_aff None  (eta 0:00:22)
+[18/33] F06                          ok           1.1s  cnn_aff None  (eta 0:00:20)
+[19/33] F07                          ok           1.4s  cnn_aff None  (eta 0:00:19)
+[20/33] F08                          ok           1.2s  cnn_aff None  (eta 0:00:17)
+[21/33] F09                          ok           2.8s  cnn_aff None  (eta 0:00:17)
+[22/33] F10                          ok           1.6s  cnn_aff None  (eta 0:00:15)
+[23/33] F11                          ok           1.7s  cnn_aff None  (eta 0:00:14)
+[24/33] F12                          ok           2.0s  cnn_aff None  (eta 0:00:13)
+[25/33] L01                          ok           1.1s  cnn_aff None  (eta 0:00:11)
+[26/33] L02                          ok           1.1s  cnn_aff None  (eta 0:00:10)
+[27/33] L03                          ok           1.0s  cnn_aff None  (eta 0:00:08)
+[28/33] L04                          ok           1.3s  cnn_aff None  (eta 0:00:07)
+[29/33] L05                          ok           1.2s  cnn_aff None  (eta 0:00:05)
+[30/33] L06                          ok           1.1s  cnn_aff None  (eta 0:00:04)
+[31/33] L07                          ok           1.1s  cnn_aff None  (eta 0:00:02)
+[32/33] L08                          ok           1.4s  cnn_aff None  (eta 0:00:01)
+[33/33] L09                          ok           1.6s  cnn_aff None  (eta 0:00:00)
+
+this session: 33 ligands in 0:00:46
+mean 1.4s per ligand, about 2551 ligands per hour
+results.csv: 33 ok, 0 not ok
+wrote results/foodarm_parts_s0/amiE/results.csv
+parts seed 0 docked in 42 s
+target           ligand                        top   allpose   elem   nZn
+amiE             00001_Z01                   5.611     2.202      O     1
+amiE             00002_Z02                   2.196     2.195      O     1
+amiE             00003_Z03                   2.158     2.131      O     1
+amiE             00004_Z04                   2.203     2.199      O     1
+amiE             00005_Z05                   2.196     2.193      O     1
+amiE             00006_Z06                   2.207     2.201      O     1
+amiE             00007_Z07                   2.474     2.111      O     1
+amiE             00008_Z08                   2.211     2.200      O     1
+amiE             00009_Z09                   5.393     4.690      O     1
+amiE             00010_Z10                   5.611     2.600      O     1
+amiE             00011_Z11                   6.749     5.647      O     1
+amiE             00012_Z15                   2.196     2.170      O     1
+amiE             00013_F01                   7.479     5.171      O     1
+amiE             00014_F02                   4.465     4.465      O     1
+amiE             00015_F03                   4.874     3.408      O     1
+amiE             00016_F04                   5.054     4.236      O     1
+amiE             00017_F05                   4.129     2.211      O     1
+amiE             00018_F06                   5.548     4.652      O     1
+amiE             00019_F07                   5.088     2.203      O     1
+amiE             00020_F08                   4.567     2.202      O     1
+amiE             00021_F09                   2.205     2.195      O     1
+amiE             00022_F10                   2.195     2.195      O     1
+amiE             00023_F11                   2.400     2.135      O     1
+amiE             00024_F12                   2.446     2.160      O     1
+amiE             00025_L01                   2.196     2.196      O     1
+amiE             00026_L02                   2.205     2.196      O     1
+amiE             00027_L03                   2.203     2.203      O     1
+amiE             00028_L04                   5.533     2.476      O     1
+amiE             00029_L05                   5.564     2.202      O     1
+amiE             00030_L06                   2.183     2.165      O     1
+amiE             00031_L07                   2.159     2.159      O     1
+amiE             00032_L08                   2.435     2.240      O     1
+amiE             00033_L09                   2.238     2.159      O     1
+
+wrote results/foodarm_parts_s0/distances.csv
+wrote results/foodarm_parts_s0/amiE/provenance.json: 33 ligands, status {'ok': 33}, gnina gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+receptor: structures/rec_9dgx_nowat_h.pdb
+ligands: 33 total, 0 already done, 33 to run
+[1/33] Z01                          ok           1.4s  cnn_aff None  (eta 0:00:43)
+[2/33] Z02                          ok           1.3s  cnn_aff None  (eta 0:00:42)
+[3/33] Z03                          ok           2.1s  cnn_aff None  (eta 0:00:48)
+[4/33] Z04                          ok           1.4s  cnn_aff None  (eta 0:00:45)
+[5/33] Z05                          ok           1.1s  cnn_aff None  (eta 0:00:40)
+[6/33] Z06                          ok           1.1s  cnn_aff None  (eta 0:00:37)
+[7/33] Z07                          ok           1.6s  cnn_aff None  (eta 0:00:36)
+[8/33] Z08                          ok           1.2s  cnn_aff None  (eta 0:00:34)
+[9/33] Z09                          ok           1.2s  cnn_aff None  (eta 0:00:33)
+[10/33] Z10                          ok           1.1s  cnn_aff None  (eta 0:00:31)
+[11/33] Z11                          ok           1.2s  cnn_aff None  (eta 0:00:29)
+[12/33] Z15                          ok           1.8s  cnn_aff None  (eta 0:00:29)
+[13/33] F01                          ok           1.3s  cnn_aff None  (eta 0:00:27)
+[14/33] F02                          ok           1.2s  cnn_aff None  (eta 0:00:25)
+[15/33] F03                          ok           1.4s  cnn_aff None  (eta 0:00:24)
+[16/33] F04                          ok           1.3s  cnn_aff None  (eta 0:00:23)
+[17/33] F05                          ok           1.3s  cnn_aff None  (eta 0:00:21)
+[18/33] F06                          ok           1.1s  cnn_aff None  (eta 0:00:20)
+[19/33] F07                          ok           1.4s  cnn_aff None  (eta 0:00:18)
+[20/33] F08                          ok           1.2s  cnn_aff None  (eta 0:00:17)
+[21/33] F09                          ok           2.7s  cnn_aff None  (eta 0:00:16)
+[22/33] F10                          ok           1.6s  cnn_aff None  (eta 0:00:15)
+[23/33] F11                          ok           1.7s  cnn_aff None  (eta 0:00:14)
+[24/33] F12                          ok           1.8s  cnn_aff None  (eta 0:00:13)
+[25/33] L01                          ok           1.1s  cnn_aff None  (eta 0:00:11)
+[26/33] L02                          ok           1.0s  cnn_aff None  (eta 0:00:09)
+[27/33] L03                          ok           1.0s  cnn_aff None  (eta 0:00:08)
+[28/33] L04                          ok           1.2s  cnn_aff None  (eta 0:00:06)
+[29/33] L05                          ok           1.2s  cnn_aff None  (eta 0:00:05)
+[30/33] L06                          ok           1.1s  cnn_aff None  (eta 0:00:04)
+[31/33] L07                          ok           1.1s  cnn_aff None  (eta 0:00:02)
+[32/33] L08                          ok           1.3s  cnn_aff None  (eta 0:00:01)
+[33/33] L09                          ok           1.5s  cnn_aff None  (eta 0:00:00)
+
+this session: 33 ligands in 0:00:45
+mean 1.4s per ligand, about 2626 ligands per hour
+results.csv: 33 ok, 0 not ok
+wrote results/foodarm_parts_s1/amiE/results.csv
+parts seed 1 docked in 42 s
+target           ligand                        top   allpose   elem   nZn
+amiE             00001_Z01                   5.647     2.199      O     1
+amiE             00002_Z02                   2.197     2.191      O     1
+amiE             00003_Z03                   5.115     2.156      O     1
+amiE             00004_Z04                   2.203     2.188      O     1
+amiE             00005_Z05                   2.196     2.196      O     1
+amiE             00006_Z06                   2.206     2.205      O     1
+amiE             00007_Z07                   2.457     2.204      O     1
+amiE             00008_Z08                   2.196     2.142      O     1
+amiE             00009_Z09                   5.525     4.585      O     1
+amiE             00010_Z10                   5.589     2.449      O     1
+amiE             00011_Z11                   6.762     5.487      O     1
+amiE             00012_Z15                   2.170     2.135      O     1
+amiE             00013_F01                   7.443     5.192      O     1
+amiE             00014_F02                   4.442     4.442      O     1
+amiE             00015_F03                   4.916     3.432      O     1
+amiE             00016_F04                   5.052     5.052      O     1
+amiE             00017_F05                   4.141     2.196      O     1
+amiE             00018_F06                   5.550     4.670      O     1
+amiE             00019_F07                   5.106     2.196      O     1
+amiE             00020_F08                   4.461     2.201      O     1
+amiE             00021_F09                   2.203     2.202      O     1
+amiE             00022_F10                   2.193     2.193      O     1
+amiE             00023_F11                   2.205     2.167      O     1
+amiE             00024_F12                   2.443     2.203      O     1
+amiE             00025_L01                   2.195     2.195      O     1
+amiE             00026_L02                   2.202     2.195      O     1
+amiE             00027_L03                   2.200     2.165      O     1
+amiE             00028_L04                   5.432     2.204      O     1
+amiE             00029_L05                   5.543     2.199      O     1
+amiE             00030_L06                   2.192     2.192      O     1
+amiE             00031_L07                   2.253     2.168      O     1
+amiE             00032_L08                   2.203     2.202      O     1
+amiE             00033_L09                   4.349     2.206      O     1
+
+wrote results/foodarm_parts_s1/distances.csv
+wrote results/foodarm_parts_s1/amiE/provenance.json: 33 ligands, status {'ok': 33}, gnina gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+receptor: structures/rec_9dgx_nowat_h.pdb
+ligands: 33 total, 0 already done, 33 to run
+[1/33] Z01                          ok           1.3s  cnn_aff None  (eta 0:00:42)
+[2/33] Z02                          ok           1.3s  cnn_aff None  (eta 0:00:40)
+[3/33] Z03                          ok           1.8s  cnn_aff None  (eta 0:00:44)
+[4/33] Z04                          ok           1.3s  cnn_aff None  (eta 0:00:41)
+[5/33] Z05                          ok           1.1s  cnn_aff None  (eta 0:00:38)
+[6/33] Z06                          ok           1.1s  cnn_aff None  (eta 0:00:35)
+[7/33] Z07                          ok           1.6s  cnn_aff None  (eta 0:00:35)
+[8/33] Z08                          ok           1.2s  cnn_aff None  (eta 0:00:33)
+[9/33] Z09                          ok           1.2s  cnn_aff None  (eta 0:00:31)
+[10/33] Z10                          ok           1.1s  cnn_aff None  (eta 0:00:29)
+[11/33] Z11                          ok           1.2s  cnn_aff None  (eta 0:00:28)
+[12/33] Z15                          ok           1.8s  cnn_aff None  (eta 0:00:28)
+[13/33] F01                          ok           1.2s  cnn_aff None  (eta 0:00:26)
+[14/33] F02                          ok           1.2s  cnn_aff None  (eta 0:00:25)
+[15/33] F03                          ok           1.4s  cnn_aff None  (eta 0:00:23)
+[16/33] F04                          ok           1.3s  cnn_aff None  (eta 0:00:22)
+[17/33] F05                          ok           1.3s  cnn_aff None  (eta 0:00:21)
+[18/33] F06                          ok           1.1s  cnn_aff None  (eta 0:00:19)
+[19/33] F07                          ok           1.4s  cnn_aff None  (eta 0:00:18)
+[20/33] F08                          ok           1.2s  cnn_aff None  (eta 0:00:17)
+[21/33] F09                          ok           2.6s  cnn_aff None  (eta 0:00:16)
+[22/33] F10                          ok           1.5s  cnn_aff None  (eta 0:00:15)
+[23/33] F11                          ok           1.7s  cnn_aff None  (eta 0:00:13)
+[24/33] F12                          ok           1.8s  cnn_aff None  (eta 0:00:12)
+[25/33] L01                          ok           1.1s  cnn_aff None  (eta 0:00:11)
+[26/33] L02                          ok           1.1s  cnn_aff None  (eta 0:00:09)
+[27/33] L03                          ok           0.9s  cnn_aff None  (eta 0:00:08)
+[28/33] L04                          ok           1.3s  cnn_aff None  (eta 0:00:06)
+[29/33] L05                          ok           1.2s  cnn_aff None  (eta 0:00:05)
+[30/33] L06                          ok           1.1s  cnn_aff None  (eta 0:00:04)
+[31/33] L07                          ok           1.1s  cnn_aff None  (eta 0:00:02)
+[32/33] L08                          ok           1.3s  cnn_aff None  (eta 0:00:01)
+[33/33] L09                          ok           1.6s  cnn_aff None  (eta 0:00:00)
+
+this session: 33 ligands in 0:00:44
+mean 1.4s per ligand, about 2664 ligands per hour
+results.csv: 33 ok, 0 not ok
+wrote results/foodarm_parts_s2/amiE/results.csv
+parts seed 2 docked in 35 s
+target           ligand                        top   allpose   elem   nZn
+amiE             00001_Z01                   4.723     4.614      O     1
+amiE             00002_Z02                   5.231     2.196      O     1
+amiE             00003_Z03                   2.216     2.160      O     1
+amiE             00004_Z04                   2.204     2.146      O     1
+amiE             00005_Z05                   2.198     2.198      O     1
+amiE             00006_Z06                   2.201     2.201      O     1
+amiE             00007_Z07                   2.477     2.194      O     1
+amiE             00008_Z08                   2.201     2.201      O     1
+amiE             00009_Z09                   6.267     2.188      O     1
+amiE             00010_Z10                   5.595     2.205      O     1
+amiE             00011_Z11                   6.718     5.494      O     1
+amiE             00012_Z15                   2.204     2.119      O     1
+amiE             00013_F01                   7.510     5.084      O     1
+amiE             00014_F02                   4.523     3.904      O     1
+amiE             00015_F03                   8.162     2.132      O     1
+amiE             00016_F04                   5.044     4.916      O     1
+amiE             00017_F05                   4.148     2.167      O     1
+amiE             00018_F06                   5.542     4.669      O     1
+amiE             00019_F07                   5.109     2.185      O     1
+amiE             00020_F08                   4.516     2.188      O     1
+amiE             00021_F09                   2.196     2.156      O     1
+amiE             00022_F10                   2.185     2.140      O     1
+amiE             00023_F11                   2.385     2.137      O     1
+amiE             00024_F12                   2.412     2.201      O     1
+amiE             00025_L01                   2.195     2.190      O     1
+amiE             00026_L02                   2.199     2.194      O     1
+amiE             00027_L03                   2.201     2.201      O     1
+amiE             00028_L04                   5.353     2.201      O     1
+amiE             00029_L05                   5.559     2.203      O     1
+amiE             00030_L06                   2.192     2.192      O     1
+amiE             00031_L07                   2.226     2.200      O     1
+amiE             00032_L08                   2.167     2.167      O     1
+amiE             00033_L09                   2.200     2.186      O     1
+
+wrote results/foodarm_parts_s2/distances.csv
+wrote results/foodarm_parts_s2/amiE/provenance.json: 33 ligands, status {'ok': 33}, gnina gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+receptor: structures/rec_9dgx_nowat_h.pdb
+ligands: 33 total, 0 already done, 33 to run
+[1/33] Z01                          ok           1.3s  cnn_aff None  (eta 0:00:40)
+[2/33] Z02                          ok           1.3s  cnn_aff None  (eta 0:00:39)
+[3/33] Z03                          ok           1.8s  cnn_aff None  (eta 0:00:43)
+[4/33] Z04                          ok           1.4s  cnn_aff None  (eta 0:00:41)
+[5/33] Z05                          ok           1.1s  cnn_aff None  (eta 0:00:38)
+[6/33] Z06                          ok           1.0s  cnn_aff None  (eta 0:00:35)
+[7/33] Z07                          ok           1.6s  cnn_aff None  (eta 0:00:35)
+[8/33] Z08                          ok           1.2s  cnn_aff None  (eta 0:00:33)
+[9/33] Z09                          ok           1.2s  cnn_aff None  (eta 0:00:31)
+[10/33] Z10                          ok           1.1s  cnn_aff None  (eta 0:00:29)
+[11/33] Z11                          ok           1.2s  cnn_aff None  (eta 0:00:28)
+[12/33] Z15                          ok           1.8s  cnn_aff None  (eta 0:00:27)
+[13/33] F01                          ok           1.2s  cnn_aff None  (eta 0:00:26)
+[14/33] F02                          ok           1.2s  cnn_aff None  (eta 0:00:24)
+[15/33] F03                          ok           1.4s  cnn_aff None  (eta 0:00:23)
+[16/33] F04                          ok           1.3s  cnn_aff None  (eta 0:00:22)
+[17/33] F05                          ok           1.4s  cnn_aff None  (eta 0:00:21)
+[18/33] F06                          ok           1.1s  cnn_aff None  (eta 0:00:19)
+[19/33] F07                          ok           1.4s  cnn_aff None  (eta 0:00:18)
+[20/33] F08                          ok           1.2s  cnn_aff None  (eta 0:00:17)
+[21/33] F09                          ok           2.6s  cnn_aff None  (eta 0:00:16)
+[22/33] F10                          ok           1.6s  cnn_aff None  (eta 0:00:15)
+[23/33] F11                          ok           1.7s  cnn_aff None  (eta 0:00:13)
+[24/33] F12                          ok           1.8s  cnn_aff None  (eta 0:00:12)
+[25/33] L01                          ok           1.1s  cnn_aff None  (eta 0:00:11)
+[26/33] L02                          ok           1.0s  cnn_aff None  (eta 0:00:09)
+[27/33] L03                          ok           0.9s  cnn_aff None  (eta 0:00:08)
+[28/33] L04                          ok           1.2s  cnn_aff None  (eta 0:00:06)
+[29/33] L05                          ok           1.2s  cnn_aff None  (eta 0:00:05)
+[30/33] L06                          ok           1.1s  cnn_aff None  (eta 0:00:04)
+[31/33] L07                          ok           1.1s  cnn_aff None  (eta 0:00:02)
+[32/33] L08                          ok           1.3s  cnn_aff None  (eta 0:00:01)
+[33/33] L09                          ok           1.5s  cnn_aff None  (eta 0:00:00)
+
+this session: 33 ligands in 0:00:44
+mean 1.3s per ligand, about 2673 ligands per hour
+results.csv: 33 ok, 0 not ok
+wrote results/foodarm_parts_s3/amiE/results.csv
+parts seed 3 docked in 41 s
+target           ligand                        top   allpose   elem   nZn
+amiE             00001_Z01                   5.599     2.168      O     1
+amiE             00002_Z02                   2.195     2.195      O     1
+amiE             00003_Z03                   5.261     2.128      O     1
+amiE             00004_Z04                   2.203     2.198      O     1
+amiE             00005_Z05                   2.196     2.195      O     1
+amiE             00006_Z06                   2.205     2.200      O     1
+amiE             00007_Z07                   2.478     2.184      O     1
+amiE             00008_Z08                   2.185     2.185      O     1
+amiE             00009_Z09                   5.528     2.206      O     1
+amiE             00010_Z10                   5.603     2.540      O     1
+amiE             00011_Z11                   6.716     4.905      O     1
+amiE             00012_Z15                   2.178     2.122      O     1
+amiE             00013_F01                   7.499     5.172      O     1
+amiE             00014_F02                   4.454     4.454      O     1
+amiE             00015_F03                   4.855     2.146      O     1
+amiE             00016_F04                   5.056     2.196      O     1
+amiE             00017_F05                   4.069     2.188      O     1
+amiE             00018_F06                   5.517     4.659      O     1
+amiE             00019_F07                   5.093     2.180      O     1
+amiE             00020_F08                   4.488     2.185      O     1
+amiE             00021_F09                   2.204     2.146      O     1
+amiE             00022_F10                   2.191     2.191      O     1
+amiE             00023_F11                   2.391     2.178      O     1
+amiE             00024_F12                   2.438     2.129      O     1
+amiE             00025_L01                   2.196     2.196      O     1
+amiE             00026_L02                   2.205     2.202      O     1
+amiE             00027_L03                   2.203     2.203      O     1
+amiE             00028_L04                   4.937     2.191      O     1
+amiE             00029_L05                   5.539     2.206      O     1
+amiE             00030_L06                   2.187     2.187      O     1
+amiE             00031_L07                   2.193     2.193      O     1
+amiE             00032_L08                   2.195     2.195      O     1
+amiE             00033_L09                   2.207     2.144      O     1
+
+wrote results/foodarm_parts_s3/distances.csv
+wrote results/foodarm_parts_s3/amiE/provenance.json: 33 ligands, status {'ok': 33}, gnina gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+receptor: structures/rec_9dgx_nowat_h.pdb
+ligands: 33 total, 0 already done, 33 to run
+[1/33] Z01                          ok           1.3s  cnn_aff None  (eta 0:00:41)
+[2/33] Z02                          ok           1.3s  cnn_aff None  (eta 0:00:40)
+[3/33] Z03                          ok           1.8s  cnn_aff None  (eta 0:00:44)
+[4/33] Z04                          ok           1.3s  cnn_aff None  (eta 0:00:41)
+[5/33] Z05                          ok           1.1s  cnn_aff None  (eta 0:00:38)
+[6/33] Z06                          ok           1.1s  cnn_aff None  (eta 0:00:35)
+[7/33] Z07                          ok           1.6s  cnn_aff None  (eta 0:00:35)
+[8/33] Z08                          ok           1.2s  cnn_aff None  (eta 0:00:33)
+[9/33] Z09                          ok           1.2s  cnn_aff None  (eta 0:00:31)
+[10/33] Z10                          ok           1.1s  cnn_aff None  (eta 0:00:29)
+[11/33] Z11                          ok           1.2s  cnn_aff None  (eta 0:00:28)
+[12/33] Z15                          ok           1.9s  cnn_aff None  (eta 0:00:28)
+[13/33] F01                          ok           1.2s  cnn_aff None  (eta 0:00:26)
+[14/33] F02                          ok           1.2s  cnn_aff None  (eta 0:00:25)
+[15/33] F03                          ok           1.4s  cnn_aff None  (eta 0:00:23)
+[16/33] F04                          ok           1.3s  cnn_aff None  (eta 0:00:22)
+[17/33] F05                          ok           1.4s  cnn_aff None  (eta 0:00:21)
+[18/33] F06                          ok           1.1s  cnn_aff None  (eta 0:00:19)
+[19/33] F07                          ok           1.4s  cnn_aff None  (eta 0:00:18)
+[20/33] F08                          ok           1.2s  cnn_aff None  (eta 0:00:17)
+[21/33] F09                          ok           2.7s  cnn_aff None  (eta 0:00:16)
+[22/33] F10                          ok           1.6s  cnn_aff None  (eta 0:00:15)
+[23/33] F11                          ok           1.8s  cnn_aff None  (eta 0:00:14)
+[24/33] F12                          ok           1.9s  cnn_aff None  (eta 0:00:12)
+[25/33] L01                          ok           1.1s  cnn_aff None  (eta 0:00:11)
+[26/33] L02                          ok           1.0s  cnn_aff None  (eta 0:00:09)
+[27/33] L03                          ok           0.9s  cnn_aff None  (eta 0:00:08)
+[28/33] L04                          ok           1.3s  cnn_aff None  (eta 0:00:06)
+[29/33] L05                          ok           1.2s  cnn_aff None  (eta 0:00:05)
+[30/33] L06                          ok           1.1s  cnn_aff None  (eta 0:00:04)
+[31/33] L07                          ok           1.1s  cnn_aff None  (eta 0:00:02)
+[32/33] L08                          ok           1.4s  cnn_aff None  (eta 0:00:01)
+[33/33] L09                          ok           1.6s  cnn_aff None  (eta 0:00:00)
+
+this session: 33 ligands in 0:00:45
+mean 1.4s per ligand, about 2642 ligands per hour
+results.csv: 33 ok, 0 not ok
+wrote results/foodarm_parts_s4/amiE/results.csv
+parts seed 4 docked in 41 s
+target           ligand                        top   allpose   elem   nZn
+amiE             00001_Z01                   5.592     2.190      O     1
+amiE             00002_Z02                   2.196     2.196      O     1
+amiE             00003_Z03                   2.186     2.163      O     1
+amiE             00004_Z04                   2.204     2.200      O     1
+amiE             00005_Z05                   2.197     2.195      O     1
+amiE             00006_Z06                   2.205     2.201      O     1
+amiE             00007_Z07                   2.440     2.200      O     1
+amiE             00008_Z08                   2.178     2.178      O     1
+amiE             00009_Z09                   5.527     4.460      O     1
+amiE             00010_Z10                   5.619     5.534      O     1
+amiE             00011_Z11                   6.751     5.496      O     1
+amiE             00012_Z15                   2.196     2.196      O     1
+amiE             00013_F01                   7.476     5.224      O     1
+amiE             00014_F02                   4.515     4.339      O     1
+amiE             00015_F03                   4.911     2.123      O     1
+amiE             00016_F04                   5.044     5.044      O     1
+amiE             00017_F05                   4.184     2.107      O     1
+amiE             00018_F06                   5.561     4.659      O     1
+amiE             00019_F07                   5.118     2.188      O     1
+amiE             00020_F08                   4.481     2.204      O     1
+amiE             00021_F09                   2.286     2.163      O     1
+amiE             00022_F10                   2.131     2.131      O     1
+amiE             00023_F11                   2.204     2.180      O     1
+amiE             00024_F12                   2.437     2.194      O     1
+amiE             00025_L01                   2.196     2.195      O     1
+amiE             00026_L02                   2.197     2.197      O     1
+amiE             00027_L03                   2.200     2.194      O     1
+amiE             00028_L04                   5.350     2.165      O     1
+amiE             00029_L05                   5.553     2.205      O     1
+amiE             00030_L06                   2.189     2.157      O     1
+amiE             00031_L07                   2.224     2.195      O     1
+amiE             00032_L08                   2.432     2.200      O     1
+amiE             00033_L09                   2.218     2.194      O     1
+
+wrote results/foodarm_parts_s4/distances.csv
+wrote results/foodarm_parts_s4/amiE/provenance.json: 33 ligands, status {'ok': 33}, gnina gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+series parts done
+next: python scripts/gate_set.py --name foodarm_parts --pose-root 'results/foodarm_parts_s{seed}' --geometry library/foodarm_series/foodarm_parts_3d.sdf --out results/foodarm_d5/gate_parts.csv
+gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+receptor: structures/rec_9dgx_nowat_h.pdb
+ligands: 544 total, 0 already done, 544 to run
+[1/544] D0001                        ok           2.6s  cnn_aff None  (eta 0:23:48)
+[2/544] D0001-R10                    ok           3.3s  cnn_aff None  (eta 0:26:41)
+[3/544] D0001-R11                    ok           3.9s  cnn_aff None  (eta 0:29:25)
+[4/544] D0001-R12                    ok           3.3s  cnn_aff None  (eta 0:29:32)
+[5/544] D0001-R13                    ok           3.3s  cnn_aff None  (eta 0:29:33)
+[6/544] D0002                        ok           2.8s  cnn_aff None  (eta 0:28:48)
+[7/544] D0002-R02                    ok           3.4s  cnn_aff None  (eta 0:28:57)
+[8/544] D0002-R09                    ok           3.9s  cnn_aff None  (eta 0:29:40)
+[9/544] D0002-R19                    ok           3.7s  cnn_aff None  (eta 0:29:59)
+[10/544] D0003                        ok           3.4s  cnn_aff None  (eta 0:29:59)
+[11/544] D0003-R04                    ok           4.2s  cnn_aff None  (eta 0:30:37)
+[12/544] D0003-R05                    ok           4.4s  cnn_aff None  (eta 0:31:16)
+[13/544] D0003-R06                    ok           4.1s  cnn_aff None  (eta 0:31:36)
+[14/544] D0003-R08                    ok           4.0s  cnn_aff None  (eta 0:31:50)
+[15/544] D0003-R15                    ok           3.3s  cnn_aff None  (eta 0:31:35)
+[16/544] D0004                        ok           2.8s  cnn_aff None  (eta 0:31:06)
+[17/544] D0004-R01                    ok           3.2s  cnn_aff None  (eta 0:30:54)
+[18/544] D0004-R11                    ok           2.9s  cnn_aff None  (eta 0:30:33)
+[19/544] D0004-R16                    ok           3.8s  cnn_aff None  (eta 0:30:38)
+[20/544] D0005                        ok           3.1s  cnn_aff None  (eta 0:30:25)
+[21/544] D0005-R06                    ok           4.7s  cnn_aff None  (eta 0:30:50)
+[22/544] D0006                        ok           3.2s  cnn_aff None  (eta 0:30:38)
+[23/544] D0006-R04                    ok           4.0s  cnn_aff None  (eta 0:30:46)
+[24/544] D0006-R09                    ok           4.4s  cnn_aff None  (eta 0:31:01)
+[25/544] D0006-R10                    ok           3.5s  cnn_aff None  (eta 0:30:56)
+[26/544] D0006-R11                    ok           3.9s  cnn_aff None  (eta 0:30:59)
+[27/544] D0006-R12                    ok           3.6s  cnn_aff None  (eta 0:30:55)
+[28/544] D0006-R14                    ok           4.6s  cnn_aff None  (eta 0:31:10)
+[29/544] D0007                        ok           3.6s  cnn_aff None  (eta 0:31:06)
+[30/544] D0007-R04                    ok           4.2s  cnn_aff None  (eta 0:31:11)
+[31/544] D0007-R09                    ok           3.8s  cnn_aff None  (eta 0:31:10)
+[32/544] D0007-R14                    ok           4.4s  cnn_aff None  (eta 0:31:18)
+[33/544] D0007-R18                    ok           4.9s  cnn_aff None  (eta 0:31:33)
+[34/544] D0008                        ok           3.6s  cnn_aff None  (eta 0:31:28)
+[35/544] D0008-R07                    ok           4.5s  cnn_aff None  (eta 0:31:37)
+[36/544] D0008-R12                    ok           5.2s  cnn_aff None  (eta 0:31:54)
+[37/544] D0009                        ok           3.7s  cnn_aff None  (eta 0:31:50)
+[38/544] D0009-R11                    ok           5.2s  cnn_aff None  (eta 0:32:05)
+[39/544] D0010                        ok           5.3s  cnn_aff None  (eta 0:32:21)
+[40/544] D0010-R07                    ok           6.0s  cnn_aff None  (eta 0:32:44)
+[41/544] D0010-R14                    ok           7.2s  cnn_aff None  (eta 0:33:20)
+[42/544] D0010-R17                    ok           6.6s  cnn_aff None  (eta 0:33:48)
+[43/544] D0010-R19                    ok           6.1s  cnn_aff None  (eta 0:34:09)
+[44/544] D0011                        ok           5.5s  cnn_aff None  (eta 0:34:21)
+[45/544] D0011-R01                    ok           6.8s  cnn_aff None  (eta 0:34:46)
+[46/544] D0011-R03                    ok           6.9s  cnn_aff None  (eta 0:35:11)
+[47/544] D0011-R13                    ok           5.5s  cnn_aff None  (eta 0:35:20)
+[48/544] D0012                        ok           5.4s  cnn_aff None  (eta 0:35:28)
+[49/544] D0012-R02                    ok           5.5s  cnn_aff None  (eta 0:35:36)
+[50/544] D0012-R16                    ok           5.5s  cnn_aff None  (eta 0:35:43)
+[51/544] D0013                        ok           4.5s  cnn_aff None  (eta 0:35:41)
+[52/544] D0013-R17                    ok           4.9s  cnn_aff None  (eta 0:35:41)
+[53/544] D0014                        ok           4.6s  cnn_aff None  (eta 0:35:39)
+[54/544] D0014-R06                    ok           5.7s  cnn_aff None  (eta 0:35:47)
+[55/544] D0015                        ok           4.6s  cnn_aff None  (eta 0:35:44)
+[56/544] D0015-R05                    ok           5.5s  cnn_aff None  (eta 0:35:50)
+[57/544] D0015-R10                    ok           5.4s  cnn_aff None  (eta 0:35:54)
+[58/544] D0015-R15                    ok           5.1s  cnn_aff None  (eta 0:35:55)
+[59/544] D0015-R18                    ok           6.2s  cnn_aff None  (eta 0:36:05)
+[60/544] D0016                        ok           5.7s  cnn_aff None  (eta 0:36:11)
+[61/544] D0016-R04                    ok           6.8s  cnn_aff None  (eta 0:36:24)
+[62/544] D0016-R13                    ok           7.3s  cnn_aff None  (eta 0:36:41)
+[63/544] D0017                        ok           6.0s  cnn_aff None  (eta 0:36:47)
+[64/544] D0017-R05                    ok           6.7s  cnn_aff None  (eta 0:36:58)
+[65/544] D0018                        ok           5.9s  cnn_aff None  (eta 0:37:03)
+[66/544] D0018-R13                    ok           7.7s  cnn_aff None  (eta 0:37:21)
+[67/544] D0019                        ok           4.5s  cnn_aff None  (eta 0:37:15)
+[68/544] D0019-R12                    ok           6.1s  cnn_aff None  (eta 0:37:20)
+[69/544] D0019-R15                    ok           5.7s  cnn_aff None  (eta 0:37:22)
+[70/544] D0019-R18                    ok           5.2s  cnn_aff None  (eta 0:37:21)
+[71/544] D0020                        ok           4.9s  cnn_aff None  (eta 0:37:17)
+[72/544] D0020-R10                    ok           5.1s  cnn_aff None  (eta 0:37:15)
+[73/544] D0021                        ok           4.8s  cnn_aff None  (eta 0:37:11)
+[74/544] D0021-R01                    ok           4.1s  cnn_aff None  (eta 0:37:02)
+[75/544] D0021-R06                    ok           6.0s  cnn_aff None  (eta 0:37:05)
+[76/544] D0025                        ok           6.5s  cnn_aff None  (eta 0:37:11)
+[77/544] D0025-R19                    ok           6.2s  cnn_aff None  (eta 0:37:14)
+[78/544] D0026                        ok           6.6s  cnn_aff None  (eta 0:37:21)
+[79/544] D0027                        ok           6.9s  cnn_aff None  (eta 0:37:28)
+[80/544] D0027-R04                    ok           7.8s  cnn_aff None  (eta 0:37:41)
+[81/544] D0027-R12                    ok           6.9s  cnn_aff None  (eta 0:37:48)
+[82/544] D0028                        ok           7.0s  cnn_aff None  (eta 0:37:55)
+[83/544] D0028-R05                    ok           7.5s  cnn_aff None  (eta 0:38:04)
+[84/544] D0028-R14                    ok           7.2s  cnn_aff None  (eta 0:38:11)
+[85/544] D0029                        ok           7.0s  cnn_aff None  (eta 0:38:18)
+[86/544] D0029-R12                    ok           8.0s  cnn_aff None  (eta 0:38:29)
+[87/544] D0029-R13                    ok           8.0s  cnn_aff None  (eta 0:38:39)
+[88/544] D0030                        ok           7.1s  cnn_aff None  (eta 0:38:44)
+[89/544] D0030-R05                    ok           7.4s  cnn_aff None  (eta 0:38:51)
+[90/544] D0031                        ok           8.5s  cnn_aff None  (eta 0:39:03)
+[91/544] D0032                        ok          10.5s  cnn_aff None  (eta 0:39:24)
+[92/544] D0033                        ok           7.6s  cnn_aff None  (eta 0:39:31)
+[93/544] D0034                        ok           4.8s  cnn_aff None  (eta 0:39:23)
+[94/544] D0034-R04                    ok           7.0s  cnn_aff None  (eta 0:39:26)
+[95/544] D0034-R05                    ok           6.1s  cnn_aff None  (eta 0:39:25)
+[96/544] D0034-R15                    ok           7.0s  cnn_aff None  (eta 0:39:28)
+[97/544] D0034-R18                    ok           6.5s  cnn_aff None  (eta 0:39:28)
+[98/544] D0035                        ok           5.0s  cnn_aff None  (eta 0:39:21)
+[99/544] D0035-R07                    ok           6.4s  cnn_aff None  (eta 0:39:21)
+[100/544] D0035-R12                    ok           6.2s  cnn_aff None  (eta 0:39:19)
+[101/544] D0035-R16                    ok           6.0s  cnn_aff None  (eta 0:39:17)
+[102/544] D0036                        ok           3.9s  cnn_aff None  (eta 0:39:06)
+[103/544] D0036-R01                    ok           4.9s  cnn_aff None  (eta 0:38:59)
+[104/544] D0036-R03                    ok           5.5s  cnn_aff None  (eta 0:38:54)
+[105/544] D0036-R07                    ok           4.8s  cnn_aff None  (eta 0:38:47)
+[106/544] D0036-R14                    ok           6.1s  cnn_aff None  (eta 0:38:45)
+[107/544] D0036-R15                    ok           5.1s  cnn_aff None  (eta 0:38:39)
+[108/544] D0036-R17                    ok           5.5s  cnn_aff None  (eta 0:38:34)
+[109/544] D0037                        ok           3.9s  cnn_aff None  (eta 0:38:23)
+[110/544] D0038                        ok           5.1s  cnn_aff None  (eta 0:38:17)
+[111/544] D0038-R03                    ok           5.7s  cnn_aff None  (eta 0:38:13)
+[112/544] D0038-R18                    ok           6.4s  cnn_aff None  (eta 0:38:12)
+[113/544] D0039                        ok           5.6s  cnn_aff None  (eta 0:38:08)
+[114/544] D0039-R14                    ok           7.3s  cnn_aff None  (eta 0:38:10)
+[115/544] D0039-R16                    ok           6.8s  cnn_aff None  (eta 0:38:10)
+[116/544] D0039-R17                    ok           7.1s  cnn_aff None  (eta 0:38:12)
+[117/544] D0040                        ok           4.3s  cnn_aff None  (eta 0:38:03)
+[118/544] D0040-R09                    ok           4.9s  cnn_aff None  (eta 0:37:56)
+[119/544] D0041                        ok           4.5s  cnn_aff None  (eta 0:37:47)
+[120/544] D0041-R10                    ok           4.8s  cnn_aff None  (eta 0:37:40)
+[121/544] D0041-R13                    ok           4.8s  cnn_aff None  (eta 0:37:33)
+[122/544] D0044                        ok           5.7s  cnn_aff None  (eta 0:37:29)
+[123/544] D0044-R03                    ok           7.4s  cnn_aff None  (eta 0:37:31)
+[124/544] D0044-R08                    ok           6.1s  cnn_aff None  (eta 0:37:28)
+[125/544] D0044-R12                    ok           7.7s  cnn_aff None  (eta 0:37:31)
+[126/544] D0045                        ok           5.6s  cnn_aff None  (eta 0:37:26)
+[127/544] D0046                        ok           6.5s  cnn_aff None  (eta 0:37:24)
+[128/544] D0046-R02                    ok           7.5s  cnn_aff None  (eta 0:37:26)
+[129/544] D0046-R12                    ok           7.5s  cnn_aff None  (eta 0:37:27)
+[130/544] D0047                        ok           6.7s  cnn_aff None  (eta 0:37:26)
+[131/544] D0047-R02                    ok           6.8s  cnn_aff None  (eta 0:37:25)
+[132/544] D0047-R19                    ok           6.9s  cnn_aff None  (eta 0:37:24)
+[133/544] D0048                        ok           7.3s  cnn_aff None  (eta 0:37:24)
+[134/544] D0049                        ok           7.6s  cnn_aff None  (eta 0:37:25)
+[135/544] D0050                        ok           4.5s  cnn_aff None  (eta 0:37:17)
+[136/544] D0050-R04                    ok           6.8s  cnn_aff None  (eta 0:37:15)
+[137/544] D0050-R07                    ok           7.1s  cnn_aff None  (eta 0:37:15)
+[138/544] D0050-R12                    ok           7.2s  cnn_aff None  (eta 0:37:14)
+[139/544] D0050-R19                    ok           6.9s  cnn_aff None  (eta 0:37:13)
+[140/544] D0051                        ok           4.2s  cnn_aff None  (eta 0:37:04)
+[141/544] D0051-R01                    ok           6.6s  cnn_aff None  (eta 0:37:01)
+[142/544] D0051-R05                    ok           6.1s  cnn_aff None  (eta 0:36:57)
+[143/544] D0051-R16                    ok           6.5s  cnn_aff None  (eta 0:36:55)
+[144/544] D0052                        ok           5.1s  cnn_aff None  (eta 0:36:48)
+[145/544] D0052-R07                    ok           6.2s  cnn_aff None  (eta 0:36:44)
+[146/544] D0053                        ok           4.5s  cnn_aff None  (eta 0:36:36)
+[147/544] D0053-R03                    ok           6.6s  cnn_aff None  (eta 0:36:33)
+[148/544] D0053-R15                    ok           5.6s  cnn_aff None  (eta 0:36:28)
+[149/544] D0054                        ok           4.8s  cnn_aff None  (eta 0:36:21)
+[150/544] D0054-R03                    ok           5.5s  cnn_aff None  (eta 0:36:15)
+[151/544] D0054-R09                    ok           5.6s  cnn_aff None  (eta 0:36:10)
+[152/544] D0055                        ok           5.1s  cnn_aff None  (eta 0:36:03)
+[153/544] D0055-R03                    ok           6.7s  cnn_aff None  (eta 0:36:01)
+[154/544] D0055-R05                    ok           6.1s  cnn_aff None  (eta 0:35:57)
+[155/544] D0055-R08                    ok           5.5s  cnn_aff None  (eta 0:35:51)
+[156/544] D0055-R14                    ok           6.2s  cnn_aff None  (eta 0:35:47)
+[157/544] D0055-R16                    ok           7.2s  cnn_aff None  (eta 0:35:46)
+[158/544] D0055-R20                    ok           5.5s  cnn_aff None  (eta 0:35:40)
+[159/544] D0056                        ok           5.1s  cnn_aff None  (eta 0:35:34)
+[160/544] D0056-R08                    ok           6.2s  cnn_aff None  (eta 0:35:30)
+[161/544] D0057                        ok           5.8s  cnn_aff None  (eta 0:35:25)
+[162/544] D0057-R01                    ok           6.8s  cnn_aff None  (eta 0:35:22)
+[163/544] D0057-R02                    ok           6.2s  cnn_aff None  (eta 0:35:18)
+[164/544] D0057-R16                    ok           6.0s  cnn_aff None  (eta 0:35:14)
+[165/544] D0057-R17                    ok           6.8s  cnn_aff None  (eta 0:35:11)
+[166/544] D0058                        ok           6.0s  cnn_aff None  (eta 0:35:06)
+[167/544] D0058-R06                    ok           7.6s  cnn_aff None  (eta 0:35:05)
+[168/544] D0059                        ok           4.4s  cnn_aff None  (eta 0:34:57)
+[169/544] D0060                        ok           4.5s  cnn_aff None  (eta 0:34:49)
+[170/544] D0060-R02                    ok           5.6s  cnn_aff None  (eta 0:34:44)
+[171/544] D0060-R06                    ok           6.6s  cnn_aff None  (eta 0:34:40)
+[172/544] D0060-R11                    ok           5.8s  cnn_aff None  (eta 0:34:35)
+[173/544] D0061                        ok           5.3s  cnn_aff None  (eta 0:34:29)
+[174/544] D0061-R04                    ok           6.6s  cnn_aff None  (eta 0:34:26)
+[175/544] D0061-R13                    ok           6.1s  cnn_aff None  (eta 0:34:21)
+[176/544] D0062                        ok           5.0s  cnn_aff None  (eta 0:34:14)
+[177/544] D0062-R10                    ok           5.3s  cnn_aff None  (eta 0:34:08)
+[178/544] D0062-R18                    ok           7.1s  cnn_aff None  (eta 0:34:06)
+[179/544] D0063                        ok           5.3s  cnn_aff None  (eta 0:34:00)
+[180/544] D0063-R20                    ok           6.3s  cnn_aff None  (eta 0:33:55)
+[181/544] D0064                        ok           5.6s  cnn_aff None  (eta 0:33:50)
+[182/544] D0065                        ok           5.7s  cnn_aff None  (eta 0:33:44)
+[183/544] D0065-R01                    ok           6.5s  cnn_aff None  (eta 0:33:41)
+[184/544] D0065-R03                    ok           8.1s  cnn_aff None  (eta 0:33:40)
+[185/544] D0065-R04                    ok           7.2s  cnn_aff None  (eta 0:33:37)
+[186/544] D0066                        ok           6.5s  cnn_aff None  (eta 0:33:33)
+[187/544] D0066-R01                    ok           7.2s  cnn_aff None  (eta 0:33:31)
+[188/544] D0066-R12                    ok           7.1s  cnn_aff None  (eta 0:33:28)
+[189/544] D0067                        ok           6.4s  cnn_aff None  (eta 0:33:24)
+[190/544] D0067-R07                    ok           7.1s  cnn_aff None  (eta 0:33:21)
+[191/544] D0068                        ok           6.1s  cnn_aff None  (eta 0:33:16)
+[192/544] D0069                        ok           6.0s  cnn_aff None  (eta 0:33:11)
+[193/544] D0070                        ok           6.3s  cnn_aff None  (eta 0:33:07)
+[194/544] D0070-R06                    ok           7.1s  cnn_aff None  (eta 0:33:04)
+[195/544] D0070-R18                    ok           7.6s  cnn_aff None  (eta 0:33:01)
+[196/544] D0071                        ok           6.0s  cnn_aff None  (eta 0:32:56)
+[197/544] D0071-R19                    ok           8.7s  cnn_aff None  (eta 0:32:56)
+[198/544] D0072                        ok           7.5s  cnn_aff None  (eta 0:32:53)
+[199/544] D0073                        ok           7.3s  cnn_aff None  (eta 0:32:51)
+[200/544] D0073-R01                    ok           7.3s  cnn_aff None  (eta 0:32:48)
+[201/544] D0074                        ok           6.6s  cnn_aff None  (eta 0:32:43)
+[202/544] D0074-R10                    ok           7.4s  cnn_aff None  (eta 0:32:40)
+[203/544] D0074-R18                    ok           7.8s  cnn_aff None  (eta 0:32:38)
+[204/544] D0075                        ok           6.6s  cnn_aff None  (eta 0:32:34)
+[205/544] D0076                        ok           7.2s  cnn_aff None  (eta 0:32:31)
+[206/544] D0077                        ok           7.2s  cnn_aff None  (eta 0:32:27)
+[207/544] D0077-R02                    ok           8.2s  cnn_aff None  (eta 0:32:25)
+[208/544] D0078                        ok           6.9s  cnn_aff None  (eta 0:32:21)
+[209/544] D0079                        ok           6.9s  cnn_aff None  (eta 0:32:18)
+[210/544] D0080                        ok           7.8s  cnn_aff None  (eta 0:32:15)
+[211/544] D0080-R01                    ok           7.7s  cnn_aff None  (eta 0:32:12)
+[212/544] D0081                        ok           8.8s  cnn_aff None  (eta 0:32:11)
+[213/544] D0081-R12                    ok           8.1s  cnn_aff None  (eta 0:32:09)
+[214/544] D0082                        ok           7.7s  cnn_aff None  (eta 0:32:06)
+[215/544] D0083                        ok           8.7s  cnn_aff None  (eta 0:32:04)
+[216/544] D0084                        ok           8.7s  cnn_aff None  (eta 0:32:03)
+[217/544] D0085                        ok           8.5s  cnn_aff None  (eta 0:32:01)
+[218/544] D0086                        ok           6.7s  cnn_aff None  (eta 0:31:56)
+[219/544] D0087                        ok           6.6s  cnn_aff None  (eta 0:31:52)
+[220/544] D0088                        ok           6.9s  cnn_aff None  (eta 0:31:47)
+[221/544] D0089                        ok           6.9s  cnn_aff None  (eta 0:31:43)
+[222/544] D0090                        ok           9.6s  cnn_aff None  (eta 0:31:42)
+[223/544] D0091                        ok           8.4s  cnn_aff None  (eta 0:31:40)
+[224/544] D0092                        ok           7.1s  cnn_aff None  (eta 0:31:36)
+[225/544] D0092-R02                    ok           8.4s  cnn_aff None  (eta 0:31:33)
+[226/544] D0093                        ok           7.0s  cnn_aff None  (eta 0:31:29)
+[227/544] D0094                        ok           8.0s  cnn_aff None  (eta 0:31:26)
+[228/544] D0095                        ok           7.7s  cnn_aff None  (eta 0:31:22)
+[229/544] D0096                        ok           7.9s  cnn_aff None  (eta 0:31:19)
+[230/544] D0096-R06                    ok           7.6s  cnn_aff None  (eta 0:31:15)
+[231/544] D0097                        ok           8.2s  cnn_aff None  (eta 0:31:12)
+[232/544] D0098                        ok           8.8s  cnn_aff None  (eta 0:31:10)
+[233/544] D0099                        ok          10.7s  cnn_aff None  (eta 0:31:10)
+[234/544] D0100                        ok           8.6s  cnn_aff None  (eta 0:31:08)
+[235/544] D0101                        ok           9.6s  cnn_aff None  (eta 0:31:06)
+[236/544] D0102                        ok           9.9s  cnn_aff None  (eta 0:31:06)
+[237/544] D0103                        ok           9.8s  cnn_aff None  (eta 0:31:04)
+[238/544] D0104                        ok           2.8s  cnn_aff None  (eta 0:30:54)
+[239/544] D0104-R02                    ok           3.2s  cnn_aff None  (eta 0:30:44)
+[240/544] D0104-R05                    ok           3.3s  cnn_aff None  (eta 0:30:35)
+[241/544] D0106                        ok           2.7s  cnn_aff None  (eta 0:30:25)
+[242/544] D0110                        ok           3.0s  cnn_aff None  (eta 0:30:15)
+[243/544] D0112-R01                    ok           3.4s  cnn_aff None  (eta 0:30:05)
+[244/544] D0114                        ok           3.4s  cnn_aff None  (eta 0:29:56)
+[245/544] D0114-R02                    ok           3.3s  cnn_aff None  (eta 0:29:47)
+[246/544] D0114-R05                    ok           2.9s  cnn_aff None  (eta 0:29:37)
+[247/544] D0114-R20                    ok           3.3s  cnn_aff None  (eta 0:29:28)
+[248/544] D0116                        ok           3.8s  cnn_aff None  (eta 0:29:20)
+[249/544] D0122                        ok           5.6s  cnn_aff None  (eta 0:29:13)
+[250/544] D0123                        ok           5.6s  cnn_aff None  (eta 0:29:07)
+[251/544] D0123-R09                    ok           4.8s  cnn_aff None  (eta 0:29:00)
+[252/544] D0124                        ok           5.7s  cnn_aff None  (eta 0:28:53)
+[253/544] D0124-R02                    ok           5.8s  cnn_aff None  (eta 0:28:47)
+[254/544] D0128                        ok           4.7s  cnn_aff None  (eta 0:28:40)
+[255/544] D0129                        ok           4.4s  cnn_aff None  (eta 0:28:32)
+[256/544] D0129-R10                    ok           4.7s  cnn_aff None  (eta 0:28:25)
+[257/544] D0129-R14                    ok           4.3s  cnn_aff None  (eta 0:28:17)
+[258/544] D0130                        ok           4.6s  cnn_aff None  (eta 0:28:10)
+[259/544] D0130-R14                    ok           4.5s  cnn_aff None  (eta 0:28:02)
+[260/544] D0134                        ok           6.1s  cnn_aff None  (eta 0:27:57)
+[261/544] D0134-R05                    ok           6.4s  cnn_aff None  (eta 0:27:51)
+[262/544] D0135-R06                    ok           5.8s  cnn_aff None  (eta 0:27:45)
+[263/544] D0135-R09                    ok           6.7s  cnn_aff None  (eta 0:27:40)
+[264/544] D0136                        ok           6.0s  cnn_aff None  (eta 0:27:34)
+[265/544] D0152-R17                    ok           5.6s  cnn_aff None  (eta 0:27:28)
+[266/544] D0153                        ok           7.0s  cnn_aff None  (eta 0:27:23)
+[267/544] D0153-R14                    ok           6.0s  cnn_aff None  (eta 0:27:18)
+[268/544] D0154                        ok           6.3s  cnn_aff None  (eta 0:27:12)
+[269/544] D0154-R05                    ok           5.6s  cnn_aff None  (eta 0:27:06)
+[270/544] D0154-R07                    ok           5.6s  cnn_aff None  (eta 0:27:00)
+[271/544] D0159                        ok           8.1s  cnn_aff None  (eta 0:26:56)
+[272/544] D0164                        ok           8.3s  cnn_aff None  (eta 0:26:52)
+[273/544] D0165                        ok           8.0s  cnn_aff None  (eta 0:26:48)
+[274/544] D0166                        ok           7.6s  cnn_aff None  (eta 0:26:44)
+[275/544] D0170-R05                    ok           6.1s  cnn_aff None  (eta 0:26:38)
+[276/544] D0171                        ok           5.4s  cnn_aff None  (eta 0:26:32)
+[277/544] D0174                        ok           4.5s  cnn_aff None  (eta 0:26:24)
+[278/544] D0175                        ok           4.1s  cnn_aff None  (eta 0:26:17)
+[279/544] D0179                        ok           5.4s  cnn_aff None  (eta 0:26:10)
+[280/544] D0179-R02                    ok           5.4s  cnn_aff None  (eta 0:26:04)
+[281/544] D0179-R16                    ok           5.7s  cnn_aff None  (eta 0:25:58)
+[282/544] D0190-R20                    ok           5.4s  cnn_aff None  (eta 0:25:51)
+[283/544] D0191-R02                    ok           5.8s  cnn_aff None  (eta 0:25:45)
+[284/544] D0191-R15                    ok           5.2s  cnn_aff None  (eta 0:25:39)
+[285/544] D0191-R19                    ok           4.6s  cnn_aff None  (eta 0:25:32)
+[286/544] D0194-R16                    ok           5.3s  cnn_aff None  (eta 0:25:25)
+[287/544] D0198-R05                    ok           8.1s  cnn_aff None  (eta 0:25:21)
+[288/544] D0198-R17                    ok           8.3s  cnn_aff None  (eta 0:25:17)
+[289/544] D0202                        ok           4.1s  cnn_aff None  (eta 0:25:10)
+[290/544] D0202-R05                    ok           3.7s  cnn_aff None  (eta 0:25:02)
+[291/544] D0204                        ok           4.4s  cnn_aff None  (eta 0:24:55)
+[292/544] D0204-R03                    ok           4.4s  cnn_aff None  (eta 0:24:47)
+[293/544] D0204-R07                    ok           4.0s  cnn_aff None  (eta 0:24:40)
+[294/544] D0204-R10                    ok           4.9s  cnn_aff None  (eta 0:24:33)
+[295/544] D0206                        ok           5.2s  cnn_aff None  (eta 0:24:27)
+[296/544] D0206-R20                    ok           5.7s  cnn_aff None  (eta 0:24:21)
+[297/544] D0208                        ok           4.7s  cnn_aff None  (eta 0:24:14)
+[298/544] D0210                        ok           4.7s  cnn_aff None  (eta 0:24:07)
+[299/544] D0212                        ok           4.9s  cnn_aff None  (eta 0:24:00)
+[300/544] D0214                        ok           5.3s  cnn_aff None  (eta 0:23:54)
+[301/544] D0214-R13                    ok           5.4s  cnn_aff None  (eta 0:23:48)
+[302/544] D0214-R20                    ok           5.5s  cnn_aff None  (eta 0:23:41)
+[303/544] D0215                        ok           5.6s  cnn_aff None  (eta 0:23:35)
+[304/544] D0218                        ok           5.9s  cnn_aff None  (eta 0:23:30)
+[305/544] D0218-R15                    ok           5.6s  cnn_aff None  (eta 0:23:23)
+[306/544] D0218-R20                    ok           6.7s  cnn_aff None  (eta 0:23:18)
+[307/544] D0220                        ok           4.4s  cnn_aff None  (eta 0:23:11)
+[308/544] D0220-R02                    ok           4.8s  cnn_aff None  (eta 0:23:05)
+[309/544] D0220-R08                    ok           5.1s  cnn_aff None  (eta 0:22:58)
+[310/544] D0220-R09                    ok           5.4s  cnn_aff None  (eta 0:22:52)
+[311/544] D0222                        ok           4.4s  cnn_aff None  (eta 0:22:45)
+[312/544] D0222-R16                    ok           5.6s  cnn_aff None  (eta 0:22:39)
+[313/544] D0224                        ok           5.1s  cnn_aff None  (eta 0:22:32)
+[314/544] D0226                        ok           4.8s  cnn_aff None  (eta 0:22:26)
+[315/544] D0226-R02                    ok           4.9s  cnn_aff None  (eta 0:22:19)
+[316/544] D0230                        ok           5.6s  cnn_aff None  (eta 0:22:13)
+[317/544] D0230-R08                    ok           6.0s  cnn_aff None  (eta 0:22:08)
+[318/544] D0230-R20                    ok           5.3s  cnn_aff None  (eta 0:22:01)
+[319/544] D0232                        ok           5.8s  cnn_aff None  (eta 0:21:55)
+[320/544] D0232-R04                    ok           6.0s  cnn_aff None  (eta 0:21:50)
+[321/544] D0232-R16                    ok           5.7s  cnn_aff None  (eta 0:21:44)
+[322/544] D0232-R19                    ok           5.7s  cnn_aff None  (eta 0:21:38)
+[323/544] D0233-R19                    ok           6.4s  cnn_aff None  (eta 0:21:32)
+[324/544] D0236                        ok           6.3s  cnn_aff None  (eta 0:21:27)
+[325/544] D0236-R18                    ok           6.8s  cnn_aff None  (eta 0:21:22)
+[326/544] D0238-R01                    ok           6.7s  cnn_aff None  (eta 0:21:16)
+[327/544] D0238-R05                    ok           6.0s  cnn_aff None  (eta 0:21:11)
+[328/544] D0239-R05                    ok           5.2s  cnn_aff None  (eta 0:21:04)
+[329/544] D0242                        ok           5.9s  cnn_aff None  (eta 0:20:58)
+[330/544] D0242-R05                    ok           5.5s  cnn_aff None  (eta 0:20:52)
+[331/544] D0242-R09                    ok           5.6s  cnn_aff None  (eta 0:20:46)
+[332/544] D0250                        ok           6.0s  cnn_aff None  (eta 0:20:41)
+[333/544] D0250-R19                    ok           6.6s  cnn_aff None  (eta 0:20:35)
+[334/544] D0254                        ok           6.8s  cnn_aff None  (eta 0:20:30)
+[335/544] D0255                        ok           6.8s  cnn_aff None  (eta 0:20:25)
+[336/544] D0274-R05                    ok           6.8s  cnn_aff None  (eta 0:20:19)
+[337/544] D0274-R08                    ok           7.4s  cnn_aff None  (eta 0:20:14)
+[338/544] D0274-R17                    ok           6.9s  cnn_aff None  (eta 0:20:09)
+[339/544] D0275                        ok           6.3s  cnn_aff None  (eta 0:20:04)
+[340/544] D0275-R04                    ok           7.0s  cnn_aff None  (eta 0:19:58)
+[341/544] D0275-R14                    ok           7.0s  cnn_aff None  (eta 0:19:53)
+[342/544] D0278                        ok           6.8s  cnn_aff None  (eta 0:19:48)
+[343/544] D0279-R05                    ok           6.4s  cnn_aff None  (eta 0:19:42)
+[344/544] D0279-R12                    ok           5.7s  cnn_aff None  (eta 0:19:36)
+[345/544] D0279-R13                    ok           6.5s  cnn_aff None  (eta 0:19:31)
+[346/544] D0279-R19                    ok           6.0s  cnn_aff None  (eta 0:19:25)
+[347/544] D0279-R20                    ok           5.8s  cnn_aff None  (eta 0:19:19)
+[348/544] D0320-R14                    ok           4.4s  cnn_aff None  (eta 0:19:12)
+[349/544] D0320-R15                    ok           4.6s  cnn_aff None  (eta 0:19:06)
+[350/544] D0323                        ok           4.9s  cnn_aff None  (eta 0:18:59)
+[351/544] D0326                        ok           5.5s  cnn_aff None  (eta 0:18:53)
+[352/544] D0377-R15                    ok           6.5s  cnn_aff None  (eta 0:18:48)
+[353/544] D0381-R18                    ok           6.2s  cnn_aff None  (eta 0:18:42)
+[354/544] D0385-R02                    ok           7.0s  cnn_aff None  (eta 0:18:37)
+[355/544] D0385-R07                    ok           7.0s  cnn_aff None  (eta 0:18:31)
+[356/544] D0385-R14                    ok           7.7s  cnn_aff None  (eta 0:18:26)
+[357/544] D0408                        ok           5.6s  cnn_aff None  (eta 0:18:20)
+[358/544] D0408-R16                    ok           5.4s  cnn_aff None  (eta 0:18:14)
+[359/544] D0408-R18                    ok           6.8s  cnn_aff None  (eta 0:18:09)
+[360/544] D0416-R20                    ok           6.0s  cnn_aff None  (eta 0:18:03)
+[361/544] D0434-R15                    ok           6.5s  cnn_aff None  (eta 0:17:57)
+[362/544] D0521                        ok           3.4s  cnn_aff None  (eta 0:17:50)
+[363/544] D0521-R14                    ok           3.2s  cnn_aff None  (eta 0:17:43)
+[364/544] D0525                        ok           5.6s  cnn_aff None  (eta 0:17:37)
+[365/544] D0530-R08                    ok           4.6s  cnn_aff None  (eta 0:17:31)
+[366/544] D0542                        ok           6.5s  cnn_aff None  (eta 0:17:25)
+[367/544] D0543                        ok           6.9s  cnn_aff None  (eta 0:17:20)
+[368/544] D0546                        ok           7.6s  cnn_aff None  (eta 0:17:14)
+[369/544] D0547                        ok           7.7s  cnn_aff None  (eta 0:17:09)
+[370/544] D0548                        ok           7.7s  cnn_aff None  (eta 0:17:04)
+[371/544] D0549-R17                    ok           5.1s  cnn_aff None  (eta 0:16:58)
+[372/544] D0550-R05                    ok           5.0s  cnn_aff None  (eta 0:16:52)
+[373/544] D0553-R03                    ok           6.0s  cnn_aff None  (eta 0:16:46)
+[374/544] D0560-R09                    ok           6.1s  cnn_aff None  (eta 0:16:40)
+[375/544] D0561-R04                    ok           7.2s  cnn_aff None  (eta 0:16:35)
+[376/544] D0561-R08                    ok           6.6s  cnn_aff None  (eta 0:16:29)
+[377/544] D0565                        ok           3.9s  cnn_aff None  (eta 0:16:23)
+[378/544] D0566                        ok           4.1s  cnn_aff None  (eta 0:16:16)
+[379/544] D0568                        ok           4.2s  cnn_aff None  (eta 0:16:09)
+[380/544] D0568-R04                    ok           4.3s  cnn_aff None  (eta 0:16:03)
+[381/544] D0569                        ok           4.9s  cnn_aff None  (eta 0:15:56)
+[382/544] D0570                        ok           4.9s  cnn_aff None  (eta 0:15:50)
+[383/544] D0571                        ok           5.3s  cnn_aff None  (eta 0:15:44)
+[384/544] D0571-R08                    ok           5.6s  cnn_aff None  (eta 0:15:38)
+[385/544] D0573                        ok           5.9s  cnn_aff None  (eta 0:15:32)
+[386/544] D0574                        ok           4.3s  cnn_aff None  (eta 0:15:26)
+[387/544] D0575                        ok           4.6s  cnn_aff None  (eta 0:15:19)
+[388/544] D0576                        ok           5.4s  cnn_aff None  (eta 0:15:13)
+[389/544] D0577                        ok           5.6s  cnn_aff None  (eta 0:15:07)
+[390/544] D0579-R06                    ok           5.3s  cnn_aff None  (eta 0:15:01)
+[391/544] D0580                        ok           5.8s  cnn_aff None  (eta 0:14:55)
+[392/544] D0580-R12                    ok           6.5s  cnn_aff None  (eta 0:14:50)
+[393/544] D0582                        ok           6.7s  cnn_aff None  (eta 0:14:44)
+[394/544] D0586                        ok           6.6s  cnn_aff None  (eta 0:14:39)
+[395/544] D0586-R07                    ok           6.2s  cnn_aff None  (eta 0:14:33)
+[396/544] D0589                        ok           7.1s  cnn_aff None  (eta 0:14:28)
+[397/544] D0601                        ok           6.9s  cnn_aff None  (eta 0:14:22)
+[398/544] D0829                        ok           3.3s  cnn_aff None  (eta 0:14:15)
+[399/544] D0859                        ok           6.8s  cnn_aff None  (eta 0:14:10)
+[400/544] D0863                        ok           8.3s  cnn_aff None  (eta 0:14:05)
+[401/544] D0864                        ok           8.0s  cnn_aff None  (eta 0:14:00)
+[402/544] D0865                        ok           8.2s  cnn_aff None  (eta 0:13:55)
+[403/544] D0867-R10                    ok           6.7s  cnn_aff None  (eta 0:13:49)
+[404/544] D0872                        ok           4.9s  cnn_aff None  (eta 0:13:43)
+[405/544] D0873                        ok           4.3s  cnn_aff None  (eta 0:13:36)
+[406/544] D0882                        ok           6.3s  cnn_aff None  (eta 0:13:31)
+[407/544] D0882-R01                    ok           6.8s  cnn_aff None  (eta 0:13:25)
+[408/544] D0882-R16                    ok           6.6s  cnn_aff None  (eta 0:13:19)
+[409/544] D0883                        ok           6.4s  cnn_aff None  (eta 0:13:14)
+[410/544] D0885                        ok           6.7s  cnn_aff None  (eta 0:13:08)
+[411/544] D0885-R20                    ok           7.0s  cnn_aff None  (eta 0:13:03)
+[412/544] D0886                        ok           7.7s  cnn_aff None  (eta 0:12:57)
+[413/544] D0891                        ok           5.7s  cnn_aff None  (eta 0:12:51)
+[414/544] D0892                        ok           5.5s  cnn_aff None  (eta 0:12:45)
+[415/544] D0893                        ok           6.5s  cnn_aff None  (eta 0:12:40)
+[416/544] D0894                        ok           5.9s  cnn_aff None  (eta 0:12:34)
+[417/544] D0895                        ok           6.5s  cnn_aff None  (eta 0:12:28)
+[418/544] D0896                        ok           6.6s  cnn_aff None  (eta 0:12:22)
+[419/544] D0896-R11                    ok           7.1s  cnn_aff None  (eta 0:12:17)
+[420/544] D0896-R14                    ok           6.6s  cnn_aff None  (eta 0:12:11)
+[421/544] D0896-R20                    ok           6.9s  cnn_aff None  (eta 0:12:05)
+[422/544] D0897                        ok           7.1s  cnn_aff None  (eta 0:12:00)
+[423/544] D0898                        ok           7.9s  cnn_aff None  (eta 0:11:55)
+[424/544] D0899                        ok           8.1s  cnn_aff None  (eta 0:11:49)
+[425/544] D0903                        ok           5.4s  cnn_aff None  (eta 0:11:43)
+[426/544] D0904                        ok           5.0s  cnn_aff None  (eta 0:11:37)
+[427/544] D0905                        ok           4.0s  cnn_aff None  (eta 0:11:31)
+[428/544] D0905-R02                    ok           4.7s  cnn_aff None  (eta 0:11:24)
+[429/544] D0908                        ok           4.0s  cnn_aff None  (eta 0:11:18)
+[430/544] D0908-R09                    ok           4.4s  cnn_aff None  (eta 0:11:12)
+[431/544] D0908-R11                    ok           4.2s  cnn_aff None  (eta 0:11:05)
+[432/544] D0908-R15                    ok           4.3s  cnn_aff None  (eta 0:10:59)
+[433/544] D0908-R18                    ok           4.3s  cnn_aff None  (eta 0:10:53)
+[434/544] D0910                        ok           5.9s  cnn_aff None  (eta 0:10:47)
+[435/544] D0911-R09                    ok           7.1s  cnn_aff None  (eta 0:10:41)
+[436/544] D0912                        ok           6.0s  cnn_aff None  (eta 0:10:35)
+[437/544] D0914                        ok           6.1s  cnn_aff None  (eta 0:10:30)
+[438/544] D0916                        ok           6.9s  cnn_aff None  (eta 0:10:24)
+[439/544] D0920-R14                    ok           5.0s  cnn_aff None  (eta 0:10:18)
+[440/544] D0921                        ok           5.1s  cnn_aff None  (eta 0:10:12)
+[441/544] D0922                        ok           4.1s  cnn_aff None  (eta 0:10:05)
+[442/544] D0922-R14                    ok           4.8s  cnn_aff None  (eta 0:09:59)
+[443/544] D0923-R13                    ok           6.8s  cnn_aff None  (eta 0:09:54)
+[444/544] D0924                        ok           5.4s  cnn_aff None  (eta 0:09:48)
+[445/544] D0924-R10                    ok           6.0s  cnn_aff None  (eta 0:09:42)
+[446/544] D0925                        ok           4.5s  cnn_aff None  (eta 0:09:36)
+[447/544] D0927                        ok           6.3s  cnn_aff None  (eta 0:09:30)
+[448/544] D0927-R16                    ok           5.3s  cnn_aff None  (eta 0:09:24)
+[449/544] D0928                        ok           5.9s  cnn_aff None  (eta 0:09:18)
+[450/544] D0931                        ok           6.5s  cnn_aff None  (eta 0:09:12)
+[451/544] D0932                        ok           7.1s  cnn_aff None  (eta 0:09:07)
+[452/544] D0935                        ok           6.8s  cnn_aff None  (eta 0:09:01)
+[453/544] D0936                        ok           6.9s  cnn_aff None  (eta 0:08:55)
+[454/544] D0937                        ok           6.6s  cnn_aff None  (eta 0:08:49)
+[455/544] D0940                        ok           7.1s  cnn_aff None  (eta 0:08:44)
+[456/544] D0941                        ok           6.6s  cnn_aff None  (eta 0:08:38)
+[457/544] D0946                        ok           7.4s  cnn_aff None  (eta 0:08:32)
+[458/544] D0947                        ok           7.4s  cnn_aff None  (eta 0:08:27)
+[459/544] D0948                        ok           7.2s  cnn_aff None  (eta 0:08:21)
+[460/544] D0949                        ok           6.9s  cnn_aff None  (eta 0:08:16)
+[461/544] D0954                        ok           7.8s  cnn_aff None  (eta 0:08:10)
+[462/544] D0956                        ok           7.6s  cnn_aff None  (eta 0:08:04)
+[463/544] D0958                        ok           7.8s  cnn_aff None  (eta 0:07:59)
+[464/544] D0959                        ok           6.9s  cnn_aff None  (eta 0:07:53)
+[465/544] D0961-R19                    ok           5.0s  cnn_aff None  (eta 0:07:47)
+[466/544] D0988                        ok           7.9s  cnn_aff None  (eta 0:07:41)
+[467/544] D0989                        ok           7.9s  cnn_aff None  (eta 0:07:36)
+[468/544] D0990                        ok           7.9s  cnn_aff None  (eta 0:07:30)
+[469/544] D0992                        ok           7.6s  cnn_aff None  (eta 0:07:24)
+[470/544] D0993                        ok           7.6s  cnn_aff None  (eta 0:07:19)
+[471/544] D1004                        ok           6.6s  cnn_aff None  (eta 0:07:13)
+[472/544] D1004-R09                    ok           6.7s  cnn_aff None  (eta 0:07:07)
+[473/544] D1004-R14                    ok           6.5s  cnn_aff None  (eta 0:07:01)
+[474/544] D1005                        ok           6.1s  cnn_aff None  (eta 0:06:55)
+[475/544] D1005-R17                    ok           7.3s  cnn_aff None  (eta 0:06:50)
+[476/544] D1005-R19                    ok           6.7s  cnn_aff None  (eta 0:06:44)
+[477/544] D1058                        ok           3.6s  cnn_aff None  (eta 0:06:38)
+[478/544] D1059                        ok           3.4s  cnn_aff None  (eta 0:06:31)
+[479/544] D1060                        ok           3.8s  cnn_aff None  (eta 0:06:25)
+[480/544] D1072                        ok           4.8s  cnn_aff None  (eta 0:06:19)
+[481/544] D1079                        ok           3.6s  cnn_aff None  (eta 0:06:13)
+[482/544] D1081                        ok           3.0s  cnn_aff None  (eta 0:06:06)
+[483/544] D1082                        ok           3.1s  cnn_aff None  (eta 0:06:00)
+[484/544] D1084                        ok           4.2s  cnn_aff None  (eta 0:05:54)
+[485/544] D1095                        ok           4.6s  cnn_aff None  (eta 0:05:48)
+[486/544] D1096                        ok           4.4s  cnn_aff None  (eta 0:05:42)
+[487/544] D1097                        ok           5.5s  cnn_aff None  (eta 0:05:36)
+[488/544] D1098                        ok           4.6s  cnn_aff None  (eta 0:05:30)
+[489/544] D1099                        ok           5.2s  cnn_aff None  (eta 0:05:24)
+[490/544] D1100                        ok           5.7s  cnn_aff None  (eta 0:05:18)
+[491/544] D1101                        ok           6.3s  cnn_aff None  (eta 0:05:12)
+[492/544] D1102                        ok           6.5s  cnn_aff None  (eta 0:05:06)
+[493/544] D1104                        ok           3.9s  cnn_aff None  (eta 0:05:00)
+[494/544] D1105                        ok           3.9s  cnn_aff None  (eta 0:04:54)
+[495/544] D1106                        ok           5.0s  cnn_aff None  (eta 0:04:48)
+[496/544] D1107                        ok           4.7s  cnn_aff None  (eta 0:04:42)
+[497/544] D1108                        ok           4.8s  cnn_aff None  (eta 0:04:36)
+[498/544] D1109                        ok           4.6s  cnn_aff None  (eta 0:04:30)
+[499/544] D1110                        ok           5.2s  cnn_aff None  (eta 0:04:24)
+[500/544] D1111                        ok           5.7s  cnn_aff None  (eta 0:04:18)
+[501/544] D1112                        ok           5.6s  cnn_aff None  (eta 0:04:12)
+[502/544] D1113                        ok           3.1s  cnn_aff None  (eta 0:04:06)
+[503/544] D1114                        ok           3.4s  cnn_aff None  (eta 0:04:00)
+[504/544] D1115                        ok           4.1s  cnn_aff None  (eta 0:03:54)
+[505/544] D1116                        ok           3.6s  cnn_aff None  (eta 0:03:48)
+[506/544] D1117                        ok           3.1s  cnn_aff None  (eta 0:03:42)
+[507/544] D1118                        ok           2.6s  cnn_aff None  (eta 0:03:36)
+[508/544] D1119                        ok           4.0s  cnn_aff None  (eta 0:03:30)
+[509/544] D1120                        ok           3.0s  cnn_aff None  (eta 0:03:24)
+[510/544] D1123                        ok           3.8s  cnn_aff None  (eta 0:03:18)
+[511/544] D1124                        ok           3.9s  cnn_aff None  (eta 0:03:12)
+[512/544] D1125                        ok           4.4s  cnn_aff None  (eta 0:03:06)
+[513/544] D1127                        ok           4.4s  cnn_aff None  (eta 0:03:00)
+[514/544] D1130                        ok           3.6s  cnn_aff None  (eta 0:02:54)
+[515/544] D1134                        ok           3.5s  cnn_aff None  (eta 0:02:48)
+[516/544] D1135                        ok           2.8s  cnn_aff None  (eta 0:02:42)
+[517/544] D1137                        ok           3.6s  cnn_aff None  (eta 0:02:36)
+[518/544] D1144                        ok           4.6s  cnn_aff None  (eta 0:02:30)
+[519/544] D1149                        ok           4.8s  cnn_aff None  (eta 0:02:25)
+[520/544] D1150                        ok           4.9s  cnn_aff None  (eta 0:02:19)
+[521/544] D1153                        ok           4.9s  cnn_aff None  (eta 0:02:13)
+[522/544] D1154                        ok           4.7s  cnn_aff None  (eta 0:02:07)
+[523/544] D1157                        ok           5.7s  cnn_aff None  (eta 0:02:01)
+[524/544] D1158                        ok           5.9s  cnn_aff None  (eta 0:01:55)
+[525/544] D1161                        ok           5.1s  cnn_aff None  (eta 0:01:50)
+[526/544] D1162                        ok           5.4s  cnn_aff None  (eta 0:01:44)
+[527/544] D1163                        ok           4.8s  cnn_aff None  (eta 0:01:38)
+[528/544] D1164                        ok           4.7s  cnn_aff None  (eta 0:01:32)
+[529/544] D1169                        ok           5.8s  cnn_aff None  (eta 0:01:26)
+[530/544] D1171                        ok           5.7s  cnn_aff None  (eta 0:01:21)
+[531/544] D1179                        ok           5.8s  cnn_aff None  (eta 0:01:15)
+[532/544] D1181                        ok           5.7s  cnn_aff None  (eta 0:01:09)
+[533/544] D1184                        ok           6.5s  cnn_aff None  (eta 0:01:03)
+[534/544] D1187                        ok           6.2s  cnn_aff None  (eta 0:00:57)
+[535/544] D1190                        ok           6.4s  cnn_aff None  (eta 0:00:52)
+[536/544] D1201                        ok           5.3s  cnn_aff None  (eta 0:00:46)
+[537/544] D1202                        ok           5.5s  cnn_aff None  (eta 0:00:40)
+[538/544] D1205                        ok           5.6s  cnn_aff None  (eta 0:00:34)
+[539/544] D1206                        ok           5.6s  cnn_aff None  (eta 0:00:28)
+[540/544] D1213                        ok           5.8s  cnn_aff None  (eta 0:00:23)
+[541/544] D1214                        ok           5.9s  cnn_aff None  (eta 0:00:17)
+[542/544] D1217                        ok           4.8s  cnn_aff None  (eta 0:00:11)
+[543/544] D1219                        ok           6.4s  cnn_aff None  (eta 0:00:05)
+[544/544] D1223                        ok           6.7s  cnn_aff None  (eta 0:00:00)
+
+this session: 544 ligands in 0:52:32
+mean 5.8s per ligand, about 621 ligands per hour
+results.csv: 544 ok, 0 not ok
+wrote results/foodarm_designs_s0/amiE/results.csv
+designs seed 0 docked in 2951 s
+target           ligand                        top   allpose   elem   nZn
+amiE             00001_D0001                 2.205     2.205      O     1
+amiE             00002_D0001-R10             2.580     2.198      O     1
+amiE             00003_D0001-R11             2.205     2.205      O     1
+amiE             00004_D0001-R12             2.330     2.137      O     1
+amiE             00005_D0001-R13             2.498     2.459      N     1
+amiE             00006_D0002                 6.086     2.205      O     1
+amiE             00007_D0002-R02             2.454     2.419      N     1
+amiE             00008_D0002-R09             2.468     2.198      O     1
+amiE             00009_D0002-R19             2.250     2.164      O     1
+amiE             00010_D0003                 2.222     2.156      O     1
+amiE             00011_D0003-R04             2.196     2.191      O     1
+amiE             00012_D0003-R05             2.200     2.129      O     1
+amiE             00013_D0003-R06             2.196     2.180      O     1
+amiE             00014_D0003-R08             2.201     2.189      O     1
+amiE             00015_D0003-R15             2.288     2.152      O     1
+amiE             00016_D0004                 2.167     2.167      O     1
+amiE             00017_D0004-R01             2.210     2.129      O     1
+amiE             00018_D0004-R11             2.245     2.197      O     1
+amiE             00019_D0004-R16             2.194     2.134      O     1
+amiE             00020_D0005                 3.383     2.195      O     1
+amiE             00021_D0005-R06             2.498     2.181      O     1
+amiE             00022_D0006                 2.197     2.158      O     1
+amiE             00023_D0006-R04             2.185     2.156      O     1
+amiE             00024_D0006-R09             2.224     2.206      O     1
+amiE             00025_D0006-R10             3.101     2.198      O     1
+amiE             00026_D0006-R11             3.236     2.158      O     1
+amiE             00027_D0006-R12             2.196     2.147      O     1
+amiE             00028_D0006-R14             3.377     2.109      O     1
+amiE             00029_D0007                 2.228     2.131      O     1
+amiE             00030_D0007-R04             2.196     2.152      O     1
+amiE             00031_D0007-R09             3.418     2.202      O     1
+amiE             00032_D0007-R14             2.205     2.205      O     1
+amiE             00033_D0007-R18             2.120     2.120      O     1
+amiE             00034_D0008                 2.203     2.167      O     1
+amiE             00035_D0008-R07             2.200     2.155      O     1
+amiE             00036_D0008-R12             2.200     2.192      O     1
+amiE             00037_D0009                 2.471     2.145      O     1
+amiE             00038_D0009-R11             2.211     2.076      O     1
+amiE             00039_D0010                 2.201     2.123      O     1
+amiE             00040_D0010-R07             2.199     2.197      O     1
+amiE             00041_D0010-R14             2.200     2.146      O     1
+amiE             00042_D0010-R17             3.511     2.188      O     1
+amiE             00043_D0010-R19             2.194     2.118      O     1
+amiE             00044_D0011                 2.194     2.194      O     1
+amiE             00045_D0011-R01             2.568     2.125      O     1
+amiE             00046_D0011-R03             2.531     2.187      O     1
+amiE             00047_D0011-R13             2.749     2.229      O     1
+amiE             00048_D0012                 2.187     2.088      O     1
+amiE             00049_D0012-R02             4.742     2.100      O     1
+amiE             00050_D0012-R16             2.200     2.128      O     1
+amiE             00051_D0013                 3.505     2.076      O     1
+amiE             00052_D0013-R17             2.206     2.135      O     1
+amiE             00053_D0014                 2.197     2.131      O     1
+amiE             00054_D0014-R06             2.545     2.111      O     1
+amiE             00055_D0015                 2.199     2.090      O     1
+amiE             00056_D0015-R05             2.419     2.136      O     1
+amiE             00057_D0015-R10             2.171     2.075      O     1
+amiE             00058_D0015-R15             4.988     2.200      O     1
+amiE             00059_D0015-R18             2.546     2.136      O     1
+amiE             00060_D0016                 2.201     2.123      O     1
+amiE             00061_D0016-R04             2.168     2.106      O     1
+amiE             00062_D0016-R13             2.302     2.153      O     1
+amiE             00063_D0017                 2.197     2.188      O     1
+amiE             00064_D0017-R05             2.174     2.174      O     1
+amiE             00065_D0018                 2.199     2.181      O     1
+amiE             00066_D0018-R13             2.193     2.193      O     1
+amiE             00067_D0019                 2.274     2.167      O     1
+amiE             00068_D0019-R12             2.204     2.204      O     1
+amiE             00069_D0019-R15             2.183     2.132      O     1
+amiE             00070_D0019-R18             2.205     2.103      O     1
+amiE             00071_D0020                 2.205     2.192      O     1
+amiE             00072_D0020-R10             2.202     2.196      O     1
+amiE             00073_D0021                 2.098     2.091      O     1
+amiE             00074_D0021-R01             2.364     2.181      O     1
+amiE             00075_D0021-R06             2.203     2.154      O     1
+amiE             00076_D0025                 2.199     2.173      O     1
+amiE             00077_D0025-R19             2.379     2.157      O     1
+amiE             00078_D0026                 2.160     2.160      O     1
+amiE             00079_D0027                 2.225     2.185      O     1
+amiE             00080_D0027-R04             2.201     2.152      O     1
+amiE             00081_D0027-R12             2.794     2.187      O     1
+amiE             00082_D0028                 2.264     2.036      O     1
+amiE             00083_D0028-R05             2.217     2.131      O     1
+amiE             00084_D0028-R14             4.594     2.137      O     1
+amiE             00085_D0029                 2.207     2.197      O     1
+amiE             00086_D0029-R12             3.714     2.092      O     1
+amiE             00087_D0029-R13             2.222     2.191      O     1
+amiE             00088_D0030                 2.267     2.197      O     1
+amiE             00089_D0030-R05             2.300     2.145      O     1
+amiE             00090_D0031                 2.204     2.043      O     1
+amiE             00091_D0032                 2.205     2.112      O     1
+amiE             00092_D0033                 2.706     2.195      O     1
+amiE             00093_D0034                 3.052     2.174      O     1
+amiE             00094_D0034-R04             2.557     2.136      O     1
+amiE             00095_D0034-R05             2.334     2.048      O     1
+amiE             00096_D0034-R15             2.711     2.040      O     1
+amiE             00097_D0034-R18             2.169     2.125      O     1
+amiE             00098_D0035                 3.011     2.151      O     1
+amiE             00099_D0035-R07             2.400     2.110      O     1
+amiE             00100_D0035-R12             2.202     2.134      O     1
+amiE             00101_D0035-R16             2.202     2.181      O     1
+amiE             00102_D0036                 2.182     2.176      O     1
+amiE             00103_D0036-R01             2.206     2.187      O     1
+amiE             00104_D0036-R03             2.186     2.186      O     1
+amiE             00105_D0036-R07             2.196     2.196      O     1
+amiE             00106_D0036-R14             2.220     2.190      O     1
+amiE             00107_D0036-R15             2.557     2.191      O     1
+amiE             00108_D0036-R17             2.205     2.096      O     1
+amiE             00109_D0037                 3.829     2.152      O     1
+amiE             00110_D0038                 2.161     2.161      O     1
+amiE             00111_D0038-R03             2.290     2.062      O     1
+amiE             00112_D0038-R18             2.207     2.198      O     1
+amiE             00113_D0039                 2.143     2.143      O     1
+amiE             00114_D0039-R14             2.202     2.163      O     1
+amiE             00115_D0039-R16             2.200     2.135      O     1
+amiE             00116_D0039-R17             2.503     2.048      O     1
+amiE             00117_D0040                 2.197     2.118      O     1
+amiE             00118_D0040-R09             2.198     2.197      O     1
+amiE             00119_D0041                 2.139     2.102      O     1
+amiE             00120_D0041-R10             2.227     2.090      O     1
+amiE             00121_D0041-R13             2.197     2.180      O     1
+amiE             00122_D0044                 2.988     2.197      O     1
+amiE             00123_D0044-R03             2.194     2.194      O     1
+amiE             00124_D0044-R08             2.197     2.191      O     1
+amiE             00125_D0044-R12             2.195     2.195      O     1
+amiE             00126_D0045                 2.160     2.145      O     1
+amiE             00127_D0046                 2.588     2.120      O     1
+amiE             00128_D0046-R02             2.205     2.189      O     1
+amiE             00129_D0046-R12             2.202     2.109      O     1
+amiE             00130_D0047                 2.573     2.198      O     1
+amiE             00131_D0047-R02             2.274     2.192      O     1
+amiE             00132_D0047-R19             2.208     2.166      O     1
+amiE             00133_D0048                 2.183     2.044      O     1
+amiE             00134_D0049                 2.318     2.197      O     1
+amiE             00135_D0050                 7.258     2.190      O     1
+amiE             00136_D0050-R04             2.105     2.105      O     1
+amiE             00137_D0050-R07             2.169     2.169      O     1
+amiE             00138_D0050-R12             2.497     2.132      O     1
+amiE             00139_D0050-R19             2.226     2.192      O     1
+amiE             00140_D0051                 2.173     2.116      O     1
+amiE             00141_D0051-R01             2.251     2.188      O     1
+amiE             00142_D0051-R05             2.195     2.155      O     1
+amiE             00143_D0051-R16             2.197     2.195      O     1
+amiE             00144_D0052                 2.530     2.144      O     1
+amiE             00145_D0052-R07             2.114     2.112      O     1
+amiE             00146_D0053                 2.207     2.169      O     1
+amiE             00147_D0053-R03             2.400     2.076      O     1
+amiE             00148_D0053-R15             2.190     2.186      O     1
+amiE             00149_D0054                 2.599     2.137      O     1
+amiE             00150_D0054-R03             2.191     2.123      O     1
+amiE             00151_D0054-R09             2.205     2.197      O     1
+amiE             00152_D0055                 2.193     2.128      O     1
+amiE             00153_D0055-R03             2.207     2.192      O     1
+amiE             00154_D0055-R05             2.566     2.199      O     1
+amiE             00155_D0055-R08             2.302     2.142      O     1
+amiE             00156_D0055-R14             2.127     2.116      O     1
+amiE             00157_D0055-R16             2.205     2.085      O     1
+amiE             00158_D0055-R20             2.281     2.133      O     1
+amiE             00159_D0056                 2.156     2.153      O     1
+amiE             00160_D0056-R08             2.120     2.120      O     1
+amiE             00161_D0057                 2.217     2.094      O     1
+amiE             00162_D0057-R01             2.288     2.143      O     1
+amiE             00163_D0057-R02             2.201     2.102      O     1
+amiE             00164_D0057-R16             2.125     2.062      O     1
+amiE             00165_D0057-R17             2.377     2.197      O     1
+amiE             00166_D0058                 2.464     2.112      O     1
+amiE             00167_D0058-R06             2.141     2.141      O     1
+amiE             00168_D0059                 7.753     2.149      O     1
+amiE             00169_D0060                 2.197     2.150      O     1
+amiE             00170_D0060-R02             2.183     2.183      O     1
+amiE             00171_D0060-R06             2.402     2.187      O     1
+amiE             00172_D0060-R11             2.193     2.142      O     1
+amiE             00173_D0061                 2.222     2.138      O     1
+amiE             00174_D0061-R04             2.199     2.046      O     1
+amiE             00175_D0061-R13             2.345     2.125      O     1
+amiE             00176_D0062                 2.217     2.152      O     1
+amiE             00177_D0062-R10             2.199     2.199      O     1
+amiE             00178_D0062-R18             3.885     2.190      O     1
+amiE             00179_D0063                 2.257     2.070      O     1
+amiE             00180_D0063-R20             2.203     2.100      O     1
+amiE             00181_D0064                 3.399     2.176      O     1
+amiE             00182_D0065                 2.269     2.191      O     1
+amiE             00183_D0065-R01             2.131     2.131      O     1
+amiE             00184_D0065-R03             2.207     2.114      O     1
+amiE             00185_D0065-R04             2.183     2.167      O     1
+amiE             00186_D0066                 2.312     2.148      O     1
+amiE             00187_D0066-R01             2.182     2.182      O     1
+amiE             00188_D0066-R12             2.255     2.136      O     1
+amiE             00189_D0067                 2.101     2.101      O     1
+amiE             00190_D0067-R07             2.750     2.075      O     1
+amiE             00191_D0068                 2.237     2.034      O     1
+amiE             00192_D0069                 2.168     2.078      O     1
+amiE             00193_D0070                 2.213     2.152      O     1
+amiE             00194_D0070-R06             2.171     2.171      O     1
+amiE             00195_D0070-R18             2.203     2.127      O     1
+amiE             00196_D0071                 2.206     2.135      O     1
+amiE             00197_D0071-R19             2.200     2.100      O     1
+amiE             00198_D0072                 2.395     2.076      O     1
+amiE             00199_D0073                 2.177     2.142      O     1
+amiE             00200_D0073-R01             2.210     2.086      O     1
+amiE             00201_D0074                 2.258     2.136      O     1
+amiE             00202_D0074-R10             2.685     2.149      O     1
+amiE             00203_D0074-R18             2.205     2.099      O     1
+amiE             00204_D0075                 2.202     2.098      O     1
+amiE             00205_D0076                 2.580     2.113      O     1
+amiE             00206_D0077                 2.201     2.091      O     1
+amiE             00207_D0077-R02             2.742     2.169      O     1
+amiE             00208_D0078                 2.185     2.103      O     1
+amiE             00209_D0079                 2.110     2.110      O     1
+amiE             00210_D0080                 2.213     2.180      O     1
+amiE             00211_D0080-R01             3.491     2.203      O     1
+amiE             00212_D0081                 2.286     2.129      O     1
+amiE             00213_D0081-R12             2.487     2.164      O     1
+amiE             00214_D0082                 2.184     2.146      O     1
+amiE             00215_D0083                 2.207     2.115      O     1
+amiE             00216_D0084                 2.555     2.196      O     1
+amiE             00217_D0085                 2.192     2.128      O     1
+amiE             00218_D0086                 2.200     2.164      O     1
+amiE             00219_D0087                 4.870     2.186      O     1
+amiE             00220_D0088                 2.491     2.091      O     1
+amiE             00221_D0089                 2.193     2.132      O     1
+amiE             00222_D0090                 2.209     2.132      O     1
+amiE             00223_D0091                 2.217     2.191      O     1
+amiE             00224_D0092                 2.200     2.126      O     1
+amiE             00225_D0092-R02             2.196     2.103      O     1
+amiE             00226_D0093                 4.853     2.161      O     1
+amiE             00227_D0094                 2.286     2.133      O     1
+amiE             00228_D0095                 2.200     2.132      O     1
+amiE             00229_D0096                 2.206     2.205      O     1
+amiE             00230_D0096-R06             2.260     2.204      O     1
+amiE             00231_D0097                 3.317     2.113      O     1
+amiE             00232_D0098                 2.274     2.104      O     1
+amiE             00233_D0099                 2.422     2.174      O     1
+amiE             00234_D0100                 2.204     2.133      O     1
+amiE             00235_D0101                 3.842     2.137      O     1
+amiE             00236_D0102                 2.203     2.126      O     1
+amiE             00237_D0103                 2.102     2.102      O     1
+amiE             00238_D0104                 2.281     2.109      O     1
+amiE             00239_D0104-R02             2.201     2.138      O     1
+amiE             00240_D0104-R05             2.591     2.107      O     1
+amiE             00241_D0106                 2.208     2.117      O     1
+amiE             00242_D0110                 2.501     2.160      O     1
+amiE             00243_D0112-R01             2.935     2.579      N     1
+amiE             00244_D0114                 2.516     2.202      O     1
+amiE             00245_D0114-R02             3.474     2.206      O     1
+amiE             00246_D0114-R05             2.184     2.184      O     1
+amiE             00247_D0114-R20             3.193     2.193      O     1
+amiE             00248_D0116                 3.186     2.196      O     1
+amiE             00249_D0122                 2.424     2.193      O     1
+amiE             00250_D0123                 2.203     2.197      O     1
+amiE             00251_D0123-R09             2.171     2.158      O     1
+amiE             00252_D0124                 2.206     2.100      O     1
+amiE             00253_D0124-R02             2.195     2.195      O     1
+amiE             00254_D0128                 2.200     2.187      O     1
+amiE             00255_D0129                 2.236     2.162      O     1
+amiE             00256_D0129-R10             2.081     2.081      O     1
+amiE             00257_D0129-R14             2.392     2.199      O     1
+amiE             00258_D0130                 2.197     2.178      O     1
+amiE             00259_D0130-R14             2.625     2.185      O     1
+amiE             00260_D0134                 2.491     2.163      O     1
+amiE             00261_D0134-R05             2.618     2.176      O     1
+amiE             00262_D0135-R06             2.222     2.203      O     1
+amiE             00263_D0135-R09             4.270     2.150      O     1
+amiE             00264_D0136                 2.201     2.176      O     1
+amiE             00265_D0152-R17             2.238     2.164      O     1
+amiE             00266_D0153                 2.202     2.147      O     1
+amiE             00267_D0153-R14             2.652     2.115      O     1
+amiE             00268_D0154                 2.396     2.146      O     1
+amiE             00269_D0154-R05             3.454     2.140      O     1
+amiE             00270_D0154-R07             2.624     2.082      O     1
+amiE             00271_D0159                 2.210     2.181      O     1
+amiE             00272_D0164                 2.666     2.031      O     1
+amiE             00273_D0165                 2.183     2.120      O     1
+amiE             00274_D0166                 2.612     2.094      O     1
+amiE             00275_D0170-R05             2.186     2.168      O     1
+amiE             00276_D0171                 2.150     2.150      O     1
+amiE             00277_D0174                 2.158     2.135      O     1
+amiE             00278_D0175                 2.205     2.158      O     1
+amiE             00279_D0179                 2.197     2.196      O     1
+amiE             00280_D0179-R02             2.195     2.195      O     1
+amiE             00281_D0179-R16             2.187     2.097      O     1
+amiE             00282_D0190-R20             2.195     2.183      O     1
+amiE             00283_D0191-R02             2.202     2.154      O     1
+amiE             00284_D0191-R15             2.244     2.137      O     1
+amiE             00285_D0191-R19             2.203     2.184      O     1
+amiE             00286_D0194-R16             2.202     2.199      O     1
+amiE             00287_D0198-R05             3.106     2.108      O     1
+amiE             00288_D0198-R17             2.223     2.106      O     1
+amiE             00289_D0202                 2.234     2.151      O     1
+amiE             00290_D0202-R05             4.587     2.142      O     1
+amiE             00291_D0204                 3.042     2.149      O     1
+amiE             00292_D0204-R03             2.176     2.176      O     1
+amiE             00293_D0204-R07             2.197     2.196      O     1
+amiE             00294_D0204-R10             4.385     2.116      O     1
+amiE             00295_D0206                 2.210     2.179      O     1
+amiE             00296_D0206-R20             2.237     2.057      O     1
+amiE             00297_D0208                 2.199     2.151      O     1
+amiE             00298_D0210                 2.200     2.101      O     1
+amiE             00299_D0212                 2.313     2.204      O     1
+amiE             00300_D0214                 2.236     2.129      O     1
+amiE             00301_D0214-R13             2.315     2.155      O     1
+amiE             00302_D0214-R20             2.204     2.180      O     1
+amiE             00303_D0215                 2.201     2.101      O     1
+amiE             00304_D0218                 2.208     2.201      O     1
+amiE             00305_D0218-R15             2.200     2.187      O     1
+amiE             00306_D0218-R20             2.763     2.170      O     1
+amiE             00307_D0220                 2.203     2.183      O     1
+amiE             00308_D0220-R02             2.387     2.139      O     1
+amiE             00309_D0220-R08             2.079     2.079      O     1
+amiE             00310_D0220-R09             2.569     2.193      O     1
+amiE             00311_D0222                 2.205     2.170      O     1
+amiE             00312_D0222-R16             2.196     2.151      O     1
+amiE             00313_D0224                 2.189     2.162      O     1
+amiE             00314_D0226                 2.215     2.187      O     1
+amiE             00315_D0226-R02             2.120     2.120      O     1
+amiE             00316_D0230                 2.206     2.132      O     1
+amiE             00317_D0230-R08             2.102     2.102      O     1
+amiE             00318_D0230-R20             2.188     2.166      O     1
+amiE             00319_D0232                 2.205     2.143      O     1
+amiE             00320_D0232-R04             2.822     2.094      O     1
+amiE             00321_D0232-R16             2.891     2.180      O     1
+amiE             00322_D0232-R19             2.279     2.199      O     1
+amiE             00323_D0233-R19             2.204     2.196      O     1
+amiE             00324_D0236                 2.209     2.163      O     1
+amiE             00325_D0236-R18             2.198     2.115      O     1
+amiE             00326_D0238-R01             2.348     2.113      O     1
+amiE             00327_D0238-R05             2.195     2.195      O     1
+amiE             00328_D0239-R05             2.205     2.194      O     1
+amiE             00329_D0242                 2.454     2.019      O     1
+amiE             00330_D0242-R05             2.469     2.176      O     1
+amiE             00331_D0242-R09             2.203     2.203      O     1
+amiE             00332_D0250                 2.195     2.096      O     1
+amiE             00333_D0250-R19             2.225     2.177      O     1
+amiE             00334_D0254                 2.195     2.172      O     1
+amiE             00335_D0255                 2.260     2.099      O     1
+amiE             00336_D0274-R05             2.197     2.106      O     1
+amiE             00337_D0274-R08             2.187     2.136      O     1
+amiE             00338_D0274-R17             2.280     2.250      O     1
+amiE             00339_D0275                 2.227     2.164      O     1
+amiE             00340_D0275-R04             2.315     2.167      O     1
+amiE             00341_D0275-R14             2.248     2.204      O     1
+amiE             00342_D0278                 2.645     2.134      O     1
+amiE             00343_D0279-R05             2.425     2.164      O     1
+amiE             00344_D0279-R12             2.569     2.216      O     1
+amiE             00345_D0279-R13             2.229     2.175      O     1
+amiE             00346_D0279-R19             2.195     2.130      O     1
+amiE             00347_D0279-R20             2.178     2.144      O     1
+amiE             00348_D0320-R14             3.066     2.134      O     1
+amiE             00349_D0320-R15             2.194     2.136      O     1
+amiE             00350_D0323                 2.186     2.124      O     1
+amiE             00351_D0326                 2.112     2.112      O     1
+amiE             00352_D0377-R15             2.196     2.114      O     1
+amiE             00353_D0381-R18             3.330     2.196      O     1
+amiE             00354_D0385-R02             2.143     2.143      O     1
+amiE             00355_D0385-R07             2.193     2.160      O     1
+amiE             00356_D0385-R14             3.148     2.153      O     1
+amiE             00357_D0408                 2.188     2.066      O     1
+amiE             00358_D0408-R16             2.257     2.188      O     1
+amiE             00359_D0408-R18             2.573     2.200      O     1
+amiE             00360_D0416-R20             2.181     2.162      O     1
+amiE             00361_D0434-R15             2.505     2.080      O     1
+amiE             00362_D0521                 2.245     2.190      O     1
+amiE             00363_D0521-R14             2.144     2.144      O     1
+amiE             00364_D0525                 2.280     2.055      O     1
+amiE             00365_D0530-R08             2.197     2.136      O     1
+amiE             00366_D0542                 2.211     2.088      O     1
+amiE             00367_D0543                 2.526     2.070      O     1
+amiE             00368_D0546                 2.192     2.162      O     1
+amiE             00369_D0547                 2.173     2.124      O     1
+amiE             00370_D0548                 2.142     2.142      O     1
+amiE             00371_D0549-R17             2.222     2.111      O     1
+amiE             00372_D0550-R05             2.536     2.103      O     1
+amiE             00373_D0553-R03             2.210     2.091      O     1
+amiE             00374_D0560-R09             2.192     2.124      O     1
+amiE             00375_D0561-R04             2.208     2.082      O     1
+amiE             00376_D0561-R08             2.197     2.128      O     1
+amiE             00377_D0565                 2.200     2.173      O     1
+amiE             00378_D0566                 4.452     2.168      O     1
+amiE             00379_D0568                 2.203     2.194      O     1
+amiE             00380_D0568-R04             2.203     2.186      O     1
+amiE             00381_D0569                 2.281     2.145      O     1
+amiE             00382_D0570                 2.211     2.188      O     1
+amiE             00383_D0571                 2.198     2.161      O     1
+amiE             00384_D0571-R08             2.197     2.113      O     1
+amiE             00385_D0573                 2.201     2.146      O     1
+amiE             00386_D0574                 2.229     2.091      O     1
+amiE             00387_D0575                 4.664     2.153      O     1
+amiE             00388_D0576                 2.366     2.138      O     1
+amiE             00389_D0577                 2.197     2.161      O     1
+amiE             00390_D0579-R06             4.887     2.148      O     1
+amiE             00391_D0580                 2.205     2.117      O     1
+amiE             00392_D0580-R12             2.204     2.145      O     1
+amiE             00393_D0582                 2.214     2.193      O     1
+amiE             00394_D0586                 2.047     2.047      O     1
+amiE             00395_D0586-R07             2.205     2.196      O     1
+amiE             00396_D0589                 2.612     2.061      O     1
+amiE             00397_D0601                 2.176     2.118      O     1
+amiE             00398_D0829                 4.883     2.196      O     1
+amiE             00399_D0859                 2.195     2.067      O     1
+amiE             00400_D0863                 2.195     2.098      O     1
+amiE             00401_D0864                 2.090     2.087      O     1
+amiE             00402_D0865                 2.199     2.149      O     1
+amiE             00403_D0867-R10             2.206     2.125      O     1
+amiE             00404_D0872                 2.388     2.159      O     1
+amiE             00405_D0873                 2.617     2.208      O     1
+amiE             00406_D0882                 2.203     2.183      O     1
+amiE             00407_D0882-R01             2.670     2.192      O     1
+amiE             00408_D0882-R16             2.118     2.118      O     1
+amiE             00409_D0883                 4.362     2.344      O     1
+amiE             00410_D0885                 2.179     2.111      O     1
+amiE             00411_D0885-R20             3.036     2.157      O     1
+amiE             00412_D0886                 2.370     2.087      O     1
+amiE             00413_D0891                 2.134     2.134      O     1
+amiE             00414_D0892                 3.430     2.141      O     1
+amiE             00415_D0893                 2.091     2.091      O     1
+amiE             00416_D0894                 2.143     2.143      O     1
+amiE             00417_D0895                 2.153     2.052      O     1
+amiE             00418_D0896                 2.136     2.136      O     1
+amiE             00419_D0896-R11             2.421     2.197      O     1
+amiE             00420_D0896-R14             2.191     2.191      O     1
+amiE             00421_D0896-R20             2.204     2.198      O     1
+amiE             00422_D0897                 2.731     2.113      O     1
+amiE             00423_D0898                 2.099     2.099      O     1
+amiE             00424_D0899                 2.051     2.051      O     1
+amiE             00425_D0903                 2.197     2.141      O     1
+amiE             00426_D0904                 2.708     2.196      O     1
+amiE             00427_D0905                 2.096     2.096      O     1
+amiE             00428_D0905-R02             2.211     2.200      O     1
+amiE             00429_D0908                 2.190     2.124      O     1
+amiE             00430_D0908-R09             2.502     2.111      O     1
+amiE             00431_D0908-R11             2.196     2.150      O     1
+amiE             00432_D0908-R15             2.200     2.147      O     1
+amiE             00433_D0908-R18             2.206     2.195      O     1
+amiE             00434_D0910                 2.201     2.180      O     1
+amiE             00435_D0911-R09             2.178     2.164      O     1
+amiE             00436_D0912                 2.231     2.201      O     1
+amiE             00437_D0914                 2.173     2.173      O     1
+amiE             00438_D0916                 2.168     2.168      O     1
+amiE             00439_D0920-R14             2.192     2.080      O     1
+amiE             00440_D0921                 2.129     2.129      O     1
+amiE             00441_D0922                 2.201     2.189      O     1
+amiE             00442_D0922-R14             2.266     2.198      O     1
+amiE             00443_D0923-R13             2.199     2.167      O     1
+amiE             00444_D0924                 3.274     2.151      O     1
+amiE             00445_D0924-R10             2.202     2.135      O     1
+amiE             00446_D0925                 2.208     2.170      O     1
+amiE             00447_D0927                 2.461     2.167      O     1
+amiE             00448_D0927-R16             2.320     2.155      O     1
+amiE             00449_D0928                 2.194     2.194      O     1
+amiE             00450_D0931                 2.205     2.204      O     1
+amiE             00451_D0932                 2.493     2.169      O     1
+amiE             00452_D0935                 2.184     2.173      O     1
+amiE             00453_D0936                 2.491     2.169      O     1
+amiE             00454_D0937                 2.844     2.191      O     1
+amiE             00455_D0940                 2.527     2.197      O     1
+amiE             00456_D0941                 2.969     2.278      O     1
+amiE             00457_D0946                 2.372     2.094      O     1
+amiE             00458_D0947                 2.200     2.123      O     1
+amiE             00459_D0948                 3.161     2.196      O     1
+amiE             00460_D0949                 2.492     2.221      O     1
+amiE             00461_D0954                 2.259     2.114      O     1
+amiE             00462_D0956                 2.190     2.157      O     1
+amiE             00463_D0958                 2.542     2.179      O     1
+amiE             00464_D0959                 2.118     2.118      O     1
+amiE             00465_D0961-R19             2.834     2.159      O     1
+amiE             00466_D0988                 2.828     2.176      O     1
+amiE             00467_D0989                 2.513     2.397      N     1
+amiE             00468_D0990                 2.236     2.078      O     1
+amiE             00469_D0992                 2.619     2.146      O     1
+amiE             00470_D0993                 2.533     2.132      O     1
+amiE             00471_D1004                 2.205     2.195      O     1
+amiE             00472_D1004-R09             2.202     2.111      O     1
+amiE             00473_D1004-R14             2.160     2.082      O     1
+amiE             00474_D1005                 3.173     2.047      O     1
+amiE             00475_D1005-R17             2.204     2.189      O     1
+amiE             00476_D1005-R19             2.177     2.078      O     1
+amiE             00477_D1058                 3.284     2.179      O     1
+amiE             00478_D1059                 2.212     2.123      O     1
+amiE             00479_D1060                 2.599     2.061      O     1
+amiE             00480_D1072                 2.176     2.120      O     1
+amiE             00481_D1079                 2.626     2.213      O     1
+amiE             00482_D1081                 2.204     2.204      O     1
+amiE             00483_D1082                 2.596     2.123      O     1
+amiE             00484_D1084                 2.625     2.150      O     1
+amiE             00485_D1095                 2.763     2.197      O     1
+amiE             00486_D1096                 4.342     2.211      O     1
+amiE             00487_D1097                 2.767     2.193      O     1
+amiE             00488_D1098                 2.394     2.119      O     1
+amiE             00489_D1099                 2.698     2.191      O     1
+amiE             00490_D1100                 4.965     2.078      O     1
+amiE             00491_D1101                 2.202     2.156      O     1
+amiE             00492_D1102                 2.738     2.197      O     1
+amiE             00493_D1104                 3.306     2.118      O     1
+amiE             00494_D1105                 2.264     2.200      O     1
+amiE             00495_D1106                 2.120     2.120      O     1
+amiE             00496_D1107                 2.197     2.175      O     1
+amiE             00497_D1108                 2.104     2.104      O     1
+amiE             00498_D1109                 2.109     2.109      O     1
+amiE             00499_D1110                 2.159     2.123      O     1
+amiE             00500_D1111                 3.255     2.169      O     1
+amiE             00501_D1112                 2.206     2.117      O     1
+amiE             00502_D1113                 5.193     2.184      O     1
+amiE             00503_D1114                 2.184     2.137      O     1
+amiE             00504_D1115                 2.202     2.097      O     1
+amiE             00505_D1116                 2.239     2.198      O     1
+amiE             00506_D1117                 2.815     2.202      O     1
+amiE             00507_D1118                 2.201     2.111      O     1
+amiE             00508_D1119                 2.544     2.185      O     1
+amiE             00509_D1120                 4.730     2.199      O     1
+amiE             00510_D1123                 2.379     2.201      O     1
+amiE             00511_D1124                 2.518     2.135      O     1
+amiE             00512_D1125                 2.182     2.182      O     1
+amiE             00513_D1127                 2.687     2.164      O     1
+amiE             00514_D1130                 2.436     2.157      O     1
+amiE             00515_D1134                 2.200     2.072      O     1
+amiE             00516_D1135                 2.199     2.199      O     1
+amiE             00517_D1137                 2.170     2.141      O     1
+amiE             00518_D1144                 2.238     2.166      O     1
+amiE             00519_D1149                 2.204     2.204      O     1
+amiE             00520_D1150                 3.594     2.196      O     1
+amiE             00521_D1153                 2.580     2.188      O     1
+amiE             00522_D1154                 2.736     2.164      O     1
+amiE             00523_D1157                 2.591     2.204      O     1
+amiE             00524_D1158                 2.180     2.168      O     1
+amiE             00525_D1161                 2.508     2.206      O     1
+amiE             00526_D1162                 2.526     2.204      O     1
+amiE             00527_D1163                 2.210     2.172      O     1
+amiE             00528_D1164                 2.202     2.188      O     1
+amiE             00529_D1169                 2.549     2.167      O     1
+amiE             00530_D1171                 2.597     2.200      O     1
+amiE             00531_D1179                 2.703     2.169      O     1
+amiE             00532_D1181                 2.801     2.249      O     1
+amiE             00533_D1184                 2.439     2.165      O     1
+amiE             00534_D1187                 2.684     2.158      O     1
+amiE             00535_D1190                 2.196     2.193      O     1
+amiE             00536_D1201                 2.203     2.175      O     1
+amiE             00537_D1202                 2.205     2.174      O     1
+amiE             00538_D1205                 2.152     2.143      O     1
+amiE             00539_D1206                 2.172     2.152      O     1
+amiE             00540_D1213                 2.180     2.158      O     1
+amiE             00541_D1214                 2.169     2.147      O     1
+amiE             00542_D1217                 2.150     2.150      O     1
+amiE             00543_D1219                 2.202     2.150      O     1
+amiE             00544_D1223                 2.177     2.177      O     1
+
+wrote results/foodarm_designs_s0/distances.csv
+wrote results/foodarm_designs_s0/amiE/provenance.json: 544 ligands, status {'ok': 544}, gnina gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.

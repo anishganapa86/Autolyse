@@ -1,0 +1,30 @@
+fields hdac8_decoys_final file benchmark/hdac8_dekois/decoys_final.sdf.gz records 1200 sha256 ed9c5ca04182a881bd0494108a765491aa5a422e76e9450c382607f22680b98d
+  data_field_names_and_record_counts {'REMARK': 1200, 'TORSDO': 1200}
+  charge_like_fields_compared 0 declared_differs_from_sum_of_atom_charges 0
+fields hdac8_subset file benchmark/hdac8_dekois/subset_stage1.sdf records 1240 sha256 6e762e1c5202c7fc1dd5ea2f5a4df9a3d85de47aadc694a7a0dc721e9f4316e7
+  data_field_names_and_record_counts {'REMARK': 1240, 'TORSDO': 1240}
+  charge_like_fields_compared 0 declared_differs_from_sum_of_atom_charges 0
+fields ace_decoys_final file benchmark/ace_dekois/decoys_final.sdf.gz records 1200 sha256 f99298605ce1b24cb1a11aaaa22bddd38316401bccaa2fab7d6893d813e2bb7b
+  data_field_names_and_record_counts {'REMARK': 1200, 'TORSDO': 1200}
+  charge_like_fields_compared 0 declared_differs_from_sum_of_atom_charges 0
+fields ace_subset file benchmark/ace_dekois/subset_stage1.sdf records 1240 sha256 cc026f390979487a51eeacbadca52725d9303fcf1f6536e90a537fb8144d36e6
+  data_field_names_and_record_counts {'REMARK': 1240, 'TORSDO': 1240}
+  charge_like_fields_compared 0 declared_differs_from_sum_of_atom_charges 0
+fields ace2_decoys_final file benchmark/ace2_dekois/decoys_final.sdf.gz records 1200 sha256 48b3fc6ba2712d678325406d3a60fd4cfd4a420930526eabce3fe7e67ac35a2a
+  data_field_names_and_record_counts {'REMARK': 1200, 'TORSDO': 1200}
+  charge_like_fields_compared 0 declared_differs_from_sum_of_atom_charges 0
+fields ace2_subset file benchmark/ace2_dekois/subset_stage1.sdf records 1240 sha256 b244954cd32db3b5ae12af52e803fbb98b404fecbe71c2858d8ee51c7e06e438
+  data_field_names_and_record_counts {'REMARK': 1240, 'TORSDO': 1240}
+  charge_like_fields_compared 0 declared_differs_from_sum_of_atom_charges 0
+fields adam17_decoys_final file benchmark/adam17_dekois/decoys_final.sdf.gz records 1200 sha256 c84b1bb6031f522eb92d8102617db755c2ff382412501d1ae903382cd202472e
+  data_field_names_and_record_counts {'REMARK': 1200, 'TORSDO': 1200}
+  charge_like_fields_compared 0 declared_differs_from_sum_of_atom_charges 0
+fields adam17_subset file benchmark/adam17_dekois/subset_stage1.sdf records 1240 sha256 53c83d99bf3c2eeddb7543e0152fd2136ec38b75497e4a913358e9177cd4d5a6
+  data_field_names_and_record_counts {'REMARK': 1240, 'TORSDO': 1240}
+  charge_like_fields_compared 0 declared_differs_from_sum_of_atom_charges 0
+fields qpct_decoys_final file benchmark/qpct_dekois/decoys_final.sdf.gz records 1200 sha256 cc43e66f439829944c4a06ab5e9ac4167c0793cd4b7dda565e80b2d87638813c
+  data_field_names_and_record_counts {'REMARK': 1200, 'TORSDO': 1200}
+  charge_like_fields_compared 0 declared_differs_from_sum_of_atom_charges 0
+fields qpct_subset file benchmark/qpct_dekois/subset_stage1.sdf records 1240 sha256 a08207895816389d1234ad78ec9b4b4717c1f1bd491c5cc1b4e45623246bf199
+  data_field_names_and_record_counts {'REMARK': 1240, 'TORSDO': 1240}
+  charge_like_fields_compared 0 declared_differs_from_sum_of_atom_charges 0

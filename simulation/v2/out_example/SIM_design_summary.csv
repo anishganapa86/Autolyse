@@ -1,0 +1,4 @@
+layout,plate_type,compounds,wells,outer_pbs,compound,interference,spare_pbs,cells,dmso,medium,pos,pbs_inner,receives_cells,dye_added,data_origin,stamp
+1,growth,Pr+Me,96,36,30,8,7,6,3,3,0,3,39,0,simulated,"SIMULATED, ASSUMED INPUTS, NOT VALIDATED"
+1,biofilm,Pr+Me,96,36,30,8,7,6,3,3,0,3,39,0,simulated,"SIMULATED, ASSUMED INPUTS, NOT VALIDATED"
+1,membrane,Pr+Me,96,36,30,8,7,6,3,3,3,0,39,53,simulated,"SIMULATED, ASSUMED INPUTS, NOT VALIDATED"

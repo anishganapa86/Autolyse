@@ -1,0 +1,43 @@
+{
+  "config_version": 1,
+  "name": "default_cookbook_v2",
+  "description": "Cookbook v2 plate design as built in v1: two strains, four unconfirmed compounds on two layouts, five levels in triplicate, three replicates, fourteen growth reads. Running this file reproduces every v1 output value; the only difference is that v2.1 no longer writes the stamp column.",
+  "seed": 20261230,
+  "replicates": 3,
+  "strains": [
+    {"name": "ATCC35984"},
+    {"name": "ATCC12228"}
+  ],
+  "plate_types": ["growth", "biofilm", "membrane"],
+  "growth_read_hours": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 24],
+  "scenarios": ["none", "growth_inhibition", "membrane_damage", "biofilm_specific", "subinhibitory_increase", "interference_only"],
+  "compound_set_status": "unconfirmed (cookbook v2 set)",
+  "compounds": {
+    "Pr": {"name": "propyl gallate", "levels_uM": [100, 50, 25, 12.5, 6.25], "effect_active": true, "interference_active": true},
+    "Me": {"name": "methyl gallate", "levels_uM": [100, 50, 25, 12.5, 6.25], "effect_active": false, "interference_active": false},
+    "SH": {"name": "salicylhydroxamic acid", "levels_uM": [100, 50, 25, 12.5, 6.25], "effect_active": true, "interference_active": true},
+    "Ta": {"name": "L-tartaric acid", "levels_uM": [100, 50, 25, 12.5, 6.25], "effect_active": false, "interference_active": false}
+  },
+  "layouts": [
+    {"id": 1, "slots": ["Pr", "Me"]},
+    {"id": 2, "slots": ["SH", "Ta"]}
+  ],
+  "plate": {
+    "rows": 8,
+    "cols": 12,
+    "unassigned_kind": "spare_pbs",
+    "regions": [
+      {"range": "B2:D6", "kind": "compound", "slot": 0, "level_axis": "columns", "levels": [1, 2, 3, 4, 5]},
+      {"range": "B7:D11", "kind": "compound", "slot": 1, "level_axis": "columns", "levels": [1, 2, 3, 4, 5]},
+      {"range": "E2:F3", "kind": "interference", "slot": 0, "level_axis": "columns", "levels": [1, 2]},
+      {"range": "E4:F5", "kind": "interference", "slot": 1, "level_axis": "columns", "levels": [1, 2]},
+      {"range": "G2:G5", "kind": "spare_pbs"},
+      {"range": "E6:G6", "kind": "spare_pbs"},
+      {"range": "E7:G8", "kind": "cells"},
+      {"range": "E9:G9", "kind": "dmso"},
+      {"range": "E10:G10", "kind": "medium"},
+      {"range": "E11:G11", "kind": "pos", "plate_types": ["membrane"]},
+      {"range": "E11:G11", "kind": "pbs_inner", "plate_types": ["growth", "biofilm"]}
+    ]
+  }
+}

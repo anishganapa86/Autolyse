@@ -1,0 +1,37 @@
+eo_file results/n_toolchain_r1/n_pb_eo_01/per_frame.csv bytes 30592 sha256 0ac87ae95984a84677ab61468fcced98146d6d9c1d48923a1a337bd88ccf138a
+title line 1 kind method as GB text GENERALIZED BORN:
+title line 2 kind part as complex text Complex Energy Terms
+title line 25 kind part as receptor text Receptor Energy Terms
+title line 48 kind part as ligand text Ligand Energy Terms
+title line 71 kind part as delta text DELTA Energy Terms
+title line 95 kind method as PB text POISSON BOLTZMANN:
+title line 96 kind part as complex text Complex Energy Terms
+title line 119 kind part as receptor text Receptor Energy Terms
+title line 142 kind part as ligand text Ligand Energy Terms
+title line 165 kind part as delta text DELTA Energy Terms
+section GB complex header_line 3 columns 15 rows 20 first_frame 0 last_frame 19
+  columns BOND,ANGLE,DIHED,UB,IMP,CMAP,VDWAALS,EEL,1-4 VDW,1-4 EEL,EGB,ESURF,G gas,G solv,TOTAL
+  first_row 592.0861,1607.3810,2704.2977,0.0000,0.0000,0.0000,-1706.0512,-15493.9555,795.3801,8175.8876,-2243.6609,61.6173,-3324.9742,-2182.0436,-5507.0178
+section GB receptor header_line 26 columns 15 rows 20 first_frame 0 last_frame 19
+  columns BOND,ANGLE,DIHED,UB,IMP,CMAP,VDWAALS,EEL,1-4 VDW,1-4 EEL,EGB,ESURF,G gas,G solv,TOTAL
+  first_row 589.0529,1602.8875,2695.0853,0.0000,0.0000,0.0000,-1692.2050,-15392.6750,790.1915,8154.7453,-2259.7205,62.8328,-3252.9175,-2196.8877,-5449.8052
+section GB ligand header_line 49 columns 15 rows 20 first_frame 0 last_frame 19
+  columns BOND,ANGLE,DIHED,UB,IMP,CMAP,VDWAALS,EEL,1-4 VDW,1-4 EEL,EGB,ESURF,G gas,G solv,TOTAL
+  first_row 3.0332,4.4935,9.2124,0.0000,0.0000,0.0000,-0.3193,-64.4727,5.1886,21.1423,-18.2937,1.9674,-21.7220,-16.3263,-38.0483
+section GB delta header_line 72 columns 15 rows 20 first_frame 0 last_frame 19
+  columns BOND,ANGLE,DIHED,UB,IMP,CMAP,VDWAALS,EEL,1-4 VDW,1-4 EEL,EGB,ESURF,DELTA G gas,DELTA G solv,DELTA TOTAL
+  first_row -0.0000,0.0000,-0.0000,0.0000,0.0000,0.0000,-13.5269,-36.8078,-0.0000,0.0000,34.3533,-3.1829,-50.3347,31.1704,-19.1643
+section PB complex header_line 97 columns 16 rows 20 first_frame 0 last_frame 19
+  columns BOND,ANGLE,DIHED,UB,IMP,CMAP,VDWAALS,EEL,1-4 VDW,1-4 EEL,EPB,ENPOLAR,EDISPER,G gas,G solv,TOTAL
+  first_row 592.0861,1607.3810,2704.2977,0.0000,0.0000,0.0000,-1706.0512,-15493.9555,795.3801,8175.8876,-2251.5613,1583.9029,-893.7876,-3324.9742,-1561.4460,-4886.4202
+section PB receptor header_line 120 columns 16 rows 20 first_frame 0 last_frame 19
+  columns BOND,ANGLE,DIHED,UB,IMP,CMAP,VDWAALS,EEL,1-4 VDW,1-4 EEL,EPB,ENPOLAR,EDISPER,G gas,G solv,TOTAL
+  first_row 589.0529,1602.8875,2695.0853,0.0000,0.0000,0.0000,-1692.2050,-15392.6750,790.1915,8154.7453,-2274.8421,1581.3844,-899.7898,-3252.9175,-1593.2475,-4846.1650
+section PB ligand header_line 143 columns 16 rows 20 first_frame 0 last_frame 19
+  columns BOND,ANGLE,DIHED,UB,IMP,CMAP,VDWAALS,EEL,1-4 VDW,1-4 EEL,EPB,ENPOLAR,EDISPER,G gas,G solv,TOTAL
+  first_row 3.0332,4.4935,9.2124,0.0000,0.0000,0.0000,-0.3193,-64.4727,5.1886,21.1423,-17.4423,17.7402,-16.5299,-21.7220,-16.2320,-37.9540
+section PB delta header_line 166 columns 16 rows 20 first_frame 0 last_frame 19
+  columns BOND,ANGLE,DIHED,UB,IMP,CMAP,VDWAALS,EEL,1-4 VDW,1-4 EEL,EPB,ENPOLAR,EDISPER,DELTA G gas,DELTA G solv,DELTA TOTAL
+  first_row -0.0000,0.0000,-0.0000,0.0000,0.0000,0.0000,-13.5269,-36.8078,-0.0000,0.0000,40.7231,-15.2217,22.5321,-50.3347,48.0335,-2.3012
+lines_not_recognised 0
+sections_found GB:complex,GB:receptor,GB:ligand,GB:delta,PB:complex,PB:receptor,PB:ligand,PB:delta

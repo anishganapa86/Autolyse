@@ -1,0 +1,11 @@
+scenario,noise_scale,detect,null_call,data_origin,stamp
+growth_inhibition,1.0,0.75,0.0,simulated,"SIMULATED, ASSUMED INPUTS, NOT VALIDATED"
+growth_inhibition,2.0,0.25,0.0,simulated,"SIMULATED, ASSUMED INPUTS, NOT VALIDATED"
+membrane_damage,1.0,1.0,0.0,simulated,"SIMULATED, ASSUMED INPUTS, NOT VALIDATED"
+membrane_damage,2.0,1.0,0.0,simulated,"SIMULATED, ASSUMED INPUTS, NOT VALIDATED"
+biofilm_specific,1.0,1.0,0.0,simulated,"SIMULATED, ASSUMED INPUTS, NOT VALIDATED"
+biofilm_specific,2.0,0.75,0.0,simulated,"SIMULATED, ASSUMED INPUTS, NOT VALIDATED"
+subinhibitory_increase,1.0,1.0,0.0,simulated,"SIMULATED, ASSUMED INPUTS, NOT VALIDATED"
+subinhibitory_increase,2.0,1.0,0.0,simulated,"SIMULATED, ASSUMED INPUTS, NOT VALIDATED"
+interference_only,1.0,1.0,0.0,simulated,"SIMULATED, ASSUMED INPUTS, NOT VALIDATED"
+interference_only,2.0,1.0,0.0,simulated,"SIMULATED, ASSUMED INPUTS, NOT VALIDATED"
