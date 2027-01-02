@@ -1,0 +1,2 @@
+scope,name,default_value,config_value,tag,lo,hi,outside_interval,data_origin,stamp
+global,noise_scale,1.0,1.5,swept,0.5,32.0,False,simulated,"SIMULATED, ASSUMED INPUTS, NOT VALIDATED"
